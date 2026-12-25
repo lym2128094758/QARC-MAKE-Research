@@ -1,2 +1,24 @@
-# QARC-MAKE-Research
-Independent QARC/MAKE research, audits, experimental plans and reproducible evidence.
+# QARC-MAKE 独立研究工作区
+
+本仓库属于后续研究团队，用于交接调研、审计、实验协议、执行记录和可复验结果。原作者仓库 [Deep-FlowQuiet/CASM](https://github.com/Deep-FlowQuiet/CASM) 作为只读上游参考。不要把我们的新文件推送到上游，也不要把旧 CASM 知识追踪项目混入 QARC/MAKE。
+
+## 当前任务入口
+
+- [NEXT_TASK.md](tasks/NEXT_TASK.md) — 先查真实实验资产，然后回到原作者 Phase 0–3 计划。
+- [Phase 0 历史表格校订](phase0/Phase0.md) · [三张历史预览图](phase0/Figures.pdf) · [绘图脚本](phase0/build.py)
+- [独立机制审计](archive/mechanism-20261225/README.md) · [九项发现](archive/mechanism-20261225/KEY_FINDINGS.md) · [Codex 审计](archive/mechanism-20261225/codex-audit/README.md) · [八阶段调研](archive/mechanism-20261225/literature/README.md)
+
+## 状态（2026-12-26）
+
+| 工作 | 状态 |
+|---|---|
+| 原作者 v1（3,000 图） | 历史冻结报告存在，逐图结果需取得并复核 |
+| 独立机制审计 | 合成案例 1,375、撤回预算对照 3,540；有新反例和修补候选；实图影响未知 |
+| Phase 0 | 历史汇总校订与三张预览图已做，参考文献核验及逐图重算待做 |
+| Phase 1–3 | 待数据、模型、实验口径锁定 |
+
+历史归档保留原文件，链接中的上游相对路径可能需要跳转至原作者仓库。以前在上游研究分支/PR 中上传的记录仍保留，未删除、未合并。审核前不要将旧结果或合成结果当作 v2 确认性实证。
+
+## 协作方式
+
+ChatGPT 写任务和验收要求，本地 Codex 拉取该仓库执行；新增工作按阶段放入 `runs/<task-id>/`，在 `tasks/` 维护任务与状态，提交后回传 commit SHA、报告路径、复现命令及未完成事项。原始图像、模型权重、账号凭证与大型数据留在授权数据盘，提交元数据和可核验的结果证据。代码与结果均注明上游版本及实际运行版本。

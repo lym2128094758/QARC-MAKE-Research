@@ -1,0 +1,155 @@
+{
+  "star": {
+    "old_single_joint": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "verifier_joint": 2,
+    "old_m4": {
+      "image_index": 0,
+      "Q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "tau": 0.2,
+      "l0_min_changed_anchors": 4,
+      "l0_min_change_sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "min_withdrawal_count": 3,
+      "min_withdrawal_example_remaining": [
+        0
+      ],
+      "min_withdrawal_example_removed": [
+        1,
+        2,
+        3
+      ],
+      "image_id": "synthetic-star"
+    },
+    "corrected_witness": [
+      0.7,
+      0.8,
+      0.78,
+      0.76
+    ],
+    "verifier_stdout": "L0 verifier: verified 1 / 1 failures []"
+  },
+  "role_and_withdrawal": {
+    "old_single": 2,
+    "retained_released_witness": [
+      0,
+      0
+    ],
+    "strict_search": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "fully_withdrawn": null
+  },
+  "decomposition": {
+    "full": 0.5,
+    "anchors_only": 0.0,
+    "tau": 0.5
+  },
+  "forged_l1": {
+    "lp": 0.15000000000000002,
+    "alleged_lower": 0.15000037500000007,
+    "residual": 5.00000000069889e-07,
+    "gap": 3.7500000005241674e-07,
+    "accepted": true,
+    "verifier_stdout": "L1 verifier: verified 1 / 1 max_dual_res 5.00000000069889e-07 max_gap 3.7500000005241674e-07 min_lower_bound 0.15000037500000007 min_lambda 0.0 failures []"
+  },
+  "other": {
+    "old_numeric_boundary_radius": 0.0,
+    "required_boundary_status": "infeasible",
+    "omitted_sparse_zero_edge": true,
+    "missing_l0_example_stdout": "L0 verifier: verified 1 / 1 failures []",
+    "outside_query_stdout": "L0 verifier: verified 1 / 1 failures []",
+    "antichain_sampler": "timed out after entering impossible request"
+  },
+  "attached_repeat": {
+    "expected": {
+      "mip_errors": [
+        0,
+        0
+      ],
+      "scipy": "1.17.0",
+      "old_star": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "LP": 0.15000000000000002,
+      "lower": 0.15000037500000007,
+      "residual": 5.00000000069889e-07,
+      "accepted": true,
+      "seed": 20261225,
+      "n": 3000,
+      "counts": {
+        "l0": 0,
+        "strict": 0,
+        "budget1": 0,
+        "skip_half_wrong": 69,
+        "old_denom": 1336,
+        "new_denom": 1336,
+        "both": 1336,
+        "old_only": 0,
+        "new_only": 0,
+        "old_hidden": 370,
+        "new_hidden": 208,
+        "old_fp_common": 162,
+        "old_fn_common": 0
+      }
+    },
+    "actual": {
+      "mip_errors": [
+        0,
+        0
+      ],
+      "scipy": "1.17.1",
+      "old_star": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "LP": 0.15000000000000002,
+      "lower": 0.15000037500000007,
+      "residual": 5.00000000069889e-07,
+      "accepted": true,
+      "seed": 20261225,
+      "n": 3000,
+      "counts": {
+        "l0": 0,
+        "strict": 0,
+        "budget1": 0,
+        "skip_half_wrong": 69,
+        "old_denom": 1336,
+        "new_denom": 1336,
+        "both": 1336,
+        "old_only": 0,
+        "new_only": 0,
+        "old_hidden": 370,
+        "new_hidden": 208,
+        "old_fp_common": 162,
+        "old_fn_common": 0
+      }
+    }
+  }
+}

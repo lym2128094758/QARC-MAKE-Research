@@ -1,0 +1,1169 @@
+QARC面向层级视觉-语言多标签预测的推理期一致性审计与最小修复方法：第八阶段最终整合研究体系报告本报告作为 QARC（Inference-Time Consistency Auditing and Minimal Repair for Hierarchical Vision-Language Multi-Label Predictions，面向层级视觉-语言多标签预测的推理期一致性审计与最小修复方法）项目的第八阶段最终整合审查交付物，履行独立研究审查、数学理论审查与实验体系总设计职责。首先必须披露一项决定本报告证据边界的前置工作区核查事实：经对运行环境目录结构的直接核查，当前工作区为空，未包含用户提及的 MAKE_初稿.md、第一至第七阶段历史调研报告文本及私有 GitHub 代码仓库文件。严格遵循科研真实性与可追溯性规范，本报告绝不虚构任何未读取的初稿原句、历史阶段结论、代码审查结果或本项目实验数值；所有依赖上述私有输入的具体逐句映射与代码行级审计均显式标注为“待补齐输入后核实”，并预留了标准化挂接字段。与此同时，本报告依托从 1902 年至 2026 年的 93 篇/部已核实核心文献（REF01–REF93）（覆盖 20 个标准学科维度，全部按正式出版版本与 DOI/arXiv 严格去重并一一对应至 BibTeX 与 CSV 核实台账）以及 5 组独立精确代数与线性规划验算（Test 1–Test 5），对 QARC 面临的底层数学命题、创新性红线、外部基线体系及正式实验矩阵（E01–E20）完成了全面重构与独立审计。审查形成三项决定项目成败的 P0 级核心判断：第一，在连续分数空间的违背偏序图上，朴素成对顶点覆盖线性规划松弛不具备全幺模性（Total Unimodularity, TU）并会产生严格分数解，必须强制替换为基于 Dilworth-Fulkerson 二分分裂流的等价模型；第二，即使在极简的 5 节点无权树上，唯一的 $L_1$ 最优修复解也会在 $L_0$ 稀疏意义下严格次优（修改 3 个节点而非 2 个节点），因此严禁将 $L_1$ 线性规划宣称为 $L_0$ 最小改动修复的精确或紧密代理；第三，无预算违背偏序最大反链与 $L_0$ 保序回归的等价性、以及固定反链下的词典序 $L_{0,1|C}$ 二次优化，已被 Fischer 等人（2002）与 Stout（2022, 2023）系统覆盖，QARC 必须将核心原创定位精准收缩至“面向冻结黑盒视觉-语言模型多标签有向无环图（DAG）预测的推理期预算化全局一致性审计（揭示隐藏联合失效）、$\delta$-预算最小撤回偏序归约边界与独立精确有理数证书协议”。鉴于当前环境无法直接生成本地磁盘文件，下文严格依照项目要求的 16 份交付文件名按序完整分卷输出全部实质内容（00_最终科研调研总报告.md 至 15_参考文献核实状态表.csv），并在末尾逐一回答十项项目决策终极问题与完成十项强制完整性核查。完整交付目录00_最终科研调研总报告.md：输入资产核查、8 类跨阶段冲突与数学陷阱终审、整合工作流与 QARC 概念架构01_研究背景与理论发展地图.md：五大核心概念的通俗/形式化阐释、七大跨学科理论演化地图与 VLM 跨层级失效实证分析02_参考文献精读及分类数据库.md：覆盖 20 个学科维度的 93 篇去重文献数据库（REF01–REF93）与 10 篇关键原始证据逐句精读审计03_数学公式与定理溯源.md：核心公式 F01–F16 的变量域、推导、边界条件、原创性定级、独立反例验算与 $\delta$-预算最小撤回归约证明04_创新性与竞争性研究审查.md：七分法创新性终审、8 维竞争性研究矩阵及保留贡献的七要素与最强安全措辞05_论文主张与证据对应矩阵.md：13 字段全要素逐章主张—证据矩阵（C01–C18）与初稿回填协议06_正式实验方案.md：正式实验体系 E01–E20 全套 19 项工程、统计、成功判据与证伪预案规范07_外部基线及算法复现指南.md：五大谱系 17 项外部基线数学实现规范、公平对比边界与顶会基准量化坐标08_数据集模型与多媒体实验指南.md：5 个层级视觉基准偏差防控、7 个冻结 VLM 骨干配置与可控/真实多媒体退化链路设计09_实验执行优先级与依赖关系.md：P0–P3 优先级分层、实验依赖关系 DAG 与正式实验前 15 项预注册参数锁定表10_论文结果图表设计.md：8 张论文核心图形设计规范与 8 张空白结果表格结构（零虚构数值）11_工程实现与代码复用建议.md：未读代码诚实声明、仓库接管审计清单、模块映射与标准目录/配置版本管理规范12_审稿风险及应对方案.md：13 类顶级期刊/会议审稿风险评级、证据与事前/Rebuttal 防御矩阵13_尚未解决的问题清单.md：Q01–Q15 缺失输入、未闭环理论证明与待测经验问题追踪表14_references.bib：93 条全量核实去重 BibTeX 数据库（与 REF01–REF93 严格一一对应）15_参考文献核实状态表.csv：93 条文献核实状态、全文获取与优先级 CSV 台账最终结论与十项核心问题回答 及 第八阶段十项强制收尾核查清单00_最终科研调研总报告.md0.1 输入资料完整性与版本核查作为独立研究审查负责人，第一步是对所有待整合的项目私有资产与公开文献来源执行版本盘点。对运行环境执行目录枚举核查后确认，当前工作目录 /home/bard 中未提供任何上传的项目文档、历史阶段报告或源码文件。因此，不同来源的证据边界严格区分如下：预期输入资产当前可用状态核查事实与证据影响本报告处理规范MAKE_初稿.md缺失（未提供）工作目录为空，无法读取论文初稿第 1–5 章原文及自定义符号基于论文题目、QARC 架构规范与各阶段主题建立标准化公式库（F01–F16）与主张矩阵（C01–C18），初稿原句及已有参考文献列显式标为“待读取初稿核实”第一至第七阶段调研报告缺失（未提供）工作目录无前七阶段文档，无法执行报告间逐字差异比对回归一手学术论文与独立数学计算，针对前七阶段涉及的 8 类高发定义冲突与口径分歧建立强一致仲裁基准私有 GitHub 仓库与实验脚本缺失（未提供）未读取到任何代码文件、实验日志或权重缓存严格声明“尚未完成代码审查”，在卷 11 输出标准仓库接管审查表与 pytest 数学回归测试要求，杜绝虚假代码审计声明公开学术文献与独立精确验算已独立全网核实已核实 93 篇/部跨学科文献（含多篇关键全文提取与官方仓库核验）并完成 5 组精确代数/LP 验算构成当前理论溯源、创新性红线、外部基线复现与 E01–E20 实验体系设计的可靠外部证据底座0.2 跨阶段核心一致性审查与高危数学陷阱仲裁清单在层级多标签分类、偏序组合优化、视觉-语言模型校准与认证算法的多学科交叉研究中，分散于不同阶段的文献综述与数学推导极易出现公理混用、矩阵全幺模性误判、校准认识矛盾与统计单位混淆。以下基于一手文献与独立数学反例验算，列出 8 项必须全项目强制统一的冲突仲裁结论：冲突编号跨阶段冲突议题常见分歧与误区来源一手文献与独立数学核验依据最终统一仲裁建议CF-01层级一致性公理：成对包含单调性 vs 子节点概率加和公理单标签互斥树文献（Valmadre 2022、Goren 2024）要求父节点概率满足 $p(u) \ge \sum_{v \in C(u)} p(v)$；多标签 DAG 文献（Obozinski 2008、Giunchiglia 2020）要求 $p(u) \ge p(v)$Valmadre (2022) Sec. 3.1 Eq. (1) 明确指出加和公理以“兄弟类互斥（mutually exclusivity of siblings）”为前提；多标签图像可同时包含多个非互斥兄弟类（或菱形多父汇合），子节点概率之和常超过父节点甚至超过 1强制锁定：QARC 面向多标签 DAG，统一采用偏序单调性公理 $\forall (p,c)\in E,\ s_p + \varepsilon \ge s_c$；仅在单标签树基准（iNat21）将概率加和公理作为树特例对照讨论CF-02$L_0$ 最小修复的线性规划松弛是否满足全幺模性（TU）将违背偏序上的最小节点改动直接写为成对顶点覆盖松弛（$z_u + z_v \ge 1,\ \forall (u,v)\in E_{\text{viol}}$）并误以为 LP 松弛天然输出整数解独立验算 Test 5 证伪该写法：任意长度 $\ge 3$ 的违背链 $u \prec_v v \prec_v w$ 在传递闭包违背图中形成三角形奇数环 $K_3$，朴素成对 VC-LP 给出分数最优解 $[0.5, 0.5, 0.5]$（目标 1.5，真最优为 2）；唯有 Fulkerson (1956) 二分分裂匹配/流模型才满足 Hoffman-Kruskal (1956) 全幺模性P0 强制修正：全面废弃朴素成对 VC-LP 写法，统一采用 Dilworth-Fulkerson 二分分裂流模型作为 $L_0$ 精确多项式求解器CF-03$L_1$ 保序修复能否作为 $L_0$ 稀疏修复的精确或紧密代理受压缩感知（Candès & Tao 2005）类比启发，认为最小化 $L_1$ 误差也能恢复最少改动节点集独立验算 Test 4 在 5 节点无权树上构造出反例（$0\to 1\to 2,\ 2\to\{3,4\}$，$s=[0.2, 0.2, 0.8, 0.3, 0.3]$）：唯一 $L_1$ 最优解全为 0.30（改动 3 节点，$L_1=0.70$），而 $L_0$ 最优解仅改动 2 节点（$L_1=1.20$）；Stout (2023) 亦明确指出 $L_0$ 与 $L_1$ 仅在二值 $\{0,1\}$ 情形等价P0 强制修正：禁止宣称 $L_1$ 等价或普遍近似 $L_0$；应将 $L_0$（最少改动数）与 $L_1$（最小总概率偏移）作为互补优化准则，并对比 Stout (2022) Prop. 4 的词典序双目标 $L_{0,1CF-04违背偏序反链理论的原创性归属误将“DAG 上 $L_0$ 单调距离等于违背偏序最大反链补集”作为论文原创数学定理Fischer et al. (STOC 2002) Lemma 1 & Corollary 2 已确立偏序单调性 $L_0$ 距离等于传递闭包违背图最小顶点覆盖；Stout (2022, 2023) 已完整给出违背 DAG 最大权反链流算法、窗口重构及 $L_{0,1C}$ 定理CF-05视觉-语言模型原生校准性的学术争议Minderer et al. (NeurIPS 2021) 指出 CLIP 零样本校准优于传统视觉网络，而 Tu, Deng & Gedeon (NeurIPS 2023) 基于 83 个 CLIP 模型直接反驳该论断Tu et al. (ICML 2024) 进一步查明：未校准 VLM 的预期校准误差（ECE）受预训练数据分布（如 WIT vs LAION）强烈影响，并不普遍良好校准；但经极少量样本温度缩放后，VLM 在分布偏移与跨语义层级迁移下均展现出优异校准能力实验规范锁定：禁止在正文宣称“CLIP 原生校准良好”；E03 必须执行严格无泄漏后校准，并检验校准后层级冲突与隐藏联合失效是否仍显著存在CF-06浮点优化器输出是否等同于严格数学证书直接导出浮点 LP/MILP 对偶乘子或状态码作为“可验证数学证书”Cheung, Gleixner & Steffy (IPCO 2017, VIPR) 明确指出浮点舍入可导致优化器返回错误不可行或次优结论；McConnell et al. (2011) 要求独立极简检查器检验见证谓词工程规范锁定：E11 必须将分数定点有理化（如 $10^{-6}$ 分数）并经由无优化器依赖的独立有理数检查器（零浮点容差）验证三类证书CF-07统计推断单位混淆（图像级 vs 边级/标签级）将单张图像内高度相关的多条层级边或类别当作独立样本计算置信区间与 $p$ 值（伪重复/Pseudoreplication）Demšar (2006) 与 Benavoli et al. (2017) 强调假设检验必须建立在独立抽样单元之上；同图内各类别共享视觉特征与退化噪声，高度相关统计口径锁定：单数据集主统计单元锁定为图像（Image-level，成对配对），采用图像级 BCa Bootstrap（Efron & Tibshirani 1993）、Holm 校正（Holm 1979）与贝叶斯 ROPE（Benavoli 2017）CF-08联邦多标签数据集中的未验证负例偏差将 Open Images 或 LVIS 中未验证类别默认当作真负例（$y=0$）参与 mAP/$hF_1$ 计算Kuznetsova et al. (2020) 与 Gupta et al. (2019) 明确说明两数据集采用联邦部分验证标注，每图仅子集类别经人工核验正/负，其余为未验证评估口径锁定：在 Open Images 与 LVIS 上计算监督指标与校准 NLL 时，必须严格限定在已验证正负标签掩码及其合法祖先闭包内0.3 QARC 第八阶段整合工作流与概念架构下面以 Mermaid 研究流程图明确从资产补齐、P0 理论闸门、预注册锁定到正式实验与审稿防御的端到端执行路径：Mermaid在架构层面，QARC 将推理期视觉-语言多标签一致性保障明确划分为四个解耦环节：冻结 VLM 打分与无泄漏校准、A/E 双层预算化审计（显式捕获隐藏联合失效）、可行修复与不可行最小撤回双轨决策，以及与优化求解器完全隔离的独立有理数证书检查层。这一四阶段解耦设计的核心价值在于将“不可信的复杂数值优化”与“极简可信的逻辑验证”通过右侧的信任边界物理隔开：即便优化求解器内部存在浮点误差或软件缺陷，独立有理数检查器仍能在部署终端拦截一切不合法修复与伪造不可行判定，使 QARC 从普通后处理脚本升格为可审计的高可信 AI 推理组件。01_研究背景与理论发展地图.md1.1 核心概念的通俗阐释、形式化定义与科研意义为统一全项目的术语口径，下面按“通俗解释、正式定义、数学描述、具体例子、科研意义”五个层次界定 QARC 的五大核心概念。概念一：层级多标签分类与包含一致性（Hierarchical Multi-Label Classification & Subsumption Coherence）现实世界中的语义类别并非彼此孤立，而是构成“父类包含子类”的层级知识图（如“柯基”属于“狗”，“狗”同时属于“哺乳动物”与“宠物”）。如果一个视觉-语言模型对“柯基”打分 0.90，却对“狗”仅打分 0.30，就会产生明显的逻辑自相矛盾。沿用 Vens 等人（2008）、Silla 与 Freitas（2011）及 Giunchiglia 与 Lukasiewicz（2020）的经典定义，层级多标签分类（HMC）将类别集组织为有向无环图（DAG）$G = (V, E)$，诱导偏序关系 $(V, \succeq_H)$，其中有向边 $(p, c) \in E$ 表示 $p$ 为 $c$ 的父类（$p \succ_H c$）。阈值无关的包含一致性要求任意子类的预测分数 $s_c$ 不高于其任意祖先类分数 $s_p$；在允许数值或校准容差 $\varepsilon \ge 0$ 时写作：
+$$\forall (p, c) \in E,\quad s_p + \varepsilon \ge s_c \quad \Longleftrightarrow \quad \forall u, v \in V,\ u \succ_H v \implies s_u + d_H(u, v)\varepsilon \ge s_v$$
+其中 $d_H(u,v)$ 为 $u$ 到 $v$ 的最短路径跳数（当 $\varepsilon=0$ 时简化为传递闭包上任意祖先-后代均满足 $s_u \ge s_v$）。需要严格区分的是，在单标签互斥树场景下 Valmadre（2022）要求更强的子节点概率加和公理 $p(u) \ge \sum_{v \in C(u)} p(v)$，但在多标签 DAG 中兄弟类别可共现、节点可有多个父类，故 QARC 必须锁定为成对偏序单调性。例如，在 5 节点菱形 DAG（0:Animal -> {1:Mammal, 2:Pet} -> 3:Dog -> 4:Corgi）中，若 VLM 输出原始分数 [0.55, 0.70, 0.65, 0.30, 0.90]，则三条直接边 (0,1)、(0,2)、(3,4) 分别倒挂 0.15、0.10、0.60，传递闭包上共形成 6 对违背关系。由于零样本 VLM 对每个类别文本独立计算图文相似度，这种跨层级倒挂在开放世界多标签推理中广泛存在。概念二：A 层局部边审计与 E 层全局预算化审计（A-Layer Local vs. E-Layer Global Budgeted Auditing）假设允许对模型原始分数 $s_v \in [0, 1]$ 做单点微调，幅度不超过预设置信预算 $\delta \ge 0$（例如 ±0.08）。“A 层局部审计”逐条检查每条相邻父子边 $(p,c)\in E$ 是否满足单边可修条件 $s_c - s_p - \varepsilon \le 2\delta$；“E 层全局审计”则检验整张层级图上的所有包含不等式与单点预算盒约束能否同时成立，即判定预算化差分约束多面体是否非空：$$\mathcal{P}_{\delta,\varepsilon}(s) = \left\{ x \in [0,1]^{|V|} \;\middle|\; x_c - x_p \le \varepsilon,\ \forall (p,c)\in E;\quad l_v \le x_v \le u_v,\ \forall v \in V \right\}$$
+其中 $l_v = \max(0, s_v - \delta)$，$u_v = \min(1, s_v + \delta)$。独立验算 Test 2 展示了两层审计的本质鸿沟——隐藏联合失效（Hidden Joint Failure）：在 4 节点链 0 -> 1 -> 2 -> 3 上，给定原始分数 [0.40, 0.50, 0.60, 0.70] 与预算 $\delta = 0.08$、$\varepsilon = 0$，每条相邻边的局部倒挂均为 0.10 ≤ $2\delta = 0.16$，因此 A 层全部判定通过；然而在全局 E 层中，节点 0 最高仅能升至 0.48，节点 3 最低仅能降至 0.62，链传递性要求 $x_0 \ge x_1 \ge x_2 \ge x_3$ 导致 $0.48 \ge 0.62$ 的全局矛盾（亏空 0.14）。这在数学上确立了单靠逐边检查必然漏报跨多层累积冲突的客观局限，凸显了全局差分约束审计的必要性。概念三：最小修复（Minimal Repair：$L_0$、$L_1$ 与 $L_2$ 保序回归）当冲突处于可信预算内（或执行无预算一致化）时，需要在偏序可行集 $\mathcal{M}_\varepsilon = \{x \in [0,1]^{|V|} : x_c - x_p \le \varepsilon,\ \forall (p,c)\in E\}$（或 $\mathcal{P}_{\delta,\varepsilon}(s)$）上寻找距原始分数 $s$ 代价最小的向量，即 DAG 上的加权保序回归（Isotonic Regression on DAGs）：
+$$x_{L_p}^* \in \arg\min_{x \in \mathcal{M}_\varepsilon} \sum_{v \in V} w_v \, d_p(x_v, s_v),\quad d_0(a,b) = \mathbb{I}[a \ne b],\ d_1(a,b) = |a-b|,\ d_2(a,b) = (a-b)^2$$
+通俗而言，$L_0$ 追求改动最少的类别个数（尽量保留大多数原始判断，定位并纠正少数异常节点），$L_1$ 追求总分数变动幅度之和最小，而 $L_2$ 追求平方欧氏距离最小。在 Test 1 的 5 节点菱形 DAG（[0.55, 0.70, 0.65, 0.30, 0.90]）上，C-HMCNN 风格的底向上取大（MCM）把所有 4 个祖先全拉至 0.90（改动 4 节点，$L_1$ 代价高达 1.40）；$L_2$ 保序投影波及全部 5 个节点；$L_1$ 保序 LP 改动 3 个节点（$L_1$ 代价 0.75）；而 $L_0$ 最大反链修复仅改动 Animal 与 Corgi 2 个节点（[0.70, 0.70, 0.65, 0.30, 0.30]）且 $L_1$ 代价同为 0.75。这一对比直观体现了不同优化准则在抑制单点异常传播与维持概率平滑性上的结构权衡。概念四：最小撤回 / 最小修正集（Minimal Retraction / Minimal Correction Subset, MCS）当 E 层审计判定 $\mathcal{P}_{\delta,\varepsilon}(s) = \emptyset$ 时，说明视觉-语言模型的跨层级矛盾已超出可信扰动范围，强行篡改分数会制造虚假高置信。借鉴第一性原理诊断（Reiter 1987）、数据库最小修复（Arenas et al. 1999）与不可满足约束修正集（Liffiton & Sakallah 2008），最小加权撤回寻找代价最小的待拒答节点子集 $R \subseteq V$，使得移除 $R$ 后在保留节点集 $V \setminus R$ 的诱导偏序上系统恢复 $\delta$-预算全局可行：
+$$R^* \in \arg\min_{R \subseteq V} \sum_{v \in R} w_v \quad \text{s.t.}\quad \mathcal{P}_{\delta,\varepsilon}\big(s|_{V \setminus R}\big) \ne \emptyset$$
+仍以 Test 2 的 4 节点链（[0.40, 0.50, 0.60, 0.70]，$\delta=0.08$）为例：各节点允许区间为 0:[0.32, 0.48]、1:[0.42, 0.58]、2:[0.52, 0.68]、3:[0.62, 0.78]。若仅撤回单个节点 0 或 3，剩余 3 节点跨度仍为 0.20 > 0.16（依然不可行）；若撤回 {1, 2}，剩余诱导偏序 0 -> 3 仍满足 0.48 < 0.62（依然不可行）；而撤回 {0, 3}、{0, 1} 或 {2, 3} 任意 2 节点后，剩余诱导偏序跨度降为 0.10 ≤ 0.16，立即恢复全局可行。最小撤回在推理期打通了一致性修复与选择性拒答/专家转交的统一决策闭环。概念五：认证算法与独立有理数证书（Certifying Algorithm & Rational Certificate）复杂优化求解器在浮点算术下可能出现数值失稳或隐蔽实现缺陷。遵循 McConnell 等人（2011）与 Cheung、Gleixner 和 Steffy（2017, VIPR）的认证算法范式，QARC 要求求解器伴随输出一份极易核验的数学见证 $w$，满足见证谓词 $W(x,y,w) \implies \psi(x,y)$，并交由完全独立、不依赖任何优化库的精确有理数检查器 $C$ 在精确分数算术（零浮点容差）下核验：不可行判定附带 Farkas 非负有理乘子（在差分系统下表现为显式负权冲突链），$L_1$ 修复附带原始-对偶可行零间隙对，$L_0$/$\varepsilon=0$ 最小撤回附带 Dilworth 互斥违背链划分。例如在 Test 2 中，有理乘子 $y=[1,1,1,1,1]$ 直接给出 $0 \le -7/50 < 0$；在 Test 3 中，反链 $\{1,2,3\}$ 与 3 条互斥违背链 $\{0\to 1\to 4\}, \{2\}, \{3\}$ 大小同为 3，线性时间扫描即可零信任核验 $\Delta_0 = 2$ 全局最优。1.2 七大跨学科理论发展脉络地图QARC 汇集了横跨 1902 年至 2026 年的七条理论与技术主线。下图以 Mermaid 知识演化图展示奠基性定理、经典方法与近三年 VLM 前沿如何交汇至 QARC 的问题域：Mermaid1.3 视觉-语言模型跨层级失效与单向强制坍缩的一手实证分析一个常见的审稿质疑是：强预训练 VLM（特别是融入层级文本的领域模型）是否已自然克服跨层级不一致，或者能否靠简单的自顶向下受限推理（Top-Down Constrained Inference）低成本解决？Tao 等人（2026, CVPR FGVC Workshop, arXiv:2606.21838）在 iNaturalist 2021 全部 7 个生物分类层级（Kingdom 至 Species）上报告的一手基准数据给出了极具冲击力的反证。这组数据揭示了三层互相关联的深层机理。首先，即便是由 1,000 万生物图像与完整分类学路径预训练的 BioCLIP，在逐层无约束打分时依然表现出剧烈的 V 型跨层级倒挂：Order（目）级 Top-1 准确率仅 26.95%，而更精细的 Species（种）级却高达 50.79%。其次，如果采用粗糙的自顶向下受限推理强行保证一致，中层 Order 的错判会逐级封杀所有正确后代分支，导致 BioCLIP 的 Species 准确率暴跌超过 45 个百分点至 4.80%（归一化 LCA 仅 0.32），RCME 亦从 50.50% 跌至 8.92%。即便专门重训的 Level-Restricted 模型在自顶向下约束下也出现了 Species 精度折半（63.00% 降至 33.64%）。最后，在真实多媒体部署中，图像退化会进一步恶化这一矛盾：Bao、Deng 与 He（NeurIPS 2025, Mint）发现在 15 类常见图像退化 $\times$ 5 级强度下（如 CIFAR-100-C），CLIP 图像嵌入出现显著的方差坍缩（Embedding Variance Collapse），类间方差（GT-inter）与分类准确率呈高达 0.98 的强正相关。视觉嵌入向均值坍缩会压缩父子类间的余弦间隔，使文本提示词偏置更容易引发级联层级倒挂与隐藏联合失效。这为 QARC 开展免重训、全局预算化审计与双向最小修复/撤回提供了坚实的实证动因。02_参考文献精读及分类数据库.md本数据库整合经独立核实并按正式出版版本去重的 93 篇/部核心文献（REF01–REF93），严格覆盖用户指定的 20 个学科维度，并与卷 14（14_references.bib）及卷 15（15_参考文献核实状态表.csv）保持完全 1 对 1 唯一编号映射。凡受平台访问限制未能读取完整 PDF 的条目均明确标注证据局限，绝不以摘要推断完整定理或数值。2.1 20 类全量核实去重文献主库（REF01–REF93）编号分类完整引用（作者、年份、标题、出处）发表状态 / DOI / arXiv开放获取 / 代码链接核心结论、原文定位与相关公式支撑主张与推荐引用位置优先级 / 全文REF01研究背景Silla & Freitas (2011). A Survey of Hierarchical Classification Across Different Application Domains. DMKD, 22(1–2), 31–72.正式；DOI `10.1007/s10618-010-0175-9Springer / RGSec. 2 (pp. 31–72) 提出 HC 三元组 $(\Upsilon,\Psi,\Phi)$；指出 Top-Down 仅为测试期纠偏手段。引言 / Sec. 2 HMC 形式定义P0 / 部分全文REF02层级多标签分类Vens et al. (2008). Decision Trees for Hierarchical Multi-Label Classification. Machine Learning, 73(2), 185–214.正式；DOI 待核实RGSec. 1–3 给出 HMC 偏序 $(C,\le_h)$ 正式定义，比较 FunCat 树与 GO DAG 全局树。Sec. 2/3 DAG 偏序定义P1 / 部分全文REF03层级多标签分类Kiritchenko et al. (2006). Learning and Evaluation in the Presence of Class Hierarchies. Canadian AI, LNCS 4013, 395–406.正式；DOI 待核实NRC Open PDFSec. 3 & 6 (pp. 400–406) 提出一致层级分类与祖先闭合 $hP, hR, hF_1$。Sec. 5 主评价指标 $hF_1$P0 / 部分全文REF04层级多标签分类Bertinetto et al. (2020). Making Better Mistakes: Leveraging Class Hierarchies With Deep Networks. CVPR, 12503–12512.正式；DOI 10.1109/CVPR42600.2020.01252; `1912.09393CVF PDF; `fiveai/making-better-mistakesSec. 3.2 (Eqs. 6–7, p. 12509) Soft-Labels 与 LCA 高度错误严重度；tieredImageNet-H/iNat19。Sec. 2/5 层级严重度指标P1 / 关键全文REF05层级一致性Obozinski et al. (2008). Consistent Probabilistic Outputs for Protein Function Prediction. Genome Biology, 9(S1), S6.正式；DOI `10.1186/gb-2008-9-s1-s6UCSD Open PDFpp. S6.1, S6.3, S6.16：对比 11 种协调法，保序回归几乎永不降精且常提精；高精联合用 KL 投影最佳。必引：Sec. 2 & E09 后处理基线P0 / 关键全文REF06层级一致性Valentini (2011). True Path Rule Hierarchical Ensembles for Genome-Wide Gene Function Prediction. IEEE/ACM TCBB, 8(3), 832–847.正式；DOI `10.1109/TCBB.2010.38作者主页 PDFSec. 2 (Eqs. 1–4, Alg. 1)：非对称真路径传播（正底向上、负顶向下）与 TPR-w。Sec. 2 & E09 TPR-w 基线P1 / 关键全文REF07层级一致性Deng et al. (2014). Large-Scale Object Classification Using Label Relation Graphs. ECCV, LNCS 8689, 48–64.正式；DOI `10.1007/978-3-319-10590-1_4Google Research提出 HEX 图（包含/互斥/重叠 CRF 硬约束）；Ding et al. (ICCV 2015) 扩展软 pHEX。Sec. 2 硬逻辑标签图对比P1 / 摘要+二源REF08层级一致性Karthik et al. (2021). No Cost Likelihood Manipulation at Test Time for Making Better Mistakes. ICLR 2021.正式`sgk98/CRM-Better-Mistakes测试期条件风险最小化 CRM $\arg\min_{\hat{y}\in\mathcal{L}}\sum_u C(u,\hat{y})p(u)$（经 Valmadre Eq. 6 交叉核实；原 PDF 受限）。Sec. 2 推理期决策对比P1 / 二源核实REF09层级一致性Valmadre (2022). Hierarchical Classification at Multiple Operating Points. NeurIPS, 35.正式；DOI 10.52202/068431-1311; `2210.10929arXiv PDF + SuppSec. 3.1 Eq. (1) 互斥树加和公理；Table 1 (p. 8) iNat21-Mini 8 法对照，多标签 sigmoid 不保分布一致。必引：Sec. 2/3 公理辨析P0 / 关键全文REF10约束神经网络Wehrmann et al. (2018). Hierarchical Multi-Label Classification Networks. ICML, PMLR 80, 5075–5084.正式PMLR PDFSec. 2.1–2.3 (Eqs. 1–16) & Table 3：软违背惩罚无法保证推理期零违背，且 $\lambda=1.0$ 损害 AU(PRC)。必引：引言软惩罚局限 (C02)P0 / 关键全文REF11约束神经网络Xu et al. (2018). A Semantic Loss Function for Deep Learning with Symbolic Knowledge. ICML, PMLR 80, 5498–5507.正式PMLR PDFSec. 3.1 (pp. 2–3) 公理化定义语义损失 $L_s(\alpha,p)$，属训练期正则，无推理期硬一致保障。Sec. 2 神经符号损失综述P2 / 部分全文REF12约束神经网络Giunchiglia & Lukasiewicz (2020). Coherent Hierarchical Multi-Label Classification Networks. NeurIPS, 33.正式；`arXiv:2010.10151NeurIPS PDF; `EGiunchiglia/C-HMCNNSec. 2 阈值无关违背；Sec. 3.1–4 (Eqs. 2–4) 给出 $\text{MCM}_A = \max_{B\in D_A} h_B$、MCLoss 与后处理 min/max。必引：Sec. 2 & E09 MCM/Min 基线P0 / 关键全文REF13约束神经网络Giunchiglia & Lukasiewicz (2021). Multi-Label Classification Neural Networks with Hard Logical Constraints. JAIR, 72, 759–818.正式；DOI 10.1613/jair.1.12850; `2103.13427JAIR; `EGiunchiglia/CCN推广 C-HMCNN 为任意命题硬逻辑约束网络 CCN(h)。Sec. 2 硬约束网络扩展P1 / 摘要核实REF14约束神经网络Ahmed et al. (2022). Semantic Probabilistic Layers for Neuro-Symbolic Learning. NeurIPS, 35.正式；DOI 10.52202/068431-2171; `2206.00426NeurIPS PDF; `KareemYousrii/SPLSec. 2 Def. 2.1 (p. 3) 概率电路 SPL 与 D1–D6 准则；Table 4 (p. 9) 100% 一致但需训练与编译电路。Sec. 2/4 区分黑盒免训练优势P1 / 关键全文REF15约束神经网络Patel et al. (2022). Modeling Label Space Interactions in Multi-Label Classification Using Box Embeddings. ICLR 2022.正式OpenReview PDF; `iesl/box-mlc-iclr-2022Sec. 3–4 (pp. 3–5) Gumbel 盒嵌入 MBM 以超矩形体积交集建模条件概率与潜层级。Sec. 2 几何表征对比P2 / 部分全文REF16约束神经网络Jiang et al. (2025). Hierarchy-Consistent Learning and Adaptive Loss Balancing for HMC. CIKM 2025.正式；DOI 10.1145/3746252.3761241; `2508.13452arXiv 元数据（全文受限）提出 HCAL 原型对比与自适应权重降低违背率（完整作者表与公式待补全文）。Sec. 2 2025 训练期进展P2 / 仅摘要REF17选择性预测Chow (1970). On Optimum Recognition Error and Reject Tradeoff. IEEE TIT, 16(1), 41–46.正式；DOI `10.1109/TIT.1970.1054406Open PDFSec. II–IV (Eqs. 4, 13, 21) 最优贝叶斯拒答与错误-拒答权衡积分恒等式。Sec. 2 拒答理论源头P1 / 关键全文REF18选择性预测El-Yaniv & Wiener (2010). On the Foundations of Noise-Free Selective Classification. JMLR, 11(53), 1605–1641.正式JMLR PDFSec. 2 Def. 1–2 (pp. 1606–1607) 覆盖率 $\Phi$、选择性风险 $R(f,g)$ 与 RC 权衡；Sec. 4 Thm. 7。必引：Sec. 3/5 撤回评价指标P0 / 关键全文REF19选择性预测Deng et al. (2012). Hedging Your Bets: Optimizing Accuracy-Specificity Trade-offs. CVPR 2012.正式Stanford PDFSec. 3–4 (OP1, Eqs. 1–6, pp. 2–4) 信息增益特异性奖励与对偶搜索 DARTS（叶后验求和树）。必引：Sec. 2 & E10 DARTS 基线P0 / 关键全文REF20选择性预测Geifman & El-Yaniv (2017). Selective Classification for Deep Neural Networks. NeurIPS, 30, 4878–4887.正式；`arXiv:1705.08500NeurIPS PDF; `geifmany/selective_deep_learningSec. 2–3 (Thm. 3.2) SGR 与 Softmax Response 深度置信度拒答基线。E10 扁平置信度拒答基线P1 / 部分全文REF21选择性预测Mortier et al. (2022). Set-Valued Prediction in Hierarchical Classification with Constrained Representation Complexity. UAI, PMLR 180, 1392–1401.正式；`arXiv:2203.06676PMLR PDFSec. 2 (Eqs. 1–3, pp. 1393–1394) 表示复杂度 $R_T(\hat{Y}) \le r$ 与冲突图背包 ILP（KCG）。Sec. 2 层级集值预测对比P1 / 关键全文REF22选择性预测Angelopoulos et al. (2024). Conformal Risk Control. ICLR 2024.正式；`arXiv:2208.02814OpenReview PDF; `aangelopoulos/conformal-riskSec. 2.1–2.2 (Thm. 1–2, pp. 3–4) 单调损失有限样本期望风险控制；Sec. 3.3 (p. 6) ImageNet WordNet（$D=14$, 风险 $0.0499 \pm 0.0011$）。必引：Sec. 2/E10 统计风险控制P0 / 关键全文REF23选择性预测Goren, Galil & El-Yaniv (2024). Hierarchical Selective Classification. NeurIPS 2024.正式；`arXiv:2405.11533arXiv PDF; `shanigoren/Hierarchical-Selective-ClassificationSec. 2–3, Alg. 1–2, App. D–E (p. 15)：HSC 爬树部分拒答与 Beta 共形界，评测 1,115 个分类器（含 CLIP），限于单标签叶求和树。核心竞品必引：Sec. 2/4 & E10P0 / 关键全文REF24学习转交Mozannar & Sontag (2020). Consistent Estimators for Learning to Defer to an Expert. ICML, PMLR 119, 7076–7087.正式；`arXiv:2006.01862PMLR PDF; `clinicalml/learn-to-deferSec. 4–5 (Eqs. 6–7, Thm. 1)：单专家转交一致凸代理损失 $L_{CE}^\alpha$。Sec. 2 撤回与 L2D 关系P1 / 关键全文REF25学习转交Mao, Mohri & Zhong (2024). Principled Approaches for Learning to Defer with Multiple Experts. ISAIM 2024.正式；`arXiv:2310.14774NYU Open PDF多专家转交的 $\mathcal{H}$-一致性代理损失界。Sec. 2 多专家转交前沿P2 / 部分全文REF26保序回归Ayer et al. (1955). An Empirical Distribution Function for Sampling with Incomplete Information. Ann. Math. Stat., 26(4), 641–647.正式Project Euclid / MathDoc提出邻近违背合并算法（PAVA），奠定保序回归基础。Sec. 3 保序回归源头P1 / 二源核实REF27保序回归Hochbaum & Queyranne (2003). Minimizing a Convex Cost Closure Set. SIAM J. Discrete Math., 16(2), 192–207.正式作者主页 / SIAM偏序链约束下凸可分代价最小化的强多项式流算法。Sec. 3 偏序凸优化基础P1 / 摘要+二源REF28保序回归Kyng, Rao & Sachdeva (2015). Fast, Provable Algorithms for Isotonic Regression in all $\ell_p$-Norms. NeurIPS, 28, 2701–2709.正式；`arXiv:1507.00710NeurIPS; `sachdevasushant/Isotonic基于内点法与 SDD 求解器的任意 DAG 加权 $\ell_p$ 保序回归算法。Sec. 3 & E18 复杂度参照P1 / 摘要+评审REF29差分约束Bellman (1958). On a Routing Problem. Quarterly of Applied Mathematics, 16(1), 87–90.正式Yale Open PDF确立最短路径动态规划与差分约束系统可行 $\iff$ 势能图无负权环经典结论。必引：Sec. 3 E 层判定 (F03)P0 / 关键全文REF30差分约束Shostak (1981). Deciding Linear Inequalities by Computing Loop Residues. JACM, 28(4), 769–779.正式；DOI `10.1145/322276.322288ACM / OpenAIRE环残差法判定双变量线性不等式系统可行性。Sec. 3 差分不等式经典理论P1 / 摘要+二源REF31偏序集合Dilworth (1950). A Decomposition Theorem for Partially Ordered Sets. Annals of Mathematics, 51(1), 161–166.正式；DOI `10.2307/1969503UCSD PDFThm. 1.1 (p. 161) 证明有限偏序集最大反链基数等于最小互斥链划分基数。必引：Sec. 3 反链与链证书 (F09)P0 / 关键全文REF32偏序集合Fulkerson (1956). Note on Dilworth's Decomposition Theorem for Partially Ordered Sets. Proc. AMS, 7(4), 701–702.正式；DOI `10.1090/S0002-9939-1956-0078334-6AMS / Semantic Scholar给出 Dilworth 定理向二分图最大匹配/网络流的构造性多项式归约。必引：Sec. 3 TU 分裂流 (F09)P0 / 二源核实REF33$L_0$ 优化Natarajan (1995). Sparse Approximate Solutions to Linear Systems. SIAM J. Comput., 24(2), 227–234.正式；DOI `10.1137/S0097539792240406SIAM证明一般线性系统最小 $L_0$ 稀疏解问题的 NP-hardness。Sec. 3 复杂性基准对比P1 / 摘要+二源REF34$L_0$ 优化Amaldi & Kann (1998). On the Approximability of Minimizing Nonzero Variables or Unsatisfied Relations in Linear Systems. TCS, 209(1–2), 237–260.正式RG / KTH证明一般线性不等式最小未满足约束（Min-ULR）的 NP-hardness 与常数因子不可近似性。Sec. 3/4 一般撤回 NP 难性 (F12/F13)P1 / 部分全文REF35$L_0$ 优化Fischer et al. (2002). Monotonicity Testing over General Poset Domains. STOC 2002.正式Princeton PDFSec. 2 (Lemma 1, Cor. 2, Lemma 3)：首次证明偏序单调性 $L_0$ 距离等于传递闭包违背图最小顶点覆盖。创新红线必引：Sec. 3/4 (C08)P0 / 关键全文REF36$L_0$ 优化Bertsimas, King & Mazumder (2016). Best Subset Selection via a Modern Optimization Lens. Ann. Stat., 44(2), 813–852.正式；DOI 10.1214/15-AOS1388; `1507.03133arXiv PDFSec. 2 (pp. 8–10) 给出精确 $L_0$ 的现代 MIO/SOS-1 紧致建模方法。Sec. 3 混合撤回 MILP (F13)P1 / 部分全文REF37$L_0$ 优化Stout (2022). $L_0$ Isotonic Regression With Secondary Objectives. arXiv:2106.00279v2.预印本（2022-06-10）作者主页 PDFFig. 1 违背 DAG 最大反链重构；Prop. 4 证明固定反链下 $L_{0,1C}$ 窗口裁剪二次优化定理；Prop. 2 给出 $O(m)$ $L_\infty$ 解。最高危竞品必引：Sec. 3/4 (F07/F08/F11)REF38$L_0$ 优化Stout (2023). $L_p$ Isotonic Regression Algorithms Using an $L_0$ Approach. arXiv:2107.00251v3.预印本（2023-06-30）arXiv PDFSec. 2 $O(m)$ 无违背点预剪枝；Sec. 3 Thm. 1 顶点分裂最小流求最大权反链；Sec. 4.1 指出 $L_0$ 与 $L_1$ 仅二值等价。最高危竞品必引：Sec. 3/E18 (F08/F10)P0 / 关键全文REF39$L_1$ 优化Candès & Tao (2005). Decoding by Linear Programming. IEEE TIT, 51(12), 4203–4215.正式；DOI 10.1109/TIT.2005.858979; `math/0502327arXiv PDFSec. 1.3–1.5 (Def. 1.1, Lemma 1.3, Thm. 1.5)：确立 $L_1$ 精确恢复 $L_0$ 需满足有限等距性 RIP/UUP 条件。Sec. 3 解释为何 DAG 上 $L_1 \ne L_0$ (F10)P1 / 关键全文REF40$L_1$ 优化Angelov et al. (2006). Weighted Isotonic Regression under the $L_1$ Norm. SODA, 783–791.正式SIAM / RGSec. 2–3 (Def. 3.1, Alg. 1) $O(nm+n^2\log n)$ 精确求解任意 DAG 加权 $L_1$ 保序回归。必引：Sec. 3 $L_1$ 修复 (F05)P0 / 部分全文REF41线性规划Hoffman & Kruskal (1956). Integral Boundary Points of Convex Polyhedra. Linear Inequalities and Related Systems, 223–246.正式经典讲义核实证明矩阵全幺模（TU）$\iff$ 任意整数右端项多面体皆为整数多面体。必引：Sec. 3 TU 审计 (F09)P0 / 二源核实REF42线性规划Picard (1976). Maximal Closure of a Graph and Applications to Combinatorial Problems. Management Science, 22(11), 1268–1272.正式；DOI `10.1287/mnsc.22.11.1268INFORMS确立有向图最大闭合集与 $s$-$t$ 最小割的经典等价关系。Sec. 3 偏序流归约背景P1 / 摘要+二源REF43线性规划Schrijver (1986). Theory of Linear and Integer Programming. Wiley.正式专著；ISBN `0-471-98232-6经典专著Thm. 19.1 系统综述全幺模性与整数线性规划基础理论。Sec. 3 LP/ILP 标准参考P1 / 经典教材REF44线性规划Ahuja, Magnanti & Orlin (1993). Network Flows: Theory, Algorithms, and Applications. Prentice Hall.正式专著；ISBN `0-13-617549-X经典专著最短路径、差分约束势能图与最小费用流标准理论体系。Sec. 3 流算法标准参考P1 / 经典教材REF45对偶理论Farkas (1902). Theorie der einfachen Ungleichungen. J. reine angew. Math., 124, 1–27.正式经典数学文献奠定线性不等式系统不可行性择一引理与对偶见证基础。必引：Sec. 3/4 不可行证书 (F04)P0 / 二源核实REF46对偶理论Boyd & Vandenberghe (2004). Convex Optimization. Cambridge Univ. Press.正式专著；DOI `10.1017/CBO9780511804441Stanford Open PDF凸优化与线性规划强对偶零间隙最优性证书标准表述。Sec. 3 强对偶证书 (F05)P1 / 公开全文REF47最小修正集Reiter (1987). A Theory of Diagnosis from First Principles. Artificial Intelligence, 32(1), 57–96.正式ScienceDirect / 二源确立基于一致性诊断、冲突集与极小击中集诊断的逻辑理论。Sec. 2/4 撤回诊断源头P1 / 二源核实REF48最小修正集Gleeson & Ryan (1990). Identifying Minimally Infeasible Subsystems of Inequalities. ORSA J. Comput., 2(1), 61–63.正式；DOI `10.1287/ijoc.2.1.61INFORMS; HAL 交叉核实Thm. 1：线性不等式不可约不可行子系统（IIS）与 Farkas 择一多面体顶点支撑集一一对应。必引：Sec. 4 IIS 解释 (F04/F12)P0 / 二源精确核实REF49最小修正集Chinneck & Dravnieks (1991). Locating Minimal Infeasible Constraint Sets in Linear Programs. ORSA J. Comput., 3(2), 157–168.正式；DOI `10.1287/ijoc.3.2.157INFORMS / 作者主页提出 LP 不可行诊断的删除过滤（Deletion Filtering）与弹性过滤算法。Sec. 4 IIS 定位算法参考P1 / 摘要+二源REF50最小修正集Arenas, Bertossi & Chomicki (1999). Consistent Query Answers in Inconsistent Databases. ACM PODS, 68–79.正式Toronto PDFSec. 2.1–2.2 (Def. 2–4, Def. 7, pp. 2–3) 形式化最小对称差修复与一致查询回答。Sec. 2 跨领域最小修复类比P1 / 关键全文REF51最小修正集Chinneck (2008). Feasibility and Infeasibility in Optimization. Springer.正式专著；DOI `10.1007/978-0-387-74932-7Springer系统综述 LP/MILP 不可行性隔离、最大可行子集（MaxFS）与最小约束修改方法。Sec. 4 不可行分析专著P2 / 目录+摘要REF52最小修正集Liffiton & Sakallah (2008). Algorithms for Computing Minimal Unsatisfiable Subsets of Constraints. JAR, 40(1), 1–33.正式；DOI `10.1007/s10817-007-9084-z作者主页 PDFSec. 2.5 Def. 2–4 (p. 6) 定义 MUS/MCS/MSS；Sec. 3 Thm. 1 (p. 7) 确立 MUS 与 MCS 极小击中集对偶。必引：Sec. 4 撤回对偶 (F12)P0 / 关键全文REF53最小修正集Marques-Silva et al. (2013). On Computing Minimal Correction Subsets. IJCAI, 615–622.正式IJCAI Open PDFSec. 2–5 (pp. 616–619) 提出不交核下界与 FastDiag/CLD 高效 MCS 计算算法。Sec. 4 MCS 加速与下界P0 / 关键全文REF54数学证书McConnell, Mehlhorn, Näher & Schweitzer (2011). Certifying Algorithms. Computer Science Review, 5(2), 119–161.正式；DOI `10.1016/j.cosrev.2010.09.009CSU Open PDFSec. 1 & 5.5 (pp. 4, 27–28) 形式化认证算法见证性质 $W(x,y,w)\to\psi(x,y)$、独立检查器 $C$ 与强/弱认证。必引：Sec. 4 认证范式 (F14)P0 / 关键全文REF55数学证书Cheung, Gleixner & Steffy (2017). Verifying Integer Programming Results. IPCO, 148–160.正式；DOI 10.1007/978-3-319-59250-3_13; `1611.08832arXiv PDF; `scipopt/viprSec. 2–5 (pp. 3–6) 确立 VIPR 精确有理数（GMP）LP 对偶最优性、Farkas 不可行与分支定界证书。必引：Sec. 4 & E11 证书标准 (F14)P0 / 关键全文REF56视觉语言模型Radford et al. (2021). Learning Transferable Visual Models From Natural Language Supervision (CLIP). ICML, PMLR 139, 8748–8763.正式；`arXiv:2103.00020PMLR / arXiv PDF双塔图文对比预训练与零样本提示模板（ImageNet 76.2% Top-1）。必引：Sec. 2 & E02/E14 CLIP 骨干P0 / 关键全文REF57视觉语言模型Sun, Hu & Saenko (2022). DualCoOp: Fast Adaptation to Multi-Label Recognition with Limited Annotations. NeurIPS, 35.正式；DOI `10.52202/068431-2216`sunxm2357/DualCoOp以正负双提示微调适配多标签识别（需部分标签训练）。Sec. 2 多标签 VLM 训练期对照P2 / 摘要+代码REF58视觉语言模型Cherti et al. (2023). Reproducible Scaling Laws for Contrastive Language-Image Learning (OpenCLIP). CVPR 2023.正式；DOI 10.1109/CVPR52729.2023.00276; `2212.07143CVF PDF; `LAION-AI/scaling-laws-openclipTable 1 & Sec. 4.1：LAION-2B ViT-L/14 (75.2%) 与 ViT-H/14 (78.0%) 规模与偏移扩展律。必引：E02/E14 OpenCLIP 骨干P0 / 关键全文REF59视觉语言模型Zhai et al. (2023). Sigmoid Loss for Language Image Pre-Training (SigLIP). ICCV, 11975–11982+.正式CVF Open PDFSec. 3.2 (p. 11977) 成对二元 Sigmoid 对比损失；Table 3 ViT-L/256 达 ImageNet 80.6% / ObjectNet 77.9%。必引：E02/E14 原生多标签骨干P0 / 关键全文REF60视觉语言模型Novack et al. (2023). CHiLS: Zero-Shot Image Classification with Hierarchical Label Sets. ICML, PMLR 202.正式；`arXiv:2302.02551PMLR PDF; `acmi-lab/CHILSSec. 3 & Alg. 1 (p. 4)：两层单标签树子类-父类概率乘积重加权 $\hat{y}_{\text{sub}}\cdot\hat{y}_{\text{sup}}$。必引：Sec. 2 & E09 CHiLS 基线P0 / 关键全文REF61视觉语言模型Stevens et al. (2024). BioCLIP: A Vision Foundation Model for the Tree of Life. CVPR, 19412–19418+.正式（Oral, 最佳学生论文）；`arXiv:2311.18803CVF PDF; `Imageomics/bioclipTreeOfLife-10M (10M 图/454K taxa) 扁平分类文本对比预训练，细粒度生物分类较 CLIP 提升 16–17%。必引：E02/E14 iNat21 领域骨干P0 / 关键全文REF62视觉语言模型Tschannen et al. (2025). SigLIP 2: Multilingual Vision-Language Encoders.... arXiv:2502.14786.预印本（2025-02）arXiv 元数据新一代多语言稠密特征 SigLIP 2 开源检查点。E14 扩展新骨干备选P2 / 仅摘要REF63视觉语言模型Liang & Davis (2025). Making Better Mistakes in CLIP-Based Zero-Shot Classification with Hierarchy-Aware Language Prompts. arXiv:2503.02248.预印本（2025-03）arXiv PDF免训练 LLM 生成层级感知文本提示以降低单标签树叶节点错误严重度（HD@1）。Sec. 2 2025 层级提示竞品P1 / 部分全文REF64视觉语言模型Dong et al. (2026). Hierarchically Robust Zero-Shot Vision-Language Models. CVPR, 37642+.正式CVF Open PDF双曲 Poincaré 球多层级对抗微调，提升基类与超类对抗迁移鲁棒性（Tables 15–16）。Sec. 2 2026 训练期鲁棒层级 VLMP1 / 关键全文REF65视觉语言模型Tao et al. (2026). Beyond Flat Labels: Level-Restricted Contrastive Learning for Hierarchical Fine-Grained Vision Classification. CVPR FGVCW.已录用；`arXiv:2606.21838arXiv / RGTables 1–2：揭示 BioCLIP 在 iNat21 跨层级倒挂（Order 26.95% < Species 50.79%）且 Top-Down 强致一致使 Species 崩塌至 4.80%。关键动机必引：引言 / Sec. 1.3 (C01/C03)P0 / 部分全文（含主表）REF66视觉语言模型Xu et al. (2026). GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery. arXiv:2611.12564.预印本（2026-11）arXiv 元数据（全文受限）VLM 引导的海洋底栖影像层级多标签学习与一致性裁切（具体公式待补全文核实）。Sec. 2 2026 高相关预印本P2 / 仅摘要REF67数据集Deng et al. (2009). ImageNet: A Large-Scale Hierarchical Image Database. CVPR, 248–255.正式；DOI `10.1109/CVPR.2009.5206848Stanford PDF基于 WordNet 语义层级构建的大规模图像数据库。E01/E15 WordNet DAG 基准P1 / 部分全文REF68数据集Chua et al. (2009). NUS-WIDE: A Real-World Web Image Database. ACM CIVR.正式；DOI `10.1145/1646396.1646452ACM / RG经典网络多标签图像基准（81 概念）。Sec. 2 传统多标签基准背景P2 / 摘要核实REF69数据集Lin et al. (2014). Microsoft COCO: Common Objects in Context. ECCV.正式；DOI `10.1007/978-3-319-10602-1_48UChicago PDF80 类复杂场景完备多标签基准，提供 2 层浅树边界对照。E01/E15 浅层对照集P1 / 摘要+二源REF70数据集Krishna et al. (2017). Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations. IJCV, 123, 32–73.正式；DOI 10.1007/s11263-016-0981-7; `1602.07332Springer / arXiv108,249 图密集对象/属性/关系映射到 WordNet synsets。Sec. 2 视觉语义图谱背景P2 / 摘要+综述REF71数据集Van Horn et al. (2018). The iNaturalist Species Classification and Detection Dataset. CVPR, 8769–8778.正式；DOI `10.1109/CVPR.2018.00914CVF PDF细粒度长尾生物物种分类先驱基准。E01 生物基准演进背景P2 / 摘要核实REF72数据集Gupta, Dollár & Girshick (2019). LVIS: A Dataset for Large Vocabulary Instance Segmentation. CVPR 2019.正式；DOI `10.1109/CVPR.2019.00550CVF / arXiv1,203 类、100K 图齐夫长尾联邦部分验证标注基准。E01/E15 长尾压力测试集P1 / 摘要+二源REF73数据集Kuznetsova et al. (2020). The Open Images Dataset V4. IJCV, 128, 1956–1981.正式；DOI 10.1007/s11263-020-01316-z; `1811.00982arXiv PDF; Open Images 官网Sec. 2.1–2.2 & 5.2：9.2M 图、600 boxable 类官方层级 DAG、非叶类并集语义、1600HQ (q=90)/300K (q=72) 规格与联邦标注。必引：E01/E15/E17 主基准 #1P0 / 关键全文REF74数据集Beyer et al. (2020). Are We Done with ImageNet? (ReaL). arXiv:2006.07159.预印本（2020-06）TFDS `imagenet2012_real重标 ImageNet 验证集补全多物体共现标签，消除单标签误判偏差。必引：E01/E15/E16 主基准 #3P0 / 部分全文REF75数据集Van Horn et al. (2021). Benchmarking Representation Learning for Natural World Image Collections (iNat2021). CVPR 2021.正式；DOI 10.1109/CVPR46437.2021.01269; `2103.16483CVF PDF2.7M 图、10,000 物种完整 7 级生物分类树（Val 100K 图）。必引：E01/E15 主基准 #2P0 / 部分全文REF76模型校准Platt (1999). Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods.正式技术报告/文集RG Open PDF提出 Sigmoid 参数化后校准（Platt Scaling）将无界分数映射为后验概率。E03 多标签 Sigmoid 校准P1 / 摘要+二源REF77模型校准Zadrozny & Elkan (2002). Transforming Classifier Scores into Accurate Multiclass Probability Estimates. ACM SIGKDD.正式Columbia PDF提出基于保序回归的非参数校准方法及多类概率重组。E03 非参数校准对照P1 / 部分全文REF78模型校准Guo et al. (2017). On Calibration of Modern Neural Networks. ICML, PMLR 70, 1321–1330.正式；`arXiv:1706.04599PMLR PDFSec. 2 (Eqs. 3–5) 形式化 ECE 与 MCE，验证单参数温度缩放简单高效（CIFAR-100 ECE 从 12.67% 降至 0.96%）。必引：E03 校准指标与基线 (F15)P0 / 关键全文REF79模型校准Minderer et al. (2021). Revisiting the Calibration of Modern Neural Networks. NeurIPS, 34, 15682–15694.正式；`arXiv:2106.07998NeurIPS提出架构决定校准特性，并报告早期零样本 CLIP 校准较好的观点（后被 Tu 2023 修正）。Sec. 2/E03 校准学术争议正方P1 / 摘要+二源REF80模型校准Tu, Deng & Gedeon (2023). A Closer Look at the Robustness of CLIP. NeurIPS 2023.正式；`arXiv:2402.07410arXiv系统评测 83 个 CLIP 模型，直接反驳“CLIP 原生总是更好校准”，揭示预训练分布关键作用。必引：反驳 C05 误区P0 / 摘要+扩展稿REF81模型校准Tu et al. (2024). An Empirical Study Into What Matters for Calibrating Vision-Language Models. ICML, PMLR 235, 48791–48808.正式；`arXiv:2402.07417`Klaus-Tu/VLM_calibrateSec. 5.1–5.3 证实极少量样本温度缩放即可实现 VLM 在分布偏移与跨语义层级上的有效校准。必引：E03 跨层级校准方法论P0 / 部分全文REF82多媒体退化Wallace (1991). The JPEG Still Picture Compression Standard. Communications of the ACM, 34(4), 30–44.正式；DOI `10.1145/103085.103089IJG Open PDF奠定基于 8×8 DCT 量化的 Baseline JPEG 压缩标准。E16/E17 图像压缩机理引用P1 / 部分全文REF83多媒体退化Dodge & Karam (2016). Understanding How Image Quality Affects Deep Neural Networks. QoMEX 2016.正式；DOI 10.1109/QoMEX.2016.7498955; `1604.04004arXiv HTML证实深度视觉网络对模糊和噪声高度敏感，低质量压缩（二级摘录报告 q<20 区间）引发显著退化。E16 多媒体质量退化背景P1 / 部分全文REF84多媒体退化Hendrycks & Dietterich (2019). Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. ICLR 2019.正式；`arXiv:1903.12261OSU PDF; `hendrycks/robustnessSec. 4.1 & App. B (pp. 3–4, 12) 确立 ImageNet-C 15 类测试退化 + 4 类验证退化 $\times$ 5 级强度与 Relative mCE 协议。必引：E16 退化基准标准P0 / 关键全文REF85多媒体退化Michaelis et al. (2019). Benchmarking Robustness in Object Detection (COCO-C). arXiv:1907.07484.预印本（2019/2020）`bethgelab/robust-detection-benchmark将常见图像退化协议推广至多物体 COCO-C 基准。E16 多物体退化辅助参照P2 / 摘要+代码REF86多媒体退化Li et al. (2024). WebP-JPEG Transcoding Detection by Spotting Re-Compression Artifacts With CNN-ViT. IEEE TCSVT, Dec 2024.正式RG 摘要（全文受限）指出互联网普遍存在的 WebP-JPEG 跨格式双重重压缩失真链路（完整作者表待 IEEE 核实）。E17 真实多媒体转码依据P2 / 仅摘要REF87多媒体退化Bao, Deng & He (2025). Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions. NeurIPS 2025.正式（39th NeurIPS）NeurIPS 2025 PDFSec. 3.1 (pp. 3–4)：揭示常见退化引发 CLIP 嵌入方差坍缩，类间方差与准确率相关性达 0.98。多媒体机理必引：Sec. 1.3 & E16 (C16)P0 / 关键全文REF88实验统计Holm (1979). A Simple Sequentially Rejective Multiple Test Procedure. Scand. J. Stat., 6(2), 65–70.正式；DOI `10.2307/4615733JSTOR / CRAN 文档提出逐步拒绝法（Holm-Bonferroni），在任意检验相关性下强控制族错误率（FWER）。必引：E20 主假设多重比较P0 / 摘要+二源REF89实验统计Efron & Tibshirani (1993). An Introduction to the Bootstrap. Chapman & Hall/CRC.正式专著；DOI `10.1007/978-1-4899-4541-9Harvard 样章 PDF奠定非参数 Bootstrap 重采样与百分位/BCa 置信区间方法。必引：E20 图像级 95% CIP0 / 部分全文REF90实验统计Benjamini & Hochberg (1995). Controlling the False Discovery Rate. JRSS-B, 57(1), 289–300.正式；DOI `10.1111/j.2517-6161.1995.tb02031.xPurdue Open PDF提出错误发现率（FDR）定义与高检验效能的 BH 校正流程。E20 探索性消融多重比较P1 / 关键全文REF91实验统计Demšar (2006). Statistical Comparisons of Classifiers over Multiple Data Sets. JMLR, 7(1), 1–30.正式JMLR PDF推荐配对 Wilcoxon 符号秩检验、Friedman 检验、Nemenyi 后验检验与临界差（CD）图。必引：E09/E14/E20 统计规范P0 / 关键全文REF92实验统计Kosmopoulos et al. (2015). Evaluation Measures for Hierarchical Classification: A Unified View and Novel Approaches. DMKD, 29(3), 820–865.正式；DOI 10.1007/s10618-014-0382-x; `1306.6802arXiv PDF统一流网络与集合论两类层级评价指标，剖析 DAG 多路径重复计数误差。Sec. 5 指标选型依据P1 / 部分全文REF93实验统计Benavoli et al. (2017). Time for a Change: A Tutorial for Comparing Multiple Classifiers Through Bayesian Analysis. JMLR, 18(77), 1–36.正式；`arXiv:1606.04316JMLR PDF; `BayesianTestsML/tutorialSec. 3–4 (pp. 12–22, Eqs. 9–10)：提出实践等价区间（ROPE）与贝叶斯相关 t 检验/符号秩检验，规避大样本虚高 $p$ 值陷阱。必引：E20 实践显著性裁决P0 / 关键全文2.2 十项决定性原始证据逐句精读与边界审计依据原始证据核查规范，下面对直接决定 QARC 理论红线、创新边界与实验基座的 10 项核心原始证据进行逐句溯源，明确区分每一证据能够证明什么以及不能证明什么：文献 ID精准定位与官方链接支撑结论的简短英文原文与中文翻译独立解释、能证明什么与不能证明什么REF35 Fischer et al. (2002)Sec. 2 (Handy lemmas), Corollary 2 (cs.princeton.edu/.../FischerLNRRS.pdf)原文："COROLLARY 2. Let $f$ be a labeling of $G=(V,E)$. Then $\text{dist}(f,\text{MON}(G))$ is equal to the minimum vertex cover of the graph of violated edges of $TC(G)$."译文：令 $f$ 为图 $G$ 的标号，则 $f$ 到单调函数的距离等于 $G$ 的传递闭包中违背边图的最小顶点覆盖。能证明：无预算任意偏序上的 $L_0$ 单调修复与传递闭包违背图最小顶点覆盖（即最大反链补集）的等价性早在 2002 年已被证明。不能证明：带单点扰动预算 $\delta$ 或容差 $\varepsilon > 0$ 时的可行性及最小撤回结构。REF37 Stout (2022)Sec. 3, Proposition 4 & Fig. 1, pp. 3, 9 (web.eecs.umich.edu/~qstout/pap/L0IsoSecond.pdf)原文：*"Proposition 4: Given a set of real-valued labels, a label function $f$ on a dag $G=(V,E)$, and an $f$-isotonic set $C \subseteq V$, an $L_{0,1C}$ isotonic regression can be obtained by trimming $f$ to $C$ and finding an $L_1$ isotonic regression of the trimmed values."*译文：给定 DAG 上的函数 $f$ 及其保序子集 $C$，将 $f$ 裁剪至 $C$ 诱导的窗口再求 $L_1$ 保序回归即得 $L_{0,1REF38 Stout (2023)Sec. 3–4.1, Thm. 1, pp. 3–5 (arxiv.org/pdf/2107.00251)原文："It's important to note that while $L_0$ for 2 labels is essentially the same as $L_1$ for $\{0,1\}$, it is not in general true for $k$ labels and $\{0,\dots,k-1\}$."译文：值得注意的是，尽管二值标签上的 $L_0$ 本质上等同于 $\{0,1\}$ 上的 $L_1$，但对多值标签一般并不成立。能证明：多值/连续概率空间下 $L_0$ 与 $L_1$ 不可混为一谈，且给出通过顶点分裂最小流求最大权反链及 $O(m)$ 无违背点预剪枝框架。不能证明：在真实 VLM 连续多标签预测中 $L_0$ 与 $L_1$ 究竟何者在 $hF_1$/ECE 上更具实证优势（需 E08 实测）。REF05 Obozinski et al. (2008)Abstract & Discussion, pp. S6.1, S6.3, S6.16 (eceweb.ucsd.edu/~gert/papers/gb-2008-9-s1-s6.pdf)原文："Indeed, we find that many apparently reasonable reconciliation methods yield reconciled probabilities with significantly lower precision than the original, unreconciled estimates. On the other hand, we find that isotonic regression usually performs better than the underlying, unreconciled method, and almost never performs worse."译文：许多看似合理的协调方法反而显著降低精度；相反，保序回归通常优于未协调基模型且几乎从不更差。能证明：推理期投影协调（保序回归与 KL 投影）在基因本体 DAG 上具有历史先例，必须作为 QARC 的核心外部强基线。不能证明：现代冻结 VLM 在视觉多标签与多媒体退化下是否服从相同规律，亦无预算审计、撤回与证书机制。REF10 Wehrmann et al. (2018)Sec. 2.3 & Table 3 (proceedings.mlr.press/v80/wehrmann18a/wehrmann18a.pdf)原文："By minimizing the proposed loss function, one cannot guarantee that a consistent hierarchical path would be predicted by the network... When $\lambda$ is too large, the network is biased towards predicting smaller values within deeper layers."译文：最小化所提软惩罚损失无法保证网络输出一致层级路径；惩罚权重 $\lambda$ 过大时会压低深层预测值（Table 3 显示 $\lambda=1.0$ 普遍损害 AU(PRC)）。能证明：训练期软违背正则无法提供推理期零违背硬保证，存在精度-一致性冲突。不能证明：架构级硬约束网络（如 C-HMCNN/SPL）在充分监督训练下的表现（需另引 REF12/REF14 说明其需重训的局限）。REF12 Giunchiglia & Lukasiewicz (2020)Sec. 2 & Sec. 3.1, pp. 2–3 (proceedings.nips.cc/paper_files/paper/2020/file/6dd4e10e3296fa63738371ec0d5df818-Paper.pdf)原文："the model $m$ should guarantee that $m_A(x) \le m_B(x)$, for all $x \in \mathbb{R}^D$, whenever $A$ is a subclass of $B$... In this simple case, the post-processing could set the output for $A$ to be $\min(f_A, f_B)$ or the output for $B$ to be $\max(f_B, f_A)$."译文：无论阈值如何，子类分数须不超过父类；后处理可设子类取小或父类取大。能证明：阈值无关的 DAG 一致性定义及 Top-Down Min / Bottom-Up Max (MCM) 后处理标准基准。不能证明：在未经 MCLoss 端到端重训的黑盒 VLM 上直接套用 MCM 或 Min 能够保持高精度（Test 1 显示 MCM 引发严重向上误差传播）。REF09 Valmadre (2022)Sec. 3.1 Eq. (1) & Table 1, pp. 3, 8 (arxiv.org/pdf/2210.10929)原文："If we consider $\mathcal{Y}$ with its superset relation and mutually exclusivity of siblings as an event space, then a function $p:\mathcal{Y}\to[0,1]$ must satisfy $\forall u\in\mathcal{Y}: p(u) \ge \sum_{v\in C(u)} p(v)$."译文：在兄弟互斥事件空间下，合法层级概率必须满足父节点概率不小于全部子节点概率之和。能证明：单标签树与多标签 DAG 的概率公理存在本质分化，且 Table 1 表明不保一致性的多标签 Sigmoid/Deep RTC 在高置信操作点 R@95C 上大幅落后。不能证明：加和公理适用于允许兄弟共现的多标签 DAG（如 Open Images）。REF23 Goren et al. (2024)Sec. 2–3 & App. D–E, pp. 2, 15 (arxiv.org/pdf/2405.11533)原文："A hierarchical selective classifier $f^H \triangleq (f, g^H_\theta)$... climbs the path from the predicted leaf to the root until the confidence threshold $\theta$ is met... $g^H_\theta$ requires obtaining confidence for internal nodes... by setting the probability of an internal node to be the sum of its leaf descendant probabilities."译文：层级选择性分类器通过爬树规则向上退回直至满足阈值 $\theta$，其内部节点置信度通过叶后代概率求和生成。能证明：HSC 在单标签树（如 ImageNet）上提供了极强的免训练爬树部分拒答与 Beta 共形保证，是树基准必测竞品。不能证明：HSC 适用于内部节点自带独立原始预测分数且可能违背包含关系的黑盒多标签 VLM DAG。REF55 Cheung et al. (2017)Sec. 1–2 & 5, pp. 2–4, 6 (arxiv.org/pdf/1611.08832)原文："Software for mixed-integer linear programming can return incorrect results for a number of reasons, one being the use of inexact floating-point arithmetic... A certificate of optimality for an LP is a dual feasible solution whose objective function value matches the optimal value... All computations [in viprchk] are performed in exact rational arithmetic using the GMP library."译文：浮点算术等因素会导致优化软件返回错误结果；LP 最优性证书是目标值匹配的合法对偶解，检查器须在精确有理数算术下运行。能证明：浮点求解器输出不可直接宣称为严格证书，精确有理数独立检查器是可信认证的金标准。不能证明：大规模 MILP 的完整分支定界 VIPR 证书也能维持线性检验开销（故 C12 须限定 $O(REF87 Bao et al. (2025)Abstract & Sec. 3.1, pp. 1, 4 (proceedings.neurips.cc/paper_files/paper/2025/file/54df19dc823e2cacff6d26640bac6c10-Paper-Conference.pdf)原文："we uncover a consistent phenomenon we term as embedding variance collapse, where both intra-class and inter-class variances shrink as corruption severity increases... GT-inter variance exhibits an extremely strong positive correlation (0.98) with classification accuracy."译文：常见退化引发 CLIP 嵌入方差坍缩，类内与类间方差随退化强度单调收缩，类间方差与准确率相关性高达 0.98。能证明：图像退化会从表征几何根源破坏 CLIP 类别判别间隔，为多媒体退化触发层级冲突提供可测量的机理探针。不能证明：退化强度与层级违背率一定呈单调递增（极端重度退化使分数趋同后可能出现倒 U 型回落，需 E16 实测检验）。03_数学公式与定理溯源.md由于未读取 MAKE_初稿.md 第 3、4 章原文编号，本卷按照 QARC 理论体系完整构建核心公式溯源库 F01–F16，逐一交代变量定义域、数学假设、约束与来源、与既有定理关系、失效边界与原创性严格定级，并给出关键独立反例验算与核心新命题推导。3.1 QARC 核心数学公式溯源与定级总表（F01–F16）公式 ID名称、核心公式与变量定义域最早可核实来源与对应定理推导要点、成立条件与失效边界原创性分类修正要求与建议引用F01DAG 包含单调性公理：给定有限 DAG $G=(V,E)$ 与分数 $x \in [0,1]^{V}$，容差 $\varepsilon \ge 0$，要求 $\forall (p,c)\in E,\ x_c - x_p \le \varepsilon$Vens et al. (2008)；Giunchiglia & Lukasiewicz (2020) Sec. 2若 $\varepsilon=0$，对任意传递闭包祖先-后代对 $u \succ_H v$ 均有 $x_u \ge x_v$。失效边界：不可在多标签 DAG 上强加树互斥加和 $x_p \ge \sum_{c\in C(p)} x_c$（兄弟共现反例）。F02A 层局部边违背与单边预算可修条件：$v_{p,c}(s) = \max(0, s_c - s_p - \varepsilon)$；单边存在 $x_p \in [l_p,u_p], x_c \in [l_c,u_c]$ 使 $x_c - x_p \le \varepsilon \iff l_c - u_p \le \varepsilon$（内点情形 $s_c - s_p - \varepsilon \le 2\delta$）初等不等式；Giunchiglia (2020)仅检验单条直接边两端能否各自调整 $\le \delta$ 拉平。失效边界：Test 2 证明每条边单独可修不能保证全局联合可行。直接推论作为全局审计的下界参照；引 REF12, REF29F03E 层全局预算化可行多面体与无负环充要条件：$\mathcal{P}_{\delta,\varepsilon}(s) = \{x \in [l,u] : x_c - x_p \le \varepsilon,\ \forall (p,c)\in E\}$，其中 $l_v=\max(0,s_v-\delta), u_v=\min(1,s_v+\delta)$。可行 $\iff$ 势能图无负权环 $\iff \forall u \succ_H v,\ u_u + d_H(u,v)\varepsilon \ge l_v$Bellman (1958)；Shostak (1981)；Ahuja et al. (1993)引入零源点 $v_0$，将 $x_v \le u_v$ 与 $-x_v \le -l_v$ 写为差分边 $(v_0, v, u_v)$ 与 $(v, v_0, -l_v)$，边 $(p,c)\in E$ 写为 $(p, c, \varepsilon)$。由 Bellman 定理，系统可行当且仅当该势能图无负环。边界注意：$\varepsilon>0$ 时必须取 $u\to v$ 最短路径边数 $d_H(u,v)$（不可误用最长路径！）。已有理论的特殊情况 + 新的问题定义核查代码中 $\varepsilon>0$ 路径长度方向；引 REF29, REF30, REF44F04隐藏联合失效判定与精确有理 Farkas 不可行证书：$\mathcal{P}_{\delta,\varepsilon}(s)=\emptyset \iff \exists y \in \mathbb{Q}_{\ge 0}^m$ 使 $A^\top y = 0$ 且 $b^\top y < 0$；在差分约束下对应一条祖先 $u$ 到后代 $v$ 的有向路径 $P$，使 $u_u +P\varepsilon - l_v < 0$Farkas (1902)；Gleeson & Ryan (1990) Thm. 1；Cheung et al. (2017)Test 2 数值例：4 节点链乘子 $y=[1,1,1,1,1]$ 得 $0 \le -7/50 < 0$。失效边界：浮点容差可能掩盖伪证书，必须用精确有理数验证。F05预算化加权 $L_1$ 最小修复 LP 与强对偶零间隙：$\min_{x,t} \sum_{v\in V} w_v t_v$ s.t. $-t_v \le x_v - s_v \le t_v,\ x_c - x_p \le \varepsilon,\ x_v \in [l_v,u_v]$（$w_v > 0, t_v \ge 0$）；强对偶 $\sum w_v t_v^* = -b^\top y^*$Angelov et al. (2006)；Hochbaum & Queyranne (2003)；Boyd & Vandenberghe (2004)Test 1 中原对偶目标同为 0.75，间隙 0.0。失效边界：最优解可不唯一（加权中位数区间），且不能保证 $L_0$ 稀疏最优（Test 4）。经典方法的应用须声明平局打破（Tie-breaking）规则；引 REF27, REF40, REF46F06加权 $L_2$ 保序欧氏投影 QP：$\min_{x \in \mathcal{M}_0} \sum_{v\in V} w_v (x_v - s_v)^2$Ayer et al. (1955)；Obozinski et al. (2008)；Kyng et al. (2015)严格凸目标保证解唯一。失效边界：缺乏稀疏性（Test 1 扰动全部 5 个节点）。经典方法作为 E09 强对照基线；引 REF05, REF26, REF28F07$L_\infty$ 闭式最优解与 $\varepsilon=0$ 临界预算相变定理：$\delta_{\min}(s) = \frac{1}{2}\max_{u \succ_H v}(s_v - s_u)_+$；当 $\varepsilon=0$ 时，$\mathcal{P}_{\delta,0}(s) \ne \emptyset \iff \delta \ge \delta_{\min}(s)$，可由 $O(V+E)$ 拓扑序动态规划精确求出F08无预算 $L_0$ 最小修复与违背偏序最大权反链定理：定义违背偏序 $u \prec_v w \iff (u \succ_H w) \land (s_u < s_w)$，则 $\Delta_0(s) = \sum_{v\in V} w_v - \max_{C \in \mathcal{A}(P_{\text{viol}})} \sum_{v \in C} w_v$，反链外节点截断至窗口 $[w_{C\prec}(v), w_{C\succ}(v)]$Fischer et al. (2002) Lemma 1 & Cor. 2；Stout (2022, 2023) Fig. 1 & Thm. 1因 $u \prec_v v \prec_v w \implies u \succ_H w \land s_u < s_v < s_w$，故 $\prec_v$ 具严格传递性构成偏序。失效边界：若同时施加硬盒预算 $x_v - s_v\le \delta < \infty$，反链外节点所需窗口可能与 $[l_v, u_v]$ 无交集！F09Dilworth-Fulkerson 二分分裂流（TU）vs 朴素 VC-LP 非 TU 修正：构造二分图 $G_B=(V_{\text{out}}, V_{\text{in}}, E_{\text{viol}})$，边 $(u_{\text{out}}, v_{\text{in}}) \in E_{\text{viol}} \iff u \prec_v v$；无权 $\Delta_0 =$ 最大匹配基数，加权归约为顶点分裂最小流Dilworth (1950) Thm. 1.1；Fulkerson (1956)；Hoffman & Kruskal (1956)；Stout (2023)Test 5 反例：3-链违背偏序上朴素成对 VC-LP 产出分数解 $[0.5, 0.5, 0.5]$（目标 1.5 $\ne$ 2）；二分图关联矩阵每列恰有一个 $+1$ 和一个 $-1$（或二分划行），严格满足 TU，LP 松弛必为整数解。已有定理（P0 关键修正项）P0 强制替换一切成对 VC-LP 写法；引 REF31, REF32, REF38, REF41F10$L_0$ 与 $L_1$ 严格分离反例命题：存在 5 节点无权树及其分数 $s$，使唯一 $L_1$ 最优修复严格不满足 $L_0$ 最优（$|x_{L_1}^* - s|_0 = 3 > \Delta_0(s) = 2$）独立构造验证（Test 4）；呼应 Stout (2023) Sec. 4.1 评注树边 [(0,1),(1,2),(2,3),(2,4)]，$s=[0.2,0.2,0.8,0.3,0.3]$；任意偏离全 0.30 的可行解均严格增大 $L_1 > 0.70$，证明 DAG 差分矩阵不满足压缩感知 RIP 稀疏恢复条件。已有理论的精确构造性反例用于清除“$L_1$ 代理 $L_0$”误区；引 REF38, REF39F11词典序双目标 $L_{0,1C}$ 修复：固定最大权无违背反链 $C^*$，先将 $V\setminus C^*$ 裁剪至 $[w_{C^*\prec}(v), w_{C^*\succ}(v)]$，再对裁剪值求一次 $L_1$ 保序回归即得保持 $C^*$ 不动条件下的全局 $L_1$ 最优解Stout (2022) Proposition 4裁剪后误差按分段线性精确可加分解（Stout 2022 p. 7 证明）。失效边界：仅在选定单个 $C^*$ 上最优，多最大反链并列时不保证跨所有反链全局最优。已有定理F12$\delta$-预算最小加权撤回归约边界定理：① 当 $\varepsilon=0$ 时，定义预算违背关系 $u \prec_{v,\delta} w \iff (u \succ_H w) \land (u_u < l_w)$，证明其构成严格偏序，从而最小加权撤回集 $R_\delta^*$ 精确等于 $(V, \prec_{v,\delta})$ 的最大权反链补集（多项式时间精确可解 + Dilworth 链证书）；② 当 $\varepsilon>0$ 或耦合全局 $L_1$ 预算时，IIS 涉及多跳长链耦合，转归一般 MUS/MCS 最小击中集与 NP 难问题偏序归约基于 Dilworth (1950) / Fischer (2002)；一般对偶源自 Gleeson-Ryan (1990) / Liffiton-Sakallah (2008) Thm. 1 / Amaldi-Kann (1998)$\varepsilon=0$ 传递性严格证明见 3.2 节。失效边界：$\varepsilon>0$ 时可能出现 $u \prec_{v,\delta} v$ 且 $v \prec_{v,\delta} w$ 但 $u_u + 2\varepsilon \ge l_w$（路径松弛吸收矛盾），偏序传递性破裂，不可直接套用反链算法。新的数学结论（$\varepsilon=0$ 预算归约与复杂度相变边界；$\varepsilon>0$ NP 难正式归约待补附录证明）核心理论亮点之一，需在附录补全 $\varepsilon>0$ NP-hardness 完整归约；引 REF31, REF34, REF35, REF48, REF52F13联合修复-撤回混合整数线性规划（Hybrid MILP）：引入 $r_v \in \{0,1\}$（$1$ 为撤回），对边 $(p,c)\in E_{\text{TC}}$ 施加 $x_c - x_p \le \varepsilon d_H(p,c) + M(r_p + r_c)$（$[0,1]$ 概率域取紧致 $M=1$），最小化 $\sum_{v\in V} (\gamma_v r_v + \alpha_vx_v - s_v)$Bertsimas et al. (2016) MIO；Amaldi & Kann (1998) Min-ULR在 $[0,1]$ 域内 $M=1$ 即可严格避免大 $M$ 数值病态。失效边界：破坏 TU 性，极端大图可能触及 MILP 时间上限，须记录 MIP Gap 或在 $\varepsilon=0$ 优先调用多项式 F12。F14独立精确有理数证书检查器规范：将输入定点有理化 $s_{\mathbb{Q}} = \text{round}(s \cdot Q)/Q \in \mathbb{Q}^{V}$（$Q=10^6$），零优化器依赖检查器在精确有理算术下于 $O(V+F15无泄漏多标签层级温度校准与共形风险阈值：在独立 cal 集已验证标签上拟合 $\hat{p}_v = \sigma((z_v - b_{d(v)})/T_{d(v)})$；可选共形阈值 $\hat{\lambda} = \inf\{\lambda : \hat{R}_n(\lambda) \le \alpha - (B-\alpha)/n\}$Guo et al. (2017) Eqs. 3–5；Platt (1999)；Tu et al. (2024)；Angelopoulos et al. (2024) Thm. 1失效边界：严禁混入测试集统计量；在联邦标注集上若对未验证标签赋 $y=0$ 拟合 NLL 会系统性压低全部校准概率。已有方法的应用锁定为 E03 前置模块；引 REF22, REF76, REF78, REF81F16层级选择性评估指标族：祖先闭合 $hP, hR, hF_1$、标签覆盖率 $\Phi = 1 -R/V$、选择性风险 $R_{\text{sel}}$、样本一致率 SCR 与 LCA 严重度3.2 关键反例数值验证与 $\delta$-预算最小撤回偏序归约证明为以确定性数值而非空泛直觉支撑上述公式修正，本阶段执行了 Test 1–Test 5 独立精确验算。下文复合图并列呈现了 Test 1（5 节点菱形 DAG 上五类修复范式的 $L_0$ 与 $L_1$ 剧烈分化）与 Test 4（5 节点无权树上唯一 $L_1$ 最优解严格失配 $L_0$ 稀疏性的构造性反例）。关于 Panel C 须补充一项严谨的数学措辞校准：在该 5 节点树上，经 HiGHS 线性规划扰动验证确认 $[0.30, 0.30, 0.30, 0.30, 0.30]$ 是唯一的 $L_1$ 最优解（修改 3 个节点）；而在 $L_0$ 意义下，最大无违背反链 $\{2, 3, 4\}$ 是唯一的（故最小修改节点数 $\Delta_0 = 2$ 且待改节点集合 $\{0, 1\}$ 唯一），图中展示的 $[0.80, 0.80, 0.80, 0.30, 0.30]$ 为该唯一反链下的唯一 $L_{0,1|C}$ 词典序最优解（因为任何满足 $x_0 \ge x_1 \ge 0.80$ 的取值皆保持 $L_0=2$）。这一精确区分能有效防止数学审稿人对“$L_0$ 解唯一性”提出挑剔。候选新命题证明（对应 F12）：$\varepsilon=0$ 下带预算最小加权撤回的偏序反链精确归约设 DAG $G=(V,E)$ 上各节点带正撤回权重 $w_v > 0$ 与非空盒区间 $[l_v, u_v] = [\max(0, s_v-\delta), \min(1, s_v+\delta)]$（$l_v \le u_v$）。若撤回子集 $R \subseteq V$ 后，保留集 $S = V \setminus R$ 在诱导传递闭包偏序 $(S, \succ_H)$ 上存在可行向量 $x \in \prod_{v \in S} [l_v, u_v]$ 满足 $\forall u,v \in S,\ u \succ_H v \implies x_u \ge x_v$，由 Bellman 势能条件（F03）可知，该可行性成立当且仅当 $\forall u,v \in S,\ u \succ_H v \implies u_u \ge l_v$。据此定义$\delta$-预算违背二元关系 $\prec_{v,\delta}$：$u \prec_{v,\delta} w \iff (u \succ_H w) \land (u_u < l_w)$。反自反与非对称性：因 $G$ 无环，故 $\succ_H$ 严格非对称，显然 $\prec_{v,\delta}$ 反自反且非对称。传递性证明：若 $u \prec_{v,\delta} v$ 且 $v \prec_{v,\delta} w$，则由 $\succ_H$ 传递性得 $u \succ_H w$；同时由区间合法性 $l_v \le u_v$ 可联立不等式 $u_u < l_v \le u_v < l_w$，严格推出 $u_u < l_w$，故 $u \prec_{v,\delta} w$。由此证毕：$(V, \prec_{v,\delta})$ 构成严格的有限偏序集！保留子集 $S$ 满足 $\mathcal{P}_{\delta,0}(s|_S) \ne \emptyset$ 当且仅当 $S$ 中不存在任意一对满足 $u \prec_{v,\delta} w$ 的元素，即 $S$ 为偏序集 $(V, \prec_{v,\delta})$ 的一条反链。因此，最小化撤回总权 $\sum_{v \in R} w_v$ 严格等价于最大化保留反链总权 $\sum_{v \in S} w_v$，可通过 Fulkerson-Dilworth 顶点分裂最小流在多项式时间内精确求解，并附带可在线性时间内独立核验的 Dilworth 链覆盖最优性证书。反之，一旦引入非零容差 $\varepsilon > 0$（导致不可行判定变为 $u_u + d_H(u,w)\varepsilon < l_w$，传递性可能被跳数加权容差打破）或耦合全局总扰动预算 $\sum_{v\in S} |x_v - s_v| \le B$，上述偏序结构随即解体，问题退化为一般最小击中集/混合整数规划（需在论文附录补齐由 Min-ULR 归约的正式 NP-hardness 证明）。04_创新性与竞争性研究审查.md本卷以国际顶会/顶刊独立审稿标准，对 QARC 体系中的全部内容进行七分法剥离与竞争性比对，不预设必须保留的创新点数量，并针对每项保留的核心贡献逐一提供七项审稿防御要素。4.1 创新性七分法终审定级创新归类具体内容判定依据与红线警示1. 核心贡献（Core Contributions）(C-Core-1) 冻结黑盒 VLM 多标签 DAG 的推理期预算化双层一致性审计框架（A/E 分离、“隐藏联合失效”形式化及 $\varepsilon=0$ 临界预算相变）；(C-Core-2) $\varepsilon=0$ 下 $\delta$-预算最小加权撤回向预算违背偏序最大权反链的精确归约及 $\varepsilon>0$/耦合预算下的复杂度相变与修复-撤回统一推理机制；(C-Core-3) 零求解器信任的推理期端到端轻量精确有理数证书协议（统一封装 Farkas 冲突链、LP 强对偶零间隙与 Dilworth 链覆盖）。三项贡献紧密环扣，填补了“训练期硬约束网络（需重训）”、“单标签树选择性回退（不兼容多标签 DAG 独立打分）”与“无预算保序算法（无隐藏联合失效审计、无预算撤回、无独立有理检查协议）”之间的真实交叉空白。2. 辅助贡献（Secondary Contributions）(C-Sec-1) 借助 Bao 等人（2025）嵌入方差坍缩机理，系统揭示多媒体可控退化与真实转码链路下 VLM 层级违背与隐藏联合失效的演化规律；(C-Sec-2) 揭示 $L_0$、$L_1$、$L_{0,1C}$ 与 $L_2$ 在真实 VLM 连续多标签分数上的精度-稀疏-校准实证帕累托权衡。3. 工程实现（Engineering）多骨干（CLIP/OpenCLIP/SigLIP/BioCLIP）确定性批量提取框架、Stout $O(m)$ 无违背点预剪枝加速实现、零依赖 150 行纯标准库有理数检查器与一键复现套件。提升审稿复现性评分与社区采纳价值，列于实现与开源声明，不包装为理论创新。4. 标准数学工具（Standard Tools）传递闭包、Bellman-Ford/拓扑 DP、标准线性规划（HiGHS）、二分图最大匹配/最小流、温度缩放、BCa Bootstrap、Holm-Bonferroni 与贝叶斯符号秩检验。均属教科书或高被引通用工具，规范引用即可。5. 已有论文已覆盖（严禁宣称创新）① 无预算偏序 $L_0$ 单调修复 = 违背图最小顶点覆盖/最大反链（Fischer 2002; Stout 2022–2023）；② $L_{0,1C}$ 窗口裁剪二次优化（Stout 2022 Prop. 4）；③ DAG $L_1/L_2$/KL 保序后处理（Angelov 2006; Obozinski 2008）；④ IIS 与 MUS/MCS 最小击中集对偶（Gleeson-Ryan 1990; Liffiton-Sakallah 2008）；⑤ 认证算法与 VIPR 有理证书通用范式（McConnell 2011; Cheung 2017）；⑥ 单标签树层级选择性回退（Deng 2012; Goren 2024）。6. 需实验支持的候选贡献① 校准后在真实视觉多标签基准（及退化场景）中隐藏联合失效具备可观占比且高度富集真实错判；② QARC 修复/撤回在 100% 一致性下显著优于启发式并在匹配覆盖率下优于扁平拒答；③ 经预剪枝后在百至万级层级上具备实用毫秒级延迟。当前无本项目实测数值，须由 E04–E18 客观验证；若某假设被实验证伪，须诚实调整叙事。7. 尚不能确认的内容MAKE_初稿.md 中“查询束（Query Bundle）”与主 $k$ 值的精确定义、初稿是否包含互斥边约束（Exclusion）以及现有代码实际实现的优化目标。因私有文件缺失保留不确定性，列入 Q01–Q05 待补齐后第一时间复核。4.2 竞争性研究八维对比矩阵对比维度Obozinski (2008)C-HMCNN (2020)SPL (2022)CHiLS (2023)BioCLIP (2024) / Tao (2026)HSC (Goren 2024)Stout (2022–2023)QARC (最终定位)推理期免重训黑盒适配是否（需重训）否（需训练电路）是否（需对比训练）是（需校准集）纯算法是（轻量校准）支持多标签任意 DAG是是是（命题逻辑）否（2 层单标签）否（单标签树）否（叶求和树）是是（兼容树）针对冻结 VLM 独立打分否否否仅单标签是（训练期）否（叶求和）否是（多家族 VLM）预算化 A/E 审计与隐藏失效无无无无无无无预算审计是（+ $\delta_{\min}$ 相变）多范数最小修复 ($L_0/L_1/L_{0,1}$)仅 $L_2$/KL单向 Max概率重归一化乘积重加权无（Top-Down 坍缩）无修复是（无预算）是（预算化统一）不可行区最小撤回 / 拒答无无无无无单路径向上爬树无是（子集 MCS / 偏序归约）端到端独立有理数证书无无无无无统计覆盖界无检查器协议是（Farkas/Dual/Dilworth）多媒体退化与方差坍缩验证无无无局部 BREEDS无无无是（ImageNet-C + 转码）4.3 保留核心贡献的七要素审稿防御规范表保留贡献最近似已有工作关键差异数学依据与理论证明实验验证方式潜在审稿质疑能够支持的最强准确措辞C-Core-1 预算化 A/E 双层审计与隐藏联合失效Bellman (1958)；Stout (2022) $L_\infty$；Obozinski (2008)既有工作或做无预算后处理，或仅统计边违背率；QARC 首次在黑盒 VLM 多标签 DAG 推理中引入单点置信预算 $\delta$，区分局部边可修与全局联合可行F02–F04、F07；Test 2 构造性证明局部全通过而全局亏空 $-7/50 < 0$；$\varepsilon=0$ 临界相变 $\delta_{\min}$ 闭式推导E04, E05, E06, E12, E16（测清洁与退化集 HJFR 及错判富集度）“差分约束判定就是经典 Bellman-Ford，算法太简单”“We formalize budgeted inference-time consistency auditing for frozen VLM multi-label DAG predictions, separating local pairwise repairability (A-layer) from global polytope feasibility (E-layer), characterizing hidden joint failures and their exact $L_\infty$ critical budget $\delta_{\min}$ under $\varepsilon=0$.”C-Core-2 $\delta$-预算最小撤回偏序归约与修复-撤回统一决策Fischer (2002)；Stout (2022–2023)；Goren (2024, HSC)；Liffiton (2008)Stout 仅解无预算 $L_0$ 修复；HSC 仅做单标签树单一路径上爬；QARC 将预算不可行后的最小加权撤回在 $\varepsilon=0$ 时精确归约至 $\delta$-预算违背偏序最大权反链，并划清 $\varepsilon>0$/耦合预算的复杂度分界F09、F12、F13；3.2 节 $\prec_{v,\delta}$ 传递性严格证明（$\varepsilon>0$ NP 难归约待补附录完整证明）E07（TU 100% 吻合 + 证伪成对 VC-LP）、E08、E10（匹配覆盖率选择性 $hF_1$ 与 hAURC）“为何不直接全部强行 $L_2$ 修复？撤回会不会丢太多标签？”“Extending poset monotonicity theory (Fischer et al., 2002; Stout, 2022–2023) to budgeted infeasibility, we prove that under zero slack ($\varepsilon=0$), minimum-weight label retraction reduces exactly to a maximum-weight antichain on the $\delta$-violator poset (solvable in polynomial time via TU bipartite-split flows), whereas non-zero path slack or coupled global $L_1$ budgets trigger a sharp transition to NP-hard MILP.”C-Core-3 零求解器信任独立有理数证书协议McConnell et al. (2011)；Cheung et al. (2017, VIPR)VIPR 面向通用离线 MIP 求解器，证书体积大且检查重；QARC 针对层级审计-修复-撤回三类输出实例化极简、统一、$O(V+E)$ 可核验的在线有理证书协议（Farkas 链 / LP 强对偶 / Dilworth 链划分）05_论文主张与证据对应矩阵.md鉴于 MAKE_初稿.md 尚未接入工作区，下表严格按照 13 项必选字段构建覆盖全篇七章的 18 项标准化主张—证据矩阵（C01–C18）。待初稿上传后，直接将初稿逐段句号绑定至 Claim ID 并回填“已有参考文献”列即可完成终审。证据状态严格限定于 9 类标准标签。Claim ID所在章节规范化待审主张（待绑定 MAKE 初稿原句）主张类型需外部引用已有参考文献新增核实参考文献对应原始证据定位证据强度需独立数学证明需实验目前是否成立证据状态与建议修改后表述C01摘要 / 引言冻结预训练 VLM 在层级多标签预测中普遍产生父类分数低于子类的包含违背。经验问题陈述是待读取初稿核实REF05, REF65Tao (2026) Table 1（BioCLIP Order 26.95% < Species 50.79%）；Obozinski (2008) 独立分类器违背强（单标签直接、多标签 DAG 待自测）否是 (E04)部分成立（待 E04 实测补全）已有间接文献支持 / 需要补充实验：引言中必须写入 E04 在 Open Images / ImageNet-ReaL 上实测违背率。C02引言 / 相关工作仅靠训练期软违背惩罚损失无法提供推理期零违背保证，且大惩罚损害精度。文献评述是待读取初稿核实REF10Wehrmann (2018) Sec. 2.3 & Table 3（$\lambda=1.0$ 普遍拉低 AU(PRC)）强否否成立已有直接文献支持：直接引用 Wehrmann et al. (2018) 原文及 Table 3 数据。C03引言 / 相关工作朴素单向推理期强制一致（Top-Down 受限或 Bottom-Up MCM）因误差级联传播严重损害精度或概率保真。文献+机理主张是待读取初稿核实REF05, REF12, REF65Tao (2026) Table 2（BioCLIP Species 50.79%$\to$4.80%）；Obozinski (2008) p. S6.1；Test 1 (MCM $L_1=1.40$)强否是 (E09)成立（待 E09 扩展至多标签 DAG）已有直接文献支持 / 需要补充实验：补充 E09 在多标签 DAG 上 MCM 与 Top-Down Min 对比。C04引言 / 相关工作现有层级选择性分类（DARTS, HSC）面向单标签互斥叶求和树，无法直接审计多标签 DAG 独立原始打分。文献边界主张是待读取初稿核实REF09, REF19, REF23Valmadre (2022) Eq. (1)；Deng (2012) Sec. 4；Goren (2024) Sec. 2–3（叶后验求和）强否否成立已有直接文献支持：客观界定适用域差异，避免贬低树选择性工作。C05引言 / 方法零样本 VLM 原生校准良好，可直接拿原始余弦相似度作概率用于预算审计。高危错误前提是待读取初稿核实REF79, REF80, REF81Tu et al. (2023, 2024) 评测 83 个 CLIP，直接反驳原生良好校准论断，并证实少样本温度缩放可跨层级校准反证极强否是 (E03)不成立（存在反例）存在反例 / 建议删除：彻底改为“零样本 VLM 存在跨分布校准漂移，须先经 E03 无泄漏轻量校准再审计”。C06方法（A/E 层）A 层局部边可修严格弱于 E 层全局联合可行，存在逐边皆可修而全局不可行的隐藏联合失效。数学定理主张是待读取初稿核实REF29, REF45, REF48Bellman (1958)；Test 2 4 节点链精确反例（每边差 0.10 ≤ 0.16，全局亏空 $-7/50 < 0$）极强（数学严格）是（已证）是 (E05, E06)数学成立；经验频次待测数学证明支持 / 需要补充实验：由 E06 实测真实清洁与退化数据上的 HJFR。C07方法（E 层相变）当 $\varepsilon=0$ 时，E 层全局可行 $\iff \delta \ge \delta_{\min} = \frac{1}{2}\max_{u\succ_H v}(s_v-s_u)_+$，可 $O(V+E)$ 精确判定。数学定理主张是待读取初稿核实REF29, REF37Bellman (1958) 势能界；Stout (2022) Prop. 2 $L_\infty$ 闭式解极强C08方法（反链理论）首次证明 DAG 上无预算 $L_0$ 最小修复等价于违背偏序最大权反链补集。高危越界主张是待读取初稿核实REF31, REF35, REF37, REF38Fischer (2002) Cor. 2；Stout (2022 Fig. 1, 2023 Thm. 1)反证确凿否否不成立（归属错误）存在反例 / 建议删除：严禁宣称首次证明，显式致谢 Fischer (2002) 与 Stout (2022–2023)。C09方法（$L_0$ 求解）违背边上朴素成对顶点覆盖 LP 松弛（$z_u+z_v\ge 1$）具备全幺模性并必得整数 $L_0$ 最优解。高危数学错误是待读取初稿核实REF31, REF32, REF38, REF41Test 5 反例（3-链违背偏序 $K_3$ 上产生分数解 $[0.5,0.5,0.5]$，目标 1.5 $\ne$ 2）；Fulkerson (1956)反证确凿是（已修正为分裂流）是 (E07)不成立（存在反例）存在反例 / 建议删除：全面替换为 Dilworth-Fulkerson 二分分裂流（TU）并用 E07 验证 100% 吻合 MILP。C10方法（$L_0$ vs $L_1$）$L_1$ 保序修复 LP 可作为 $L_0$ 最小改动标签数修复的精确或紧密代理。高危数学错误是待读取初稿核实REF38, REF39Test 4 反例（5 节点树唯一 $L_1$ 最优解改动 3 节点，严格大于 $\Delta_0=2$）；Stout (2023) Sec. 4.1反证确凿是（已证伪）是 (E08)不成立（存在反例）存在反例 / 建议删除：正面呈现 $L_0$ 与 $L_1$ 严格分离，将二者作为互补范数在 E08 实证对比。C11方法（最小撤回）$\varepsilon=0$ 时最小加权预算撤回精确归约至 $\delta$-预算违背偏序最大权反链（多项式可解）；$\varepsilon>0$ 或耦合全局 $L_1$ 预算转为 NP 难 MILP。新理论主张是待读取初稿核实REF31, REF34, REF35, REF48, REF523.2 节 $\prec_{v,\delta}$ 传递性已证；一般 Min-ULR/MCS 理论见 Amaldi (1998) 与 Liffiton (2008) Thm. 1强（$\varepsilon=0$ 已证；$\varepsilon>0$ 归约待写全）是（需补 $\varepsilon>0$ 归约）是 (E10)$\varepsilon=0$ 成立；$\varepsilon>0$ 待补证明需要补充理论证明 / 需要补充实验：在附录补全 $\varepsilon>0$ NP-hardness 完整归约证明，并由 E10 验实效。C12方法（数学证书）QARC 为所有审计、修复与撤回输出提供 $O(V+E)$ 时间独立有理检查证书。方法+工程主张是待读取初稿核实REF54, REF55McConnell (2011) Sec. 5.5；Cheung (2017) VIPR；Test 1–3 验证强（仅限 LP 与 $\varepsilon=0$ 流）C13方法（查询束 $k$）查询束规模 $k$ 与构造方式系统性影响冲突率与计算效率。设计/经验主张否待读取初稿核实REF21, REF56因 MAKE_初稿.md 缺失，查询束形式定义尚未读取未知待定是 (E13)待核实证据不足：读取初稿锁定查询束精确定义后，由 E13 实证检验。C14实验（主效用）在真实多标签层级基准上，QARC 达成 100% 一致性，显著优于单向启发式且在匹配覆盖率下显著优于扁平拒答。经验核心主张是待读取初稿核实REF05, REF12, REF23Obozinski (2008) 提供保序优胜先例，但本项目零实测数据待测否是 (E08–E10)待实验检验需要补充实验：严禁提前写死胜出幅度，依 E09/E10 统计结果（Holm + ROPE）如实表述。C15实验（泛化性）QARC 泛化于多训练范式 VLM（Softmax-CLIP vs Sigmoid-SigLIP vs BioCLIP）及多拓扑基准（DAG/树/长尾联邦集）。泛化主张是待读取初稿核实REF56, REF58, REF59, REF61, REF73骨干与基准已完整锁定，跨组合实验未执行待测否是 (E14, E15)待实验检验需要补充实验：完成 E14（7 骨干）与 E15（5 数据集）全量交叉评估。C16实验（多媒体退化）图像质量退化与真实跨格式转码链路通过嵌入方差坍缩推高层级冲突与 HJFR，QARC 可有效预警并守住选择性效用。多媒体主张是待读取初稿核实REF82, REF83, REF84, REF86, REF87Bao et al. (2025) 揭示退化引发 CLIP 方差坍缩 ($r=0.98$)；Li (2024) 证实 WebP-JPEG 双转码机理强、实测待补否是 (E16, E17)待实验检验已有间接文献支持 / 需要补充实验：由 E16/E17 实测验证；注意防范极重度退化倒 U 型回落。C17实验（效率）QARC 在百至万级层级规模上具备在线实用延迟与低检查开销。工程效率主张是待读取初稿核实REF38, REF40Stout (2023) 最坏复杂度 $O(\min\{nm, n^\omega\})$ 但有 $O(m)$ 预剪枝中（大图需剪枝）否是 (E18)待实验检验需要补充实验：在 E18 明确报告全图 vs 预剪枝/查询束延迟，并与 VLM GPU 耗时并列对照。C18结论 / 局限性任何推理期一致性修复均无法纠正视觉编码器的全链语义错认，QARC 边界在于消除逻辑矛盾并触发高风险撤回。诚实边界声明是待读取初稿核实REF04, REF05Obozinski (2008)；Bertinetto (2020)强否是 (E19)成立（需案例佐证）已有直接文献支持 / 需要补充实验：配 E19 失败案例归因分类表，提升论文审稿可信度。06_正式实验方案.md本卷制定可直接移交研发团队实施的 20 项正式实验矩阵（E01–E20）。全部实验目前均处于设计锁定、尚未执行状态。每项实验均完整写明全部 19 项科研规范要素，确保实验目的、数学定义、控制变量、统计口径、成功判据与假设证伪预案完全闭环。6.1 实验矩阵全局索引表编号实验名称优先级对应主张核心数据与骨干核心对照变量主指标与统计方法E01数据集及层级结构审查P0C01, C04Open Images, iNat21, ImageNet-ReaL, LVIS, COCO拓扑(DAG/Tree)、深度、多父度、联邦未验证率拓扑无环验证、闭包密度、划分 SHA-256E02模型原始分数提取P0C01, C157 个冻结 VLM（CLIP/OpenCLIP/SigLIP/BioCLIP）单模板 vs 模板集成；Softmax vs Sigmoid原始 mAP / Top-1 / $hF_1$ 与官方基准对齐E03模型校准实验P0C05E02 输出 + 独立 cal 集Uncal vs Global/Level-wise TS vs Platt vs IsotonicECE (15-bin), MCE, Brier, NLL, $\Delta$EVRE04层级冲突基础统计P1C01E02/E03 全量测试集校准前 vs 后；按深度与入度分层SIR (%), EVR (%), 违背幅度, 真值相关违背E05A 层理论验证P1C06, C07E03 校准概率局部阈值 $\delta_{\text{local}}$ vs 全局 $\delta_{\min}$ vs LP定理误差 ($<10^{-10}$), 放大比 $\rho_\delta$E06E 层隐藏联合失效验证P1C06深度 $\ge 3$ 清洁集 + E16 退化集A 层通过但 E 层不可行三态划分HJFR (%), 冲突链长, HJF vs 可行错判率E07反链解析理论验证P0C08, C09真实违背样本 + 1,000 合成偏序Dilworth 分裂流 vs Exact MILP vs Naive VC-LP100% 吻合率, VC-LP 分数解比例, 加速比E08$L_0$ 与 $L_1$ 修复深度比较P1C10, C14E03 校准概率$L_0$, $L_{0,1|C}$, $L_1$, $L_2$, $L_\infty$严格分离率, $L_0$ 改动数, $L_1$ 偏移, $hF_1$, ECEE09外部基线全面对比P1C03, C143 主基准 $\times$ 主骨干12+ 外部基线 vs QARCSCR (100%), $hF_1$, mAP, Brier, nLCAE10最小撤回实验P1C11, C14全集 + E 层不可行子集QARC 撤回 vs 扁平拒答 vs 整图拒答 vs HSC/DARTS匹配覆盖率选择性 $hF_1$, hAURC, 转交增益E11独立有理数证书验证P0C12$\ge 10,000$ 实例 + 6 类红队伪证浮点求解器 vs 零依赖精确有理检查器通过率 (100%), 伪证拦截率 (100%), 核验耗时E12预算敏感性实验P1C06, C1148 点 $(\delta, \varepsilon)$ 网格$\varepsilon=0$ 多项式 vs $\varepsilon>0$ MILP可行率/HJFR/覆盖率/选择性 $hF_1$ 相变曲线E13查询束（Query Bundle）敏感性P2C13, C17Open Images & iNat21$k \in \{5..300,\text{Full}\}$ $\times$ 3 类构造闭包节点数, 冲突率, $hF_1$ 增益, 延迟标度E14跨模型泛化实验P1C157 冻结骨干（覆盖 4 家族）预训练目标与参数规模横评跨模型 $\Delta hF_1$, Friedman/贝叶斯符号秩E15跨数据集与跨拓扑泛化P1C155 异构视觉数据集DAG vs 深树 vs 长尾联邦 vs 2 层浅树各集主指标与拓扑深度相关性E16多媒体可控退化实验P1C16ImageNet-C (15+4$\times$5) + JPEG 阶梯Clean vs Severity 1–5（冻结 Clean 校准）EVR/HJFR 曲线, 嵌入类间方差相关性, 预警 AUROCE17真实多媒体链路实验P2C16Open Images 高清图 2,000 张4 条工业转码管线（JPEG/WebP/AVIF/Resize）bpp, PSNR/SSIM, 翻转率, QARC 选择性保持E18运行效率与可扩展性P1C17$n \in [50, 10000]$ 真实与合成 DAG全图 vs Stout $O(m)$ 预剪枝 vs VLM GPU 耗时P50/P95/P99 延迟 (ms), 峰值内存, 经验阶数E19失败样例与边界案例分析P2C1850 负面 + 50 正面无偏抽样案例5 类系统误差归因标签双盲标注失败类别占比统计 + 分数/证书解剖图E20统计稳健性与复现性验证P1全部5 组划分种子 $\times$ 1,000 次 Bootstrap全量主对比配对检验与双容器复现95% BCa CI, Holm $p$, 贝叶斯 ROPE, SHA-2566.2 逐项实验 19 要素完整实施规范（E01–E20）E01：数据集及层级结构审查本实验旨在核验全部 5 个候选数据集的层级拓扑无环性、多父结构密度、联邦未验证标签比例与划分零泄漏（对应科学问题：各基准在图结构与标注完备性上有何本质差异；对应主张 C01, C04, C15；文献依据 REF67, REF69, REF72, REF73, REF74, REF75）。规范项详细执行标准输入数据与筛选标准Open Images V7 (bbox_hierarchy.json)、iNat21 Val、ImageNet-Val + ReaL JSON + WordNet 3.0 DAG、LVIS v1.0、MS-COCO 2017。剔除损坏不可解码图与无图像空节点并留档；WordNet 映射至唯一 synset ID。数学定义与具体步骤验证有向图 $G=(V,E)$ 拓扑排序长度等于 $控制变量 / 对比方法 / 超参数严格沿用官方边关系（不手工调边）；5 数据集横向结构审查；主划分种子 42（稳健集 {101, 202, 303, 404}），校准集锁定 $N_{\text{cal}}=2,000$。评价指标与统计分析$原始数据 / 格式 / 对应图表保存 hierarchy_edges.parquet、tc_matrix.npz、splits_manifest.json；汇总输出 results/E01/dataset_audit_summary.csv；对应论文 Table 1。成功判据 / 证伪条件 / 失败预案成功：零环、划分严格互斥、语义对齐官方。证伪：某自建映射出现不可消解语义环或 $>30\%$ 类别映射歧义。预案：降级为辅助集，锁定原生层级清晰的 Open Images DAG 与 iNat21 为主基准。E02：模型原始分数提取本实验旨在以完全冻结、确定性的方式抽取 7 个跨家族 VLM 的原始对数几率与概率（对应科学问题：Softmax 对比、Sigmoid 对比与领域树对比在原始层级打分分布上有何差异；对应主张 C01, C15；文献依据 REF56, REF58, REF59, REF61）。规范项详细执行标准输入数据与筛选标准E01 锁定图像划分 + 官方类别英文名称。100% 沿用各模型官方图像预处理管线与固定 Pillow 版本。数学定义与具体步骤对 $\ell_2$-归一化视觉/文本嵌入计算 $z_v(x) = \tau_{\text{model}}\langle\phi(x),\psi(t_v)\rangle + b_{\text{model}}$（SigLIP 使用内置学习温度与偏置输出 $\sigma(z_v)$）。步骤：(1) 启用确定性算法并冻结权重；(2) 提取单模板（"a photo of a {class}"）与多模板集成两套文本嵌入；(3) FP32 导出全量 logits 并执行 NaN/Inf 零容忍检查。控制变量 / 对比方法 / 超参数同模型跨数据集提示族固定；对比 M01–M07 共 7 骨干（详卷 08）；batch_size=256，FP32 存储。评价指标与统计分析原始零样本 Top-1（单标签基准）、Raw mAP、Raw $hF_1$、分数分位数；95% 图像级 Bootstrap CI。原始数据 / 格式 / 对应图表保存 cache/scores/{dataset}/{model}/{split}_logits.npy 与 prompt_hashes.json；结果 results/E02/raw_extraction_metrics.json；对应论文 Table 2 基础列。成功判据 / 证伪条件 / 失败预案成功：ImageNet-1k / iNat21 零样本 Top-1 与官方论文偏差 ≤0.5%。证伪：偏差 >1.5% 表明特征提取管线存在实现错误。预案：暂停下游实验，逐行核对 open_clip 预处理、分词器与 logit_scale 加载逻辑。E03：模型校准实验本实验检验未校准 VLM 的层级校准失真，并验证无泄漏轻量校准对 ECE 与层级冲突的独立效应（对应科学问题：VLM 层级违背是纯未校准尺度漂移，还是严格校准后依然内生；对应主张 C05；文献依据 REF76, REF77, REF78, REF80, REF81）。规范项详细执行标准输入数据与筛选标准E02 导出的 cal 集 logits（仅拟合）与 test 集 logits（仅评测）。在 Open Images / LVIS 上拟合二元 NLL 时严格只使用已验证正负标签掩码。数学定义与具体步骤对比 Global TS+Bias $\sigma((z_v-b)/T)$、按深度分层的 Level-wise TS+Bias $\sigma((z_v-b_{d(v)})/T_{d(v)})$、Class-wise Platt 与 Isotonic Calibration（正例数 $<20$ 的类别回退至层级参数）。步骤：(1) cal 集 5 折交叉验证防过拟合；(2) 评估 test 集全局/分层 ECE、Brier、NLL 及违背率变化 $\Delta$EVR；(3) 测 $N_{\text{cal}} \in \{100, 500, 1000, 2000\}$ 少样本校准曲线。控制变量 / 对比方法 / 超参数严禁任何测试集信息进入参数拟合；对比 Uncalibrated 与 4 类后校准器；L-BFGS（max_iter=500），$T \in [0.01, 20]$，ECE 分箱 $M=15$。评价指标与统计分析Global ECE、Per-Depth ECE、MCE、Brier、Binary NLL、$\Delta$EVR；配对 Wilcoxon 检验 + 95% 图像级 Bootstrap CI。原始数据 / 格式 / 对应图表保存 cache/calibrated/{dataset}/{model}/{cal_method}_params.json 与 test_probs.npy；结果 results/E03/calibration_summary.csv；对应 Table 2 校准列及附录可靠性图。成功判据 / 证伪条件 / 失败预案成功：校准后 ECE/Brier 显著下降且校准后仍保留显著非零层级冲突。证伪：简单 Level-wise TS 即把全部基准违背率压至 <0.5% 且消除全部隐藏联合失效。预案：若清洁集冲突几乎归零，则核查 E16 退化与极端长尾区表现，如实将核心适用场景收窄为分布偏移/退化期审计。E04：层级冲突基础统计本实验系统量化冻结 VLM 在校准前后、不同拓扑深度与入度节点上的原始冲突规模与结构（对应科学问题：多标签层级违背在真实视觉任务中的发生频率、幅度与分布位置如何；对应主张 C01；文献依据 REF05, REF12, REF65）。规范项详细执行标准输入数据与筛选标准E02 原始分数与 E03 校准概率全量测试集；同时区分“全图类别”与“高置信活跃子图（$s_c \ge \tau_{\text{act}}$）”双口径。数学定义与具体步骤计算样本不一致率 $\text{SIR} = \frac{1}{N}\sum_i \mathbb{I}[\exists (p,c)\in E, s_c - s_p > \varepsilon]$、边违背率 EVR、传递闭包违背对占比及真值正例路径涉及的违背边占比。步骤：逐图扫描直接边与传递闭包，按深度 $(d(p), d(c))$ 及节点入度（$=1$ vs $\ge 2$）分层统计。控制变量 / 对比方法 / 超参数主容差锁定 $\varepsilon = 0$（辅以 $\varepsilon = 0.01$ 排噪）；对比校准前/后与 4 大 VLM 家族；$\tau_{\text{act}} \in \{0.05, 0.1, 0.5\}$。评价指标与统计分析SIR (%)、每图平均违背边数、EVR (%)、最大/P95 违背幅度、真值路径违背占比；图像级均值 + 95% Bootstrap CI + 多父 vs 单父配对检验。原始数据 / 格式 / 对应图表保存 results/E04/per_image_conflict_stats.parquet；汇总 conflict_taxonomy_summary.csv；对应 Fig. 1 实证角标与 Table 3 前两列。成功判据 / 证伪条件 / 失败预案成功：观测到统计显著且实质涉及高置信/真值路径的跨层级倒挂。证伪：全部冲突仅发生于极低背景噪声区（$s_c < 0.05$）。预案：强制在全部后续表格中并列汇报“全图”与“高置信活跃区”双口径指标。E05：A 层理论验证本实验验证局部相邻边临界阈值 $\delta_{\text{local}}$ 与全局临界预算 $\delta_{\min}$ 的理论闭式公式（F07）及其与通用线性规划的数值精确一致性（对应科学问题：局部单边最大违背低估全局临界预算的程度有多大；对应主张 C06, C07；文献依据 REF29, REF37）。规范项详细执行标准输入数据与筛选标准E03 全量测试集校准概率 + 合成边界校验样例。数学定义与具体步骤比较 $\delta_{\text{local}}(s) = \frac{1}{2}\max_{(p,c)\in E}(s_c-s_p)_+$ 与全局 $\delta_{\min}(s) = \frac{1}{2}\max_{u\succ_H v}(s_v-s_u)_+$，定义放大比 $\rho_\delta = \delta_{\min}/\delta_{\text{local}}$。步骤：(1) $O(控制变量 / 对比方法 / 超参数$\varepsilon = 0$，有理精度 $Q=10^6$；对比 A 层扫描、E 层拓扑 DP 与通用 LP；无额外超参。评价指标与统计分析DP 与 LP 吻合率（须 100%）、$\delta_{\min} > \delta_{\text{local}}$ 占比、$\rho_\delta$ 中位数与 P95；图像级 Bootstrap CI。原始数据 / 格式 / 对应图表保存 results/E05/critical_budget_per_image.parquet；汇总 a_layer_summary.json；对应 Fig. 3 左子图。成功判据 / 证伪条件 / 失败预案成功：公式与 LP 误差 $<10^{-10}$ 达到 100% 吻合，且深层级基准呈现系统性 $\delta_{\min} > \delta_{\text{local}}$ 分离。证伪：$>99\%$ 图像上 $\delta_{\min} \equiv \delta_{\text{local}}$。预案：确认未误用 2 层浅树，重点考察 4 层以上深层级与退化数据并如实限定“深度 $\ge 3$ 为必要条件”。E06：E 层隐藏联合失效验证本实验直接测度在锁定预算 $\delta^*$ 下“A 层全部通过但 E 层全局不可行”的隐藏联合失效发生率（HJFR）及其与真实预测错误的关联（对应科学问题：隐藏联合失效在真实 VLM 预测中是否高频且高危；对应主张 C06；文献依据 REF29, REF48 与 Test 2）。规范项详细执行标准输入数据与筛选标准深度 $\ge 3$ 的三大主基准（Open Images DAG、iNat21 7 级树、ImageNet-ReaL WordNet）清洁与 E16 退化校准概率。数学定义与具体步骤隐藏联合失效定义为 $\forall (p,c)\in E,\ l_c - u_p \le \varepsilon$ 且 $\mathcal{P}_{\delta,\varepsilon}(s) = \emptyset$（$\varepsilon=0$ 时即 $\delta_{\text{local}} \le \delta < \delta_{\min}$）。步骤：(1) 将每张图划入 Feasible、Local-Fail、Hidden Joint Failure (HJF) 三态；(2) 提取 HJF 样本的最短 Farkas 负权冲突链长度 $L_{\text{chain}} \ge 2$；(3) 比较三态样本的真实错判率与 $hF_1$。控制变量 / 对比方法 / 超参数冻结校准器与 DAG；对比 A 层审计与 E 层审计；主 $\delta^*$ 依 cal 集预注册锁定（严禁看测试集反选），探索网格 $\delta \in \{0.02, 0.05, 0.08, 0.10, 0.15, 0.20\}$。评价指标与统计分析HJFR（分母同时报“全测试集”与“全部不可行样本”双口径）、平均冲突链长、HJF vs Feasible 错判率差；图像级配对置换/Bootstrap 95% CI。原始数据 / 格式 / 对应图表保存 results/E06/hjf_instances.parquet（含图像 ID、冲突链与有理亏空）；汇总 e_layer_audit_table.csv；对应 Fig. 3 右子图与 Table 3。成功判据 / 证伪条件 / 失败预案成功：主预算下 HJF 占不可行样本比例显著非零（如 ≥10%）且 HJF 样本真实错判率显著高于可行样本。证伪：全部合理 $\delta$ 下 HJFR 均 <1% 或错判率无差异。预案：若清洁集偏低而退化集（E16）显著抬升，须如实聚焦“退化/偏移下隐藏联合失效涌现”，严禁靠选极端 $\delta$ 虚夸清洁集 HJFR。E07：反链解析理论验证本实验实证检验 Dilworth-Fulkerson 二分分裂流对 $L_0$ 修复与 $\varepsilon=0$ 最小撤回的 100% 精确性，同时量化朴素成对 VC-LP 松弛的分数解失效率（对应科学问题：朴素成对 VC-LP 在真实违背偏序上产生非整数解的频率有多高；对应主张 C08, C09；文献依据 REF31, REF32, REF35, REF38 与 Test 5）。规范项详细执行标准输入数据与筛选标准E04 检出的全部存在违背的真实测试样本 + 1,000 个合成高深度随机违背偏序（确保含链长 $\ge 3$ 非平凡实例）。数学定义与具体步骤在违背偏序 $P_{\text{viol}}$ 与 $\delta$-违背偏序 $P_{\text{viol},\delta}$ 上并列运行：(a) 朴素成对 VC-LP；(b) Dilworth-Fulkerson 顶点分裂最小流；(c) Exact MILP。验证 (b) 与 (c) 整数最优目标 100% 相等及 Dilworth 等式 $控制变量 / 对比方法 / 超参数统一 HiGHS / OR-Tools 求解器，无权 ($w_v=1$) 与整数加权 ($U=10^4$) 双测；3 类求解器对比。评价指标与统计分析与精确 MILP 零间隙一致率（须 100%）、Naive VC-LP 分数解比例（%）、平均松弛间隙、求解加速比；全量精确断言 + P50/P95 延迟。原始数据 / 格式 / 对应图表保存 results/E07/antichain_verification_logs.parquet；汇总 tu_vs_nontu_summary.csv；对应 Fig. 4 上半部。成功判据 / 证伪条件 / 失败预案成功：分裂流与精确 MILP 吻合率 100.00% 且显著提速，实证揭露成对 VC-LP 非零失效率。证伪：任意单样本出现分裂流与 MILP 目标偏差 $>0$。预案：立即中断检查传递闭包漏边或流网络边向/下界容量实现 Bug。E08：$L_0$ 与 $L_1$ 修复深度比较本实验在真实 VLM 连续多标签分数上系统比较五类保序修复范式（对应科学问题：$L_1$ 在真实数据上偏离 $L_0$ 稀疏性的频率有多高？稀疏修复 $L_{0,1|C}$ 与平滑投影 $L_1/L_2$ 谁在 $hF_1$/ECE 上占优；对应主张 C10, C14；文献依据 REF05, REF37, REF38, REF40 与 Test 1/4）。规范项详细执行标准输入数据与筛选标准E03 校准概率全测试集（同时统计无预算全集与 $\delta$-可行子集，单列违背样本子集差异）。数学定义与具体步骤分别求解 $L_0$-Midpoint、$L_{0,1控制变量 / 对比方法 / 超参数统一校准输入与 val 集锁定阈值 $\tau$；对比 Raw + 5 类保序范数；$\varepsilon=0$，$\delta \in \{\delta^*, \infty\}$，主无权 $w_v=1$（消融加权）。评价指标与统计分析严格分离率 (%)、平均 $L_0$ 改动数、平均 $L_1$/$L_2$ 偏移、样本级 $hF_1$、mAP、ECE、Brier；图像级配对 Bootstrap 95% CI + Holm Wilcoxon + 贝叶斯 ROPE (±0.2%)。原始数据 / 格式 / 对应图表保存 results/E08/{dataset}_{model}_repair_metrics.parquet；汇总 l0_vs_l1_comparison.csv；对应 Fig. 4 下半部帕累托前沿与 Table 4 内部对比行。成功判据 / 证伪条件 / 失败预案成功：清晰刻画 $L_1$ 与 $L_0$ 实证分离率并明确各范数的精度-稀疏帕累托前沿。证伪：$L_{0,1E09：外部基线全面对比本实验在完全一致的冻结骨干与无泄漏校准下，将 QARC 与 12+ 个权威外部基线头对头对比（对应科学问题：免重训黑盒设定下 QARC 相对单向启发式、经典保序/KL 投影与层级 VLM 基线的综合优劣如何；对应主张 C03, C14；文献依据 REF05, REF06, REF08, REF09, REF12, REF60）。规范项详细执行标准输入数据与筛选标准三大主基准（Open Images 600-DAG、iNat21 7 级树、ImageNet-ReaL WordNet）经 E03 校准的测试概率。严格遵循各基线合法适用域（CHiLS/Top-Down Constrained/CRM 仅在树基准 iNat21 运行）。数学定义与具体步骤按卷 07 数学定义复现全部基线；所有基线超参（如 TPR-w 权重 $w$）仅在独立 val 集网格搜索；在 test 集一次性评测全部指标。控制变量 / 对比方法 / 超参数锁定冻结骨干、提示词、校准集与测试集；对比 B01–B10（DAG 通用）及 B15–B16（树专项）vs QARC-Repair；TPR-w $w \in \{0.1, 0.3, 0.5, 0.7, 0.9\}$。评价指标与统计分析SCR (100%)、样本级/微平均 $hF_1$、mAP、Brier、ECE、改动量、树基准 nLCA/HD@1；配对 Bootstrap 95% CI + Holm 校正 + Friedman-Nemenyi CD 图 + 贝叶斯 ROPE。原始数据 / 格式 / 对应图表保存 results/E09/per_image_baseline_scores_{dataset}_{model}.parquet；汇总 external_baselines_master.csv；对应 Table 4。成功判据 / 证伪条件 / 失败预案成功：QARC 100% 一致、显著优于全部单向启发式，不劣于未协调 Raw 且在精度-稀疏-可审计综合维度优于 $L_2$/KL。证伪：简单 Top-Down Min 或 MCM 在 $hF_1$ 与 Brier 上显著全面胜出。预案：诊断父子类校准偏置并检验基于校准不确定性的加权 $w_v$ 修复（在 val 集验证）。E10：最小撤回实验本实验检验当冲突突破预算 $\delta$ 时，QARC 最小撤回相较于传统扁平置信度拒答、整图拒答与树爬升拒答（HSC/DARTS）的选择性预测优势（对应科学问题：匹配标签覆盖率下，结构化最小撤回能否实现更低选择性风险与更高转交协作收益；对应主张 C11, C14；文献依据 REF18, REF19, REF20, REF23, REF52）。规范项详细执行标准输入数据与筛选标准E03 校准概率（涵盖清洁全集与 E16 退化集，单列 E 层不可行子集分析）。数学定义与具体步骤扫描预算 $\delta$ 生成标签覆盖率 $\Phi_i = 1 -控制变量 / 对比方法 / 超参数严格对齐覆盖率 $\Phi$；对比 Force-Repair、Flat Margin Abstention、Whole-Image Abstention、HSC Climbing (tree)、DARTS (tree)、QARC-MinRetract（无权与不确定性加权 $w_v =评价指标与统计分析Matched-Coverage Selective $hF_1$、Selective Risk、hAURC、平均撤回标签数 $原始数据 / 格式 / 对应图表保存 results/E10/retraction_rc_curves.parquet（含被撤回节点 ID）；汇总 minimal_retraction_table.csv；对应 Table 5 与 RC 曲线图。成功判据 / 证伪条件 / 失败预案成功：同覆盖率下 QARC 最小撤回选择性 $hF_1$ 显著高于扁平拒答与整图拒答（hAURC 更低）。证伪：简单按 $E11：独立有理数证书验证本实验验证 QARC 证书发射器与零优化器依赖独立有理数检查器的数学完备性、对抗篡改拦截率与检查开销（对应科学问题：浮点求解器输出转有理证书是否可靠？极简独立检查器能否以极低延迟实现 100% 核验与 100% 伪证拦截；对应主张 C12；文献依据 REF54, REF55 与 Test 1–3）。规范项详细执行标准输入数据与筛选标准从 E06、E08、E10 分层抽取 ≥10,000 个真实实例，完整覆盖三类证书（Farkas 不可行链、$L_1$ 强对偶、Dilworth 链覆盖）及边界极端例。数学定义与具体步骤输入定点有理化 $s_{\mathbb{Q}} = \text{round}(s\cdot Q)/Q$（$Q=10^6$）。独立编写 ≤150 行仅用 Python fractions.Fraction 的 cert_checker.py 零浮点容差检验；执行 6 类红队对抗篡改测试（微扰乘子 $10^{-6}$、删链边、破约束 $10^{-5}$、虚报目标 $-10^{-5}$、破反链、翻边向）。控制变量 / 对比方法 / 超参数检查器物理隔离于优化进程；对比无证书浮点求解、浮点容差检查（1e-4）与 QARC 零容差有理检查；$Q \in \{10^4, 10^6\}$。评价指标与统计分析合法实例通过率（须 100%）、浮点直接转有理失败率、红队拦截率（须 100%）、中位证书字节数、P50/P95 检查延迟及检查/求解耗时比；Clopper-Pearson 95% 二项下界。原始数据 / 格式 / 对应图表保存 results/E11/certificates_sample.jsonl 与 checker_audit_log.parquet；汇总 certificate_reliability_table.csv；对应 Table 6。成功判据 / 证伪条件 / 失败预案成功：正常实例 100% 通过、伪证 100% 拦截、核验延迟 <10% 求解时间。证伪：浮点对偶直接有理化失败率 >1% 或核验慢于求解。预案：引入 VIPR 级联有理化修补或改用精确整数最小费用流（天然精确整数对偶）。E12：预算敏感性实验本实验刻画 $(\delta, \varepsilon)$ 二维参数空间上可行率、HJFR、覆盖率与选择性 $hF_1$ 的全局相变图谱（对应科学问题：QARC 对预算与容差超参是平滑可控还是脆弱敏感；对应主张 C06, C11；文献依据 REF09, REF23）。规范项详细执行标准输入数据与筛选标准三大主基准 val 集（演示操作点预选）与 test 集（绘制无偏曲线）的校准概率。数学定义与具体步骤扫描 12 档 $\delta \in \{0.00, 0.01, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12, 0.15, 0.20, 0.25, 0.30\}$ $\times$ 4 档 $\varepsilon \in \{0.00, 0.01, 0.02, 0.05\}$ 共 48 网格点，逐点执行 E 层审计、修复与撤回。控制变量 / 对比方法 / 超参数锁定 CLIP ViT-L/14 与 SigLIP ViT-L/16；对比 $\varepsilon=0$ 多项式反链与 $\varepsilon>0$ MILP 撤回。评价指标与统计分析各点可行率、HJFR、撤回率 $1-\Phi$、选择性 $hF_1$、求解时间；每点附 95% 图像级 Bootstrap 阴影置信带。原始数据 / 格式 / 对应图表保存 results/E12/budget_grid_per_image.parquet；汇总 budget_sensitivity_grid.csv；对应 Fig. 5。成功判据 / 证伪条件 / 失败预案成功：曲线平滑单调可解释，且 cal 集预选 $\delta^*$ 落在测试近帕累托最优带。证伪：效用仅在极窄区间成立稍偏即崩塌。预案：回查 E03 概率是否过度双峰饱和（接近 0/1 极端值）并调整校准正则化。E13：查询束（Query Bundle）敏感性实验本实验评估开放词汇场景下按不同规模 $k$ 动态查询局部概念束时的冲突率、增益与计算效率标度（对应科学问题：查询束规模 $k$ 与构造方式如何影响审计收益与在线延迟；对应主张 C13, C17；文献依据 REF21, REF56；注：最终查询束定义待读 MAKE_初稿.md 锁定）。规范项详细执行标准输入数据与筛选标准Open Images (600 类) 与 iNat21 (10,000 种) 校准概率；构造三类查询束：(a) Top-$k$ 最高分 + 祖先闭包；(b) 随机 $k$ 叶类 + 祖先闭包；(c) 领域子树束。数学定义与具体步骤对 $Q_k(x)$ 生成诱导祖先闭包子图 $G[\bar{Q}_k(x)]$，在 $k \in \{5, 10, 20, 50, 100, 300, \text{Full}\}$ 上执行完整 QARC 流水线并记录冲突与墙钟耗时。控制变量 / 对比方法 / 超参数锁定主预算 $\delta^*$ 与固定测试集；横向对比 3 类查询束构造与 7 档 $k$ 值（暂定主 $k=20$ 与 Full 双报）。评价指标与统计分析闭包节点数 $原始数据 / 格式 / 对应图表保存 results/E13/bundle_k_metrics.parquet；汇总 bundle_sensitivity_summary.csv；绘制附录查询束标度双面板图。成功判据 / 证伪条件 / 失败预案成功：随 $k$ 增大审计收益单调上升，且 Top-$k$ 闭包延迟保持实用亚 10 ms 级。证伪：中小 $k$（≤20）下几乎无违背发生。预案：如实界定查询束规模生效阈值，不隐瞒小 $k$ 边界。E14：跨模型泛化实验本实验验证 QARC 跨不同预训练目标（Softmax vs Sigmoid vs 生物分类树）、预训练语料与模型规模的普适性（对应科学问题：更强或原生 Sigmoid/领域 VLM 是否已消除层级违背？QARC 是否仍持续提供净增益；对应主张 C15；文献依据 REF56, REF58, REF59, REF61, REF65）。规范项详细执行标准输入数据与筛选标准主基准（Open Images 600-DAG；iNat21 增配 BioCLIP）上 7 个冻结骨干（M01–M07）在同一测试图像集上的校准分数。数学定义与具体步骤对每个骨干独立在 cal 集拟合校准器（严禁跨模型共用温度），统一运行 E03+E06+E09+E10 主流程并汇总跨模型秩次。控制变量 / 对比方法 / 超参数统一提示模板、预算规则与统计检验；每模型内对比 Raw / Top-Down Min / MCM / $L_2$-Iso / QARC-Repair / QARC-Retract。评价指标与统计分析各骨干原始 SIR、HJFR、$\Delta hF_1$、$\Delta$mAP、$\Delta$AURC；单模型配对检验 + 跨 7 模型 Friedman 检验与贝叶斯符号秩检验（ROPE）。原始数据 / 格式 / 对应图表保存 results/E14/cross_model_per_image.parquet；汇总 cross_model_generalization.csv；对应 Table 7。成功判据 / 证伪条件 / 失败预案成功：至少 6/7 骨干（含 SigLIP 与 BioCLIP）呈现显著非零违背且 QARC 稳定优于单向启发式。证伪：强模型（如 SigLIP-L 或 ViT-H/14）上 QARC 引发显著 $hF_1$/mAP 负增益。预案：分析强模型置信尖锐度与过度修复机制，客观刻画收益随模型能力的递减边界。E15：跨数据集与跨拓扑泛化实验本实验检验 QARC 在不同视觉领域与层级拓扑（多父 DAG、深层完全树、WordNet DAG、长尾联邦集、2 层浅树）上的泛化规律（对应科学问题：层级深度与多父汇合度如何决定审计与修复增益；对应主张 C15；文献依据 REF67, REF69, REF72, REF73, REF74, REF75）。规范项详细执行标准输入数据与筛选标准全部 5 个数据集（Open Images, iNat21, ImageNet-ReaL, LVIS, MS-COCO），严格执行联邦验证掩码规则。数学定义与具体步骤锁定两大主骨干（CLIP ViT-L/14 与 SigLIP ViT-L/16），全量运行 E03–E10 核心评估，并计算层级深度/多父比例与 HJFR 的 Spearman 相关性。控制变量 / 对比方法 / 超参数统一代码与预注册参数规则；跨 5 数据集对比 Raw / MCM / Top-Down Min / $L_2$-Iso / QARC。评价指标与统计分析各数据集 $hF_1$、mAP、SIR、HJFR、hAURC 及拓扑特征相关性；跨数据集贝叶斯符号秩检验 + 逐集 Holm 校正。原始数据 / 格式 / 对应图表保存 results/E15/cross_dataset_summary.parquet；汇总 cross_dataset_table.csv；对应 Table 8。成功判据 / 证伪条件 / 失败预案成功：在全部深度 $\ge 3$ 的主基准与长尾 LVIS 上稳定复现核心优势；在 2 层浅树 COCO 上如实验证无隐藏联合失效但存在边违背。证伪：仅单一数据集有效、其余 3 集以上失效。预案：剖析类别文本命名抽象度与拉丁学名对齐对 VLM 跨层级打分的异质性影响。E16：多媒体可控退化实验本实验在标准图像退化协议下验证“退化 $\to$ 嵌入方差坍缩 $\to$ 层级冲突与 HJFR 激增 $\to$ QARC 自适应防御”因果链（对应科学问题：图像质量退化是否不成比例放大层级自相矛盾？$\delta_{\min}$ 能否作为无监督退化风险信号；对应主张 C16；文献依据 REF82, REF83, REF84, REF85, REF87）。规范项详细执行标准输入数据与筛选标准ImageNet-ReaL 对齐 ImageNet-C 全部 15 类测试退化 + 4 类验证退化 $\times$ 5 强度；Open Images 抽样 5,000 图施加标准退化及 8 档 JPEG 质量阶梯（q ∈ {90, 72, 50, 30, 20, 15, 10, 5}）。所有退化图离线确定性落盘。数学定义与具体步骤严禁针对退化图重新校准（完全冻结 Clean 校准器与 $\delta^*$ 模拟真实零知识退化）。同步计算 Bao (2025) 视觉嵌入类间方差 $\text{Var}_{\text{inter}}$ 与 EVR、HJFR、撤回率、选择性 $hF_1$ 及以 $\delta_{\min}$ 检测重度退化的 AUROC。控制变量 / 对比方法 / 超参数校准参数与 $\delta^*$ 严格冻结于 Clean 集；对比 Clean vs Severity 1–5 及 Raw / MCM / Top-Down / $L_2$-Iso / QARC。评价指标与统计分析退化强度 vs EVR/HJFR/撤回率/选择性 $hF_1$ 曲线、$\text{Var}_{\text{inter}}$ 与 HJFR 相关系数、退化检测 AUROC；95% 图像级配对 Bootstrap 置信带 + 单调性检验。原始数据 / 格式 / 对应图表保存 results/E16/corruption_severity_curves.parquet 与 embedding_variance_stats.csv；汇总 multimedia_degradation_summary.csv；对应 Fig. 6。成功判据 / 证伪条件 / 失败预案成功：退化加剧伴随方差坍缩与 HJFR 显著抬升，QARC 自适应增加撤回以守住选择性 $hF_1$。证伪：重度退化使全部类别分数均一趋同，冲突率反而回落至 0。预案：若极端高强度（Severity 5）出现“先升后降的倒 U 型”冲突曲线，应直接结合 Bao (2025) 彻底方差坍缩作为重要机理发现如实呈现，绝不截断数据点。E17：真实多媒体链路实验本实验评估真实互联网/社交平台多代转码与分辨率缩放管线对层级 VLM 预测一致性的冲击及 QARC 防御效用（对应科学问题：工业级有损跨编码器转码是否足以诱发显著层级预测翻转与冲突；对应主张 C16；文献依据 REF73, REF82, REF86）。规范项详细执行标准输入数据与筛选标准Open Images 高清原图 2,000 张（原始分辨率 ≥1024 px，无严重预压缩失真）。数学定义与具体步骤构建 4 条确定性离线转码管线：P1（网页缩略图 Resize 256px $\to$ JPEG q=75）、P2（社交双转码 JPEG q=85 $\to$ Resize 512px $\to$ WebP q=60 $\to$ JPEG q=50）、P3（极低码率移动流 Resize 128px $\to$ WebP q=30 / AVIF q=35 via `libavif）、P4（低光照+运动模糊+JPEG q=40 手机抓拍模拟）。冻结 Clean 校准推理并比较原图与转码图预测翻转。控制变量 / 对比方法 / 超参数锁定 ffmpeg/Pillow/libavif 版本号与 4:2:0 色度子采样；对比原图 vs P1–P4 及 Raw / MCM / QARC。评价指标与统计分析实际比特率 (bpp)、PSNR/SSIM、层级预测翻转率、新增违背边率、$\Delta$HJFR、QARC 选择性 $hF_1$ 保持率；配对 Wilcoxon 检验 + 95% Bootstrap CI。原始数据 / 格式 / 对应图表保存 results/E17/real_pipeline_bitrates_metrics.parquet；汇总 multimedia_pipeline_table.csv；对应 Fig. 6 子图（bpp 曲线）。成功判据 / 证伪条件 / 失败预案成功：低码率/跨编码链路（P2–P4）引发可观测翻转与冲突增长，QARC 有效抑制级联失真。证伪：现代 ViT VLM 对 P1/P2 等温和社交转码几乎完全免疫（翻转率 <1%）。预案：如实报告 ViT 对温和转码的鲁棒区间，并精确标定冲突显著爆发的 bpp/分辨率临界点。E18：运行效率与可扩展性实验本实验基准测试 QARC 全模块在 50 至 10,000 节点层级规模下的延迟、内存与可扩展性（对应科学问题：QARC 在线开销相对 VLM GPU 前向推理是否可接受？$O(m)$ 预剪枝对万级大树加速几何；对应主张 C17；文献依据 REF05, REF38, REF40）。规范项详细执行标准输入数据与筛选标准真实拓扑（COCO、Open Images 601、ImageNet-WordNet、iNat21）+ 合成标度 DAG（$n \in \{50, 100, 200, 500, 1000, 2000, 5000, 10000\}$）；隔离单核 CPU 精确计时（50 次热身后测 500 图），并同步测 VLM GPU 前向耗时作参考线。数学定义与具体步骤对比“全图直接求解”与“Stout $O(m)$ 无违背点拓扑剥离预剪枝”，分解计时：VLM 前向 / 预剪枝 / 求解 / 证书生成 / 独立有理检查。控制变量 / 对比方法 / 超参数锁定硬件与求解器版本；对比 Top-Down Min、$L_2$-QP、$L_1$-LP、Dilworth 流（全图 vs 预剪枝）、Hybrid MILP（超时 5.0 s）与独立检查器。评价指标与统计分析P50/Mean/P95/P99 单图延迟 (ms)、占 VLM 推理耗时百分比、峰值 RSS 内存 (MB)、双对数经验复杂度斜率；P95 置信区间。原始数据 / 格式 / 对应图表保存 results/E18/runtime_benchmarks_raw.parquet 与 hardware_env.json；汇总 scalability_summary.csv；对应 Fig. 7。成功判据 / 证伪条件 / 失败预案成功：$n=600$ 经预剪枝端到端 P95 耗时 <15 ms；万级大树在活跃查询束下实用可控。证伪：$n=600$ 耗时 >500 ms 或 $n=10,000$ 预剪枝后仍 OOM/超 10 s。预案：以 C++/OR-Tools SimpleMinCostFlow 替换纯 Python 遍历，严禁显式物化稠密 $n \times n$ 传递闭包矩阵。E19：失败样例与边界案例分析本实验系统解剖 QARC 的典型成功案例与负面边界案例，明确方法能力上限（对应科学问题：QARC 在哪些具体语义与视觉场景下仍会失败；对应主张 C18；文献依据 REF04, REF74）。规范项详细执行标准输入数据与筛选标准从 E09/E10/E16 中按 $\Delta hF_1$ 严格排序无偏抽取 Top-50 负面样例（$\Delta hF_1 < 0$）与 Top-50 正面典型样例（严禁主观 Cherry-picking）。数学定义与具体步骤建立 5 类归因标签：Type-A 全链共错、Type-B 提示词多义/抽象父类弱势、Type-C 多父菱形冲突、Type-D 联邦漏标伪负面、Type-E 极端退化方差归零；双审标注统计各型占比并导出完整分数与证书快照。控制变量 / 对比方法 / 超参数固定排序脚本；案例并列展示 Raw、MCM、Top-Down Min、$L_1$-QARC 与 $L_0$-QARC 输出；案例池 $N=100$。评价指标与统计分析5 类失败归因频次与占比 (%) + 典型实例量化解剖。原始数据 / 格式 / 对应图表保存 results/E19/case_study_annotations.json；汇总 failure_taxonomy.csv；对应 Fig. 8。成功判据 / 证伪条件 / 失败预案成功：清晰提炼 ≥3 类具深度的失败机制写入 Limitations。证伪：$>50\%$ 负面案例系无权修复将正确子类强压至错误父类所致。预案：触发置信度/层级先验加权修复消融，并在文中给出改进建议。E20：统计稳健性与复现性验证本实验作为全项目总统计审计引擎，对全部主结论执行多重比较校正、实践等价性检验、多划分稳定性与双运行确定性复现核验（对应科学问题：主结论是否经得起多重检验、随机划分扰动与实践意义审核；对应全部经验主张；文献依据 REF88, REF89, REF90, REF91, REF93）。规范项详细执行标准输入数据与筛选标准E03–E17 全量图像级配对结果 + 5 组独立 cal/val/test 划分种子 {42, 101, 202, 303, 404} 全量重跑，零样本剔除。数学定义与具体步骤(1) 1,000 次图像级配对分层 BCa Bootstrap 95% CI（固定种子 2026）；(2) 主假设族用 Holm-Bonferroni 强 FWER 校正（$\alpha=0.05$），探索性消融族用 Benjamini-Hochberg FDR（$q=0.05$）；(3) 贝叶斯配对符号秩检验，预设实践等价区间 ROPE = ±0.2%（$r=0.002$），报告 $(P_{\text{left}}, P_{\text{rope}}, P_{\text{right}})$；(4) 独立容器二次运行比对产物 SHA-256。控制变量 / 对比方法 / 超参数固定 Docker 镜像与依赖锁文件；涵盖全部主表对照对；$B=1,000$，$r=0.002$，$\alpha=0.05$。评价指标与统计分析$p_{\text{Holm}}$、$q_{\text{BH}}$、配对效应量（Cliff's $\delta$）、$P(\text{QARC} > \text{Base} + 0.2\%)$、跨 5 种子标准差、复现哈希一致率。原始数据 / 格式 / 对应图表保存 results/E20/stat_tests_full.json 与 reproducibility_hashes.json；汇总 statistical_robustness_report.csv；赋能全部主表置信区间与附录贝叶斯 Simplex 图。成功判据 / 证伪条件 / 失败预案成功：核心主结论在 5 组划分方向 100% 一致，$p_{\text{Holm}} < 0.05$ 且 $P_{\text{right}} \ge 0.95$，跨容器复现误差 $<10^{-12}$。证伪：主对比落入 ROPE（$P_{\text{rope}} > 0.5$）或换种子即翻盘。预案：严禁借大样本虚夸微小差异，凡落入 ROPE 一律如实表述为“实践等价（practically equivalent）”。07_外部基线及算法复现指南.md7.1 五大谱系 17 项外部基线数学实现与公平对比边界为保证 E09 与 E10 经得起顶会严苛审稿，所有外部基线严格划分为五大谱系，并在各自合法拓扑适用域内忠实复现，绝不扭曲竞品设置：谱系基线 ID 与出处推理期精确数学实现规范合法拓扑官方参考 / 代码公平性边界声明一、单向/双向启发式B01: Uncorrected Raw直接使用 E03 校准概率 $\hat{p}_v$ 与阈值 $\tau$任意 DAG无原始基线（记录初始精度与违背率）B02: Top-Down Min (REF12 $f^+$)拓扑正序计算 $\tilde{p}_v = \min(\hat{p}_v, \min_{a\in\text{Anc}(v)}\hat{p}_a)$任意 DAGGiunchiglia (2020) Sec. 3.1100% 一致，但弱父类向下压杀正确子类B03: Bottom-Up Max (MCM) (`REF12)拓扑逆序计算 $\tilde{p}_v = \max(\hat{p}_v, \max_{d\in\text{Desc}(v)}\hat{p}_d)$任意 DAG`EGiunchiglia/C-HMCNN须显式注明：原 C-HMCNN 需配合 MCLoss 端到端重训，此处仅评测其免训练推理期 MCM 层B04: Bidir-Avg Heuristic计算 $\frac{1}{2}(\tilde{p}^{\min}+\tilde{p}^{\max})$ 后再行一次单向投影确保零违背任意 DAG启发式基线验证简单双向均值无法替代全局最小修复B05: True Path Rule (TPR-w) (`REF06)底向上融合正判定子类 $\bar{p}_i = w\hat{p}_i + \frac{1-w}{\phi_i}\sum_{j\in\phi_i}\bar{p}_j$；父判负则子树截断树与 DAGB06: Obozinski And / Or (`REF05)基于独立性近似计算祖先链乘积（And）或后代并集概率（Or）任意 DAGObozinski (2008)And 在基因本体基准表现稳健，属重要轻量基线二、凸/离散保序投影B07: $L_2$ Isotonic QP (`REF05, REF28)$\min_{x \in \mathcal{M}_0} \sum_{v\in V}(x_v - \hat{p}_v)^2$任意 DAG`sachdevasushant/Isotonic / OSQP核心强基线（历史实证几乎永不降精），无稀疏性与预算撤回B08: KL Projection (`REF05)顶向下条件概率参数化上最小化 KL 散度投影任意 DAGObozinski (2008) p. S6.16高精确率联合预测历史冠军，必测强基线B09: Unbudgeted $L_1$ LP (`REF40)$\min_{x \in \mathcal{M}0} \sum{v\in V}x_v - \hat{p}_v$任意 DAGB10: Stout $L_0$ & $L_{0,1|C}$ (`REF37, REF38)无预算违背偏序最大反链 + 窗口裁剪二次 $L_1$任意 DAGDilworth 分裂流 + HiGHS明确归功 Stout，直接剥离 QARC 预算审计与撤回净增益三、选择性与层级回退B11: Flat Confidence Abstention (`REF17, REF20)按 $\hat{p}_v - \tau$ 升序拒答同数量节点，剩余子图强制一致任意 DAGB12: DARTS (`REF19)$f_\lambda(x) = \arg\max_{v\in V}(r_v+\lambda)p(vx)$，二分搜 $\lambda$仅单标签树Deng (2012) Eqs. 2–6B13: HSC Climbing (`REF23)叶节点向上爬树至首个概率 $\ge \hat{\theta}$ 祖先，Beta 共形校准 $\hat{\theta}$仅单标签树`shanigoren/Hierarchical-Selective-ClassificationNeurIPS 2024 最强树选择性竞品，iNat21 必测B14: Conformal Risk Control (`REF22)$C_{\hat{\lambda}}(x) = \{v : \hat{p}_v \ge 1-\hat{\lambda}\}$ 控制期望漏标率多标签/树`aangelopoulos/conformal-risk原生不保 DAG 一致性，适合测 CRC 与 QARC 联合叠加效应四、层级 VLM 专项B15: CHiLS (`REF60)$\hat{y}_{\text{sub}}[s] \leftarrow \hat{y}_{\text{sub}}[s]\cdot\hat{y}_{\text{sup}}[c]$，返回 $G^{-1}(\arg\max \hat{y}_{\text{sub}})$2 层单标签树`acmi-lab/CHILS单标签两层超类对照B16: Top-Down Constrained VLM (`REF65)从根到叶逐层仅在获胜父类合法子类中取 $\arg\max$多级单标签树Tao (2026) Sec. 3.1复现单向受限推理灾难性坍缩标志对照五、训练期参考上界B17: Trained C-HMCNN / SPL / DualCoOp在目标训练集微调分类头或提示（选配参考行）需监督训练官方 GitHub须用虚线明确分隔：标注为“Requires Training Reference”，严禁与冻结零样本混排7.2 既有顶会权威基准量化坐标为了锚定外部基线的性能标尺并指导骨干选型，下图汇集了两项经全文核实的顶级会议公开基准实测数据：上部为 Valmadre（NeurIPS 2022, Table 1）在 iNat21-Mini（10,000 物种）上 8 类层级参数化方法在 AP 与高置信操作点 R@95C 下的对比，下部为 Zhai 等人（ICCV 2023, Table 3）对比 CLIP、OpenCLIP 与 SigLIP 跨分布偏移的零样本准确率。上述两项外部坐标直接支撑两项关键实验决策：第一，Valmadre（2022）证实不保层级一致性的多标签 Sigmoid（R@95C 仅 26.80%）与非归一化 Deep RTC（R@95C 暴跌至 17.64%）在高可靠性操作点远逊于保一致性模型（Soft-max-margin 达 50.65%），凸显了推理期一致性保障在高风险区间的重要价值；第二，Zhai 等人（2023）的 SigLIP 凭借成对二元 Sigmoid 损失在分布内外均显著超越 CLIP 与 OpenCLIP，且其原生独立二元概率天然契合多标签 DAG 设定，必须作为 QARC 跨模型矩阵（E14）的第一梯队主骨干。08_数据集模型与多媒体实验指南.md8.1 层级视觉基准精选与标注偏差防控表数据集与官方版本拓扑类型与已核实规模深度与多父特性标注偏差红线与严谨处理规则在 QARC 中的定位Open Images V4 / V7 (600 Boxable Hierarchy) (`REF73)真 DAG（官方 bbox_hierarchy.json，600 对象类 + 虚拟根 = 601 节点；总库超 900 万图，平均每图约 8 个标注对象，具体验证/测试有效图像数于 E01 按下载清单锁盘）多层 DAG，含典型多父菱形汇合结构，非叶类按子类并集定义核心偏差：联邦部分验证标注！仅部分类别经人工核验为正/负，其余为未验证。严禁把未验证类当真负例，所有校准 NLL、mAP 与 $hF_1$ 严格限定在已验证掩码及祖先正闭包内。核心主基准 #1（最契合真实复杂多物体多标签 DAG）iNaturalist 2021 (iNat21 Val) (`REF75)7 级完全树（Kingdom $\to$ Species；2.7M 训练集、10,000 物种叶节点、Val 集 100K 未见图像，内部节点总数于 E01 精确锁定）深度 = 7，平衡单父树；天然展示深链级联冲突与隐藏联合失效单标签叶标注扩展为 7 标签一致路径，无漏标偏差；支持与 HSC (REF23)、DARTS (REF19)、BioCLIP (REF61) 与 Tao (REF65) 公平头对头比较。核心主基准 #2（深层树审计 + 与树选择性竞品直接对话）ImageNet-ReaL + WordNet 3.0 DAG (`REF67, REF74)WordNet 真 DAG（由 1,000 ILSVRC 叶类向上追溯构建，最大深度 14 级；源自 ImageNet 50,000 验证集多标签重标，有效正标图像数与总节点数于 E01 按官方 JSON 精确锁盘）深度达 14 级，多父汇合丰富Beyer et al. (2020) 人工重标补齐原始单标签漏标共现物体，且与 ImageNet-C (15+4 退化 $\times$ 5 强度) 像素级天然对齐。核心主基准 #3（连接多标签 WordNet DAG 与 E16 多媒体退化的核心枢纽）LVIS v1.0 + WordNet (`REF72)1,203 齐夫长尾类别（Frequent / Common / Rare 三档）、总计约 100K 图像（验证集切分于 E01 锁盘）中等深度，极端长尾分布同样为联邦部分验证标注，严格启用已验证负例掩码；专测长尾罕见类是否呈现更高违背率。扩展基准（E15 长尾压力测试）MS-COCO 2017 (`REF69)2 层浅树（80 基础类及其官方高层超类，具体验证集样本数与超类节点数于 E01 锁盘）深度 = 2（理论上无 3 跳隐藏联合失效）完备多标签标注、无联邦漏标，可作无偏浅层对照及 COCO-C (REF85) 辅助测试；不可作为主数据集。浅层边界对照基准（E15/E16 辅助）8.2 冻结视觉-语言模型（VLM）骨干配置矩阵模型 ID骨干家族与架构预训练数据与损失类型官方加载方式与锁定要求科研对照价值M01OpenAI CLIP ViT-B/16WIT-400M / Softmax 对比open_clip (ViT-B-16, openai)基础经典对照锚点M02OpenAI CLIP ViT-L/14WIT-400M / Softmax 对比open_clip (ViT-L-14, openai) + 锁 SHA-256主实验默认骨干 #1（强 Softmax 对比基座）M03OpenCLIP ViT-B/16LAION-2B / Softmax 对比按 open_clip.list_pretrained() 锁定 LAION-2B 官方 Tag检验预训练分布（WIT vs LAION）对校准与冲突的显著影响M04OpenCLIP ViT-H/14LAION-2B / Softmax 对比按 open_clip.list_pretrained() 锁定 LAION-2B 官方 Tag检验规模扩展（Scaling）能否消除冲突，并兼作 E10 转交专家模型M05SigLIP ViT-B/16 (256)WebLI / 成对 Sigmoid 损失按 open_clip / timm 官方注册表锁定 Tag 与 SHA-256核心范式对照：原生 Sigmoid 是否降低多标签层级冲突M06SigLIP ViT-L/16 (256)WebLI / 成对 Sigmoid 损失按 open_clip / timm 官方注册表锁定 Tag 与 SHA-256（可选扩测 SigLIP 2）主实验默认骨干 #2（强原生多标签 Sigmoid 骨干）M07BioCLIP ViT-B/16TreeOfLife-10M (454K taxa)open_clip (hf-hub:imageomics/bioclip)iNat21 领域专用骨干，直面 Tao (2026) 揭示的跨级倒挂难题8.3 多媒体可控退化与真实转码链路设计指南为使多媒体研究成为支撑 QARC 理论机理的有机环节而非生硬外挂，本指南以“多媒体信号失真 $\to$ 视觉编码器嵌入方差坍缩 $\to$ 跨层级余弦间隔压缩 $\to$ 隐藏联合失效爆发 $\to$ QARC 审计预警与最小撤回”为主轴展开两级验证：可控退化级（E16）：严格复现 Hendrycks & Dietterich（ICLR 2019）ImageNet-C 全部 15 类测试退化（Noise、Blur、Weather、Digital 四大类）与 4 类验证退化 $\times$ 5 级强度，并在 Open Images 上追加 8 档 JPEG 质量阶梯（q = 90 至 5，覆盖 Open Images 1600HQ q=90 / 300K q=72 原生规格及文献关注的重度压缩拐点区）。全过程同步记录 Bao 等人（NeurIPS 2025）定义的视觉嵌入类内与类间方差，量化方差坍缩与层级冲突率的直接相关性，并验证以 $\delta_{\min}$ 执行零监督退化风险检测的 AUROC。真实传输链路级（E17）：紧扣工业互联网常见的图像缩放与跨编码器重压缩现象（Li et al. 2024 WebP-JPEG 双转码与 AVIF libavif 低码率部署），构建 4 条确定性离线转码管线（网页缩略图、社交二次转码、极低码率移动 WebP/AVIF 流与低光模糊低质抓拍），统一报告实际比特率（bpp）、PSNR/SSIM、层级预测翻转率与 QARC 审计防御保持率。09_实验执行优先级与依赖关系.md9.1 四级执行优先级（P0–P3）与放行门禁优先级定义标准涵盖任务与实验门禁要求P0（强制阻断级）未闭环将直接引发核心理论错误、归属越界或全量结果作废① 补齐 MAKE_初稿.md、前七阶段报告与 GitHub 仓库；② 修正朴素 VC-LP 非 TU 陷阱为 Dilworth 二分分裂流（F09）；③ 彻底清除“$L_1 \equiv L_0$”与“首创反链定理”误宣；④ E01、E02、E03、E07、E11全部 P0 项 100% 绿灯通过后，方可启动大规模全量跑数！P1（核心主证级）构成论文摘要、引言、主表与核心统计结论的必选证据E04、E05、E06、E08、E09、E10、E12、E14、E15、E16、E18、E20缺任一项均显著增加顶会一审拒稿风险P2（完整性增强级）强化多媒体链路落地性、开放查询束分析与失败归因深度E13、E17、E19强烈建议投稿前完成，核心图进正文、细表进附录P3（未来工作级）超出本篇最小完备范围，适合 Discussion / 后续扩展① 扩展至含兄弟互斥边（HEX 图）的混合约束审计；② 轻量提示微调（DualCoOp/LoRA）+ 推理期 QARC 联合优化；③ NP 难混合 MILP 完整 VIPR 分支定界证书；④ 视频多帧时序层级审计明确归入 Limitations & Future Work，防止分散主线9.2 实验依赖关系 DAG 与并行/先导调度Mermaid在执行调度上：E07、E08、E10、E11 必须等待 F09 与 F12 数学定义及代码回归测试锁定；E13 必须等待从 MAKE_初稿.md 确认查询束定义；E01、E02、E16、E17 依赖外部数据集与退化图像离线就位；而在全量启动前，必须先用 500 张图像（Open Images + CLIP-L / SigLIP-L）执行先导闭环（Pilot） 跑通 E01 -> E03 -> E06 -> E07 -> E11 -> E18，提前排除校准后无冲突、联邦负例泄漏或浮点有理化异常等致命风险。E02 可按 (Dataset, Model) GPU 满并行，E08/E09/E10/E12/E16/E17 在概率缓存就绪后可按图像分片在 CPU 集群全并行。9.3 正式实验前强制预注册参数锁定表（防反向选参 / Anti-p-hacking）以下 15 项参数必须在接触 test 集前写入 configs/preregistered_v1.yaml 并以不可变 Git Tag 签发锁定。严禁依据测试集最终结果反向调整任何已锁定主参数：参数类别预先锁定主参数（Locked Primary）探索性 / 敏感性参数（Exploratory）防泄漏与锁定原则1. 数据集版本Open Images V7 (600-boxable)、iNat21 Val、ImageNet-Val + ReaL v1.0MS-COCO 2017、LVIS v1.0官方文件校验和 SHA-256 锁盘2. 层级构造官方原始 DAG/Tree 边表 + 确定性传递闭包WordNet 深度裁剪变体禁止手工增删类别或边3. 模型权重主对比锁定 CLIP ViT-L/14 (openai) 与 SigLIP ViT-L/16-256（iNat21 增配 BioCLIP ViT-B/16）CLIP B/16、OpenCLIP B/16 & H/14、SigLIP B/16、SigLIP 2锁 open_clip/timm 具体权重哈希4. 随机种子主划分 42；稳健 5 种子 {42, 101, 202, 303, 404}；Bootstrap 2026无所有抽样索引文件提前提交 Git5. 训练与校准划分冻结骨干零训练；从官方验证/测试集分层切分互斥 cal ($N=2,000$ 拟合校准与选主 $\delta^*$)、val ($N=1,000$ 基线调参)、test（其余全部，测试前物理隔离）$N_{\text{cal}} \in \{100, 500, 1000, 2000\}$彻底阻断校准与超参泄漏6. 查询束定义待读取 MAKE_初稿.md 最终锁定；默认主设定为“全层级图（Full）”，万级树增报“Top-$k$ 祖先闭包”随机 $k$ 束、领域子树束避免事后挑选高冲突子图7. 主 $k$ 值Open Images / ImageNet-ReaL 为 Full；iNat21 同步报 Top-20 + 祖先闭包$k \in \{5, 10, 20, 50, 100, 300\}$待与初稿确认主 $k$8. 判定阈值 $\tau$仅在独立 val 集按最大化样本级 $hF_1$ 一次性锁定阈值无关 PR 积分（mAP / AU(PRC)）同时汇报阈值依赖与阈值无关指标9. 容差 $\varepsilon$主设定锁定严格偏序 $\varepsilon = 0$（保多项式精确撤回与零容差一致）$\varepsilon \in \{0.01, 0.02, 0.05\}$ (E12)理论无调参争议10. 扰动预算 $\delta$主操作点 $\delta^*$ 严格由 cal 集校准残差分布预先标定（如 $\delta^* = 0.05$ 或 $2 \times \text{ECE}_{\text{cal}}$，看 test 前锁死）全扫描网格 $\delta \in [0.00, 0.30]$ (E10, E12)绝对禁止按测试集 HJFR 峰值反向挑 $\delta^*$11. 统计单位单数据集主统计单位 = 图像（Image-level，成对配对）；跨集单位 = (Dataset, Model)边级描述统计（仅描述，不做独立 $p$ 值）杜绝伪重复统计误差12. 主评价指标SCR (100%)、样本级 $hF_1$、mAP、hAURC、匹配覆盖率选择性 $hF_1$、ECE、BrierEVR、$L_0/L_1$ 改动量、nLCA/HD@1、证书耗时多维制衡，防单指标刷榜13. 外部基线Raw, Top-Down Min, MCM, TPR-w, And, $L_2$-Iso, KL-Proj, Stout $L_0/L_{0,1|C}$, Flat Abstention（树加 DARTS, HSC, CHiLS, Top-Down Constrained）Bidir-Avg, CRC+QARC覆盖四大范式阵营14. 置信区间方法1,000 次图像级配对分层 BCa Bootstrap 95% CI（通过率用 Clopper-Pearson 95% CI）跨 5 划分种子标准差非参数，无正态性假设依赖15. 多重比较方案主假设族：Holm-Bonferroni 强 FWER ($\alpha=0.05$) + 贝叶斯符号秩检验（ROPE ±0.2%）探索性消融族：Benjamini-Hochberg FDR ($q=0.05$)兼具严格假阳性控制与实践显著性裁决10_论文结果图表设计.md本卷完整规划论文全部 16 张核心结果图表（8 张图形 + 8 张标准空白表格）。严格遵循“未执行实验仅提供空白规范结构、绝不填写虚构数值”的原则，所有待填实测单元统一以 [TBD] 占位。10.1 论文图形清单与元数据规范（Fig. 1–Fig. 8）编号图形名称图表目的横轴 / 纵轴定义对应实验统计单位 / 误差棒 / 置信区间支撑结论Fig. 1问题示意图（Motivating Example）以真实图像与局部多标签 DAG 直观呈现冻结 VLM 倒挂、单向 MCM/Min 失真与 QARC 审计+修复/撤回差异无坐标轴（真实图 + 局部 DAG 分数卡片）E04, E09, E19单例精确展示（附全局实测 SIR/HJFR 角标）C01, C03Fig. 2QARC 端到端研究框架图展示冻结 VLM $\to$ 校准 $\to$ A/E 审计 $\to$ 修复/撤回 $\to$ 独立有理检查器信任边界无坐标轴（4 阶段架构图，参见卷 00 示意图）第 3、4 章概念架构图（无误差棒）系统整体定位Fig. 3A/E 层审计与隐藏联合失效对比图左：$\delta_{\text{local}}$ vs $\delta_{\min}$ 散点分离；右：不同 $\delta$ 下 Feasible / Local-Fail / HJF 三态占比及错判率对比左 X=$\delta_{\text{local}}$, Y=$\delta_{\min}$；右 X=$\delta$, Y=占比 (%) / 错判率 (%)（分面板单轴）E05, E06图像级统计；曲线附 95% Bootstrap 阴影带C06, C07Fig. 4反链理论与 $L_0/L_1$ 分离示意图上：违背偏序、最大反链、Dilworth 链证书与 3-链 VC-LP 分数陷阱；下：真实基准 $L_0$ 改动数 vs $hF_1$ 帕累托前沿下：X=平均修改节点数 ($L_0$), Y=样本级 $hF_1$ (%)理论 + E07, E08图像级均值；横纵双轴 95% Bootstrap 误差十字C09, C10Fig. 5预算敏感性曲线（Budget Sensitivity）展示 $(\delta,\varepsilon)$ 网格下可行率、HJFR、覆盖率 $\Phi$ 与选择性 $hF_1$ 平滑相变，标出预选操作点 $\delta^*$X=预算 $\delta \in [0, 0.30]$；上下双面板单 Y 轴（上：占比 %；下：选择性 $hF_1$ %）E12图像级均值 + 95% Bootstrap 阴影置信带C06, C11Fig. 6图像退化与多媒体链路曲线分面板展示 ImageNet-C 强度 0–5（及 JPEG/bpp）下嵌入类间方差坍缩、HJFR 抬升与 QARC 选择性 $hF_1$ 保持X=退化强度 0–5（或 bpp）；分面板单 Y 轴（方差 / HJFR % / 选择性 $hF_1$ %）E16, E17图像级配对均值 + 95% Bootstrap 阴影带C16Fig. 7运行时间复杂度与可扩展性曲线双对数坐标对比各算法在 $n \in [50, 10^4]$ 下的单图延迟（ms），叠画 VLM GPU 耗时参考虚线X=类别节点数 $n$（对数）；Y=单图延迟 ms（对数）E18500 图 P50 曲线 + P5–P95 阴影区间C17Fig. 8典型成功与失败案例解剖图无偏展示 3 个典型成功修复/撤回（含 Farkas 冲突链证书）与 3 个典型失败边界（全链共错、语义歧义、联邦漏标）2×3 案例解剖卡片网格E19定性案例（按预设 $\Delta hF_1$ 排序抽取并标归因总占比）C1810.2 论文标准结果表格空白结构（Table 1–Table 8，严格零虚构数据）Table 1：数据集与层级拓扑统计表（对应 E01；统计单位：数据集级确定性图统计）DatasetTopology#Classes ∣V∣#Edges ∣E∣#TC Edges ∣ETC​∣Max DepthMulti-Parent NodesSplit (Ncal​/Nval​/Ntest​)Avg Verified Labels / ImgAnnotation CompletenessOpen Images V7 (Boxable)DAG[TBD][TBD][TBD][TBD][TBD][TBD][TBD]Federated (Partial)iNaturalist 2021 (Val)Tree[TBD][TBD][TBD]70[TBD][TBD]Single-Path CompleteImageNet-ReaL (WordNet)DAG[TBD][TBD][TBD]14[TBD][TBD][TBD]Multi-Label ReassessedLVIS v1.0 (WordNet)DAG/Tree[TBD][TBD][TBD][TBD][TBD][TBD][TBD]Federated (Long-Tail)MS-COCO 20172-Tree[TBD][TBD][TBD]20[TBD][TBD]Complete Multi-LabelTable 2：VLM 模型骨干与校准前后基础特性对比表（对应 E02, E03；统计单位：图像级均值 ± 95% Bootstrap CI）Backbone ModelPretraining & LossRaw mAP / Top-1 (%)Uncal. ECE (%)Cal. ECE (%)Uncal. BrierCal. BrierUncal. SIR (%)Cal. SIR (%)CLIP ViT-B/16WIT-400M (Softmax)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]CLIP ViT-L/14WIT-400M (Softmax)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]OpenCLIP ViT-B/16LAION-2B (Softmax)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]OpenCLIP ViT-H/14LAION-2B (Softmax)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]SigLIP ViT-B/16-256WebLI (Sigmoid)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]SigLIP ViT-L/16-256WebLI (Sigmoid)[TBD][TBD][TBD][TBD][TBD][TBD][TBD]BioCLIP ViT-B/16 (iNat21)TreeOfLife-10M[TBD][TBD][TBD][TBD][TBD][TBD][TBD]Table 3：A/E 双层一致性审计主结果表（对应 E04, E05, E06；统计单位：图像级 ± 95% CI，锁定 $\delta^*$）Dataset & BackboneEVR (%)SIR (%)Globally Feasible (%)Local-Fail (A-Caught %)Hidden Joint Failure (HJFR %)Avg Conflict Chain LenError Rate: Feasible vs. HJF (%)Open Images + CLIP-L/14[TBD][TBD][TBD][TBD][TBD][TBD][TBD] vs. [TBD]Open Images + SigLIP-L/16[TBD][TBD][TBD][TBD][TBD][TBD][TBD] vs. [TBD]ImageNet-ReaL + CLIP-L/14[TBD][TBD][TBD][TBD][TBD][TBD][TBD] vs. [TBD]ImageNet-ReaL + SigLIP-L/16[TBD][TBD][TBD][TBD][TBD][TBD][TBD] vs. [TBD]iNat21 + BioCLIP-B/16[TBD][TBD][TBD][TBD][TBD][TBD][TBD] vs. [TBD]Table 4：外部基线全面对比主表（对应 E08, E09；统计单位：图像级均值 ± 95% CI，标 Holm 与 ROPE）Method Family & BaselineCoherence (SCR %)Sample hF1​ (%)mAP (%)ECE (%)BrierAvg L0​ EditsAvg L1​ ShiftCertified?Uncorrected Calibrated Raw[TBD][TBD][TBD][TBD][TBD]0.000.000NoTop-Down Min (Giunchiglia $f^+$)100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoBottom-Up Max (C-HMCNN MCM)100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoTrue Path Rule (TPR-w, Valentini)100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoObozinski And Heuristic100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoObozinski $L_2$ Isotonic QP100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoObozinski KL Projection100.0[TBD][TBD][TBD][TBD][TBD][TBD]NoStout $L_0$ Max-Antichain100.0[TBD][TBD][TBD][TBD][TBD][TBD]DilworthQARC-Repair ($L_1$ LP)100.0[TBD][TBD][TBD][TBD][TBD][TBD]Dual LPQARC-Repair ($L_{0,1|C}$)100.0[TBD][TBD][TBD][TBD][TBD][TBD]Dilworth+DualTable 5：最小撤回与选择性预测对照表（对应 E10；统计单位：图像级 ± 95% CI）Selective / Retraction StrategyMatched Coverage Φ (%)Selective hF1​ (%)Selective Risk (%)hAURC (↓)Avg Retracted LabelsDeferral-to-ViT-H/14 hF1​ (%)Force-Repair (No Retraction)100.0[TBD][TBD]—0.00—Whole-Image Abstention (on E-Fail)[TBD][TBD][TBD][TBD][TBD][TBD]Flat Margin Abstention ($\hat{p}_v-\tau$)[TBD][TBD][TBD][TBD]HSC Climbing (iNat21 Tree Only)[TBD][TBD][TBD][TBD][TBD][TBD]DARTS (iNat21 Tree Only)[TBD][TBD][TBD][TBD][TBD][TBD]QARC-MinRetract (Unweighted)[TBD][TBD][TBD][TBD][TBD][TBD]QARC-MinRetract (Uncertainty-Weighted)[TBD][TBD][TBD][TBD][TBD][TBD]Table 6：独立有理数证书可靠性与开销审计表（对应 E11；统计单位：单实例精确计数 + Clopper-Pearson 95% 下界）Certificate Type#InstancesExact Rational Pass (%)Float-to-Rational Direct Fail (%)Tamper Rejection (%)Median Size (Bytes)Checker P50 / P95 (ms)Check / Solve (%)E-Layer Farkas Infeasibility Chain[TBD][TBD][TBD][TBD][TBD][TBD][TBD]$L_1$ LP Primal-Dual Optimality[TBD][TBD][TBD][TBD][TBD][TBD][TBD]$L_0$ / Retraction Dilworth Chain Cover[TBD][TBD][TBD][TBD][TBD][TBD][TBD]Table 7：跨模型泛化表（对应 E14）与 Table 8：跨数据集泛化表（对应 E15）统计单位：图像级均值 ± 95% CI + 贝叶斯 ROPE 后验胜出概率 $P_{\text{right}} = P(\text{QARC} > \text{Best Heuristic} + 0.2\%)$。Cross-Axis Row (Table 7: Models M01–M07 on Open Images / Table 8: Datasets D01–D05 on SigLIP-L)Raw hF1​MCM hF1​L2​-Iso hF1​QARC-Repair hF1​QARC-Retract Sel-hF1​ (@Φ)Bayes Pright​[M01–M07 / Open Images, iNat21, ImageNet-ReaL, LVIS, MS-COCO 各占一行][TBD][TBD][TBD][TBD][TBD][TBD]11_工程实现与代码复用建议.md11.1 未读取实际代码的诚实声明经核查当前运行环境目录，尚未获取到本项目的 GitHub 源码、历史实验脚本、配置文件与模型缓存清单。严格遵守“没有得到实际代码时，不得声称已完成代码审查”的纪律，本卷明确声明尚未对任何已有仓库文件执行源码级审查。下面提供代码接入后的标准化接管审计表、复现/重构分类判据、建议新增模块清单以及目录与版本管理架构。11.2 已有模块—目标实验对应与接管排查表（待代码接入后逐项实填）审计模块域待查已有代码项（接入仓库后填写路径）目标实验直接复用条件必须重构 / 重算触发红线（高危共享 Bug 排查）现状层级图加载器拓扑解析与父子映射模块E01, E04–E18支持多父 DAG 邻接表 + Kahn 检环若用单值 parent[v] 字典（丢失多父边）$\to$ 强制重构待接入核查VLM 分数抽取推理缓存脚本与提示模板模块E02, E14确定性 FP32 导出且零样本 Top-1 对齐官方 ≤0.5%若混用错误预处理/漏乘 logit_scale $\to$ 全量重抽待接入核查校准与切分温度缩放与数据集划分脚本E03, E20cal/val/test 严格互斥且已锁 SHA-256若存在任何测试集校准或超参泄漏 $\to$ 历史结果全作废待接入核查A/E 层审计器差分约束可行性及冲突链提取E05, E06, E12通过 Test 2 隐藏联合失效自动化回归测试若 $\varepsilon>0$ 跳数方向写反或仅查局部边 $\to$ 强制重构待接入核查$L_0$ / 撤回引擎反链与最小撤回求解器E07, E08, E10采用 Dilworth-Fulkerson 二分分裂流且通过 Test 5若误用朴素成对 VC-LP 松弛（输出 1.5 分数解）$\to$ P0 紧急重构待接入核查证书验证模块证书生成与检查脚本E11独立 ≤150 行纯标准库 fractions.Fraction 零容差核验若复用求解器浮点状态或设 tol=1e-4 $\to$ 强制重写待接入核查评测与统计引擎mAP / $hF_1$ / 显著性检验脚本E09, E15, E20联邦数据集启用 verified mask + 图像级配对 Bootstrap若未屏蔽未验证负例或按边级做 $t$ 检验 $\to$ 指标全重算待接入核查外部数据与权重数据集镜像、ImageNet-C、模型权重E01, E02, E16, E17官方校验和匹配且离线固化缺失或在线随机生成退化图 $\to$ 补齐离线固化包待接入核查11.3 建议新增脚本清单、复用准则与重构重点当仓库接入后，除将符合上述“直接复用条件”的纯数据 I/O 与合法特征缓存划入代码复用清单、将历史单次探索脚本归档至 legacy/ 目录外，建议按照以下 11 个高内聚模块重组核心代码库（其中 tests/test_math_invariants.py 为强制 CI 回归闸门）：建议模块 / 脚本路径核心功能职责对应实验推荐工程依赖src/qarc/taxonomy.pyDAG 解析、无环验证、传递闭包、Stout $O(m)$ 无违背点预剪枝、查询束构造E01, E13, E18networkx, scipy.sparsesrc/qarc/vlm_extract.py冻结 CLIP / OpenCLIP / SigLIP / BioCLIP 确定性特征与 logits 抽取E02, E14torch, open_clip, timmsrc/qarc/calibration.py无泄漏 Global/Level-wise TS、Platt、Isotonic（支持联邦 verified mask）E03scipy.optimize, scikit-learnsrc/qarc/audit_layers.pyA 层扫描、E 层 $\delta_{\min}$ 拓扑 DP、差分约束不可行判定与 Farkas 冲突链提取E04, E05, E06, E12scipy.optimize.linprog (highs)src/qarc/solvers_repair.py$L_1$ LP（导出对偶）、$L_2$ QP、$L_\infty$ 闭式解、Dilworth 二分分裂流 $L_0$ & $L_{0,1|C}$E07, E08, E18highs, ortools, osqpsrc/qarc/solvers_retract.py$\varepsilon=0$ 预算违背偏序最大权反链撤回、$\varepsilon>0$ / 耦合预算 Hybrid MILPE10, E12ortools, highs MILPsrc/qarc/cert_checker.py零优化器依赖独立有理数检查器（仅用 Python 标准库 fractions）+ 6 类红队测试E11仅 Python 标准库src/qarc/baselines.pyB01–B16 外部基线统一接口封装（含公平域校验断言）E09, E10复用官方代码 + 单元测试src/qarc/multimedia.pyImageNet-C 离线加载、JPEG 阶梯、WebP/AVIF 确定性转码与嵌入方差探针E16, E17Pillow, ffmpeg, libavifsrc/qarc/stats_eval.py联邦 masked mAP / 样本级 $hF_1$ / hAURC / BCa Bootstrap / Holm / BH / 贝叶斯 ROPEE09, E10, E20numpy, scipy.stats, baycomptests/test_math_invariants.py内置 Test 1–5 精确反例与边界条件自动化测试，每次代码变更强制运行全项目pytest11.4 推荐结果目录结构、配置文件结构与版本管理规范推荐以配置驱动 + 不可变结果快照 + 自动化论文图表生成管理全生命周期数据：configs/：存放 preregistered_v1.yaml（实验前打只读 Git Tag v1.0-preregistered）、datasets/*.yaml、models/*.yaml 与 experiments/E01.yaml–E20.yaml。data_manifests/：仅纳入 Git 管理的只读划分索引 splits/{dataset}_seed{s}.json 与原始图像/退化包 SHA-256 校验清单（原始二进制图像由 DVC 或只读共享盘挂载）。cache/：加入 .gitignore，按 cache/scores/{dataset}/{model}/{split}_logits.npy 与 cache/calibrated/ 分级存储，并附带 meta.json 记录生成该缓存的 Git Commit Hash。results/：按 results/E01/ 至 results/E20/ 隔离输出，每目录强制包含 raw_per_image.parquet（图像级原始记录）、summary.csv 与 run_meta.json（环境/种子/延迟/SHA-256）。paper_artifacts/：全部 .tex 表格与 .pdf 矢量图均由脚本从 results/ 自动编译生成，禁止人工抄写数值。标准实验配置 YAML 范式：experiment_id: "E09_external_baselines"
+preregistration_tag: "v1.0-preregistered"
+seed_split: 42
+seed_bootstrap: 2026
+dataset:
+  name: "open_images_v7_boxable"
+  hierarchy_file: "data_manifests/open_images_bbox_hierarchy.json"
+  federated_verified_only: true
+  split_manifest: "data_manifests/splits/open_images_seed42.json"
+model:
+  family: "siglip"
+  arch: "ViT-L-16-SigLIP-256"
+  checkpoint_sha256: "LOCK_BEFORE_E02"
+calibration:
+  method: "level_wise_temperature_bias"
+  fit_split: "cal"
+qarc:
+  epsilon: 0.0
+  delta_primary: 0.05
+  rational_scale: 1000000
+  solver_l0: "dilworth_bipartite_split_flow"
+  solver_l1: "highs_primal_dual"
+  verify_certificates: true
+evaluation:
+  primary_unit: "image"
+  bootstrap_resamples: 1000
+  multiple_testing: "holm_bonferroni"
+  bayesian_rope_radius: 0.002
+12_审稿风险及应对方案.md审稿风险致命度审稿质疑与一手证据依据潜在负面影响事前阻断与 Rebuttal 防御方案1. 创新性覆盖风险极高违背偏序最大反链解 $L_0$ 保序已由 Fischer (2002) 与 Stout (2022–2023) 覆蓋；保序后处理见 Obozinski (2008)；证书见 VIPR (2017)。创新分直落 Clear Reject主动显式引用上述全部前人工作，绝不虚夸；将创新精准锚定于（1）预算化 A/E 审计与隐藏联合失效；（2）$\delta$-预算最小撤回偏序归约与复杂度相变；（3）零信任在线轻量有理证书协议。2. 数学错误风险极高① 朴素成对 VC-LP 非 TU 出分数解（Test 5）；② 误称 $L_1$ 代理 $L_0$（Test 4）；③ 混用单标签树加和公理；④ 浮点松弛充当严格证书。数学专家一票否决落地卷 03 全部 P0 修正；内置 Test 1–5 pytest 回归测试；附录给出全定理严谨证明与失效边界。3. 应用价值不足高质疑“既然 Tu et al. (2024) 证明温度缩放可跨层级校准 VLM，做好校准后层级冲突是否自然消失？”被批“伪需求”E03 + E04 + E06 直接实证严格校准后仍显著存在的冲突与 HJFR（尤在退化场景），配 E09/E10 净收益。4. 外部基线缺失/不公高遗漏 Obozinski $L_2$/KL、Valentini TPR、HSC、CHiLS，或拿免训练方法贬低未重训 C-HMCNN。实验说服力崩塌执行卷 07 全部 17 项基线分级对照，严格尊重单标签树 vs 多标签 DAG 边界，显式声明 MCM 免训练对照前提。5. 数据集偏差高Open Images / LVIS 联邦未验证类误作真负例，或仅测 2 层浅树（COCO）无法展示深链冲突。评测失真遭质疑主基准锁定 3 个深度 $\ge 3$ 异构基准，联邦数据集强制启用 verified mask 评测。6. 校准与超参泄漏极高在 test 集拟合温度 $T$、阈值 $\tau$ 或反向挑主预算 $\delta^*$。严重损害学术可信度三路互斥切分（cal/val/test）+ 预注册 Git Tag 锁盘，测试前物理隔离 test 集。7. 统计单位错误中-高将同图内高度相关的边/标签作独立样本求 $p$ 值（伪重复），未做多重校正，夸大 0.1% 波动。统计审稿人扣分锁定图像级配对单位 + 1,000 次 BCa Bootstrap + Holm 校正 + 贝叶斯 ROPE (±0.2%)。8. 模型泛化不足中-高仅测 2021 年早期 CLIP，被质疑在新 Sigmoid 模型（SigLIP）或领域模型（BioCLIP）上不再成立。时效性受质疑E14 覆盖 7 个现代骨干，重点纳入 SigLIP / SigLIP 2、OpenCLIP ViT-H/14 与 BioCLIP。9. 多媒体关联不足中-高仅附带简单高斯噪声掉点表，缺乏视觉退化机理与真实多媒体传输链路实验。多媒体顶会/期刊不契合E16 接入 Bao (2025) 嵌入方差坍缩探针建立因果桥梁；E17 实测 WebP/AVIF/JPEG 工业转码管线。10. 证书可信度不足高直接打印求解器状态码称“证书”，无独立检查器或容忍浮点误差。核心卖点反成漏洞E11 独立编写 ≤150 行零优化器依赖精确有理检查器，公开 6 类红队篡改 100% 拦截结果。11. 实验规模与效率不足中仅测百类小图、回避万类大树传递闭包 $O(n^2)$ 瓶颈。被质疑无法上线部署主测试集图像量达数千至十万级；E18 实测 $n=50$–$10,000$ 标度曲线与 $O(m)$ 预剪枝加速。12. 复现性不足中缺失种子、提示模板或开源代码。复现性评分低固定所有种子、离线固化退化包、匿名开源仓库含自动化 make paper 与 pytest 测试。13. 文献引用不准确中-高漏引 2024–2026 前沿（Goren 2024、Bao 2025、Tao 2026、Dong 2026），或捏造未核实作者/页码。专业度与规范受损严用卷 14/15 经核实的 93 条 BibTeX 数据库，并在定稿前补齐少数受限条目的完整 PDF 核对。13_尚未解决的问题清单.md问题 ID优先级类别具体未决事项不确定性来源关闭条件与后续动作Q01P0输入缺失MAKE_初稿.md 未提供，无法绑定初稿原句至 C01–C18 及核实初稿已有引用。工作区为空。上传初稿后 24 小时内完成逐段映射与红线修改。Q02P0输入缺失第一至第七阶段报告未提供，无法查核各历史报告间的字面口径冲突。工作区为空。补齐报告后对照卷 00 表 0.2 执行全量统一清洗。Q03P0代码未审私有 GitHub 仓库代码与历史实验日志未提供，无法核查旧代码是否含 VC-LP 非 TU Bug、校准泄漏或联邦负例误计。工作区为空。接入仓库后立即按卷 11 接管表审计并跑通 test_math_invariants.py。Q04P0定义待锁“查询束（Query Bundle）”与主 $k$ 值的准确形式定义尚未从初稿确认。依赖初稿第 3 章。读初稿锁定 $Q_k(x)$ 并写入 preregistered_v1.yaml。Q05P0约束范围初稿是否仅处理包含约束（$x_p + \varepsilon \ge x_c$）还是亦包含互斥边（HEX Exclusion）？依赖初稿；含互斥边将根本改变差分约束与偏序结构。读初稿确认；强烈建议本稿聚焦纯包含 DAG，互斥边留作 P3。Q06P1证明待补$\varepsilon > 0$（路径跳数加权）或耦合全局 $L_1$ 预算下最小撤回的正式 NP-hardness 归约证明尚未写全。已有高层复杂性判断，需完整附录级形式证明。数学理论负责人撰写由顶点覆盖/Min-ULR 归约的完整证明并复核。Q07P1方案待定最小撤回主法选用“无权基数撤回 ($w_v=1$)”还是“不确定性加权撤回 ($w_v=\hat{p}_v-\tau$)”？Q08P1证书数值浮点 VLM 分数定点有理化后，HiGHS 浮点对偶直接转有理数的微小不可行率未知。尚未在真实大规模实例运行 E11。Pilot 实测并按需启用整数最小费用流或级联有理化修补。Q09P1经验未知严格分层校准（E03）后，清洁数据上的隐藏联合失效占比 HJFR 真实量级未知。尚无本项目实测数据。优先在 500 图 Pilot 实测验明；若清洁低而退化高则据实调焦。Q10P1经验未知真实 VLM 连续概率下 $L_{0,1|C}$ 稀疏修复与 $L_1/L_2$ 平滑投影在 $hF_1$/mAP 上的相对优劣未知。取决于真实 VLM 误差形态（孤立尖峰 vs 全局漂移）。由 E08 实测客观揭示并如实报告帕累托权衡。Q11P2全文待补少数受平台限制文献（REF08, REF16, REF66, REF86 及 REF02/REF03 DOI、REF59/REF61/REF64 末页）需补齐完整全文与出版商 XML 核验。外部防爬或付费墙访问受限。投稿定稿前经由机构图书馆访问 IEEE/ACM/Springer 补全校验。Q12P2骨干扩展是否将 SigLIP 2 (REF62) 及生成式 LVLM 判别对数几率纳入 E14 扩展行？视算力与投稿周期决定。推荐纳入开源 SigLIP 2；生成式 LVLM 列为 P3/Rebuttal 储备。Q13P2退化机理极端重度退化（Severity 5）下是否会出现方差彻底坍缩引发的“冲突率倒 U 型回落”？理论机理存在该可能，待 E16 实测确认。E16 同步监测 $\text{Var}_{\text{inter}}$ 与 EVR/HJFR 曲线，如实报道机理。Q14P2大规模算力iNat21 全树（100K 图 $\times$ 10,000 种）全量求解耗时与集群调度预算尚未测算。取决于项目组实际 CPU/GPU 节点规模。依 Pilot 单图耗时确定全量 100K 跑 Top-20 闭包或分层 10K 跑全树。Q15P3投稿选刊最终定位于 ML/CV 顶会（NeurIPS/ICML/CVPR）还是多媒体/可信顶刊（ACM MM/TMM/TPAMI）？取决于 E06、E09 与 E16/E17 三项实测亮点强弱。完成 P1 核心实验后综合各维度增益拍板目标刊物。14_references.bib以下为严格核实去重的 93 条完整 BibTeX 数据库（按 REF01–REF93 顺序一一对应，凡原始检索未能核实完整作者列表、页码或 DOI 的字段均已审慎留空并加注 note，严禁任何编造）：Code snippet% REF01
+@article{silla2011survey,
+  author  = {Silla, Carlos N. and Freitas, Alex A.},
+  title   = {A Survey of Hierarchical Classification Across Different Application Domains},
+  journal = {Data Mining and Knowledge Discovery},
+  year    = {2011},
+  volume  = {22},
+  number  = {1--2},
+  pages   = {31--72},
+  doi     = {10.1007/s10618-010-0175-9}
+}
+
+% REF02
+@article{vens2008decision,
+  author  = {Vens, Celine and Struyf, Jan and Schietgat, Leander and D{\v{z}}eroski, Sa{\v{s}}o and Blockeel, Hendrik},
+  title   = {Decision Trees for Hierarchical Multi-Label Classification},
+  journal = {Machine Learning},
+  year    = {2008},
+  volume  = {73},
+  number  = {2},
+  pages   = {185--214},
+  note    = {DOI pending publisher check}
+}
+
+% REF03
+@inproceedings{kiritchenko2006learning,
+  author    = {Kiritchenko, Svetlana and Matwin, Stan and Nock, Richard and Famili, A. Fazel},
+  title     = {Learning and Evaluation in the Presence of Class Hierarchies: Application to Text Categorization},
+  booktitle = {Proceedings of the 19th Conference of the Canadian Society for Computational Studies of Intelligence (Canadian AI)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4013},
+  pages     = {395--406},
+  year      = {2006},
+  publisher = {Springer},
+  note      = {DOI pending publisher check}
+}
+
+% REF04
+@inproceedings{bertinetto2020making,
+  author        = {Bertinetto, Luca and Mueller, Romain and Tertikas, Konstantinos and Samangooei, Sina and Lord, Nicholas A.},
+  title         = {Making Better Mistakes: Leveraging Class Hierarchies With Deep Networks},
+  booktitle     = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages         = {12503--12512},
+  year          = {2020},
+  doi           = {10.1109/CVPR42600.2020.01252},
+  eprint        = {1912.09393},
+  archivePrefix = {arXiv}
+}
+
+% REF05
+@article{obozinski2008consistent,
+  author  = {Obozinski, Guillaume and Lanckriet, Gert and Grant, Charles and Jordan, Michael I. and Noble, William Stafford},
+  title   = {Consistent Probabilistic Outputs for Protein Function Prediction},
+  journal = {Genome Biology},
+  year    = {2008},
+  volume  = {9},
+  number  = {Suppl 1},
+  pages   = {S6},
+  doi     = {10.1186/gb-2008-9-s1-s6}
+}
+
+% REF06
+@article{valentini2011true,
+  author  = {Valentini, Giorgio},
+  title   = {True Path Rule Hierarchical Ensembles for Genome-Wide Gene Function Prediction},
+  journal = {IEEE/ACM Transactions on Computational Biology and Bioinformatics},
+  year    = {2011},
+  volume  = {8},
+  number  = {3},
+  pages   = {832--847},
+  doi     = {10.1109/TCBB.2010.38}
+}
+
+% REF07
+@inproceedings{deng2014large,
+  author    = {Deng, Jia and Ding, Nan and Jia, Yangqing and Frome, Andrea and Murphy, Kevin and Bengio, Samy and Li, Yuan and Neven, Hartmut and Adam, Hartwig},
+  title     = {Large-Scale Object Classification Using Label Relation Graphs},
+  booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {8689},
+  pages     = {48--64},
+  year      = {2014},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-319-10590-1_4}
+}
+
+% REF08
+@inproceedings{karthik2021no,
+  author    = {Karthik, Shyamgopal and Prabhu, Ameya and Dokania, Puneet K. and Gandhi, Vineet},
+  title     = {No Cost Likelihood Manipulation at Test Time for Making Better Mistakes in Deep Networks},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2021},
+  url       = {https://openreview.net/forum?id=193sEnKY1ij}
+}
+
+% REF09
+@inproceedings{valmadre2022hierarchical,
+  author        = {Valmadre, Jack},
+  title         = {Hierarchical Classification at Multiple Operating Points},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {35},
+  year          = {2022},
+  doi           = {10.52202/068431-1311},
+  eprint        = {2210.10929},
+  archivePrefix = {arXiv}
+}
+
+% REF10
+@inproceedings{wehrmann2018hierarchical,
+  author    = {Wehrmann, J{\^o}natas and Cerri, Ricardo and Barros, Rodrigo C.},
+  title     = {Hierarchical Multi-Label Classification Networks},
+  booktitle = {Proceedings of the 35th International Conference on Machine Learning (ICML)},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {80},
+  pages     = {5075--5084},
+  year      = {2018},
+  publisher = {PMLR}
+}
+
+% REF11
+@inproceedings{xu2018semantic,
+  author    = {Xu, Jingyi and Zhang, Zilu and Friedman, Tal and Liang, Yitao and Van den Broeck, Guy},
+  title     = {A Semantic Loss Function for Deep Learning with Symbolic Knowledge},
+  booktitle = {Proceedings of the 35th International Conference on Machine Learning (ICML)},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {80},
+  pages     = {5498--5507},
+  year      = {2018},
+  publisher = {PMLR}
+}
+
+% REF12
+@inproceedings{giunchiglia2020coherent,
+  author        = {Giunchiglia, Eleonora and Lukasiewicz, Thomas},
+  title         = {Coherent Hierarchical Multi-Label Classification Networks},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {33},
+  year          = {2020},
+  eprint        = {2010.10151},
+  archivePrefix = {arXiv}
+}
+
+% REF13
+@article{giunchiglia2021multi,
+  author        = {Giunchiglia, Eleonora and Lukasiewicz, Thomas},
+  title         = {Multi-Label Classification Neural Networks with Hard Logical Constraints},
+  journal       = {Journal of Artificial Intelligence Research},
+  year          = {2021},
+  volume        = {72},
+  pages         = {759--818},
+  doi           = {10.1613/jair.1.12850},
+  eprint        = {2103.13427},
+  archivePrefix = {arXiv}
+}
+
+% REF14
+@inproceedings{ahmed2022semantic,
+  author        = {Ahmed, Kareem and Teso, Stefano and Chang, Kai-Wei and Van den Broeck, Guy and Vergari, Antonio},
+  title         = {Semantic Probabilistic Layers for Neuro-Symbolic Learning},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {35},
+  year          = {2022},
+  doi           = {10.52202/068431-2171},
+  eprint        = {2206.00426},
+  archivePrefix = {arXiv}
+}
+
+% REF15
+@inproceedings{patel2022modeling,
+  author    = {Patel, Dhruvesh and Dangati, Pavitra and Lee, Jay-Yoon and Boratko, Michael and McCallum, Andrew},
+  title     = {Modeling Label Space Interactions in Multi-Label Classification Using Box Embeddings},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2022},
+  url       = {https://openreview.net/forum?id=tyTH9kOxcvh}
+}
+
+% REF16
+@inproceedings{jiang2025hierarchy,
+  author        = {Jiang, Ruobing and others},
+  title         = {Hierarchy-Consistent Learning and Adaptive Loss Balancing for Hierarchical Multi-Label Classification},
+  booktitle     = {Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM)},
+  year          = {2025},
+  doi           = {10.1145/3746252.3761241},
+  eprint        = {2508.13452},
+  archivePrefix = {arXiv},
+  note          = {Two additional co-authors pending full-text verification}
+}
+
+% REF17
+@article{chow1970optimum,
+  author  = {Chow, C. K.},
+  title   = {On Optimum Recognition Error and Reject Tradeoff},
+  journal = {IEEE Transactions on Information Theory},
+  year    = {1970},
+  volume  = {16},
+  number  = {1},
+  pages   = {41--46},
+  doi     = {10.1109/TIT.1970.1054406}
+}
+
+% REF18
+@article{elyaniv2010foundations,
+  author  = {El-Yaniv, Ran and Wiener, Yair},
+  title   = {On the Foundations of Noise-Free Selective Classification},
+  journal = {Journal of Machine Learning Research},
+  year    = {2010},
+  volume  = {11},
+  number  = {53},
+  pages   = {1605--1641}
+}
+
+% REF19
+@inproceedings{deng2012hedging,
+  author    = {Deng, Jia and Krause, Jonathan and Berg, Alexander C. and Fei-Fei, Li},
+  title     = {Hedging Your Bets: Optimizing Accuracy-Specificity Trade-offs in Large Scale Visual Recognition},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2012}
+}
+
+% REF20
+@inproceedings{geifman2017selective,
+  author        = {Geifman, Yonatan and El-Yaniv, Ran},
+  title         = {Selective Classification for Deep Neural Networks},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {30},
+  pages         = {4878--4887},
+  year          = {2017},
+  eprint        = {1705.08500},
+  archivePrefix = {arXiv}
+}
+
+% REF21
+@inproceedings{mortier2022set,
+  author        = {Mortier, Thomas and H{\"u}llermeier, Eyke and Dembczy{\'n}ski, Krzysztof and Waegeman, Willem},
+  title         = {Set-Valued Prediction in Hierarchical Classification with Constrained Representation Complexity},
+  booktitle     = {Proceedings of the 38th Conference on Uncertainty in Artificial Intelligence (UAI)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {180},
+  pages         = {1392--1401},
+  year          = {2022},
+  publisher     = {PMLR},
+  eprint        = {2203.06676},
+  archivePrefix = {arXiv}
+}
+
+% REF22
+@inproceedings{angelopoulos2024conformal,
+  author        = {Angelopoulos, Anastasios N. and Bates, Stephen and Fisch, Adam and Lei, Lihua and Schuster, Tal},
+  title         = {Conformal Risk Control},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2024},
+  eprint        = {2208.02814},
+  archivePrefix = {arXiv}
+}
+
+% REF23
+@inproceedings{goren2024hierarchical,
+  author        = {Goren, Shani and Galil, Ido and El-Yaniv, Ran},
+  title         = {Hierarchical Selective Classification},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year          = {2024},
+  eprint        = {2405.11533},
+  archivePrefix = {arXiv}
+}
+
+% REF24
+@inproceedings{mozannar2020consistent,
+  author        = {Mozannar, Hussein and Sontag, David},
+  title         = {Consistent Estimators for Learning to Defer to an Expert},
+  booktitle     = {Proceedings of the 37th International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {119},
+  pages         = {7076--7087},
+  year          = {2020},
+  publisher     = {PMLR},
+  eprint        = {2006.01862},
+  archivePrefix = {arXiv}
+}
+
+% REF25
+@inproceedings{mao2024principled,
+  author        = {Mao, Anqi and Mohri, Mehryar and Zhong, Yutao},
+  title         = {Principled Approaches for Learning to Defer with Multiple Experts},
+  booktitle     = {International Symposium on Artificial Intelligence and Mathematics (ISAIM)},
+  year          = {2024},
+  eprint        = {2310.14774},
+  archivePrefix = {arXiv}
+}
+
+% REF26
+@article{ayer1955empirical,
+  author  = {Ayer, Miriam and Brunk, H. D. and Ewing, G. M. and Reid, W. T. and Silverman, Edward},
+  title   = {An Empirical Distribution Function for Sampling with Incomplete Information},
+  journal = {The Annals of Mathematical Statistics},
+  year    = {1955},
+  volume  = {26},
+  number  = {4},
+  pages   = {641--647}
+}
+
+% REF27
+@article{hochbaum2003minimizing,
+  author  = {Hochbaum, Dorit S. and Queyranne, Maurice},
+  title   = {Minimizing a Convex Cost Closure Set},
+  journal = {SIAM Journal on Discrete Mathematics},
+  year    = {2003},
+  volume  = {16},
+  number  = {2},
+  pages   = {192--207}
+}
+
+% REF28
+@inproceedings{kyng2015fast,
+  author        = {Kyng, Rasmus and Rao, Anup and Sachdeva, Sushant},
+  title         = {Fast, Provable Algorithms for Isotonic Regression in all {$\ell_p$}-Norms},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {28},
+  pages         = {2701--2709},
+  year          = {2015},
+  eprint        = {1507.00710},
+  archivePrefix = {arXiv}
+}
+
+% REF29
+@article{bellman1958routing,
+  author  = {Bellman, Richard},
+  title   = {On a Routing Problem},
+  journal = {Quarterly of Applied Mathematics},
+  year    = {1958},
+  volume  = {16},
+  number  = {1},
+  pages   = {87--90}
+}
+
+% REF30
+@article{shostak1981deciding,
+  author  = {Shostak, Robert E.},
+  title   = {Deciding Linear Inequalities by Computing Loop Residues},
+  journal = {Journal of the ACM},
+  year    = {1981},
+  volume  = {28},
+  number  = {4},
+  pages   = {769--779},
+  doi     = {10.1145/322276.322288}
+}
+
+% REF31
+@article{dilworth1950decomposition,
+  author  = {Dilworth, Robert P.},
+  title   = {A Decomposition Theorem for Partially Ordered Sets},
+  journal = {Annals of Mathematics},
+  year    = {1950},
+  volume  = {51},
+  number  = {1},
+  pages   = {161--166},
+  doi     = {10.2307/1969503}
+}
+
+% REF32
+@article{fulkerson1956note,
+  author  = {Fulkerson, Delbert R.},
+  title   = {Note on Dilworth's Decomposition Theorem for Partially Ordered Sets},
+  journal = {Proceedings of the American Mathematical Society},
+  year    = {1956},
+  volume  = {7},
+  number  = {4},
+  pages   = {701--702},
+  doi     = {10.1090/S0002-9939-1956-0078334-6}
+}
+
+% REF33
+@article{natarajan1995sparse,
+  author  = {Natarajan, Balas K.},
+  title   = {Sparse Approximate Solutions to Linear Systems},
+  journal = {SIAM Journal on Computing},
+  year    = {1995},
+  volume  = {24},
+  number  = {2},
+  pages   = {227--234},
+  doi     = {10.1137/S0097539792240406}
+}
+
+% REF34
+@article{amaldi1998approximability,
+  author  = {Amaldi, Edoardo and Kann, Viggo},
+  title   = {On the Approximability of Minimizing Nonzero Variables or Unsatisfied Relations in Linear Systems},
+  journal = {Theoretical Computer Science},
+  year    = {1998},
+  volume  = {209},
+  number  = {1--2},
+  pages   = {237--260}
+}
+
+% REF35
+@inproceedings{fischer2002monotonicity,
+  author    = {Fischer, Eldar and Lehman, Eric and Newman, Ilan and Raskhodnikova, Sofya and Rubinfeld, Ronitt and Samorodnitsky, Alex},
+  title     = {Monotonicity Testing over General Poset Domains},
+  booktitle = {Proceedings of the 34th Annual ACM Symposium on Theory of Computing (STOC)},
+  year      = {2002}
+}
+
+% REF36
+@article{bertsimas2016best,
+  author        = {Bertsimas, Dimitris and King, Angela and Mazumder, Rahul},
+  title         = {Best Subset Selection via a Modern Optimization Lens},
+  journal       = {The Annals of Statistics},
+  year          = {2016},
+  volume        = {44},
+  number        = {2},
+  pages         = {813--852},
+  doi           = {10.1214/15-AOS1388},
+  eprint        = {1507.03133},
+  archivePrefix = {arXiv}
+}
+
+% REF37
+@misc{stout2022l0,
+  author        = {Stout, Quentin F.},
+  title         = {{$L_0$} Isotonic Regression With Secondary Objectives},
+  year          = {2022},
+  eprint        = {2106.00279},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DS}
+}
+
+% REF38
+@misc{stout2023lp,
+  author        = {Stout, Quentin F.},
+  title         = {{$L_p$} Isotonic Regression Algorithms Using an {$L_0$} Approach},
+  year          = {2023},
+  eprint        = {2107.00251},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DS}
+}
+
+% REF39
+@article{candes2005decoding,
+  author        = {Cand{\`e}s, Emmanuel J. and Tao, Terence},
+  title         = {Decoding by Linear Programming},
+  journal       = {IEEE Transactions on Information Theory},
+  year          = {2005},
+  volume        = {51},
+  number        = {12},
+  pages         = {4203--4215},
+  doi           = {10.1109/TIT.2005.858979},
+  eprint        = {math/0502327},
+  archivePrefix = {arXiv}
+}
+
+% REF40
+@inproceedings{angelov2006weighted,
+  author    = {Angelov, Stanislav and Harb, Boulos and Kannan, Sampath and Wang, Li-San},
+  title     = {Weighted Isotonic Regression under the {$L_1$} Norm},
+  booktitle = {Proceedings of the 17th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)},
+  pages     = {783--791},
+  year      = {2006},
+  publisher = {SIAM}
+}
+
+% REF41
+@incollection{hoffman1956integral,
+  author    = {Hoffman, Alan J. and Kruskal, Joseph B.},
+  title     = {Integral Boundary Points of Convex Polyhedra},
+  booktitle = {Linear Inequalities and Related Systems},
+  pages     = {223--246},
+  year      = {1956},
+  publisher = {Princeton University Press}
+}
+
+% REF42
+@article{picard1976maximal,
+  author  = {Picard, Jean-Claude},
+  title   = {Maximal Closure of a Graph and Applications to Combinatorial Problems},
+  journal = {Management Science},
+  year    = {1976},
+  volume  = {22},
+  number  = {11},
+  pages   = {1268--1272},
+  doi     = {10.1287/mnsc.22.11.1268}
+}
+
+% REF43
+@book{schrijver1986theory,
+  author    = {Schrijver, Alexander},
+  title     = {Theory of Linear and Integer Programming},
+  year      = {1986},
+  publisher = {John Wiley \& Sons},
+  isbn      = {0-471-98232-6}
+}
+
+% REF44
+@book{ahuja1993network,
+  author    = {Ahuja, Ravindra K. and Magnanti, Thomas L. and Orlin, James B.},
+  title     = {Network Flows: Theory, Algorithms, and Applications},
+  year      = {1993},
+  publisher = {Prentice Hall},
+  isbn      = {0-13-617549-X}
+}
+
+% REF45
+@article{farkas1902theorie,
+  author  = {Farkas, Julius},
+  title   = {Theorie der einfachen Ungleichungen},
+  journal = {Journal f{\"u}r die reine und angewandte Mathematik},
+  year    = {1902},
+  volume  = {124},
+  pages   = {1--27}
+}
+
+% REF46
+@book{boyd2004convex,
+  author    = {Boyd, Stephen and Vandenberghe, Lieven},
+  title     = {Convex Optimization},
+  year      = {2004},
+  publisher = {Cambridge University Press},
+  isbn      = {978-0-521-83378-3},
+  doi       = {10.1017/CBO9780511804441}
+}
+
+% REF47
+@article{reiter1987theory,
+  author  = {Reiter, Raymond},
+  title   = {A Theory of Diagnosis from First Principles},
+  journal = {Artificial Intelligence},
+  year    = {1987},
+  volume  = {32},
+  number  = {1},
+  pages   = {57--96},
+  note    = {Ending page 95 vs 96 pending ScienceDirect check}
+}
+
+% REF48
+@article{gleeson1990identifying,
+  author  = {Gleeson, John and Ryan, Jennifer},
+  title   = {Identifying Minimally Infeasible Subsystems of Inequalities},
+  journal = {ORSA Journal on Computing},
+  year    = {1990},
+  volume  = {2},
+  number  = {1},
+  pages   = {61--63},
+  doi     = {10.1287/ijoc.2.1.61}
+}
+
+% REF49
+@article{chinneck1991locating,
+  author  = {Chinneck, John W. and Dravnieks, Erik W.},
+  title   = {Locating Minimal Infeasible Constraint Sets in Linear Programs},
+  journal = {ORSA Journal on Computing},
+  year    = {1991},
+  volume  = {3},
+  number  = {2},
+  pages   = {157--168},
+  doi     = {10.1287/ijoc.3.2.157}
+}
+
+% REF50
+@inproceedings{arenas1999consistent,
+  author    = {Arenas, Marcelo and Bertossi, Leopoldo and Chomicki, Jan},
+  title     = {Consistent Query Answers in Inconsistent Databases},
+  booktitle = {Proceedings of the 18th ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (PODS)},
+  pages     = {68--79},
+  year      = {1999},
+  publisher = {ACM}
+}
+
+% REF51
+@book{chinneck2008feasibility,
+  author    = {Chinneck, John W.},
+  title     = {Feasibility and Infeasibility in Optimization: Algorithms and Computational Methods},
+  year      = {2008},
+  publisher = {Springer},
+  doi       = {10.1007/978-0-387-74932-7},
+  isbn      = {978-0-387-74931-0}
+}
+
+% REF52
+@article{liffiton2008algorithms,
+  author  = {Liffiton, Mark H. and Sakallah, Karem A.},
+  title   = {Algorithms for Computing Minimal Unsatisfiable Subsets of Constraints},
+  journal = {Journal of Automated Reasoning},
+  year    = {2008},
+  volume  = {40},
+  number  = {1},
+  pages   = {1--33},
+  doi     = {10.1007/s10817-007-9084-z}
+}
+
+% REF53
+@inproceedings{marquessilva2013computing,
+  author    = {Marques-Silva, Joao and Heras, Federico and Janota, Mikol{\'a}{\v{s}} and Previti, Alessandro and Belov, Anton},
+  title     = {On Computing Minimal Correction Subsets},
+  booktitle = {Proceedings of the 23rd International Joint Conference on Artificial Intelligence (IJCAI)},
+  pages     = {615--622},
+  year      = {2013}
+}
+
+% REF54
+@article{mcconnell2011certifying,
+  author  = {McConnell, Ross M. and Mehlhorn, Kurt and N{\"a}her, Stefan and Schweitzer, Pascal},
+  title   = {Certifying Algorithms},
+  journal = {Computer Science Review},
+  year    = {2011},
+  volume  = {5},
+  number  = {2},
+  pages   = {119--161},
+  doi     = {10.1016/j.cosrev.2010.09.009}
+}
+
+% REF55
+@inproceedings{cheung2017verifying,
+  author        = {Cheung, Kevin K. H. and Gleixner, Ambros and Steffy, Daniel E.},
+  title         = {Verifying Integer Programming Results},
+  booktitle     = {Integer Programming and Combinatorial Optimization (IPCO)},
+  pages         = {148--160},
+  year          = {2017},
+  publisher     = {Springer},
+  doi           = {10.1007/978-3-319-59250-3_13},
+  eprint        = {1611.08832},
+  archivePrefix = {arXiv}
+}
+
+% REF56
+@inproceedings{radford2021learning,
+  author        = {Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and Krueger, Gretchen and Sutskever, Ilya},
+  title         = {Learning Transferable Visual Models From Natural Language Supervision},
+  booktitle     = {Proceedings of the 38th International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {139},
+  pages         = {8748--8763},
+  year          = {2021},
+  publisher     = {PMLR},
+  eprint        = {2103.00020},
+  archivePrefix = {arXiv}
+}
+
+% REF57
+@inproceedings{sun2022dualcoop,
+  author    = {Sun, Ximeng and Hu, Ping and Saenko, Kate},
+  title     = {DualCoOp: Fast Adaptation to Multi-Label Recognition with Limited Annotations},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {35},
+  year      = {2022},
+  doi       = {10.52202/068431-2216}
+}
+
+% REF58
+@inproceedings{cherti2023reproducible,
+  author        = {Cherti, Mehdi and Beaumont, Romain and Wightman, Ross and Wortsman, Mitchell and Ilharco, Gabriel and Gordon, Cade and Schuhmann, Christoph and Schmidt, Ludwig and Jitsev, Jenia},
+  title         = {Reproducible Scaling Laws for Contrastive Language-Image Learning},
+  booktitle     = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year          = {2023},
+  doi           = {10.1109/CVPR52729.2023.00276},
+  eprint        = {2212.07143},
+  archivePrefix = {arXiv}
+}
+
+% REF59
+@inproceedings{zhai2023sigmoid,
+  author    = {Zhai, Xiaohua and Mustafa, B. and Kolesnikov, Alexander and Beyer, Lucas},
+  title     = {Sigmoid Loss for Language Image Pre-Training},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2023},
+  note      = {Pages 11975--11982+ verified from CVF Open Access PDF; ending page pending verification}
+}
+
+% REF60
+@inproceedings{novack2023chils,
+  author        = {Novack, Zachary and McAuley, Julian and Lipton, Zachary C. and Garg, Saurabh},
+  title         = {CHiLS: Zero-Shot Image Classification with Hierarchical Label Sets},
+  booktitle     = {Proceedings of the 40th International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {202},
+  year          = {2023},
+  publisher     = {PMLR},
+  eprint        = {2302.02551},
+  archivePrefix = {arXiv}
+}
+
+% REF61
+@inproceedings{stevens2024bioclip,
+  author        = {Stevens, Samuel and Wu, Jiaman and Thompson, Matthew J. and Campolongo, Elizabeth G. and Song, Chan Hee and Carlyn, David Edward and Dong, Li and Dahdul, Wasila M. and Stewart, Charles and Berger-Wolf, Tanya and Chao, Wei-Lun and Su, Yu},
+  title         = {BioCLIP: A Vision Foundation Model for the Tree of Life},
+  booktitle     = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year          = {2024},
+  eprint        = {2311.18803},
+  archivePrefix = {arXiv},
+  note          = {Pages 19412--19418+ verified from CVF Open Access PDF; ending page pending verification}
+}
+
+% REF62
+@misc{tschannen2025siglip2,
+  author        = {Tschannen, Michael and Gritsenko, Alexey and Wang, Xiao and others},
+  title         = {SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features},
+  year          = {2025},
+  eprint        = {2502.14786},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}
+
+% REF63
+@misc{liang2025making,
+  author        = {Liang, Tong and Davis, Jim},
+  title         = {Making Better Mistakes in CLIP-Based Zero-Shot Classification with Hierarchy-Aware Language Prompts},
+  year          = {2025},
+  eprint        = {2503.02248},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}
+
+% REF64
+@inproceedings{dong2026hierarchically,
+  author    = {Dong, Junhao and Zhang, Yifei and Zhu, Hao and Ong, Yew-Soon and Koniusz, Piotr},
+  title     = {Hierarchically Robust Zero-Shot Vision-Language Models},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2026},
+  note      = {Starting page 37642 verified from CVF Open Access PDF; ending page pending verification}
+}
+
+% REF65
+@inproceedings{tao2026beyond,
+  author        = {Tao, Zhiyuan and Sastry, Srikumar and Thompson, Matthew and Campolongo, Elizabeth and Zhang, Net and Zhang, Ziheng and Lapp, Hilmar and Su, Yu and Berger-Wolf, Tanya and Jacobs, Nathan and Chao, Wei-Lun and Gu, Jianyang},
+  title         = {Beyond Flat Labels: Level-Restricted Contrastive Learning for Hierarchical Fine-Grained Vision Classification},
+  booktitle     = {CVPR Workshop on Fine-Grained Visual Categorization (FGVC)},
+  year          = {2026},
+  eprint        = {2606.21838},
+  archivePrefix = {arXiv}
+}
+
+% REF66
+@misc{xu2026ghiml,
+  author        = {Xu, Isaac and Ayyagari, Devi and Gillis, Martin and Misiuk, Benjamin and Brown, Craig J. and Trappenberg, Thomas},
+  title         = {GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery},
+  year          = {2026},
+  eprint        = {2611.12564},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}
+
+% REF67
+@inproceedings{deng2009imagenet,
+  author    = {Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Li, Kai and Fei-Fei, Li},
+  title     = {ImageNet: A Large-Scale Hierarchical Image Database},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {248--255},
+  year      = {2009},
+  doi       = {10.1109/CVPR.2009.5206848}
+}
+
+% REF68
+@inproceedings{chua2009nuswide,
+  author    = {Chua, Tat-Seng and Tang, Jinhui and Hong, Richang and Li, Haojie and Luo, Zhiping and Zheng, Yantao},
+  title     = {NUS-WIDE: A Real-World Web Image Database from National University of Singapore},
+  booktitle = {Proceedings of the ACM International Conference on Image and Video Retrieval (CIVR)},
+  year      = {2009},
+  doi       = {10.1145/1646396.1646452}
+}
+
+% REF69
+@inproceedings{lin2014microsoft,
+  author    = {Lin, Tsung-Yi and Maire, Michael and Belongie, Serge and Hays, James and Perona, Pietro and Ramanan, Deva and Doll{\'a}r, Piotr and Zitnick, C. Lawrence},
+  title     = {Microsoft COCO: Common Objects in Context},
+  booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
+  year      = {2014},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-319-10602-1_48}
+}
+
+% REF70
+@article{krishna2017visual,
+  author        = {Krishna, Ranjay and Zhu, Yuke and Groth, Oliver and Johnson, Justin and Hata, Kenji and Kravitz, Joshua and Chen, Stephanie and Kalantidis, Yannis and Li, Li-Jia and Shamma, David A. and Bernstein, Michael S. and Fei-Fei, Li},
+  title         = {Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations},
+  journal       = {International Journal of Computer Vision},
+  year          = {2017},
+  volume        = {123},
+  pages         = {32--73},
+  doi           = {10.1007/s11263-016-0981-7},
+  eprint        = {1602.07332},
+  archivePrefix = {arXiv}
+}
+
+% REF71
+@inproceedings{vanhorn2018inaturalist,
+  author    = {Van Horn, Grant and Mac Aodha, Oisin and Song, Yang and Cui, Yin and Sun, Chen and Shepard, Alex and Adam, Hartwig and Perona, Pietro and Belongie, Serge},
+  title     = {The iNaturalist Species Classification and Detection Dataset},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {8769--8778},
+  year      = {2018},
+  doi       = {10.1109/CVPR.2018.00914}
+}
+
+% REF72
+@inproceedings{gupta2019lvis,
+  author    = {Gupta, Agrim and Doll{\'a}r, Piotr and Girshick, Ross},
+  title     = {LVIS: A Dataset for Large Vocabulary Instance Segmentation},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2019},
+  doi       = {10.1109/CVPR.2019.00550},
+  note      = {Page range 5351--5359 vs 5356--5364 pending IEEE Xplore check}
+}
+
+% REF73
+@article{kuznetsova2020open,
+  author        = {Kuznetsova, Alina and Rom, Hassan and Alldrin, Neil and Uijlings, Jasper and Krasin, Ivan and Pont-Tuset, Jordi and Kamali, Shahab and Popov, Stefan and Malloci, Matteo and Kolesnikov, Alexander and Duerig, Tom and Ferrari, Vittorio},
+  title         = {The Open Images Dataset V4: Unified Image Classification, Object Detection, and Visual Relationship Detection at Scale},
+  journal       = {International Journal of Computer Vision},
+  year          = {2020},
+  volume        = {128},
+  pages         = {1956--1981},
+  doi           = {10.1007/s11263-020-01316-z},
+  eprint        = {1811.00982},
+  archivePrefix = {arXiv}
+}
+
+% REF74
+@misc{beyer2020done,
+  author        = {Beyer, Lucas and H{\'e}naff, Olivier J. and Kolesnikov, Alexander and Zhai, Xiaohua and van den Oord, A{\"a}ron},
+  title         = {Are We Done with ImageNet?},
+  year          = {2020},
+  eprint        = {2006.07159},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}
+
+% REF75
+@inproceedings{vanhorn2021benchmarking,
+  author        = {Van Horn, Grant and Cole, Elijah and Beery, Sara and Wilber, Kimberly and Belongie, Serge and Mac Aodha, Oisin},
+  title         = {Benchmarking Representation Learning for Natural World Image Collections},
+  booktitle     = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year          = {2021},
+  doi           = {10.1109/CVPR46437.2021.01269},
+  eprint        = {2103.16483},
+  archivePrefix = {arXiv}
+}
+
+% REF76
+@misc{platt1999probabilistic,
+  author = {Platt, John C.},
+  title  = {Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods},
+  year   = {1999},
+  note   = {Book/publisher bibliographic details pending primary check}
+}
+
+% REF77
+@inproceedings{zadrozny2002transforming,
+  author    = {Zadrozny, Bianca and Elkan, Charles},
+  title     = {Transforming Classifier Scores into Accurate Multiclass Probability Estimates},
+  booktitle = {Proceedings of the 8th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)},
+  year      = {2002},
+  publisher = {ACM}
+}
+
+% REF78
+@inproceedings{guo2017calibration,
+  author        = {Guo, Chuan and Pleiss, Geoff and Sun, Yu and Weinberger, Kilian Q.},
+  title         = {On Calibration of Modern Neural Networks},
+  booktitle     = {Proceedings of the 34th International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {70},
+  pages         = {1321--1330},
+  year          = {2017},
+  publisher     = {PMLR},
+  eprint        = {1706.04599},
+  archivePrefix = {arXiv}
+}
+
+% REF79
+@inproceedings{minderer2021revisiting,
+  author        = {Minderer, Matthias and Djolonga, Josip and Romijnders, Rob and Hubis, Frances and Zhai, Xiaohua and Houlsby, Neil and Tran, Dustin and Lucic, Mario},
+  title         = {Revisiting the Calibration of Modern Neural Networks},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume        = {34},
+  pages         = {15682--15694},
+  year          = {2021},
+  eprint        = {2106.07998},
+  archivePrefix = {arXiv}
+}
+
+% REF80
+@inproceedings{tu2023closer,
+  author        = {Tu, Weijie and Deng, Weijian and Gedeon, Tom},
+  title         = {A Closer Look at the Robustness of Contrastive Language-Image Pre-Training (CLIP)},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year          = {2023},
+  eprint        = {2402.07410},
+  archivePrefix = {arXiv}
+}
+
+% REF81
+@inproceedings{tu2024empirical,
+  author        = {Tu, Weijie and Deng, Weijian and Campbell, Dylan and Gould, Stephen and Gedeon, Tom},
+  title         = {An Empirical Study Into What Matters for Calibrating Vision-Language Models},
+  booktitle     = {Proceedings of the 41st International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {235},
+  pages         = {48791--48808},
+  year          = {2024},
+  publisher     = {PMLR},
+  eprint        = {2402.07417},
+  archivePrefix = {arXiv}
+}
+
+% REF82
+@article{wallace1991jpeg,
+  author  = {Wallace, Gregory K.},
+  title   = {The JPEG Still Picture Compression Standard},
+  journal = {Communications of the ACM},
+  year    = {1991},
+  volume  = {34},
+  number  = {4},
+  pages   = {30--44},
+  doi     = {10.1145/103085.103089}
+}
+
+% REF83
+@inproceedings{dodge2016understanding,
+  author        = {Dodge, Samuel and Karam, Lina},
+  title         = {Understanding How Image Quality Affects Deep Neural Networks},
+  booktitle     = {2016 Eighth International Conference on Quality of Multimedia Experience (QoMEX)},
+  year          = {2016},
+  doi           = {10.1109/QoMEX.2016.7498955},
+  eprint        = {1604.04004},
+  archivePrefix = {arXiv}
+}
+
+% REF84
+@inproceedings{hendrycks2019benchmarking,
+  author        = {Hendrycks, Dan and Dietterich, Thomas G.},
+  title         = {Benchmarking Neural Network Robustness to Common Corruptions and Perturbations},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2019},
+  eprint        = {1903.12261},
+  archivePrefix = {arXiv}
+}
+
+% REF85
+@misc{michaelis2019benchmarking,
+  author        = {Michaelis, Claudio and Mitzkus, Benjamin and Geirhos, Robert and others},
+  title         = {Benchmarking Robustness in Object Detection: Autonomous Driving when Winter is Coming},
+  year          = {2019},
+  eprint        = {1907.07484},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  note          = {Remaining five co-authors pending full arXiv metadata verification}
+}
+
+% REF86
+@article{li2024webp,
+  author  = {Li, Weixiang and others},
+  title   = {WebP-JPEG Transcoding Detection by Spotting Re-Compression Artifacts With CNN-ViT for Processing Dual-Domain Features},
+  journal = {IEEE Transactions on Circuits and Systems for Video Technology},
+  year    = {2024},
+  month   = {dec},
+  note    = {Complete co-author list including Haodong Li and DOI pending IEEE Xplore verification}
+}
+
+% REF87
+@inproceedings{bao2025mint,
+  author    = {Bao, Wenxuan and Deng, Ruxi and He, Jingrui},
+  title     = {Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions},
+  booktitle = {39th Conference on Neural Information Processing Systems (NeurIPS)},
+  year      = {2025}
+}
+
+% REF88
+@article{holm1979simple,
+  author  = {Holm, Sture},
+  title   = {A Simple Sequentially Rejective Multiple Test Procedure},
+  journal = {Scandinavian Journal of Statistics},
+  year    = {1979},
+  volume  = {6},
+  number  = {2},
+  pages   = {65--70},
+  doi     = {10.2307/4615733}
+}
+
+% REF89
+@book{efron1993introduction,
+  author    = {Efron, Bradley and Tibshirani, Robert J.},
+  title     = {An Introduction to the Bootstrap},
+  year      = {1993},
+  publisher = {Chapman \& Hall/CRC},
+  isbn      = {0-412-04231-2},
+  doi       = {10.1007/978-1-4899-4541-9}
+}
+
+% REF90
+@article{benjamini1995controlling,
+  author  = {Benjamini, Yoav and Hochberg, Yosef},
+  title   = {Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing},
+  journal = {Journal of the Royal Statistical Society: Series B (Methodological)},
+  year    = {1995},
+  volume  = {57},
+  number  = {1},
+  pages   = {289--300},
+  doi     = {10.1111/j.2517-6161.1995.tb02031.x}
+}
+
+% REF91
+@article{demsar2006statistical,
+  author  = {Dem{\v{s}}ar, Janez},
+  title   = {Statistical Comparisons of Classifiers over Multiple Data Sets},
+  journal = {Journal of Machine Learning Research},
+  year    = {2006},
+  volume  = {7},
+  number  = {1},
+  pages   = {1--30}
+}
+
+% REF92
+@article{kosmopoulos2015evaluation,
+  author        = {Kosmopoulos, Aris and Partalas, Ioannis and Gaussier, Eric and Paliouras, Georgios and Androutsopoulos, Ion},
+  title         = {Evaluation Measures for Hierarchical Classification: A Unified View and Novel Approaches},
+  journal       = {Data Mining and Knowledge Discovery},
+  year          = {2015},
+  volume        = {29},
+  number        = {3},
+  pages         = {820--865},
+  doi           = {10.1007/s10618-014-0382-x},
+  eprint        = {1306.6802},
+  archivePrefix = {arXiv}
+}
+
+% REF93
+@article{benavoli2017time,
+  author        = {Benavoli, Alessio and Corani, Giorgio and Dem{\v{s}}ar, Janez and Zaffalon, Marco},
+  title         = {Time for a Change: A Tutorial for Comparing Multiple Classifiers Through Bayesian Analysis},
+  journal       = {Journal of Machine Learning Research},
+  year          = {2017},
+  volume        = {18},
+  number        = {77},
+  pages         = {1--36},
+  eprint        = {1606.04316},
+  archivePrefix = {arXiv}
+}
+15_参考文献核实状态表.csv以下 93 行台账与 02_参考文献精读及分类数据库.md 和 14_references.bib 保持严格 1 对 1 编号同步：Code snippetref_id,bibtex_key,category,authors,year,venue,pub_status,doi_or_arxiv,fulltext_accessed,verification_status,priority,notes
+REF01,silla2011survey,Research Background,"Silla & Freitas",2011,"DMKD 22(1-2):31-72","Published","10.1007/s10618-010-0175-9","Partial","Verified","P0","HC taxonomy"
+REF02,vens2008decision,HMC,"Vens et al.",2008,"Machine Learning 73(2):185-214","Published","DOI pending","Partial","Verified (DOI pending)","P1","HMC poset def"
+REF03,kiritchenko2006learning,HMC,"Kiritchenko et al.",2006,"Canadian AI LNCS 4013:395-406","Published","DOI pending","Partial","Verified (DOI pending)","P0","hP/hR/hF1"
+REF04,bertinetto2020making,HMC,"Bertinetto et al.",2020,"CVPR:12503-12512","Published","10.1109/CVPR42600.2020.01252","Yes (Key)","Verified","P1","LCA severity"
+REF05,obozinski2008consistent,Hierarchical Consistency,"Obozinski et al.",2008,"Genome Biology 9(S1):S6","Published","10.1186/gb-2008-9-s1-s6","Yes (Key)","Verified","P0","Isotonic & KL proj"
+REF06,valentini2011true,Hierarchical Consistency,"Valentini",2011,"IEEE/ACM TCBB 8(3):832-847","Published","10.1109/TCBB.2010.38","Yes (Draft)","Verified","P1","TPR / TPR-w"
+REF07,deng2014large,Hierarchical Consistency,"Deng et al.",2014,"ECCV LNCS 8689:48-64","Published","10.1007/978-3-319-10590-1_4","Secondary","Verified","P1","HEX graphs"
+REF08,karthik2021no,Hierarchical Consistency,"Karthik et al.",2021,"ICLR 2021","Published","OpenReview 193sEnKY1ij","No (Blocked)","Cross-verified","P1","CRM test-time"
+REF09,valmadre2022hierarchical,Hierarchical Consistency,"Valmadre",2022,"NeurIPS 35","Published","10.52202/068431-1311","Yes (Core)","Verified","P0","Tree axiom & iNat21"
+REF10,wehrmann2018hierarchical,Constrained NNs,"Wehrmann et al.",2018,"ICML PMLR 80:5075-5084","Published","PMLR v80","Yes (Key)","Verified","P0","Soft penalty limits"
+REF11,xu2018semantic,Constrained NNs,"Xu et al.",2018,"ICML PMLR 80:5498-5507","Published","PMLR v80","Partial","Verified","P2","Semantic loss"
+REF12,giunchiglia2020coherent,Constrained NNs,"Giunchiglia & Lukasiewicz",2020,"NeurIPS 33","Published","arXiv:2010.10151","Yes (Key)","Verified","P0","C-HMCNN MCM"
+REF13,giunchiglia2021multi,Constrained NNs,"Giunchiglia & Lukasiewicz",2021,"JAIR 72:759-818","Published","10.1613/jair.1.12850","Abstract","Verified","P1","CCN extension"
+REF14,ahmed2022semantic,Constrained NNs,"Ahmed et al.",2022,"NeurIPS 35","Published","10.52202/068431-2171","Yes (Key)","Verified","P1","SPL D1-D6"
+REF15,patel2022modeling,Constrained NNs,"Patel et al.",2022,"ICLR 2022","Published","OpenReview tyTH9kOxcvh","Partial","Verified","P2","Box embeddings"
+REF16,jiang2025hierarchy,Constrained NNs,"Jiang et al.",2025,"CIKM 2025","Published","10.1145/3746252.3761241","No (Blocked)","Abstract+Meta","P2","Co-authors pending"
+REF17,chow1970optimum,Selective Prediction,"Chow",1970,"IEEE TIT 16(1):41-46","Published","10.1109/TIT.1970.1054406","Yes (Key)","Verified","P1","Bayes reject rule"
+REF18,elyaniv2010foundations,Selective Prediction,"El-Yaniv & Wiener",2010,"JMLR 11:1605-1641","Published","JMLR v11","Yes (Key)","Verified","P0","Coverage & risk"
+REF19,deng2012hedging,Selective Prediction,"Deng et al.",2012,"CVPR 2012","Published","CVPR 2012","Yes (Core)","Verified","P0","DARTS OP1"
+REF20,geifman2017selective,Selective Prediction,"Geifman & El-Yaniv",2017,"NeurIPS 30:4878-4887","Published","arXiv:1705.08500","Partial","Verified","P1","SR abstention"
+REF21,mortier2022set,Selective Prediction,"Mortier et al.",2022,"UAI PMLR 180:1392-1401","Published","arXiv:2203.06676","Yes (Key)","Verified","P1","Set-valued KCG"
+REF22,angelopoulos2024conformal,Selective Prediction,"Angelopoulos et al.",2024,"ICLR 2024","Published","arXiv:2208.02814","Yes (Core)","Verified","P0","CRC Thm 1-2"
+REF23,goren2024hierarchical,Selective Prediction,"Goren et al.",2024,"NeurIPS 2024","Published","arXiv:2405.11533","Yes (Core)","Verified","P0","HSC Climbing"
+REF24,mozannar2020consistent,Learning to Defer,"Mozannar & Sontag",2020,"ICML PMLR 119:7076-7087","Published","arXiv:2006.01862","Yes (Key)","Verified","P1","L2D surrogate"
+REF25,mao2024principled,Learning to Defer,"Mao et al.",2024,"ISAIM 2024","Published","arXiv:2310.14774","Partial","Verified","P2","Multi-expert L2D"
+REF26,ayer1955empirical,Isotonic Regression,"Ayer et al.",1955,"Ann. Math. Stat. 26(4):641-647","Published","Project Euclid","Secondary","Verified","P1","PAVA origin"
+REF27,hochbaum2003minimizing,Isotonic Regression,"Hochbaum & Queyranne",2003,"SIAM J. Discrete Math 16(2):192-207","Published","SIAM","Secondary","Verified","P1","Convex closure"
+REF28,kyng2015fast,Isotonic Regression,"Kyng et al.",2015,"NeurIPS 28:2701-2709","Published","arXiv:1507.00710","Abstract","Verified","P1","Fast Lp DAG"
+REF29,bellman1958routing,Difference Constraints,"Bellman",1958,"Q. Appl. Math 16(1):87-90","Published","Classic","Yes (Key)","Verified","P0","Negative cycle"
+REF30,shostak1981deciding,Difference Constraints,"Shostak",1981,"JACM 28(4):769-779","Published","10.1145/322276.322288","Secondary","Verified","P1","Loop residues"
+REF31,dilworth1950decomposition,Posets,"Dilworth",1950,"Ann. Math 51(1):161-166","Published","10.2307/1969503","Yes (Core)","Verified","P0","Thm 1.1 antichain"
+REF32,fulkerson1956note,Posets,"Fulkerson",1956,"Proc. AMS 7(4):701-702","Published","10.1090/S0002-9939-1956-0078334-6","Secondary","Verified","P0","Bipartite split"
+REF33,natarajan1995sparse,L0 Optimization,"Natarajan",1995,"SIAM J. Comput 24(2):227-234","Published","10.1137/S0097539792240406","Abstract","Verified","P1","General L0 NP-hard"
+REF34,amaldi1998approximability,L0 Optimization,"Amaldi & Kann",1998,"TCS 209(1-2):237-260","Published","TCS 1998","Partial","Verified","P1","Min-ULR hardness"
+REF35,fischer2002monotonicity,L0 Optimization,"Fischer et al.",2002,"STOC 2002","Published","STOC 2002","Yes (Core)","Verified","P0","CRITICAL L0=MVC"
+REF36,bertsimas2016best,L0 Optimization,"Bertsimas et al.",2016,"Ann. Stat 44(2):813-852","Published","10.1214/15-AOS1388","Partial","Verified","P1","MIO SOS-1"
+REF37,stout2022l0,L0 Optimization,"Stout",2022,"arXiv:2106.00279v2","Preprint","arXiv:2106.00279","Yes (Core)","Verified","P0","CRITICAL L0,1|C"
+REF38,stout2023lp,L0 Optimization,"Stout",2023,"arXiv:2107.00251v3","Preprint","arXiv:2107.00251","Yes (Core)","Verified","P0","CRITICAL L0!=L1"
+REF39,candes2005decoding,L1 Optimization,"Candes & Tao",2005,"IEEE TIT 51(12):4203-4215","Published","10.1109/TIT.2005.858979","Yes (Key)","Verified","P1","RIP for L1=L0"
+REF40,angelov2006weighted,L1 Optimization,"Angelov et al.",2006,"SODA:783-791","Published","SIAM SODA","Partial","Verified","P0","DAG L1 exact"
+REF41,hoffman1956integral,Linear Programming,"Hoffman & Kruskal",1956,"Princeton Univ. Press:223-246","Published","Classic","Secondary","Verified","P0","TU integrality"
+REF42,picard1976maximal,Linear Programming,"Picard",1976,"Management Science 22(11):1268-1272","Published","10.1287/mnsc.22.11.1268","Secondary","Verified","P1","Max closure"
+REF43,schrijver1986theory,Linear Programming,"Schrijver",1986,"John Wiley & Sons","Published","ISBN 0-471-98232-6","Book","Verified","P1","Thm 19.1 TU"
+REF44,ahuja1993network,Linear Programming,"Ahuja et al.",1993,"Prentice Hall","Published","ISBN 0-13-617549-X","Book","Verified","P1","Network flows"
+REF45,farkas1902theorie,Duality Theory,"Farkas",1902,"J. reine angew. Math 124:1-27","Published","Classic","Secondary","Verified","P0","Farkas lemma"
+REF46,boyd2004convex,Duality Theory,"Boyd & Vandenberghe",2004,"Cambridge Univ. Press","Published","10.1017/CBO9780511804441","Yes (Book)","Verified","P1","Strong duality"
+REF47,reiter1987theory,Minimal Correction Sets,"Reiter",1987,"AI 32(1):57-96","Published","AI 1987","Secondary","Verified","P1","Diagnosis theory"
+REF48,gleeson1990identifying,Minimal Correction Sets,"Gleeson & Ryan",1990,"ORSA J. Comput 2(1):61-63","Published","10.1287/ijoc.2.1.61","Cross-verified","Verified","P0","IIS vertices"
+REF49,chinneck1991locating,Minimal Correction Sets,"Chinneck & Dravnieks",1991,"ORSA J. Comput 3(2):157-168","Published","10.1287/ijoc.3.2.157","Abstract","Verified","P1","Deletion filter"
+REF50,arenas1999consistent,Minimal Correction Sets,"Arenas et al.",1999,"ACM PODS:68-79","Published","ACM PODS","Yes (Defs)","Verified","P1","DB minimal repair"
+REF51,chinneck2008feasibility,Minimal Correction Sets,"Chinneck",2008,"Springer","Published","10.1007/978-0-387-74932-7","TOC+Abstract","Verified","P2","Infeasibility book"
+REF52,liffiton2008algorithms,Minimal Correction Sets,"Liffiton & Sakallah",2008,"JAR 40(1):1-33","Published","10.1007/s10817-007-9084-z","Yes (Core)","Verified","P0","MUS/MCS duality"
+REF53,marquessilva2013computing,Minimal Correction Sets,"Marques-Silva et al.",2013,"IJCAI:615-622","Published","IJCAI 2013","Yes (Key)","Verified","P0","FastDiag / CLD"
+REF54,mcconnell2011certifying,Mathematical Certificates,"McConnell et al.",2011,"Computer Science Review 5(2):119-161","Published","10.1016/j.cosrev.2010.09.009","Yes (Core)","Verified","P0","Certifying alg"
+REF55,cheung2017verifying,Mathematical Certificates,"Cheung et al.",2017,"IPCO:148-160","Published","10.1007/978-3-319-59250-3_13","Yes (Core)","Verified","P0","VIPR rational"
+REF56,radford2021learning,VLMs,"Radford et al.",2021,"ICML PMLR 139:8748-8763","Published","arXiv:2103.00020","Yes (Key)","Verified","P0","CLIP"
+REF57,sun2022dualcoop,VLMs,"Sun et al.",2022,"NeurIPS 35","Published","10.52202/068431-2216","Abstract+Code","Verified","P2","DualCoOp"
+REF58,cherti2023reproducible,VLMs,"Cherti et al.",2023,"CVPR 2023","Published","10.1109/CVPR52729.2023.00276","Yes (Key)","Verified","P0","OpenCLIP scaling"
+REF59,zhai2023sigmoid,VLMs,"Zhai et al.",2023,"ICCV 2023","Published","CVF Open Access","Yes (Core)","Verified (End pg pending)","P0","SigLIP"
+REF60,novack2023chils,VLMs,"Novack et al.",2023,"ICML PMLR 202","Published","arXiv:2302.02551","Yes (Core)","Verified","P0","CHiLS"
+REF61,stevens2024bioclip,VLMs,"Stevens et al.",2024,"CVPR 2024","Published","arXiv:2311.18803","Yes (Core)","Verified (End pg pending)","P0","BioCLIP"
+REF62,tschannen2025siglip2,VLMs,"Tschannen et al.",2025,"arXiv:2502.14786","Preprint","arXiv:2502.14786","Abstract","Verified","P2","SigLIP 2"
+REF63,liang2025making,VLMs,"Liang & Davis",2025,"arXiv:2503.02248","Preprint","arXiv:2503.02248","Partial","Verified","P1","Hierarchy prompts"
+REF64,dong2026hierarchically,VLMs,"Dong et al.",2026,"CVPR 2026","Published","CVF Open Access","Yes (Key)","Verified (End pg pending)","P1","Hyperbolic VLM"
+REF65,tao2026beyond,VLMs,"Tao et al.",2026,"CVPR FGVCW","Accepted","arXiv:2606.21838","Partial (Tables)","Verified","P0","BioCLIP collapse"
+REF66,xu2026ghiml,VLMs,"Xu et al.",2026,"arXiv:2611.12564","Preprint","arXiv:2611.12564","No (Blocked)","Abstract+Meta","P2","GHiML fulltext pending"
+REF67,deng2009imagenet,Datasets,"Deng et al.",2009,"CVPR:248-255","Published","10.1109/CVPR.2009.5206848","Partial","Verified","P1","ImageNet WordNet"
+REF68,chua2009nuswide,Datasets,"Chua et al.",2009,"ACM CIVR","Published","10.1145/1646396.1646452","Abstract","Verified","P2","NUS-WIDE"
+REF69,lin2014microsoft,Datasets,"Lin et al.",2014,"ECCV 2014","Published","10.1007/978-3-319-10602-1_48","Secondary","Verified","P1","MS-COCO"
+REF70,krishna2017visual,Datasets,"Krishna et al.",2017,"IJCV 123:32-73","Published","10.1007/s11263-016-0981-7","Secondary","Verified","P2","Visual Genome"
+REF71,vanhorn2018inaturalist,Datasets,"Van Horn et al.",2018,"CVPR:8769-8778","Published","10.1109/CVPR.2018.00914","Abstract","Verified","P2","iNaturalist 2018"
+REF72,gupta2019lvis,Datasets,"Gupta et al.",2019,"CVPR 2019","Published","10.1109/CVPR.2019.00550","Secondary","Verified (Pages pending)","P1","LVIS federated"
+REF73,kuznetsova2020open,Datasets,"Kuznetsova et al.",2020,"IJCV 128:1956-1981","Published","10.1007/s11263-020-01316-z","Yes (Key)","Verified","P0","Open Images DAG"
+REF74,beyer2020done,Datasets,"Beyer et al.",2020,"arXiv:2006.07159","Preprint","arXiv:2006.07159","Partial","Verified","P0","ImageNet-ReaL"
+REF75,vanhorn2021benchmarking,Datasets,"Van Horn et al.",2021,"CVPR 2021","Published","10.1109/CVPR46437.2021.01269","Partial","Verified","P0","iNat2021 7-tree"
+REF76,platt1999probabilistic,Model Calibration,"Platt",1999,"Tech Report/Book","Published","Pending check","Abstract","Verified (Pub pending)","P1","Platt scaling"
+REF77,zadrozny2002transforming,Model Calibration,"Zadrozny & Elkan",2002,"ACM SIGKDD","Published","SIGKDD 2002","Partial","Verified","P1","Isotonic cal"
+REF78,guo2017calibration,Model Calibration,"Guo et al.",2017,"ICML PMLR 70:1321-1330","Published","arXiv:1706.04599","Yes (Key)","Verified","P0","ECE & Temp Scaling"
+REF79,minderer2021revisiting,Model Calibration,"Minderer et al.",2021,"NeurIPS 34:15682-15694","Published","arXiv:2106.07998","Abstract","Verified","P1","Early CLIP cal"
+REF80,tu2023closer,Model Calibration,"Tu et al.",2023,"NeurIPS 2023","Published","arXiv:2402.07410","Partial","Verified","P0","Refutes native cal"
+REF81,tu2024empirical,Model Calibration,"Tu et al.",2024,"ICML PMLR 235:48791-48808","Published","arXiv:2402.07417","Partial","Verified","P0","Cross-hierarchy cal"
+REF82,wallace1991jpeg,Multimedia Degradation,"Wallace",1991,"CACM 34(4):30-44","Published","10.1145/103085.103089","Partial","Verified","P1","JPEG standard"
+REF83,dodge2016understanding,Multimedia Degradation,"Dodge & Karam",2016,"QoMEX 2016","Published","10.1109/QoMEX.2016.7498955","Partial","Verified","P1","Blur & noise drop"
+REF84,hendrycks2019benchmarking,Multimedia Degradation,"Hendrycks & Dietterich",2019,"ICLR 2019","Published","arXiv:1903.12261","Yes (Core)","Verified","P0","ImageNet-C"
+REF85,michaelis2019benchmarking,Multimedia Degradation,"Michaelis et al.",2019,"arXiv:1907.07484","Preprint","arXiv:1907.07484","Abstract","Verified (Co-authors pending)","P2","COCO-C"
+REF86,li2024webp,Multimedia Degradation,"Li et al.",2024,"IEEE TCSVT","Published","DOI pending","Abstract","Abstract only","P2","WebP-JPEG transcode"
+REF87,bao2025mint,Multimedia Degradation,"Bao et al.",2025,"NeurIPS 2025","Published","NeurIPS 2025","Yes (Key)","Verified","P0","Variance collapse"
+REF88,holm1979simple,Experimental Statistics,"Holm",1979,"Scand. J. Stat 6(2):65-70","Published","10.2307/4615733","Abstract","Verified","P0","Strong FWER"
+REF89,efron1993introduction,Experimental Statistics,"Efron & Tibshirani",1993,"Chapman & Hall/CRC","Published","10.1007/978-1-4899-4541-9","Partial","Verified","P0","Bootstrap CI"
+REF90,benjamini1995controlling,Experimental Statistics,"Benjamini & Hochberg",1995,"JRSS-B 57(1):289-300","Published","10.1111/j.2517-6161.1995.tb02031.x","Yes (Key)","Verified","P1","FDR control"
+REF91,demsar2006statistical,Experimental Statistics,"Demsar",2006,"JMLR 7(1):1-30","Published","JMLR v7","Yes (Key)","Verified","P0","Wilcoxon/Friedman"
+REF92,kosmopoulos2015evaluation,Experimental Statistics,"Kosmopoulos et al.",2015,"DMKD 29(3):820-865","Published","10.1007/s10618-014-0382-x","Partial","Verified","P1","HC metrics"
+REF93,benavoli2017time,Experimental Statistics,"Benavoli et al.",2017,"JMLR 18(77):1-36","Published","arXiv:1606.04316","Yes (Core)","Verified","P0","ROPE & Bayes test"
+最终结论与十项核心问题回答基于全部核实文献、独立数学反例验算及工作区核查事实，就项目最关键的十项决策问题给出明确结论：当前论文真正研究的科学问题是什么？
+针对冻结黑盒视觉-语言模型在多标签有向无环图（DAG）层级预测中内生的跨层级逻辑违背（在多媒体图像退化引发嵌入方差坍缩时进一步放大），如何在推理期不重训权重的前提下，通过扰动预算化全局一致性审计（捕获局部逐边检验漏报的隐藏联合失效）精确区分“可信可修区”与“超预算不可行区”，统一执行最小代价修复或最小撤回拒答，并输出由独立极简检查器在零求解器信任假设下 100% 核验的精确有理数证书。哪些研究已经由前人完成？
+无预算偏序 $L_0$ 单调距离与传递闭包违背图最小顶点覆盖 / 最大反链的等价性及 $L_{0,1|C}$ 二次优化（REF35, REF37, REF38）；DAG $L_1/L_2$/KL 保序后处理协调（REF05, REF28, REF40）；LP 不可行子系统 IIS 与 MUS/MCS 最小击中集对偶（REF48, REF52, REF53）；认证算法理论与 VIPR 精确有理证书（REF54, REF55）；单标签树层级选择性回退与共形风险控制（REF19, REF22, REF23）；以及 VLM 跨层级温度校准（REF81）与退化触发 CLIP 嵌入方差坍缩（REF87）。哪些内容是当前项目新增的？① 将单点扰动预算 $\delta$ 与多标签 DAG 偏序约束耦合，形式化并实证刻画冻结 VLM 中的隐藏联合失效（A/E 双层分离）及 $\varepsilon=0$ 临界预算相变；② 证明 $\varepsilon=0$ 下恢复 $\delta$-预算全局可行性的最小加权撤回精确归约至$\delta$-预算违背偏序最大权反链（多项式可解）及 $\varepsilon>0$/全局 $L_1$ 耦合预算下的复杂度相变；③ 面向视觉-语言多标签推理实例化统一封装 Farkas 冲突链、LP 强对偶零间隙与 Dilworth 链覆盖的轻量在线有理数证书协议；④ 构建跨越 7 个现代 VLM 骨干、5 个异构层级数据集与可控/真实多媒体转码链路的统一实证基准。(对未读取初稿内可能包含的特有内容明确保留不确定性。)哪些创新点存在重复风险？红灯高危：将无预算反链 $L_0$ 修复或 $L_{0,1|C}$ 窗口优化宣称为原创数学定理（与 REF35, REF37, REF38 直接重合）；橙灯高危：将一般 $L_1/L_2$ 保序投影写成新后处理法（与 REF05 重合）、将单标签树向上回退写成新选择性策略（与 REF19, REF23 重合）、或将 Farkas/LP 对偶证书原理本身写成新理论（与 REF54, REF55 重合）。哪些数学公式需要修改？
+① 强制删除任何在违背图上写成的朴素成对顶点覆盖 LP 松弛（Test 5 已证实其非 TU 出分数解），统一替换为 Dilworth-Fulkerson 二分分裂流（F09）；② 强制删除或改写任何宣称 $L_1$ 保序 LP 等价或紧密代理 $L_0$ 稀疏性的推导（Test 4 已构造 5 节点无权树严格反例）；③ 强制锁定多标签 DAG 使用包含偏序不等式而非单标签互斥加和公理（F01）；④ 严格区分 $\varepsilon=0$（多项式反链 + $O(|V|+|E|)$ 证书）与 $\varepsilon>0$/耦合预算（NP 难 MILP + 非线性证书）的公式边界（F12–F14）。(对初稿内部特有公式的逐行核验待补齐初稿后确认。)哪些参考文献必须精读？项目组核心成员必须精读全文的 10 篇 P0 文献：REF37/REF38（Stout 2022, 2023）、REF35（Fischer et al. 2002）、REF05（Obozinski et al. 2008）、REF12（Giunchiglia & Lukasiewicz 2020）、REF09（Valmadre 2022）、REF23（Goren et al. 2024）、REF54/REF55（McConnell et al. 2011; Cheung et al. 2017）、REF81（Tu et al. 2024）、REF65（Tao et al. 2026）与 REF87（Bao et al. 2025）。哪些实验必须重新执行？
+由于当前工作区未读取任何历史实验代码与数据，无法验证历史产物是否免于校准泄漏、联邦负例误计、VC-LP 非 TU Bug 或边级伪重复统计，所有拟写入最终论文图表的核心实验（E01–E20）均必须在预注册锁定表与数学回归测试就绪后按规范统一重新执行。哪些旧成果可以继续使用？
+因未读取前七阶段文本与源码，目前无法核实任何具体旧脚本或旧结果文件的可直接复用资格（保留不确定性）。接入仓库后，凡通过卷 11 审查表核验的合法 DAG 解析器、确定性特征提取缓存（Top-1 与官方偏差 ≤0.5%）及纯数据加载代码均可直接复用；凡存在上述高危共享 Bug 的旧脚本与结果须一律重算。当前最值得优先开展的实验是什么？立即开展 500 图 P0 先导闭环验证（Pilot Study）：在 Open Images V7 600-DAG（cal=500, test=500）+ SigLIP ViT-L/16 与 CLIP ViT-L/14 上，端到端跑通 E01 -> E03（无泄漏分层校准） -> E04/E06（核实校准后是否仍存在显著 HJFR） -> E07（Dilworth 分裂流 vs MILP 100% 吻合） -> E11（零依赖有理检查器 100% 通过）。该低成本闭环能在数小时内直接验证项目生死存亡的两大前提。是否具备进入正式实验阶段的条件？当前结论：尚未具备全面启动条件（NO-GO for Full-Scale Run；READY for P0 Gate Closure & 500-Image Pilot）。 必须先关闭三道刚性门禁：① 接入 MAKE_初稿.md、前七阶段报告与 GitHub 仓库，完成逐句主张映射、查询束 $k$ 定义确认与代码接管审计（关闭 Q01–Q05）；② 在代码库通过内置 Test 1–5 反例的 pytest 数学回归测试与独立有理检查器 6 类红队测试；③ 签发只读预注册配置 configs/preregistered_v1.yaml 并通过 500 图先导验证。三道门禁全部达标后，即可全速推进 E01–E20 全量正式实验。第八阶段十项强制收尾核查清单本阶段核心发现：① 如实核查并披露工作区缺失 MAKE_初稿.md、前七阶段报告与 GitHub 代码，在零虚构前提下独立重建了 16 卷可无缝挂接的整合研究体系；② 通过 5 组独立精确验算（Test 1–Test 5）暴露朴素成对 VC-LP 非 TU 陷阱与 5 节点树 $L_0/L_1$ 严格分离反例，并独立证明 $\varepsilon=0$ 下带预算最小加权撤回向 $\delta$-预算违背偏序最大权反链的多项式精确归约；③ 锁定 Fischer (2002) 与 Stout (2022–2023) 的创新覆盖红线，并确立 Tao (2026) BioCLIP 坍缩与 Bao (2025) 嵌入方差坍缩两大实证支柱。已确认的理论与实验依据：93 条经 DOI/arXiv/出版商交叉核实且 1 对 1 编号同步的跨学科文献（1902–2026 年）；Test 1–Test 5 精确数值与线性规划/有理数证书验证结果；多篇顶会基准一手量化坐标（Tao 2026 Tables 1–2、Valmadre 2022 Table 1、Zhai 2023 Table 3、Wehrmann 2018 Table 3、Ahmed 2022 Table 4、Stevens 2024 Table 4、Dong 2026 Tables 15–16）。尚未确认的问题：完整列于卷 13（Q01–Q15），首要为补齐私有输入文件与源码、锁定查询束 $k$ 与是否含互斥边、补齐 $\varepsilon>0$ 最小撤回 NP-hardness 完整附录证明，以及待 Pilot 实测的校准后 HJFR 与 $L_{0,1|C}$ vs $L_1/L_2$ 经验表现。对当前论文的修改建议：彻底剥离无预算反链定理与 $L_{0,1|C}$ 的原创性声明并规范引用 Fischer/Stout；将所有成对 VC-LP 替换为 Dilworth-Fulkerson 二分分裂流；删除“$L_1$ 近似 $L_0$”与“零样本 CLIP 原生校准良好”表述；精准聚焦预算化 A/E 双层审计、隐藏联合失效、$\delta$-预算最小撤回归约边界与零信任在线有理证书协议。可能影响创新性的研究：Fischer et al. (REF35)、Stout (REF37, REF38)、Obozinski et al. (REF05)、Goren et al. (REF23)、Cheung et al. (REF55)、Tao et al. (REF65)、Dong et al. (REF64) 与 Xu et al. (REF66)。下一阶段需要解决的问题：接入私有初稿/历史报告/代码库 $\to$ 完成卷 05 逐句回填与卷 11 代码审查 $\to$ 通过 pytest 数学反例回归与红队证书测试 $\to$ 签发 preregistered_v1.yaml $\to$ 运行 500 图 P0 先导实验闭环 $\to$ 放行 E01–E20 全量运行。完整参考文献列表：完整收录于 02_参考文献精读及分类数据库.md（按 20 类别覆盖 REF01–REF93 共 93 篇，含 10 篇决定性原始证据逐句精读）与 15_参考文献核实状态表.csv。BibTeX 参考文献：完整收录于 14_references.bib（REF01–REF93 共 93 条标准 BibTeX，严格一一对应）。检索记录、实际使用的关键词及平台访问局限说明：实际使用检索关键词组："hierarchical" "vision-language" OR "CLIP" "consistency" multi-label classification 2023..2026；"inference-time" "hierarchical" consistency repair OR post-processing multi-label；Stout isotonic regression DAG L1 L0 algorithm；Fischer Lehman Newman Raskhodnikova Rubinfeld 2002 monotonicity testing posets；Dilworth 1950 / Fulkerson 1956；Hoffman Kruskal 1956 total unimodularity；Bellman 1958 / Shostak 1981 / Farkas 1902；Hochbaum Queyranne 2003 / Picard 1976 / Angelov 2006 / Kyng 2015；Natarajan 1995 / Amaldi Kann 1998 / Candes Tao 2005 / Bertsimas 2016；Reiter 1987 / Gleeson Ryan 1990 / Chinneck Dravnieks 1991 / Arenas 1999 / Liffiton Sakallah 2008 / Marques-Silva 2013；McConnell Mehlhorn 2011 certifying algorithms / Cheung Gleixner Steffy 2017 VIPR；Obozinski 2008 / Valentini 2011 / Silla Freitas 2011 / Vens 2008 / Kiritchenko 2006 / Kosmopoulos 2015；Wehrmann 2018 HMCN / Giunchiglia Lukasiewicz 2020 2021 C-HMCNN CCN / Xu 2018 semantic loss / Ahmed 2022 SPL / Patel 2022 box embeddings；Chow 1970 / El-Yaniv Wiener 2010 / Geifman 2017 / Deng 2012 DARTS / Valmadre 2022 / Mortier 2022 / Goren 2024 HSC / Angelopoulos 2024 conformal risk control / Mozannar Sontag 2020 / Mao Mohri 2024；Radford 2021 CLIP / Cherti 2023 OpenCLIP / Zhai 2023 SigLIP / Novack 2023 CHiLS / Stevens 2024 BioCLIP / Liang Davis 2025 / Guo 2017 / Minderer 2021 / Tu Deng Gedeon 2023 2024；Kuznetsova 2020 Open Images / Van Horn 2018 2021 iNat21 / Beyer 2020 ReaL / Lin 2014 COCO / Gupta 2019 LVIS / Krishna 2017 Visual Genome / Chua 2009 NUS-WIDE；Wallace 1991 JPEG / Dodge Karam 2016 / Hendrycks Dietterich 2019 ImageNet-C / Michaelis 2019 COCO-C / CLIP variance collapse 2025 / WebP AVIF transcoding 2024 2025；Demsar 2006 / Benavoli 2017 / Holm 1979 / Benjamini Hochberg 1995 / Efron Tibshirani 1993。平台访问局限说明：公开学术平台（arXiv、PMLR、CVF Open Access、NeurIPS Proceedings、JMLR、OpenReview 公开页、作者学术主页与官方 GitHub 仓库）已完成核心内容提取；但付费期刊（IEEE Xplore / SpringerLink / ScienceDirect / ACM DL 部分非开放全文）及个别防爬受限 PDF（如 OpenReview 193sEnKY1ij[cite: 62]、arXiv:2508.13452、arXiv:2611.12564与arXiv:2606.21838` 完整正文）存在访问受限，已在卷 02、卷 14、卷 15 逐条显式声明核实边界，绝未假装已获取全文。全文章节完整性检查：已逐项核验全部 16 份分卷交付文件（00_最终科研调研总报告.md 至 15_参考文献核实状态表.csv）、全部 12 项第八阶段整合要求（跨阶段一致性审计、20 类 93 篇精确同步文献库与 10 篇原始证据精读、13 字段主张—证据矩阵、16 项公式溯源库、七分法创新终审与七要素防御表、E01–E20 全套 19 要素实验矩阵、P0–P3 优先级与 15 项预注册参数锁表、16 张空白论文图表规范、未读代码诚实接管方案、13 类审稿风险应对、15 项未决问题台账及十项终极结论回答）均完整实质输出，无任何省略与虚构，全文数字、文献计数（93 条）与编号完全自洽。

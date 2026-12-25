@@ -1,0 +1,35 @@
+{
+  "mip_errors": [
+    0,
+    0
+  ],
+  "scipy": "1.17.0",
+  "old_star": [
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "LP": 0.15000000000000002,
+  "lower": 0.15000037500000007,
+  "residual": 5.00000000069889e-07,
+  "accepted": true,
+  "seed": 20261225,
+  "n": 3000,
+  "counts": {
+    "l0": 0,
+    "strict": 0,
+    "budget1": 0,
+    "skip_half_wrong": 69,
+    "old_denom": 1336,
+    "new_denom": 1336,
+    "both": 1336,
+    "old_only": 0,
+    "new_only": 0,
+    "old_hidden": 370,
+    "new_hidden": 208,
+    "old_fp_common": 162,
+    "old_fn_common": 0
+  }
+}

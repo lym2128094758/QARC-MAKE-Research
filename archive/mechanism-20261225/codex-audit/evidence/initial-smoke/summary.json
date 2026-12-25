@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "data": "synthetic_cpu",
+  "cases": 36,
+  "failed": 1,
+  "stats": {
+    "a_lp": 36,
+    "l0_independent_checks": 140,
+    "l0_optimal": 29,
+    "l1_exact_certificates": 58,
+    "old_den": 24,
+    "new_den": 27,
+    "old_hidden": 9,
+    "new_hidden": 5,
+    "old_only_event": 4,
+    "new_only_event": 0,
+    "new_only_den": 3,
+    "withdrawal_independent_checks": 428,
+    "withdrawal_delta_0_optimal": 23,
+    "withdrawal_lower_bound": 82,
+    "withdrawal_lower_bound_nontight": 8,
+    "withdrawal_delta_1_optimal": 28,
+    "withdrawal_singleton_upper_bound": 67,
+    "withdrawal_delta_2_optimal": 18,
+    "withdrawal_delta_4_optimal": 13,
+    "withdrawal_delta_0_infeasible": 12,
+    "a_singleton_max": 19,
+    "antichain_l0_l1_agreement": 21,
+    "antichain_singleton_sum": 15,
+    "l0_infeasible": 6,
+    "withdrawal_delta_1_infeasible": 7,
+    "withdrawal_delta_2_infeasible": 2,
+    "withdrawal_delta_4_infeasible": 4,
+    "l1_independent_grid": 3
+  },
+  "families": {
+    "four_node_star": 1,
+    "nonmonotone_withdrawal": 1,
+    "unanchored_component": 1,
+    "unanchored_infeasible": 1,
+    "two_gap_shared_ancestor": 1,
+    "two_gap_shared_descendant": 1,
+    "diamond_weighted_zero": 1,
+    "conditional_denominator_entry": 1,
+    "half_relaxed_candidate_box": 1,
+    "permanent_anchor": 1,
+    "empty_graph": 1,
+    "empty_query_infeasible": 1,
+    "shadowed_parallel_edge": 1,
+    "tree": 2,
+    "forest": 2,
+    "dag": 2,
+    "diamond": 2,
+    "shared_ancestor": 2,
+    "shared_descendant": 2,
+    "chain": 2,
+    "disconnected": 2,
+    "antichain": 2,
+    "empty_edges": 2,
+    "exact_grid": 3
+  },
+  "adversarial": {
+    "l0_rejected": [
+      "bad_withdrawal_membership",
+      "changed_unlisted_anchor",
+      "duplicate_withdrawal",
+      "falsely_infeasible",
+      "feasible_but_nonminimum",
+      "omitted_edit",
+      "out_of_range_score",
+      "wrong_cardinality",
+      "wrong_delta"
+    ],
+    "l1_rejected": [
+      "duplicate_row",
+      "negative_multiplier",
+      "nonfinite_multiplier",
+      "unknown_label",
+      "wrong_edge",
+      "invalid_primal"
+    ],
+    "true_certificate": {
+      "status": "optimal",
+      "lower": "3/20",
+      "upper": "3/20",
+      "decision": "within_budget",
+      "residual": "1"
+    },
+    "boundary_above": {
+      "status": "valid_bound",
+      "lower": "3/20",
+      "upper": null,
+      "decision": "over_budget",
+      "residual": "1"
+    },
+    "forged_corrected": {
+      "status": "valid_bound",
+      "lower": "239999/1600000",
+      "upper": null,
+      "decision": "uncertain",
+      "residual": "1"
+    },
+    "near_boundary": {
+      "status": "uncertain",
+      "value": "1/1000000000000000000",
+      "scores": [
+        "0",
+        "0"
+      ],
+      "changed": [
+        1
+      ],
+      "withdrawn": [],
+      "lower": "0",
+      "detail": "exact lower and upper bounds differ",
+      "dual": []
+    },
+    "near_exact_certificate": {
+      "status": "optimal",
+      "lower": "1/1000000000000000000",
+      "upper": "1/1000000000000000000",
+      "decision": "over_budget",
+      "residual": "1"
+    },
+    "time_limit": {
+      "status": "limit",
+      "value": null,
+      "scores": null,
+      "changed": [],
+      "withdrawn": [],
+      "lower": null,
+      "detail": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "dual": []
+    },
+    "invalid_inputs": 7,
+    "half_relaxed_required_withdrawals": 2
+  },
+  "config": {
+    "schema": 1,
+    "seeds": [
+      83017,
+      20261226,
+      6721901,
+      501211,
+      942739
+    ],
+    "cases_per_seed": 240,
+    "families": [
+      "tree",
+      "forest",
+      "dag",
+      "diamond",
+      "shared_ancestor",
+      "shared_descendant",
+      "chain",
+      "disconnected",
+      "antichain",
+      "empty_edges"
+    ],
+    "sizes": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      9,
+      10
+    ],
+    "withdrawal_budgets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "background_budgets": [
+      "0",
+      "0.025",
+      "0.1",
+      "0.2",
+      "0.35",
+      "0.5",
+      "1"
+    ],
+    "benchmark_seed": 290101,
+    "benchmark_repeats": 7
+  },
+  "smoke": true,
+  "elapsed_seconds": 0.7434155000009923,
+  "environment": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "os": "Windows",
+    "os_release": "11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "cpu_count": 24
+  }
+}

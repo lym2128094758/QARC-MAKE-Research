@@ -1,0 +1,833 @@
+面向层级视觉-语言多标签预测的推理期一致性审计与最小修复方法（QARC）第四阶段专项审计报告：最小撤回、可行性恢复及独立数学证书研究本报告立足运筹优化、线性规划、组合优化、可信计算与可验证算法领域的独立审稿视角，对研究项目 QARC（论文标题：Inference-Time Consistency Auditing and Minimal Repair for Hierarchical Vision-Language Multi-Label Predictions / 《面向层级视觉-语言多标签预测的推理期一致性审计与最小修复方法》）的第 3.5、4.2、4.4 与 4.5 节核心数学对象开展形式化验证、跨学科文献溯源、反例构造与复杂度审计。综合精确有理数推导、跨领域文献比对及大规模随机有向无环图（Directed Acyclic Graph, DAG）数值核验，本阶段得出六项核心审稿结论：第一，QARC 最小撤回公式 $e_{Q \setminus R}^{L_0}(W \cup R) \le \delta$ 因被撤回节点从“允许无界修改的锚点”降级为“受 $\tau$-盒约束限制的非锚点”，在 $\delta \ge 1$ 时诱导了非单调可行性谓词（Non-Monotone Feasibility Predicate），导致经典极小修正子集（Minimal Correction Subset, MCS）、极小不可满足子集（Minimal Unsatisfiable Subset, MUS）、QuickXPlain 与最大可行子系统（Maximum Feasible Subsystem, MaxFS）算法均不能直接套用；第二，论文中文字描述（保持剩余展示锚点不动，对应方案 A）与公式描述（允许剩余锚点至多 $\delta$ 次修改，对应方案 B）存在实质性语义冲突，且被撤回节点是否脱离约束（方案 C）或转入 $\tau$-非锚点（方案 D）构成四类互不等价的优化模型，可在同一 6 节点 DAG 上严格分离出 4 个互异最优解（$|R^*| \in \{2, 3, 4, 6\}$）；第三，论文声称的最小撤回上界 $|R^*| \le |Q| - 1$ 在一般 DAG 上不成立——即便满足分母事件 $\delta < e_Q^{L_0}(W) < \infty$，在 1,000 个随机 DAG 精确有理数审计中仍有 48.4%（197/407）的实例不存在任何可行撤回（$|R^*| = +\infty$），且在 $\delta = 0$ 时可行解亦可达到 $|R^*| = |Q|$；第四，我们新证明了在可行撤回存在的前提下更紧的普适上界 $|R^*| \le \max(0, |Q| - \delta)$，以及等式 $|R^*| = e_Q^{L_0}(W) - \delta$ 成立的精确充要条件，表明有限实验中的相等现象仅反映特定 $\tau$ 与逆序幅度下的经验分布，不可升级为一般定理；第五，E 层 $L_1$ 线性规划对偶条件 $A^\top \lambda = -c,\ \lambda \ge 0,\ -\lambda^\top b > \delta$ 在精确算术下对原优化问题实为弱对偶下界证书，仅借助增广乘子 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 对增广预算系统 $\{A z \le b,\ c^\top z \le \delta\}$ 构成 Farkas 不可行性证书，且纯浮点容差检验可被 $5 \times 10^{-7}$ 量级的微小对偶残差攻破而签发虚假不可行证书，必须升级为 Neumaier-Shcherbina 安全对偶界或级联有理化精确检验；第六，在纯 DAG 单调性约束下，QARC 当前采用指数级子集枚举求解的 $e_Q^{L_0}(W)$ 与方案 A+D 最小撤回均可在精确多项式时间内通过违背偏序图（Violator DAG）最大反链与 Dilworth 二分图匹配求得，并原生附带 $O(|Q|)$ 可独立核验的 Dilworth 链覆盖对偶证书；在一般 E 层与方案 B+D 下，无松弛大-$M$ 的紧混合整数线性规划（Mixed-Integer Linear Programming, MILP）可在 4.69–23.18 毫秒内精确求解至 $|Q| = 120$ 的实例（$|Q| = 120$ 实测耗时 9.03 毫秒），相较暴力枚举在 $|Q| = 16$ 时即实现约 659× 加速。研究对象边界与真实性声明：本阶段检索与验证执行时，本地工作目录中未挂载 MAKE_初稿.md 及项目配套实验代码仓库。为严格恪守真实性与可追溯性规范，本报告中涉及 QARC 第 3.5、4.2、4.4、4.5 节的所有数学定义、不等式及语义表述均严格依据专项任务书给出的原始公式与节题进行独立推导与核验；凡涉及 MAKE_初稿.md 正文精确措辞、定理编号、表格数据及具体实验代码实现细节之处，均在文中明确标注为“待核实（需对照 MAKE_初稿.md 原文逐行确认）”，绝不臆测或虚构项目内部实验数值。完整目录第一章：最小撤回问题建模1.1 直观通俗解释与核心概念定义1.2 完整数学形式化与变量角色转换机制1.3 非单调性定理：为何现有标准约束删除算法无法直接适用1.4 方法流程与功能分工（对应第 3.5 节审查）第二章：可行性恢复理论与已有工作2.1 跨领域理论谱系全景2.2 极小（Minimal）与最小（Minimum）的严格区分2.3 运筹优化、逻辑诊断、数据库修复与层级多标签预测代表性方法深度剖析2.4 额外输出一：撤回问题与已有方法等价性矩阵第三章：撤回定义及语义审查3.1 论文文字描述与公式描述的内在矛盾3.2 四种撤回语义的正交分解与 C1/C2 传递性陷阱3.3 四种语义的六维系统对比3.4 最小数值分离反例与可视化分析3.5 面向当前论文的最优语义定义建议第四章：最小撤回上下界证明4.1 逐项核查十项边界条件与前置假设4.2 下界的严格证明与失效边界4.3 上界反证与更紧上界新定理的证明4.4 等式成立的精确充要条件及随机 DAG 蒙特卡洛审计第五章：线性规划及对偶推导5.1 一般 E 层 L1 最小修复问题的原始建模与标准 LP 转化5.2 拉格朗日对偶逐项推导与变量符号核验5.3 显式行约束与盒界对偶乘子遗漏陷阱5.4 预算不可行性判定条件的充分性与必要性验证第六章：数学证书分类与原始依据6.1 七类数学证书的精确界定与证明边界6.2 核心争议裁决：QARC 的 L1 证书能否直接称为 Farkas 证书6.3 原始文献证据摘录与独立评注6.4 额外输出二：证书类型—证明能力对应表第七章：独立验证算法7.1 可认证算法与求解器无关检验的理论基础7.2 浮点优化器的实证失效与虚假认证攻击构造7.3 两级独立验证架构：安全对偶界与级联有理化精确检验7.4 浮点验证能够支持的 Certified/Verified 声明分级标准7.5 额外输出三：数值误差及验证风险清单第八章：计算复杂度与改进方向8.1 纯 DAG 与一般 E 层问题的计算复杂度精确刻画8.2 重大算法突破：纯 DAG 违背偏序图反链归约与无大-M 紧 MILP8.3 九类算法范式与不同查询束规模复杂度对比8.4 额外输出五：候选可复现算法与原始代码清单第九章：反例及数值验证第十章：当前论文贡献及风险10.1 理论与算法元素的严格原创性分类10.2 国际期刊审稿视角的核心拒稿风险10.3 额外输出四：当前数学声明的推荐措辞第十一章：阶段总结、文献证据库与完整性核查11.1 本阶段核心发现11.2 已确认的理论与实验依据11.3 尚未确认的问题11.4 对当前论文的修改建议11.5 可能影响创新性的研究11.6 下一阶段需要解决的问题11.7 完整参考文献列表11.8 BibTeX 参考文献11.9 检索记录、访问限制说明及实际使用的关键词11.10 全文章节完整性检查第一章：最小撤回问题建模1.1 直观通俗解释与核心概念定义在层级视觉-语言多标签预测（例如利用 CLIP 或开放词汇视觉-语言模型对图像输出 WordNet 或领域本体层级上的多标签置信度）中，模型往往会产生违背分类学逻辑的矛盾预测：例如对一张图像预测“哈士奇（子类）”的置信度为 0.90，却预测“犬科动物（父类）”的置信度仅为 0.10。这种“子类得分高于父类得分”的现象直接违背了层级单调性（Hierarchical Monotonicity）公理。推理期一致性审计与最小修复方法（QARC）的基本思路，是将所有层级标签划分为两组：直接向用户呈现的查询束锚点集合（Query / Anchor Bundle） $Q$，以及位于后台但共同参与层级逻辑约束的非锚点集合（Non-Anchor / Background Set） $W$。从直觉上理解，系统首先尝试在不大幅扰动后台非锚点分数（要求每个非锚点只能在原始分数的 $\pm \tau$ 容忍带内微调）的前提下，修改尽可能少的展示锚点来消除全部逻辑冲突。若所需的最小锚点修改次数 $e_Q^{L_0}(W)$ 已经超过系统允许的暴露预算（Exposure Budget）$\delta$——即“靠少量修改已无法在可信范围内挽回逻辑一致”——系统便触发最小撤回（Minimum-Cardinality Retraction）机制：选择暂时向用户隐藏（撤回）数量尽可能少的展示标签子集 $R \subseteq Q$，使得剩余展示标签 $Q \setminus R$ 在预算 $\delta$ 内能够被修复至全局一致。然而，QARC 的数学建模中包含一个极易被直觉忽视、但在组合优化理论上具有深远影响的机制：被撤回的标签 $r \in R$ 并未从底层数学优化模型中消失，而是发生了约束角色转换（Constraint Role Transition）——它们从展示锚点 $Q$ 降级为后台非锚点 $W \cup R$，从而被强制施加非锚点移动预算 $\tau$ 的硬盒约束（Box Constraint），其最终修复分数必须落在 $[s_r - \tau, s_r + \tau] \cap [0, 1]$ 之内。该设计在可信人工智能审计中具有鲜明动机——防止系统借“把冲突标签隐藏起来再任意篡改到 0 或 1”的方式伪造一致性——但正是这一角色转换打破了经典约束删除理论的单调性根基。1.2 完整数学形式化与变量角色转换机制设有限有向无环图 $G = (V, E)$ 表示标签分类层级，其中顶点集 $V$ 对应全部候选类别标签，有向边 $(p, c) \in E$ 表示 $p$ 是 $c$ 的直接父类（Superclass）且 $c$ 是 $p$ 的直接子类（Subclass）。定义由 $G$ 诱导的偏序关系 $\succeq_G$：$u \succeq_G v$ 当且仅当在 $G$ 中存在从 $u$ 到 $v$ 的有向路径（允许长度为 0，即自反）。记每个节点 $u \in V$ 的后代集合（含自身）为 $\operatorname{desc}(u) := \{v \in V : u \succeq_G v\}$，祖先集合（含自身）为 $\operatorname{anc}(u) := \{v \in V : v \succeq_G u\}$。设原始视觉-语言模型输出的预测分数向量为 $s \in [0, 1]^{|V|}$，顶点集满足不相交划分 $V = Q \sqcup W$（$Q \cap W = \emptyset$），其中 $Q \subseteq V$ 为展示锚点集，$W = V \setminus Q$ 为非锚点集（若 MAKE_初稿.md 中允许 $Q \cup W \subsetneq V$ 的外部无关节点，需对照原文核实是否先行限制于诱导闭包子图）。设非锚点移动预算为 $\tau \in [0, 1]$，定义每个节点 $v \in V$ 的 $\tau$-裁剪盒区间（Clipped $\ell_\infty$ Box）为：$$I_\tau(s_v) := [\ell_v, u_v] := \big[\max(0, s_v - \tau),\ \min(1, s_v + \tau)\big] \subseteq [0, 1].$$记底层结构一致性可行域为 $\mathcal{F}_{\mathrm{struct}} \subseteq [0, 1]^{|V|}$。根据是否叠加超越父子包含关系的额外线性逻辑规则（如互斥约束 $x_a + x_b \le 1$ 或一般 E 层线性不等式 $E_{\mathrm{mat}} x \le e_{\mathrm{rhs}}$），区分两类模型：其一为纯 DAG 层级单调性可行域（$\mathcal{E} = \emptyset$），即 $\mathcal{F}_{\mathrm{DAG}} := \{x \in [0, 1]^{|V|} \mid x_p \ge x_c,\ \forall (p, c) \in E\}$；其二为一般 E 层线性一致性可行域（$\mathcal{E} \neq \emptyset$），即 $\mathcal{F}_E := \{x \in [0, 1]^{|V|} \mid x_p \ge x_c\ \forall (p, c) \in E,\ E_{\mathrm{mat}} x \le e_{\mathrm{rhs}}\}$，其中 $E_{\mathrm{mat}} \in \mathbb{R}^{m_E \times |V|}$ 且 $e_{\mathrm{rhs}} \in \mathbb{R}^{m_E}$。给定任意当前锚点集 $Q' \subseteq V$ 与当前非锚点集 $W' = V \setminus Q'$，锚点 $L_0$ 最小修复代价函数定义为使全局结构约束与非锚点 $\tau$-盒约束同时满足所需修改的最少锚点数：$$e_{Q'}^{L_0}(W') := \min_{x \in \mathcal{F}_{\mathrm{struct}}} \left\{ \sum_{q \in Q'} \mathbb{I}(x_q \neq s_q) \;\middle|\; x_w \in I_\tau(s_w),\ \forall w \in W' \right\},$$其中指示函数 $\mathbb{I}(x_q \neq s_q) \in \{0, 1\}$，且遵循最优化惯例 $\min \emptyset := +\infty$。等价地，记被修改的锚点子集为 $M \subseteq Q'$，则有：$$e_{Q'}^{L_0}(W') = \min \left\{ |M| \;\middle|\; M \subseteq Q',\ \exists x \in \mathcal{F}_{\mathrm{struct}} \text{ s.t. } \begin{cases} x_q = s_q, & \forall q \in Q' \setminus M, \\ x_q \in [0, 1], & \forall q \in M, \\ x_w \in I_\tau(s_w), & \forall w \in W' \end{cases} \right\}.$$在此基础上，给定非负整数暴露预算 $\delta \in \mathbb{Z}_{\ge 0}$，论文第 4.5 节定义的最小撤回问题（Minimum-Cardinality Retraction Problem）形式化为两层组合优化：$$R^* \in \arg\min_{R \subseteq Q} |R| \qquad \text{subject to} \qquad e_{Q \setminus R}^{L_0}(W \cup R) \le \delta. \tag{MR-QARC}$$将内层 $L_0$ 定义展开后，(MR-QARC) 等价于锚点集三互斥划分 $Q = K \sqcup R \sqcup M$（保持原值且冻结的锚点集 $K$、被撤回并转为非锚点的集合 $R$、在剩余展示标签中消耗预算修改的集合 $M$）上的联合可行性优化：$$\min_{K \sqcup R \sqcup M = Q,\ x \in \mathcal{F}_{\mathrm{struct}}} |R| \qquad \text{s.t.} \qquad \begin{cases} |M| \le \delta, \\ x_q = s_q, & \forall q \in K \quad (\text{保留且冻结，区间宽度 } 0), \\ x_r \in I_\tau(s_r), & \forall r \in R \quad (\text{撤回为非锚点，区间宽度 } \le 2\tau), \\ x_m \in [0, 1], & \forall m \in M \quad (\text{预算内自由修复，区间宽度 } 1), \\ x_w \in I_\tau(s_w), & \forall w \in W \quad (\text{原始非锚点，区间宽度 } \le 2\tau). \end{cases} \tag{MR-3Role}$$这一形式化揭示了核心的三态区间嵌套关系：对任意 $q \in Q$，三种角色对应的变量取值区间严格满足 $\{s_q\} \subseteq I_\tau(s_q) \subseteq [0, 1]$。只要 $\tau < \max(s_q, 1 - s_q)$，第二个包含关系就是严格真包含 $I_\tau(s_q) \subsetneq [0, 1]$。换言之，撤回一个节点并非单纯放松约束，而是同时完成两个反向动作：一方面将原冻结约束 $\{s_r\}$ 放松至 $I_\tau(s_r)$，另一方面却永久剥夺了该节点消耗预算进行大幅修正（取值于 $[0, 1]$）的自由度。(注：需对照 MAKE_初稿.md 原文核实内层 $L_0$ 修改节点 $m \in M$ 的定义域是否为 $[0, 1]$；若原文将 $m \in M$ 也限制于 $I_\tau(s_m)$，则 $R$ 与 $M$ 的可行区间完全重合，模型将发生退化。)1.3 非单调性定理：为何现有标准约束删除算法无法直接适用在约束满足（CSP）、布尔可满足性（SAT）及线性规划不可行性诊断领域，几乎全部经典算法——包括 QuickXPlain、最小集合单调谓词框架（MSMP）、Reiter 基于冲突集的极小碰集对偶算法、Bailey-Stuckey 与 Liffiton-Sakallah 的 MUS-MCS 碰集对偶枚举，以及 Amaldi-Pfetsch-Trotter 的 MaxFS / Min-IIS-Cover 分支切割法——都建立在一条不可动摇的基础公理之上：可行性恢复谓词的单调性（Monotonicity / Upward-Closure）。正式地，设全集为 $U$，谓词 $p : 2^U \to \{0, 1\}$ 称为单调的，当且仅当对任意 $X' \subset X'' \subseteq U$ 均有 $p(X') \le p(X'')$（即一旦修正集 $X'$ 恢复了可行性，删除更多约束得到的超集 $X''$ 必然保持可行）。下面严格证明，QARC 的撤回可行性谓词在 $\delta = 0$ 与 $\delta \ge 1$ 下呈现出截然相反的数学性质：定理 1.1（QARC 撤回可行性谓词的单调性二分定理，本报告新结论）
+定义撤回可行性谓词 $P_\delta(R) := \mathbb{I}\!\left(e_{Q \setminus R}^{L_0}(W \cup R) \le \delta\right)$，其中 $R \subseteq Q$。当 $\delta = 0$ 时，$P_0(R)$ 是单调递增谓词（即对任意 $R_1 \subseteq R_2 \subseteq Q$，$P_0(R_1) = 1 \implies P_0(R_2) = 1$）；而对任意 $\delta \in \mathbb{Z}_{\ge 1}$ 与 $\tau \in (0, 1)$，$P_\delta(R)$ 一般为非单调谓词——存在仅含 $\delta + 3$ 个节点的树状 DAG（当 $\delta = 1$ 时仅 4 节点）及嵌套子集链 $\emptyset = R_0 \subset R_1 \subset R_2 \subset \dots$，使得 $e_{Q \setminus R}^{L_0}(W \cup R)$ 沿子集增链先升后降（在 $\delta = 1$ 时呈现 $1 \to 2 \to 1 \to 0$ 的非单调震荡），甚至出现 $1 \to 2 \to +\infty$ 的不可逆不可行崩溃，导致 $P_\delta(R_0) = 1$ 但 $P_\delta(R_1) = 0$。证明：对于 $\delta = 0$ 情形，若 $P_0(R_1) = 1$，则存在 $x \in \mathcal{F}_{\mathrm{struct}}$ 满足 $x_w \in I_\tau(s_w)\ (\forall w \in W \cup R_1)$ 且 $x_q = s_q\ (\forall q \in Q \setminus R_1)$。对任意 $r \in R_2 \setminus R_1$，因 $r \in Q \setminus R_1$，故 $x_r = s_r \in I_\tau(s_r)$（由 $\tau \ge 0$ 及 $s_r \in [0, 1]$ 保证）。同一向量 $x$ 因而同时满足 $W \cup R_2$ 的全部 $\tau$-盒约束与 $Q \setminus R_2$ 的冻结约束，故 $e_{Q \setminus R_2}^{L_0}(W \cup R_2) = 0$，即 $P_0(R_2) = 1$。对于一般 $\delta \ge 1$ 情形，构造含 $\delta + 3$ 个节点的树状 DAG $G$：根节点 $p$ 指向中继节点 $c$，$c$ 指向 $\delta + 1$ 个叶节点 $g_1, \dots, g_{\delta+1}$，令 $Q = V$，$W = \emptyset$，$\tau = 0.05$。设分数 $s_p = 0.8,\ s_c = 0.5,\ s_{g_1} = \dots = s_{g_{\delta+1}} = 0.6$。当 $R = \emptyset$ 时，仅需将中继节点 $c$ 从 0.5 自由修改至 0.6 即满足全部单调约束，故 $e_Q^{L_0}(\emptyset) = 1 \le \delta$，$P_\delta(\emptyset) = 1$。然而，一旦撤回单节点 $R_1 = \{c\}$，$c$ 转为受 $\tau$-盒限制的非锚点 $x_c \in [0.45, 0.55]$，迫使全部 $\delta + 1$ 个叶节点均须降至 $\le 0.55 < 0.6$，从而每个叶节点都必须被修改，得到 $e_{Q \setminus \{c\}}^{L_0}(\{c\}) = \delta + 1 > \delta$，即 $P_\delta(\{c\}) = 0$！特别地，当 $\delta = 1$（4 节点树 $\{p, c, g_1, g_2\}$）时，精确有理数引擎验证了沿增链 $\emptyset \subset \{c\} \subset \{c, g_1\} \subset \{c, g_1, g_2\}$ 的内层 $L_0$ 代价依次为 $1 \to 2 \to 1 \to 0$；若将 $s_c$ 调为 0.1、$s_{g_1} = s_{g_2} = 0.7$（$\tau = 0.05, \delta = 1$），则代价沿同一增链演变为 $1 \to 2 \to +\infty \to +\infty$，因为 $x_c \le 0.15 < 0.65 \le x_{g_1}$ 直接在 $W \cup R$ 内部制造了永久死锁。证毕。这一非单调性带来了决定性的方法学后果：在标准 MSMP 算法（如 QuickXPlain）中，分治递归正确性严格依赖“子集可行则超集可行”的循环不变式（Loop Invariant）；而在基于 Reiter 碰集对偶的 MUS-MCS 或 Min-IIS-Cover 算法中，最优性依赖“每个可行修正集必命中全部极小不可满足核，且放大修正集绝不引入新冲突”的对偶结构。在 QARC 方案 B+D 下，撤回操作不仅可能无法消解原冲突，反而会通过锁紧 $\tau$-盒区间在 $W \cup R$ 中制造原本不存在的新冲突，因此上述标准算法均无法直接套用。1.4 方法流程与功能分工（对应第 3.5 节审查）结合 QARC 的研究定位与第 3.5、4.2、4.4、4.5 节的任务分工，其推理期一致性审计与最小修复系统构成一条四阶段流水线（具体模块命名与实现细节待对照 MAKE_初稿.md 第 3.5 节原文确认）。下图展示了该流水线及变量角色转换状态机，并显式标出了本阶段审稿定位的理论缺口与改进接口。Mermaid从系统功能分工角度审视，第 3.5 节存在两处必须补全的闭环缺陷：首先，当 $e_Q^{L_0}(W) > \delta$ 触发阶段 3 最小撤回时，原设计未处理“原 $L_0$ 修复可行（$e_Q^{L_0} < \infty$）但一切撤回均不可行（$|R^*| = +\infty$）”的异常分支，在真实部署中会导致无解崩溃；其次，第 4.2 节的连续 $L_1$ 暴露预算与第 4.4–4.5 节的离散 $L_0$ 修改次数预算若共用符号 $\delta$（待对照 MAKE_初稿.md 核实是否已用 $\delta_{L_1}, \delta_{L_0}$ 区分），将直接引发审稿人对问题建模严谨性的质疑。第二章：可行性恢复理论与已有工作2.1 跨领域理论谱系全景“给定一个不可行或超出允许代价的约束系统，寻找最小干预以恢复逻辑一致”是横跨运筹优化、逻辑诊断与约束编程、数据库理论以及结构化机器学习四大领域的百年经典问题。尽管各学科术语自成体系（运筹学称为 IIS / RIIS / MaxFS / Elastic Programming，SAT 与 CSP 称为 MUS / MCS / MSMP，诊断学称为 Minimal Diagnosis，数据库理论称为 S-repair / C-repair，统计学习称为 Isotonic Regression / Monotonic Relabeling），其底层组合对偶结构高度相通。下图梳理了从 1902 年 Farkas 引理至 2026 年最新研究的发展脉络。Mermaid2.2 极小（Minimal）与最小（Minimum）的严格区分在不可行系统分析中，将集合包含意义下的极小（Subset-Minimal / Inclusion-Minimal）混同为基数意义下的最小（Minimum-Cardinality / Cardinality-Minimal）是一类常见却致命的概念错误。通俗而言，“极小修正集”意味着这组待删约束里没有任何一条是多余的（少删任意一条都会重新冲突），但它完全可能是一组“绕远路”的笨拙删除方案；而“最小修正集”则是所有可行删除方案中数量绝对最少的那一组。正式地，给定含不可变硬约束背景 $B$ 与可松弛软约束 $S$ 的不可行系统 $B \cup S$，子集 $C \subseteq S$ 称为极小修正子集（Minimal Correction Subset, MCS）（在数据库领域称 S-repair，在模型诊断领域称 Minimal Diagnosis），当且仅当 $B \cup (S \setminus C)$ 可行且对任意真子集 $C' \subsetneq C$ 均有 $B \cup (S \setminus C')$ 不可行。相应地，不可约不可行子系统（Irreducible Infeasible Subsystem, IIS）或极小不可满足子集（MUS）是指自身不可行、但移除其中任意单个约束后即恢复可行的子集。寻找单个 MCS 或单个 IIS/MUS 仅需多项式次数的可行性神谕（Oracle）调用（例如 QuickXPlain 需 $O(k \log(|S|/k))$ 次调用，删除过滤法需 $O(|S|)$ 次 LP 求解）。与之形成鲜明对比的是，子集 $C^* \subseteq S$ 称为基数最小修正子集（Minimum-Cardinality Correction Subset）（对应运筹学的 Min-ULR / Min-IIS-Cover、MaxSAT 的 Smallest MCS 与数据库的 C-repair），当且仅当 $B \cup (S \setminus C^*)$ 可行且对一切可行修正集 $C \subseteq S$ 均满足 $|C^*| \le |C|$。举例来说，在一个星形层级冲突图（1 个低分父类 $p$ 连接 $k$ 个高分叶节点 $c_1, \dots, c_k$）中，$\{p\}$ 与 $\{c_1, \dots, c_k\}$ 同为集合包含意义下的极小修正集（MCS），但前者的基数为 1（基数最小），后者的基数为 $k$（可任意大）。计算基数最小修正集在一般线性系统与命题公式上通常是 NP-hard 且极难近似的。在 QARC 中，最小撤回问题 $R^* \in \arg\min_{R \subseteq Q} |R|$ 追求的是基数最小（Minimum-Cardinality）而非集合包含极小；并且由于 $\delta \ge 1$ 时谓词非单调，英文术语中应明确写作 Minimum-Cardinality Retraction，以避免与 MCS/MUS 文献惯例混淆。2.3 运筹优化、逻辑诊断、数据库修复与层级多标签预测代表性方法深度剖析1. 运筹优化与线性规划不可行性恢复（IIS, RIIS, MaxFS, Elastic Programming, 凸修复）线性系统不可行性诊断的理论源头可追溯至 van Loon (1981) 对不可约不一致线性不等式系统（IIS）的代数刻画，以及 Gleeson 与 Ryan (1990) 通过 Farkas 多面体 $P = \{y \ge 0 : A^\top y = 0,\ b^\top y = -1\}$ 证明的 IIS 与 Farkas 多面体极点支撑集一一对应定理。Chinneck 与 Dravnieks (1991) 提出删除过滤法（Deletion Filter）、加法过滤法与弹性过滤法，奠定了商业 LP 求解器 IIS 诊断模块的基础；Greenberg 与 Murphy (1991) 及 Chakravarti (1994) 构建了不可行后分析（Post-Infeasibility Analysis）的理论体系；Guieu 与 Chinneck (1999) 将 IIS 诊断扩展至混合整数规划；Chinneck (2008) 在其专著《Feasibility and Infeasibility in Optimization》中对此方向作了系统总结。当约束系统区分“不可动硬约束 $A x \le a$”与“可怀疑软约束 $B x \le b$”时，Omer 与 Poss (2021) 引入了相对不可约不可行子系统（Relatively Irreducible Infeasible Subsystem, RIIS），证明 RIIS 对应于 Farkas 多面体在软约束乘子子空间上的投影 $\operatorname{Proj}_z(P)$ 的极点支撑集。该结构与 QARC 中将 DAG 边与 $W$ 盒约束视为硬背景、仅在锚点 $Q$ 内归因冲突的建模高度贴近，唯独不含撤回后转入 $\tau$-盒约束的角色跃迁。将目标转向“删除最少约束以恢复可行性”即得 最大可行子系统（MaxFS） 及其补问题 最小未满足线性关系（Min-ULR） / 最小 IIS 覆盖（Min-IIS-Cover）。Amaldi 与 Kann (1995, 1998) 建立了该问题的奠基复杂度边界：即便限定为三值系数 $\{-1, 0, 1\}$ 的齐次不等式系统，MaxFS[$>$/$\ge$] 仍为 NP-hard，虽可 2-近似但不存在更小常数因子近似；其补问题 Min-ULR[$>$/$\ge$] 至少与最小支配集（Minimum Dominating Set）同难，而 Min-ULR[$=$] 与最小非零变量问题（Min-RVLS）在 $\mathrm{NP} \not\subseteq \mathrm{DTIME}(n^{\mathrm{polylog}(n)})$ 下甚至无法在 $2^{\log^{1-\epsilon} n}$ 因子内近似。在精确算法方面，Amaldi, Pfetsch 与 Trotter (2003) 刻画了 IIS 超图与最小 IIS 覆盖的多面体结构；Pfetsch (2008) 提出动态分离 IIS 切割平面的分支切割（Branch-and-Cut）精确算法；Chinneck (2001) 及其针对稠密矩阵的扩展（2021/2022）发展了高效的弹性规划启发式；Ye 与 Pong (2020) 研究了带集合约束的次梯度 MaxFS 求解；Aanjaneya 与 Nagarakatte (PLDI 2024) 针对含数十亿约束的低维不可行 LP，利用凸包中间表示求解浮点可靠的最大一致解。在连续松弛路径中，Brown 与 Graves (1975) 开创了弹性规划（Elastic Programming），为约束引入非负弹性松弛变量并最小化违背之和，这一范式已成为 IBM CPLEX FeasOpt 与 Gurobi feasRelax 的工业标准。两者均原生支持三类松弛目标：加权 $L_1$ 违背和（LP）、加权 $L_2$ 违背平方和（QP）以及加权 $L_0$ 被松弛约束基数（自动转为 MIP）。此外，Tillmann, Bienstock, Lodi 与 Schwartz (SIAM Review 2024) 系统综述了连续变量基数最小化（$\ell_0\text{-min}$）、基数约束（$\ell_0\text{-cons}$）与基数正则化（$\ell_0\text{-reg}$）的精确 MIP 建模与松弛理论；Barratt, Angeris 与 Boyd (2021) 提出了凸优化问题自动修复（Automatic Repair of Convex Optimization Problems），通过齐次自对偶嵌入与锥规划隐式微分对参数 $\theta$ 做最小凸正则化调整，同时指出了可解参数集为开集导致最优修复不可达等数学病态。2. SAT/CSP、冲突驱动搜索与基于模型诊断（MBD, MUS/MCS, QuickXPlain, IHS/MaxHS）在人工智能逻辑推理中，Reiter (1987) 与 de Kleer 和 Williams (1987) 创立了基于模型的诊断（Model-Based Diagnosis, MBD）。Reiter (1987) 定理 4.4 证明了极小诊断恰好是全部极小冲突集的极小碰集（其原始 HS-树算法的剪枝错误由 Greiner, Smith 与 Wilkerson 1989 修正）。Birnbaum 与 Lozinskii (2003)、Bailey 与 Stuckey (2005) 以及 Liffiton 与 Sakallah (2008) 将其推广为布尔公式与一般约束系统中的 MUS-MCS 极小碰集对偶定理。算法层面，Junker (2004) 提出的分治算法 QuickXPlain 仅需 $O(k \log(n/k))$ 次一致性神谕调用即可返回偏好极小冲突或松弛，其形式化正确性由 Rodler (2022) 完整证明，前提严格要求谓词单调。Marques-Silva 等人 (IJCAI 2013; AIJ 2017) 提出了基于不相交不可满足核、骨干文字与子句集精炼的高效 MCS 提取算法（CLD、ELS、LBX），并将各类极小集搜索统一于 MSMP 理论。针对基数最小修正集（Partial MaxSAT），Davies 与 Bacchus (CP 2011) 的 MaxHS、Moreno-Centeno 与 Karp (Operations Research 2013) 的隐式碰集方法（Implicit Hitting Set, IHS）以及核心引导算法（Morgado et al., 2013）成为求解最小基数修复的主流精确引擎。在交互式修复方向，Senthooran 等人 (CP 2021; Constraints 2023) 提出了以人为中心的可行性恢复（Human-Centred Feasibility Restoration），融合软约束与冲突解释提供用户可操作的模型修复建议。3. 数据库修复与单调趋势修复（CQA, Optimal Repairs, SIGMOD 2026）数据库理论自 Arenas, Bertossi 与 Chomicki (PODS 1999) 提出数据库修复与一致查询回答（Consistent Query Answering, CQA）以来，形成与约束修复高度平行的体系（参见 Bertossi 2011 专著）。按值修改的最小代价修复由 Bohannon, Flaster, Fan 与 Rastogi (SIGMOD 2005) 奠基；按元组删除的基数最优修复（C-repair）复杂度二分定理由 Livshits, Kimelfeld 与 Roy (PODS 2018; ACM TODS 2020) 建立。对 QARC 最具直接竞争警示意义的前沿跨领域工作是 Agmon, Gal, Gilad, Livshits, Mutay, Youngmann 与 Kimelfeld (SIGMOD 2026) 的《Analyzing Deviations from Monotonic Trends through Database Repair》：该文提出聚合序依赖（Aggregate Order Dependency, AOD），用最小删除元组基数 C-repair 精确度量单调趋势偏离，证明了 sum/avg 聚合下的 NP-hardness（Theorem 4.3）以及 max/min/median 下的多项式动态规划算法 CardRepair。当聚合退化为单值点且序结构为 DAG 时，C-repair 直接与 QARC 的方案 A+C1（脱离约束式撤回）同构。4. 层级多标签预测、保序回归与推理期弃权（C-HMCNN, Isotonic Regression, HCC）在计算机视觉与机器学习领域，层级多标签分类（HMC）的经典结构化方法包括 Bi 与 Kwok (ICML 2011) 的树/DAG 层级多标签算法、Deng 等人 (ECCV 2014) 融合包含与互斥关系的 HEX 标签关系图，以及 Giunchiglia 与 Lukasiewicz (NeurIPS 2020) 的 C-HMCNN(h)。C-HMCNN(h) 通过 Max-Constraint Module（$\mathrm{MCM}_A = \max_{B \in D_A} h_B$）与 MCLoss 在训练期强制满足层级单调性，在 20 个真实 HMC 基准（例如 Funcat CELLCYCLE AU(PRC) 达到 0.232 对比基线 $h^+$ 的 0.220，EISEN 达到 0.285 对比 0.262）上取得最优平均排名 1.00。但其依赖端到端重训练，无法免训练地部署于冻结视觉-语言大模型，且极大值向上传播会大面积改动父类分数，不追求最小 $L_0$/$L_1$ 修复。在免训练推理期后处理方向，DAG 保序回归（Isotonic Regression on DAGs） 自 Barlow 等人 (1972) 奠基以来已高度成熟：图闭合与凸代价保序回归可归约为最大流/参数最小割（Picard 1976; Hochbaum & Queyranne 2003）；$L_1$ 加权 DAG 保序回归由 Angelov, Harb, Kannan 与 Wang (SODA 2006) 在 $\Theta(nm + n^2 \log n)$ 时间内求解；Kyng, Rao 与 Sachdeva (NeurIPS 2015) 给出了全 $L_p$ 范数的快速可证算法；而 Stout (2021–2023) 明确建立了 DAG 上 $L_0$ 保序回归（亦称 Distance to Monotonicity / Monotonic Relabeling） 通过违背偏序图（Violator DAG）最大权反链与最小流在多项式时间 $O(\min\{nm, n^\omega\} + \tilde{O}(\hat{m}^{1+o(1)}))$ 内求解的完整框架（结合 Chen 等人 JACM 2025 的近似线性时间最大流/最小费用流算法），并进一步研究了以 $L_1$/$L_\infty$ 为次级准则的 $L_{0,p}$ 词典序优化。另一方面，2024–2026 年兴起的层级选择性分类与共形弃权（NeurIPS 2024 层次选择性分类、ICLR 2025 DAG 结构化共形预测集、den Hengst 等人 2026 的 DAG 层级共形分类 HCC）通过在不确定时回退至高层祖先节点实现推理期弃权，在有限样本下提供统计覆盖保证，但与 QARC 针对单样本连续多标签分数的确定性逻辑修复与对偶证书形成范式互补。2.4 额外输出一：撤回问题与已有方法等价性矩阵下表系统对比 QARC 最小撤回（重点聚焦方案 A+D 与 B+D）与跨领域经典理论在变量操作语义、谓词单调性、复杂度、证书机制及精确等价性方面的异同。已有方法 / 理论框架代表文献优化变量与操作语义目标函数谓词单调性理论复杂度可验证证书机制与 QARC 最小撤回（B+D）的等价性判定MaxFS / Min-ULR / Min-IIS-CoverAmaldi & Kann (1995, 1998); Pfetsch (2008); Chinneck (2008)从线性不等式集 $Ax \le b$ 中彻底删除部分约束最小化删除约束基数（等价最大化可行子集）单调（删约束扩大可行域）一般 NP-hard，Min-ULR 难于 $2^{\log^{1-\epsilon}n}$ 近似IIS 覆盖下界 + 可行解上界；分支切割 VIPR 证明不等价。仅等价于 QARC 方案 A+C1；无法处理 B+D 中撤回节点转入 $\tau$-盒约束及剩余 $\delta$ 预算引发的非单调性RIIS（相对不可约不可行子系统）Omer & Poss (2021)固定硬约束 $Ax \le a$，仅在软约束 $Bx \le b$ 中定位极小冲突核找软约束集中的集合包含极小不可行核单调单个 RIIS 多项式次 LP；全枚举指数级投影 Farkas 多面体 $\operatorname{Proj}_z(P)$ 极点不等价。RIIS 求解单冲突诊断（极小），而非全局基数最小撤回；但可用于加速方案 A+D/A+C 的冲突切割生成MCS / Partial MaxSAT / IHSLiffiton & Sakallah (2008); Marques-Silva et al. (2013); Davies & Bacchus (2011)将软子句标记为“松弛（彻底失效）”，保留硬子句MCS：集合极小；Partial MaxSAT：基数最小单调MCS 单个多项式神谕；最小 MCS 为 NP-hardMUS 碰集下界 + 满足赋值；VeriPB 伪布尔证明仅 $\delta = 0$ 时结构同构。方案 A+D 可编码为硬约束 $\mathcal{F} \cup \{x_v \in I_\tau(s_v)\}$ 下的最小软约束（$x_q=s_q$）松弛；方案 B+D 因非单调与三态角色而不等价QuickXPlain / MSMPJunker (2004); Marques-Silva et al. (2017); Rodler (2022)对满足单调谓词 $p$ 的集合搜索极小支撑子集集合包含极小（字典序偏好）严格要求单调$O(k \log(n/k))$ 次神谕调用每次递归分支的 $p(X)=0/1$ 轨迹不适用于 B+D，且不保基数最小。$\delta \ge 1$ 破坏单调性导致正确性失效；即使 $\delta=0$ 也仅返回极小而非基数最小解弹性规划 / FeasOpt / feasRelaxBrown & Graves (1975); CPLEX / Gurobi引入松弛变量放宽约束或变量界$L_1$ 违背和（LP）、$L_2$ 平方和（QP）或 $L_0$ 基数（MIP）连续松弛恒可行$L_1$/$L_2$ 多项式；$L_0$ 为 NP-hard（MIP）LP/QP 强对偶证书；MIP VIPR 证书部分覆盖。QARC E 层 $L_1$ 修复实质是特定权重的弹性 LP；但标准 FeasOpt 无三态互斥角色 $(K,R,M)$ 与预算耦合 $\sum m_q \le \delta$，需自定义紧 MILP凸优化自动修复Barratt, Angeris & Boyd (2021)连续调整问题参数 $\theta$ 使锥规划可解（可行且强对偶达界）最小化连续凸正则项 $r(\theta)$非凸（可解参数集甚至可为开集）非凸罚函数启发式，无全局最优保证无全局最优证书（仅局部残差 $t^\star(\theta)=0$）不等价。聚焦连续参数微调且为启发式，不提供组合基数最小撤回与可验证下界基于模型诊断（MBD）Reiter (1987); de Kleer & Williams (1987); Greiner et al. (1989)声明组件异常 $\mathrm{Ab}(c)=1$ 使系统描述与观测一致极小诊断（集合包含）或最小基数诊断单调（假设无故障模式约束）极小碰集问题为 NP-hard极小冲突集集合与碰集树A+D 等价于带故障行为模式（Behavioral Modes）的诊断：组件异常时并非无约束，而是退化为 $\tau$-带行为模式；B+D 进一步引入“$\delta$ 个自由修复名额”数据库修复（CQA / S-repair / C-repair）Arenas et al. (1999); Livshits et al. (2020); Agmon et al. (SIGMOD 2026)删除元组（Subset/C-repair）或修改属性值（Value Repair）删除元组数最小或值修改代价最小删除单调依依赖类呈 P / NP-hard 二分；AOD sum/avg NP-hard动态规划表 / 冲突超图顶点覆盖下界A+C1 与单调依赖 C-repair 高度同构；但数据库元组删除使其彻底消失，不存在 QARC 撤回后留驻图中的 $\tau$-盒残留约束DAG $L_0$/$L_1$ 保序回归Barlow et al. (1972); Hochbaum & Queyranne (2003); Angelov et al. (2006); Stout (2021–2023)直接修改 DAG 顶点函数值 $f \to g$ 满足 $g_p \ge g_c$最小化 $|g-f|_0$ 或 $|g-f|_1$（及次级 $L_{0,p}$）无撤回机制纯 DAG 上 $L_0$ 与 $L_1$ 均在 P 内（违背图反链/最小流）Dilworth 链覆盖对偶（$L_0$） / 最大流最小割（$L_1$）纯 DAG 下 QARC 内层 $e_Q^{L_0}(W)$ 与 A+D 均可精确归约至此（见第八章）；但标准保序回归不含 E 层互斥约束与方案 B+D 预算耦合层级共形/选择性弃权（HCC）den Hengst et al. (2026); ICLR 2025不确定时用高层祖先替代细粒度叶节点输出预测集满足覆盖率 $1-\alpha$ 下最小化集大小或粒度代价依校准阈值单调搜索受限于非重叠叶覆盖子空间有限样本分布无关统计覆盖保证目标范式互补。HCC 提供概率覆盖保证而非单样本推理期确定性逻辑修复与对偶证书第三章：撤回定义及语义审查3.1 论文文字描述与公式描述的内在矛盾独立审查 QARC 论文关于最小撤回机制的表述时，可见一处显著的内部语义冲突。论文文字描述将其界定为“撤回若干标签，并保持剩余展示标签分数不变”，意味着一旦撤回子集 $R \subseteq Q$ 被隐藏，所有继续向用户展示的剩余锚点 $q \in Q \setminus R$ 必须严格冻结于原分数 $x_q = s_q$，不允许再发生任何变动（等效于剩余锚点修改预算 $\delta_{\mathrm{rem}} = 0$）。然而，论文的数学公式却写为 $R^* \in \arg\min_{R \subseteq Q} |R|$ 满足 $e_{Q \setminus R}^{L_0}(W \cup R) \le \delta$；当 $\delta$ 为正整数时，该公式允许在撤回 $R$ 之后，继续对剩余展示标签执行至多 $\delta$ 次修改（$\delta_{\mathrm{rem}} = \delta$）。仅当系统参数取 $\delta = 0$ 时，上述文字描述与公式描述才彼此等价；而在任意 $\delta \ge 1$ 的预算配置下，二者定义了可行域不同、谓词单调性相反、最优解基数不同、乃至用户交互契约截然不同的两个优化问题。若不彻底统一文字与公式，任何严谨的审稿人都会将其直接判定为建模自相矛盾（Ill-defined formulation）。3.2 四种撤回语义的正交分解与 C1/C2 传递性陷阱为系统厘清撤回机制的设计空间，应将四种方案拆解为两个正交维度：维度一控制剩余展示锚点的修改权限，即方案 A（严格保持剩余锚点分数不变，$\delta_{\mathrm{rem}} = 0$）对比方案 B（允许剩余锚点在预算 $\delta$ 内修复，$\delta_{\mathrm{rem}} = \delta$）；维度二控制被撤回标签的约束角色，即方案 C（被撤回标签完全脱离分数束缚）对比方案 D（被撤回标签转入非锚点集 $W \cup R$，继续受 $\tau$-盒约束 $x_r \in I_\tau(s_r)$ 限制）。这两个维度自然张成四类组合语义：A+C、A+D、B+C 与 B+D。进一步形式化方案 C 时，还必须警惕极易出错的层级传递性分岔（C1 vs. C2 陷阱）：在子语义 C1（约束松弛型脱离）下，被撤回节点 $r \in R$ 仅解除分数锁定与 $\tau$-盒约束，使其在 $[0, 1]$ 内自由取值，但保留原 DAG 蕴含传递闭包（$x_p \ge x_c\ \forall p \succeq_G c$），即即便暂时隐藏“犬科动物”，系统仍保证展示的“动物”分数不低于“哈士奇”；而在子语义 C2（Hasse 图物理删点）下，节点 $r \in R$ 及其全部关联边被直接从原始 Hasse 图中物理移除，若原图未做传递闭包，删去中间节点“犬科动物”就会人为切断“动物 $\ge$ 哈士奇”的本体蕴含链。因此，C2 语义在分类学逻辑上是错误的（Semantically Unsound）；若采用脱离约束语义，必须在传递闭包上定义（即 C1）。3.3 四种语义的六维系统对比下表对上述组合语义（并区分 C1 与 C2）在数学定义、可行性包含关系、理论上下界、计算复杂度、实际应用意义及预期实验行为六个维度上进行全面对比。比较维度方案 A+D（严格锁定 + τ\tauτ-非锚点）方案 B+D（预算修复 + τ\tauτ-非锚点，QARC 现公式）方案 A+C1（严格锁定 + 传递闭包自由脱离）方案 B+C1（预算修复 + 传递闭包自由脱离）方案 A+C2 / B+C2（Hasse 图物理删点）精确数学定义$\min_{R \subseteq Q} |R|$ s.t. $e_{Q \setminus R}^{L_0}(W \cup R) = 0$$\min_{R \subseteq Q} |R|$ s.t. $e_{Q \setminus R}^{L_0}(W \cup R) \le \delta$$\min_{R \subseteq Q} |R|$ s.t. $R$ 自由 $\in [0,1]$，剩余全冻结$\min_{R \subseteq Q} |R|$ s.t. $R$ 自由 $\in [0,1]$，剩余至多改 $\delta$ 个删去 $R$ 及邻接边后在 $G[V \setminus R]$ 上满足 $e \le 0$ 或 $\delta$与 QARC 文稿对应匹配文字描述 + 角色转换规则匹配公式 (MR-QARC)仅文字描述，但抛弃 $\tau$-非锚点语义抛弃文字锁定与 $\tau$-非锚点双约束破坏层级传递性，不推荐可行性包含关系最严苛（最易不可行）：$\mathrm{Feas}(A+D) \subseteq \mathrm{Feas}(B+D) \cap \mathrm{Feas}(A+C1)$中等：$\mathrm{Feas}(A+D) \subseteq \mathrm{Feas}(B+D) \subseteq \mathrm{Feas}(B+C1)$宽松：只要 $W$-$W$ 可行则恒有解（至多撤回全集 $Q$）最宽松（在传递闭语义中）：与原问题可行性完全等价过松：可通过删节点人为绕开原图传递冲突谓词单调性单调（定理 1.1）非单调（$\delta \ge 1$ 时，定理 1.1）单调（等价于 MaxFS / Min-ULR）单调单调（但语义畸变）最优基数上下界（可行时）$e_Q^{L_0}(W) \le |R^*_{A+D}| \le |Q|$（无解时 $+\infty$）$\max(0, e_Q^{L_0} - \delta) \le |R^*_{B+D}| \le \max(0, |Q| - \delta)$（无解时 $+\infty$）恒等式：$|R^*_{A+C1}| \equiv e_Q^{L_0}(W)$恒等式：$|R^*_{B+C1}| \equiv \max(0, e_Q^{L_0}(W) - \delta)$甚至可低于 $e_Q^{L_0}(W) - \delta$（违反下界）纯 DAG 求解复杂度多项式时间 P（强制撤回剪枝 + 二分图匹配，见第八章）紧 MILP 毫秒级可解（纯 DAG 理论归属待严证，含 E 层 NP-hard）多项式时间 P（直接等于 $e_Q^{L_0}(W)$）多项式时间 P（直接取最优 $L_0$ 修改集 $M^*$ 中任意 $|M^*|-\delta$ 项）依图结构而异，具语义错误风险实际 VLM 应用语义“零篡改纯弃权”：对用户展示的分数全部为原始模型输出，且保证隐藏标签未偏离原始分数超 $\tau$“混合修复+弃权”：允许少量展示标签被大幅修复（$\le \delta$ 个），同时隐藏难以在预算内修复的标签且将其留在后台受 $\tau$ 制约等同于把 $L_0$ 修复中所有需改动的标签干脆全部隐藏不展示允许系统将隐藏标签任意篡改至 0 或 1 以迁就剩余标签，存在“通过隐藏作弊”的审计漏洞隐藏中间父类即可容忍“动物 < 哈士奇”，违背本体逻辑预期实验数值趋势撤回率最高、不可恢复率最高，但展示保真度最高（0 修改）撤回率居中，不可恢复率显著低于 A+D，但仍存在不可行案例撤回率严格 $\le$ A+D，恒等于 $e_Q^{L_0}$撤回率最低，无不可行案例（只要 $W$ 自身可行）人为虚低撤回率，实验结论失真已有文献联系带故障行为模式的 MBD；部分软约束松弛具有独特非单调结构的新型组合恢复问题MaxFS / Min-ULR；数据库 C-repair；DAG $L_0$ 保序回归预算截断版 Min-ULR / $L_0$ 保序回归子图诱导删点问题上表同时揭示了一个关键退化现象：在方案 C1 下，被撤回节点 $r \in R$ 的可行区间 $[0, 1]$ 与 $L_0$ 修复中被修改锚点 $m \in M$ 的可行区间 $[0, 1]$ 完全一致，因此必有恒等式 $|R^*_{A+C1}| \equiv e_Q^{L_0}(W)$ 与 $|R^*_{B+C1}| \equiv \max(0, e_Q^{L_0}(W) - \delta)$。也就是说，一旦采用脱离语义 C1，最小撤回问题就会完全退化为 $e_Q^{L_0}(W)$ 的平凡推论，不产生任何独立的新优化结构；恰恰是方案 D（被撤回标签转入受 $\tau$ 限制的非锚点 $W \cup R$）赋予了 QARC 最小撤回问题非平凡的数学深度与审计防作弊价值。3.4 最小数值分离反例与可视化分析为以精确数值验证四种语义互不等价，我们构造并用精确有理数引擎检验了两个极小反例：第一个是 6 节点 3 对并行 DAG，包含 3 对独立父子边 $(p_i \to c_i)$（$i=1,2,3$），全部为锚点 $Q = V$，$W = \emptyset$，每对原始分数均为 $s_{p_i} = 0.1,\ s_{c_i} = 0.9$（逆序差 0.8），取 $\tau = 0.45,\ \delta = 1$（路径长度为 1，故 C1 与 C2 完全重合）。此时原始 $e_Q^{L_0} = 3$，而四种组合的最优撤回基数严格分离为 B+C = 2 < A+C = 3 < B+D = 4 < A+D = 6。第二个是 4 节点连通链 $r \to a \to b \to c$（$Q = V,\ W = \emptyset$，$s = (0, 0.2, 0.5, 0.8)$，$\tau = 0.25,\ \delta = 1$），其在 Hasse 删点语义下给出 B+C2 = 1 < A+C2 = 2 < B+D = 3 < A+D = $+\infty$，而在保持传递性的 C1 下为 B+C1 = 2 < A+C1 = 3 = B+D < A+D = $+\infty$，清晰凸显了 C2 破坏传递性及 A+D 与 B+D 在可行性上的本质差异。从上图可直观看出方案 D 导致撤回数量成倍增长的深层机理：一旦父子逆序差 0.8 超过单节点 $\tau$ 移动上限 0.45（但仍满足 $0.8 \le 2\tau = 0.9$），仅撤回父子中的单个节点无法弥补 0.8 的鸿沟，必须将父子成对同时撤回，由父节点上浮 0.45 与子节点下沉 0.45 共同闭合冲突。因此 6 节点反例中 B+D 需要撤回 4 个节点，恰好是 B+C（2 个节点）的两倍；而底部轨迹图则直观呈现了单节点撤回 $R = \{c\}$ 如何因剥夺大幅修正权限而使 1 处局部冲突扩散成 2 处超预算违背。3.5 面向当前论文的最优语义定义建议综合理论严谨性、审计防作弊价值与算法可解性，建议论文采纳主次双轨语义定义并彻底修正图文描述：以方案 B+D（预算耦合 + 撤回转为 $\tau$-非锚点）作为主定义，重写文字描述使其严格匹配公式 (MR-QARC)——因为方案 C1 会使最小撤回退化为 $e_Q^{L_0}(W)$ 的平凡推论，而方案 D 既保持了隐藏标签对原始 VLM 分数的 $\tau$-保真度，又在预算治理框架下显著降低了不可恢复率；同时将方案 A+D 显式单列为“零展示修改纯弃权特例（$\delta = 0$）”，满足医疗等高风险场景中“绝不篡改向用户呈现的任何分数”的审计需求，并利用其单调性与纯 DAG 多项式可解性（第八章）充实算法谱系。此外，无论采用 B+D 还是 A+D，均必须在定义中显式允许无解输出 $|R^*| = +\infty$ 并配套工程降级协议。第四章：最小撤回上下界证明论文第 4.5 节声称最小撤回基数满足区间界：$$e_Q^{L_0} - \delta \;\le\; |R^*| \;\le\; |Q| - 1, \tag{Claim-4.5}$$且在有限实验中观察到等式 $|R^*| = e_Q^{L_0} - \delta$ 频繁成立（具体实验数据待对照 MAKE_初稿.md 第 4.5 节原文核实）。本章对照十项边界核查要求进行逐条严审与定理重构。4.1 逐项核查十项边界条件与前置假设$\delta$ 的取值范围：在 $L_0$ 计数语义下，必须显式限定 $\delta \in \mathbb{Z}_{\ge 0}$。若 $\delta < 0$ 则恒无解；若 $\delta \ge e_Q^{L_0}(W)$ 则无需撤回（$|R^*| = 0$），此时 $e_Q^{L_0} - \delta \le 0$ 变为平凡非正值。更为关键的是，当 $\delta = 0$ 时，上界 $|R^*| \le |Q| - 1$ 即便在存在可行撤回时也会被严格打破（可取 $|R^*| = |Q|$）。$Q$ 是否必须非空：必须要求 $|Q| \ge 1$。若 $Q = \emptyset$ 且 $W$ 可行，则 $|R^*| = 0$，但右端 $|Q| - 1 = -1$，立即产生 $0 \le -1$ 的逻辑谬误。分母事件是否必要且充分：记触发撤回的分母事件为 $\mathcal{D} := \{\delta < e_Q^{L_0}(W) < \infty\}$（原问题存在可行 $L_0$ 修复但超出预算 $\delta$）。$\mathcal{D}$ 对保证下界严格为正（$e_Q^{L_0} - \delta \ge 1$）及避免 $\infty - \delta$ 未定义是必要的，但绝非最小撤回可行的充分条件——在随机 DAG 审计中，严格落入分母事件 $\mathcal{D}$ 的实例仍有 48.4% 满足 $|R^*| = +\infty$。被撤回变量的区间约束：被撤回节点 $r \in R$ 被强制施加硬盒约束 $x_r \in I_\tau(s_r) = [\max(0, s_r - \tau), \min(1, s_r + \tau)]$。仅当 $\tau \ge \max_{q \in Q} \max(s_q, 1 - s_q)$（特别是 $\tau = 1$）时，方案 D 才退化为方案 C1；对一切实际 $\tau \in (0, 1)$，该区间约束严格收紧可行域。锚点重新成为非锚点后的可行性：即便原 $W$ 内部完全一致，将 $R$ 并入 $W \cup R$ 后仍可能在两处诱发死锁：其一是 $R$ 内部存在 $r_1 \succeq_G r_2$ 满足 $u_{r_1} < \ell_{r_2}$（等价于 $s_{r_2} - s_{r_1} > 2\tau$）；其二是 $R$ 与 $W$ 之间出现 $w \succeq_G r$ 且 $u_w < \ell_r$，或 $r \succeq_G w$ 且 $u_r < \ell_w$。上述任一冲突都会使 $e_{Q \setminus R}^{L_0}(W \cup R) = +\infty$。原问题不可行的情况（$e_Q^{L_0}(W) = +\infty$）：若原问题在 $(W, \tau)$ 下已不可行，因对任意 $R \subseteq Q$ 均有 $W \subseteq W \cup R$，非锚点硬约束单调增加，故对一切 $R \subseteq Q$ 恒有 $e_{Q \setminus R}^{L_0}(W \cup R) = +\infty$，撤回绝不可能恢复可行性。是否存在更紧的上下界：存在。第 4.3 节新证明的紧致上界 $|R^*| \le \max(0, |Q| - \delta)$ 在可行前提下，对 $\delta \ge 2$ 严格优于 $|Q| - 1$，且在 $\delta = 0$ 时修正了原上界错误；下界方面亦可通过顶点不相交大间隙违背对（$s_c - s_p > \tau$）进一步收紧（第 4.2 节）。是否存在匹配上下界的特定条件：存在。第 4.4 节给出等式 $|R^*| = e_Q^{L_0}(W) - \delta$ 成立的精确充要条件（定理 4.3），且上界 $|R^*| = \max(0, |Q| - \delta)$ 亦在显式数值反例上达到紧致。何时有 $|R^*| = e_Q^{L_0}(W) - \delta$：当且仅当原问题存在至少一个 $L_0$-最优修复 $(M^*, x^*)$，其中至少有 $e_Q^{L_0}(W) - \delta$ 个被修改锚点的修复位移不超过 $\tau$。该等式能否在一般 DAG 上成立：不能。即便在 2 节点或 4 节点极简 DAG 上也会被反例直接证伪。4.2 下界的严格证明与失效边界定理 4.1（最小撤回通用下界定理，已有主张的严格条件化证明）对任意结构可行域 $\mathcal{F}_{\mathrm{struct}}$（涵盖纯 DAG 及一般 E 层线性约束）、任意 $V = Q \sqcup W$、$\tau \in [0, 1]$ 及 $\delta \in \mathbb{Z}_{\ge 0}$，在方案 B+D、方案 A+D（$\delta = 0$）及方案 B+C1 下，只要 $e_Q^{L_0}(W) < \infty$，均有：$$|R^*| \;\ge\; \max\!\big(0,\ e_Q^{L_0}(W) - \delta\big)$$（约定无可行撤回时 $|R^*| = +\infty$，不等式在广义实数轴上自然成立；若 $e_Q^{L_0}(W) = +\infty$，则 $|R^*| = +\infty$，不应写作有限差值 $e_Q^{L_0} - \delta$）。证明：若不存在可行撤回，则 $|R^*| = +\infty$，结论显然成立。否则设 $R \subseteq Q$ 为任意可行撤回，由向量 $x^* \in \mathcal{F}_{\mathrm{struct}}$ 与实际修改锚点集 $M := \{q \in Q \setminus R : x^*_q \neq s_q\}$（$|M| \le \delta$）见证，且满足 $x^*_w \in I_\tau(s_w)\ (\forall w \in W \cup R)$ 及 $x^*_q = s_q\ (\forall q \in Q \setminus (R \cup M))$。将同一向量 $x^*$ 视为原始 $L_0$ 问题（锚点 $Q$、非锚点 $W$）的候选解：首先 $x^* \in \mathcal{F}_{\mathrm{struct}}$；其次因 $W \subseteq W \cup R$，所有原非锚点均满足 $x^*_w \in I_\tau(s_w)$；最后因 $R \cap M = \emptyset$ 且对一切 $q \notin R \cup M$ 均有 $x^*_q = s_q$（而对 $r \in R$ 满足 $x^*_r \in I_\tau(s_r) \subseteq [0, 1]$），$x^*$ 在原始锚点集 $Q$ 上至多改动了 $R \cup M$ 中的节点。由 $e_Q^{L_0}(W)$ 的极小性立得：$$e_Q^{L_0}(W) \;\le\; \sum_{q \in Q} \mathbb{I}(x^*_q \neq s_q) \;\le\; |R \cup M| = |R| + |M| \;\le\; |R| + \delta.$$移项并结合 $|R| \ge 0$ 得 $|R| \ge \max(0, e_Q^{L_0}(W) - \delta)$，对一切可行 $R$ 取最小值即证。$\square$失效边界与更紧组合下界：需要强调的是，在 Hasse 物理删点语义 C2 下，因 $x^*$ 不再满足原图全部传递约束，上述下界可被直接击穿（例如 4 节点链上 $e_Q^{L_0} - \delta = 2$ 但 $|R^*_{B+C2}| = 1$）。相反，在方案 B+D 下，若记锚点上的大间隙违背图 $H_\tau := \{(p, c) \in Q^2 : p \succ_G c,\ s_c - s_p > \tau\}$ 中存在 $k$ 条顶点不相交的大间隙违背边，由于其中任意一条边若未消耗 $\delta$ 预算（即两端均不在 $M$ 中），则仅撤回单端绝不可行、必须父子两端同时撤回，故至多 $\delta$ 条边可由 $M$ 化解，其余至少 $k - \delta$ 条边各贡献 2 次撤回，立得严格更紧的下界 $|R^*| \ge 2 \max(0, k - \delta)$！4.3 上界反证与更紧上界新定理的证明论文声称的 $|R^*| \le |Q| - 1$ 存在两类实质错误，以下由精确有理数反例证伪：反例 4.1（满足分母事件却彻底无解，$|R^*| = +\infty$）：取 2 节点 DAG $p \to c$，$Q = \{p, c\}, W = \emptyset, s_p = 0.1, s_c = 0.9, \tau = 0.1, \delta = 0$。原问题改 $p \to 0.9$ 得 $e_Q^{L_0} = 1 > \delta = 0$，但 $Q$ 的全部 4 个子集均无法满足约束（即使全撤 $R = \{p, c\}$ 亦有 $x_p \le 0.2 < 0.8 \le x_c$），故 $|R^*| = +\infty$。类似地，当 $\delta = 1 > 0$ 时，取两对并行边 $(p_1 \to c_1), (p_2 \to c_2)$（$s_{p_i} = 0.1, s_{c_i} = 0.9, \tau = 0.1$），$e_Q^{L_0} = 2 > 1$，全部 16 个撤回子集仍恒无解（$|R^*| = +\infty$）。反例 4.2（存在可行解，但 $|R^*| = |Q| > |Q| - 1$）：将上述 2 节点反例的 $\tau$ 放宽至 0.45（仍取 $\delta = 0$）。此时 $R = \{p, c\}$ 可行（取 $x_p = x_c = 0.45 \in [0, 0.55] \cap [0.45, 1]$），而任何单节点撤回均不可行，故唯一最优撤回满足 $|R^*| = 2 = |Q| > |Q| - 1 = 1$。若 $W \neq \emptyset$（例如 $w \to q_1, w \to q_2$，$W = \{w\}, Q = \{q_1, q_2\}, s_w = 0.1, s_{q_1} = s_{q_2} = 0.9, \tau = 0.1, \delta = 0$），甚至在脱离语义 A+C1 下也必须撤回全部 $Q$，即 $|R^*_{A+C1}| = 2 = |Q| > |Q| - 1$。原论文误判上界的根源在于隐含了“留剩 1 个锚点则单点不会自我冲突”的错误直觉，忽略了撤回节点转为 $\tau$-非锚点后的残留冲突、原非锚点集 $W$ 的外部冲突以及 E 层单点界约束。以下我们建立修正后既绝对正确又严格更紧的新上界定理：定理 4.2（最小撤回紧致上界定理，本报告新结论）对任意结构可行域 $\mathcal{F}_{\mathrm{struct}}$、任意 $V = Q \sqcup W$、$\tau \in [0, 1]$ 及 $\delta \in \mathbb{Z}_{\ge 0}$，在方案 B+D 下，若最小撤回问题可行（即存在至少一个 $R_0 \subseteq Q$ 使 $e_{Q \setminus R_0}^{L_0}(W \cup R_0) \le \delta$），则必有：$$|R^*| \;\le\; \max\!\big(0,\ |Q| - \delta\big).$$特别地，当可行撤回存在且 $\delta \ge 1,\ |Q| \ge 1$ 时自动推得 $|R^*| \le \max(0, |Q| - \delta) \le |Q| - 1$；而当 $\delta = 0$ 时紧致上界为 $|Q|$，不可压缩至 $|Q| - 1$。证明：设 $R_0 \subseteq Q$ 为任意可行撤回，由向量 $x^* \in \mathcal{F}_{\mathrm{struct}}$ 及实际修改集 $M_0 := \{q \in Q \setminus R_0 : x^*_q \neq s_q\}$（$|M_0| \le \delta$）见证。若 $|R_0| \le \max(0, |Q| - \delta)$，结论已证。否则 $|R_0| > |Q| - \delta$，即 $|Q \setminus R_0| = |Q| - |R_0| < \delta$，说明修改预算存在正富余 $\Delta := \delta - |M_0| \ge \delta - |Q \setminus R_0| = |R_0| - (|Q| - \delta) \ge 1$。从 $R_0$ 中任取基数为 $k := \min(|R_0|, \Delta)$ 的子集 $S \subseteq R_0$，构造新撤回集 $R_1 := R_0 \setminus S$。验证原向量 $x^*$ 对 $R_1$ 的可行性：因 $W \cup R_1 \subseteq W \cup R_0$，所有 $w \in W \cup R_1$ 仍满足 $x^*_w \in I_\tau(s_w)$；而对新展示锚点集 $Q \setminus R_1 = (Q \setminus R_0) \cup S$，一切满足 $x^*_q \neq s_q$ 的节点均落于 $M_0 \cup S$（且对 $q \in S \subseteq R_0$ 有 $x^*_q \in I_\tau(s_q) \subseteq [0, 1]$），其总数满足 $|M_0 \cup S| = |M_0| + k \le |M_0| + \Delta = \delta$。故 $R_1$ 可行，且：$$|R_1| = |R_0| - \min(|R_0|, \delta - |M_0|) \;\le\; \max\!\big(0,\ |R_0| - (\delta - |Q \setminus R_0|)\big) = \max\!\big(0,\ |Q| - \delta\big).$$由此即得 $|R^*| \le |R_1| \le \max(0, |Q| - \delta)$。紧致性由反例 4.2（$\delta = 0, |Q| = 2, |R^*| = 2$）与第 3.4 节 4 节点连通链（$\delta = 1, |Q| = 4, |R^*| = 3 = |Q| - \delta$）直接见证。$\square$4.4 等式成立的精确充要条件及随机 DAG 蒙特卡洛审计为了精确回答“何时严格出现 $|R^*| = e_Q^{L_0}(W) - \delta$”，我们给出如下充要刻画：定理 4.3（下界紧致等式 $|R^*| = e_Q^{L_0}(W) - \delta$ 的精确充要条件，本报告新结论）假定满足分母事件 $\delta < e_Q^{L_0}(W) < \infty$。在方案 B+D 下，$|R^*| = e_Q^{L_0}(W) - \delta$ 成立，当且仅当原始 $L_0$ 修复问题存在至少一个最优修复方案 $(M^*, x^*)$（满足 $|M^*| = e_Q^{L_0}(W)$），使得 $M^*$ 中至少有 $e_Q^{L_0}(W) - \delta$ 个被修改锚点的修复位移不超过 $\tau$：$$\exists \text{ 最优 } L_0 \text{ 修复 } (M^*, x^*) \quad \text{s.t.} \quad \left|\left\{ q \in M^* : |x^*_q - s_q| \le \tau \right\}\right| \;\ge\; e_Q^{L_0}(W) - \delta. \tag{IFF-Eq}$$证明：充分性（$\Leftarrow$）：设 $(M^*, x^*)$ 满足 (IFF-Eq)。从 $\{q \in M^* : |x^*_q - s_q| \le \tau\}$ 中任取大小为 $e_Q^{L_0}(W) - \delta$ 的子集 $R$，记 $M' := M^* \setminus R$（则 $|M'| = \delta$）。对所有 $r \in R$ 有 $x^*_r \in I_\tau(s_r)$，对所有 $w \in W$ 有 $x^*_w \in I_\tau(s_w)$，对所有 $q \in (Q \setminus R) \setminus M' = Q \setminus M^*$ 有 $x^*_q = s_q$，故 $x^*$ 见证 $e_{Q \setminus R}^{L_0}(W \cup R) \le |M'| = \delta$，从而 $|R^*| \le |R| = e_Q^{L_0}(W) - \delta$，结合定理 4.1 立得等式。必要性（$\Rightarrow$）：设 $|R^*| = e_Q^{L_0}(W) - \delta$，由向量 $x^*$ 与剩余修改集 $M' := \{q \in Q \setminus R^* : x^*_q \neq s_q\}$（$|M'| \le \delta$）见证。由于 $x^*$ 是原问题的可行解且实际改动锚点集 $M^*_{\mathrm{true}} := \{q \in Q : x^*_q \neq s_q\} \subseteq R^* \cup M'$，有不等式链：$$e_Q^{L_0}(W) \;\le\; |M^*_{\mathrm{true}}| \;\le\; |R^*| + |M'| \;\le\; \big(e_Q^{L_0}(W) - \delta\big) + \delta = e_Q^{L_0}(W).$$全链取等直接推出 $M^* := M^*_{\mathrm{true}} = R^* \sqcup M'$ 为原问题的 $L_0$-最优修复，且 $R^*$ 中全部 $e_Q^{L_0}(W) - \delta$ 个节点均因满足非锚点盒约束而满足 $|x^*_r - s_r| \le \tau$，故 (IFF-Eq) 成立。$\square$我们在 300 个随机 DAG（其中 121 个满足分母事件）上以精确有理数穷举独立检验了定理 4.3，121 个实例中失配数为 0（完全吻合）。进一步地，我们在 1,000 个随机 DAG（节点数 3–6，边密度 0.45，分数从 $\{0, 0.1, \dots, 1.0\}$ 均匀采样，$\tau \in \{0.1, 0.2, 0.3\}$，$\delta \in \{0, 1\}$）上对原论文区间界与等式假说进行了蒙特卡洛精确有理数审计。在全部 1,000 个实例中，70 个初始即不可行（$e_Q^{L_0} = \infty$），523 个无需撤回（$e_Q^{L_0} \le \delta$），407 个严格落入分母事件 $\delta < e_Q^{L_0}(W) < \infty$。审计分布如下图所示：这一审计清楚地解释了为何在有限 VLM 数据集实验中容易产生“$|R^*| = e_Q^{L_0} - \delta$ 恒成立”的错觉：当视觉-语言模型的校准分数仅产生轻微层级违背（多数违背对分数差落入 $\tau$ 之内）或实验设置了较宽的 $\tau$ 时，定理 4.3 的充要条件 (IFF-Eq) 会在大部分样本上自然成立。然而在一般 DAG 以及模型出现严重跨层幻觉（大逆序差 $> \tau$）的危险工况下，等式不仅严格失效，撤回本身甚至可能大规模无解。第五章：线性规划及对偶推导本章对应论文第 4.2 节（一般 E 层 LP 及对偶证书），从原始非光滑绝对值优化目标出发，完整推导标准线性规划与拉格朗日对偶，并逐项核验变量、盒界、符号约定及预算不可行性充要条件。5.1 一般 E 层 L1 最小修复问题的原始建模与标准 LP 转化给定层级 DAG $G = (V, E)$、原始分数 $s \in [0, 1]^{|V|}$、锚点集 $Q$、非锚点集 $W = V \setminus Q$、非锚点预算 $\tau \in [0, 1]$ 及一般 E 层线性不等式约束 $E_{\mathrm{mat}} x \le e_{\mathrm{rhs}}$，一般 E 层 $L_1$ 最小修复问题为：$$\min_{x \in \mathbb{R}^{|V|}} \sum_{q \in Q} |x_q - s_q| \qquad \text{s.t.} \qquad \begin{cases} x_c - x_p \le 0, & \forall (p, c) \in E, \\ E_{\mathrm{mat}} x \le e_{\mathrm{rhs}}, \\ \ell_v \le x_v \le u_v, & \forall v \in V, \end{cases} \tag{P-NL}$$其中锚点盒界为 $[\ell_q, u_q] = [0, 1]\ (\forall q \in Q)$，非锚点盒界为 $[\ell_w, u_w] = [\max(0, s_w - \tau), \min(1, s_w + \tau)]\ (\forall w \in W)$。为消除绝对值项，对每个锚点 $q \in Q$ 引入连续上镜图（Epigraph）辅助变量 $t_q \in \mathbb{R}$，定义合并决策向量 $z := \begin{bmatrix} x \\ t \end{bmatrix} \in \mathbb{R}^{n}$（$n = |V| + |Q|$）与线性目标向量 $c := \begin{bmatrix} \mathbf{0}_{|V|} \\ \mathbf{1}_{|Q|} \end{bmatrix} \in \mathbb{R}^n$。要使拉格朗日对偶严格具有论文形式 $A^\top \lambda = -c,\ \lambda \ge 0$，必须保持 $z \in \mathbb{R}^n$ 为完全无约束自由变量，并将所有变量上下界作为显式行纳入不等式系统 $A z \le b$。具体地，约束矩阵 $A \in \mathbb{R}^{m \times n}$ 与右端向量 $b \in \mathbb{R}^m$（总行数 $m = 4|Q| + |E| + m_E + 2|V|$）由七个分块组成：约束分块编号约束物理含义不等式表达式（统一写作 ≤\le≤）行数对应对偶变量及符号关键边界说明块 1（上镜图上界）$x_q - s_q \le t_q$$x_q - t_q \le s_q,\ \forall q \in Q$$|Q|$$\alpha^+ \in \mathbb{R}_{\ge 0}^{|Q|}$当 $x_q > s_q$ 时紧致块 2（上镜图下界）$s_q - x_q \le t_q$$-x_q - t_q \le -s_q,\ \forall q \in Q$$|Q|$$\alpha^- \in \mathbb{R}_{\ge 0}^{|Q|}$当 $x_q < s_q$ 时紧致块 3（DAG 层级单调）$x_p \ge x_c$$x_c - x_p \le 0,\ \forall (p, c) \in E$$|E|$$\beta \in \mathbb{R}_{\ge 0}^{|E|}$有向边关联矩阵 $B_E x \le 0$块 4（一般 E 层约束）互斥 / 逻辑线性约束$E_{\mathrm{mat}} x \le e_{\mathrm{rhs}}$$m_E$$\gamma \in \mathbb{R}_{\ge 0}^{m_E}$如 $x_a + x_b \le 1$；等式拆为双不等式块 5（分数下界）$x_v \ge \ell_v$$-x_v \le -\ell_v,\ \forall v \in V$$|V|$$\mu^- \in \mathbb{R}_{\ge 0}^{|V|}$必须显式入行，不可隐藏于求解器 API块 6（分数上界）$x_v \le u_v$$x_v \le u_v,\ \forall v \in V$$|V|$$\mu^+ \in \mathbb{R}_{\ge 0}^{|V|}$必须显式入行，否则破坏 $A^\top \lambda = -c$块 7（辅助变量显式界）$0 \le t_q \le \bar{t}_q$$-t_q \le 0,\quad t_q \le \bar{t}_q,\ \forall q \in Q$$2|Q|$$\eta^-, \eta^+ \in \mathbb{R}_{\ge 0}^{|Q|}$取 $\bar{t}_q := \max(s_q, 1-s_q) \le 1$，为第 7 章安全对偶界所必需需要特别说明，块 7 中 $-t_q \le 0$ 与 $t_q \le \bar{t}_q$ 在精确算术下对最优解完全冗余（块 1 与块 2 相加已自动保证 $t_q \ge 0$，且最优 $t_q^* = |x_q^* - s_q| \le \bar{t}_q$），但显式保留有限上界 $\bar{t}_q \le 1$ 是第 7 章实施 Neumaier-Shcherbina 安全对偶界与 Vorc 左端修复的必要条件——若任由 $t_q$ 上界为 $+\infty$，哪怕出现极微小的负对偶残差，安全下界也会立即坍塌为 $-\infty$。由此得到全不等式自由变量标准 LP：$(P_{L_1}):\ \min_{z \in \mathbb{R}^n} c^\top z \text{ s.t. } A z \le b$。5.2 拉格朗日对偶逐项推导与变量符号核验为每一行约束 $(A z - b)_i \le 0$ 引入非负拉格朗日乘子 $\lambda_i \ge 0$，拼接为列向量 $\lambda = [(\alpha^+)^\top, (\alpha^-)^\top, \beta^\top, \gamma^\top, (\mu^-)^\top, (\mu^+)^\top, (\eta^-)^\top, (\eta^+)^\top]^\top \in \mathbb{R}_{\ge 0}^m$。构造拉格朗日函数 $\mathcal{L}(z, \lambda) = c^\top z + \lambda^\top (A z - b) = (c + A^\top \lambda)^\top z - \lambda^\top b$。对自由变量 $z \in \mathbb{R}^n$ 取下确界，仅当 $c + A^\top \lambda = 0$（即 $A^\top \lambda = -c$）时对偶函数有有限值 $-\lambda^\top b$，否则为 $-\infty$。故精确对偶问题为：$$(D_{L_1}) \qquad \max_{\lambda \in \mathbb{R}^m} \; -\lambda^\top b \qquad \text{subject to} \qquad A^\top \lambda = -c, \quad \lambda \ge 0.$$将站定方程 $A^\top \lambda = -c$ 按变量分量展开，清晰可见其物理意义：对应每个辅助变量 $t_q$（$c_{t_q} = 1$），有 $\alpha^+_q + \alpha^-_q + \eta^-_q - \eta^+_q = 1$（当辅助界松弛时即 $\alpha^+_q + \alpha^-_q = 1$，令 $y_q := \alpha^+_q - \alpha^-_q$ 满足 $|y_q| \le 1$，恰好对应绝对值函数的凸共轭定义域）；对应每个分数变量 $x_v$（$c_{x_v} = 0$），有对偶流守恒方程：$$\mathbb{I}(v \in Q)(\alpha^+_v - \alpha^-_v) + \sum_{p:(p,v)\in E} \beta_{p,v} - \sum_{c:(v,c)\in E} \beta_{v,c} + (E_{\mathrm{mat}}^\top \gamma)_v - \mu^-_v + \mu^+_v = 0.$$对偶目标展开为 $-\lambda^\top b = \sum_{q \in Q} (\alpha^-_q - \alpha^+_q) s_q - \gamma^\top e_{\mathrm{rhs}} + \sum_{v \in V} (\mu^-_v \ell_v - \mu^+_v u_v) - \sum_{q \in Q} \eta^+_q \bar{t}_q$。对任意原可行解 $z$ 与对偶可行解 $\lambda$，弱对偶代数链 $c^\top z = (-A^\top \lambda)^\top z = -\lambda^\top (A z) \ge -\lambda^\top b$ 严格成立。当 $(P_{L_1})$ 可行时，因变量落于紧盒内目标有下界 0，由强对偶定理（Gale, Kuhn & Tucker 1951; Schrijver 1986; Bertsimas & Tsitsiklis 1997）存在最优原-对偶解对 $(z^*, \lambda^*)$ 满足零间隙 $c^\top z^* = -\lambda^{*\top} b$ 及互补松弛条件 $\lambda^*_i (b_i - (A z^*)_i) = 0$。由此核实：论文第 4.2 节给出的三式 $A^\top \lambda = -c$、$\lambda \ge 0$、$c^\top z \ge -\lambda^\top b$ 在全部盒界已显式入行的前提下，代数形式与符号方向均完全正确。以具体精确有理数算例手算复核：取 3 节点 E 层图（$r \to a,\ r \to b$ 且互斥 $x_a + x_b \le 1$，$Q = \{r, a, b\},\ W = \emptyset$，$s = (2/5, 7/10, 3/5)$）。其精确原最优解为 $x^* = (1/2, 1/2, 1/2),\ t^* = (1/10, 1/5, 1/10)$，原目标 $c^\top z^* = 2/5 = 0.4$。对应精确有理数对偶最优解仅含 6 个非零乘子：$\alpha^+_r = 1$（$x_r - t_r \le 2/5$）、$\alpha^-_a = 1$（$-x_a - t_a \le -7/10$）、$\alpha^-_b = 1$（$-x_b - t_b \le -3/5$）、$\beta_{r,a} = 1/2$、$\beta_{r,b} = 1/2$、$\gamma_{\mathrm{ex}} = 1/2$。逐分量检验 $A^\top \lambda = -c$：$x_r$ 处 $1 - 1/2 - 1/2 = 0$，$x_a$ 与 $x_b$ 处各为 $-1 + 1/2 + 1/2 = 0$，$t_r, t_a, t_b$ 处全为 $-1$；对偶目标 $-\lambda^\top b = -(2/5 - 7/10 - 3/5 + 1/2) = 2/5$，原对偶间隙严格归零。5.3 显式行约束与盒界对偶乘子遗漏陷阱在现代求解器接口（如 scipy.optimize.linprog(..., method='highs')、Gurobi 或 CPLEX）中，若将盒约束 $\ell_v \le x_v \le u_v$ 经 bounds= 参数传入而非显式写入 $A_{\mathrm{ub}} z \le b_{\mathrm{ub}}$，则真实拉格朗日对偶包含三组非负乘子 $(\lambda_{\mathrm{ub}}, r^-, r^+) \ge 0$，满足 $A_{\mathrm{ub}}^\top \lambda_{\mathrm{ub}} - r^- + r^+ = -c$ 且对偶目标为 $-\lambda_{\mathrm{ub}}^\top b_{\mathrm{ub}} + (r^-)^\top \ell - (r^+)^\top u$。我们通过 SciPy HiGHS 的独立数值复现实验证实了一处高危工程陷阱：对 2 节点实例 $a \to b$（$W = \{a\}, Q = \{b\}, s_a = 0.2, \tau = 0.1$ 即 $x_a \in [0.1, 0.3], s_b = 0.8$），真实最优 $L_1$ 为 0.5（$x_a = x_b = 0.3$）。若使用 bounds= 传参并仅用 lam_ub = -res.ineqlin.marginals 计算 -lam_ub @ b_ub，因遗漏上界乘子 $r^+_{x_a} = 1$（贡献 $-0.3$），错误公式竟然算出 0.8 > 0.5（公然违背弱对偶！），唯有检查 $A_{\mathrm{ub}}^\top \lambda_{\mathrm{ub}} + c = [-1, 0, 0]^\top \neq 0$ 方能立即拦截；补齐 lower.marginals（非负）与 -upper.marginals（取负为非负）后对偶界精确恢复为 0.5。因此，工程实现必须与 Szeider (CP 2026) Vorc 一致，将全部变量上下界作为显式行纳入 $(A, b)$ 并传 bounds=(None, None)，彻底杜绝盒界乘子遗漏与符号错位。5.4 预算不可行性判定条件的充分性与必要性验证为严格判定条件 $A^\top \lambda = -c,\ \lambda \ge 0,\ -\lambda^\top b > \delta$ 能否证明预算不可行，构造带暴露预算约束的增广线性不等式系统：$$(S_\delta): \qquad \tilde{A} z \le \tilde{b}, \qquad \tilde{A} := \begin{bmatrix} A \\ c^\top \end{bmatrix} \in \mathbb{R}^{(m+1) \times n}, \quad \tilde{b} := \begin{bmatrix} b \\ \delta \end{bmatrix} \in \mathbb{R}^{m+1}.$$根据 Farkas 引理第二变体（Farkas 1902; Schrijver 1986 §7.3; Boyd & Vandenberghe 2004 §5.8.3 pp. 261–262; EPFL Theorem 4.4），系统 $(S_\delta)$ 无解，当且仅当存在增广乘子 $\tilde{\lambda} = (\lambda^\top, \lambda_0)^\top \in \mathbb{R}_{\ge 0}^{m+1}$ 满足：$$A^\top \lambda + \lambda_0 c = 0, \qquad \lambda^\top b + \lambda_0 \delta < 0. \tag{Farkas-Aug}$$对照 (Farkas-Aug) 即可得到三条精确审稿结论：第一，精确算术下的充分性严格成立——若 $\lambda$ 精确满足 $\lambda \ge 0,\ A^\top \lambda = -c,\ -\lambda^\top b > \delta$，则取 $\lambda_0 = 1 > 0$，增广向量 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 满足 (Farkas-Aug) 的全部条件，足以证明 $(S_\delta)$ 不可行；第二，总体上并非必要条件——(Farkas-Aug) 包含两个本质不同的不可行分支，只有当基础系统 $\{A z \le b\}$ 本身可行且最优值 $p^*_{L_1} > \delta$ 时才保证存在 $\lambda_0 > 0$ 分支（归一后即论文条件），而当基础系统 $\{A z \le b\}$ 自身结构矛盾（例如 $W$-$W$ 或 E 层规则自相矛盾）时，对偶问题 $(D_{L_1})$ 可能本身也不可行（即根本不存在满足 $A^\top \lambda = -c,\ \lambda \ge 0$ 的 $\lambda$），此时必须依赖 $\lambda_0 = 0$ 的基础 Farkas 射线（$A^\top y = 0,\ y \ge 0,\ b^\top y < 0$）来认证不可行；第三，在未受保护的浮点算术下充分性失效，因为极微小的站定残差 $A^\top \tilde{\lambda} + c \neq 0$ 足以让 $-\tilde{\lambda}^\top b > \delta$ 产生虚假不可行误判（详见第 7.2 节）。第六章：数学证书分类与原始依据6.1 七类数学证书的精确界定与证明边界通俗地讲，数学证书（Certificate / Witness）就是求解器在给出结论的同时附带的一份“极简验算单”，让独立检验者无需重跑复杂的搜索算法，仅做几行初等运算就能确认结果无误。对应论文第 4.4 节，必须严格厘清七类证书的证明边界：可行解证书（Feasible Solution Certificate）：具体变量赋值 $z = (x, t)$，独立核验 $A z \le b$（及 $c^\top z \le \delta$）。它能证明系统可行且真实最优值 $p^* \le c^\top z$，但不能证明 $z$ 全局最优。孤立原始最优解声明（Primal Optimal Solution Claim）：必须警惕的是，在一般线性与组合优化中，孤立的原始解 $z^*$ 本身无法构成独立可检验的最优性证书。仅靠 $z^*$ 只能验证可行性，无法排除存在更优可行解 $z'$ 的可能，必须配合对偶解或完备推导证明。原始-对偶最优性证书（Primal-Dual Optimality Certificate）：有序对 $(z^*, \lambda^*)$，独立核验 $A z^* \le b$、$\lambda^* \ge 0$、$A^\top \lambda^* = -c$ 且 $c^\top z^* = -\lambda^{*\top} b$。在精确算术下，它能严格证明 $z^*$ 全局最优且 $p^* = c^\top z^*$，但不能在多重最优解存在时证明唯一性。对偶下界证书（Dual Lower-Bound Certificate）：仅由对偶可行向量 $\lambda$（$\lambda \ge 0,\ A^\top \lambda = -c$）组成。借助弱对偶（或 VIPR 的线性不等式推理），它能证明对一切可行解恒有 $c^\top z \ge -\lambda^\top b$；但它不能证明下界紧致，也无法单独区分“原问题可行但最优值偏高”与“原问题本身结构不可行”。Farkas 不可行性证书（Farkas Infeasibility Certificate / Dual Ray）：针对线性系统 $M z \le d$，是满足 $y \ge 0,\ M^\top y = 0,\ d^\top y < 0$ 的向量 $y$，由线性组合导出矛盾 $0 \le d^\top y < 0$。它充分且必要地证明 $\{z : M z \le d\} = \emptyset$，但一般不能指出冲突是否不可约（除非 $y$ 是 Farkas 多面体极点，对应单个 IIS），也不能直接确定最小修复集或最小撤回集。$L_0$ 最小性证书（$L_0$-Minimality Certificate）：旨在闭合认证 $e_Q^{L_0}(W) = k^*$。在纯 DAG 单调性下，第八章首次构造了多项式尺寸、$O(|Q|)$ 可独立核验的 Dilworth 链覆盖对偶证书——由不可保留锚点集 $Q \setminus Q_{\mathrm{elig}}$（逐个附带单个冲突非锚点见证 $w_q \in W$）及违背偏序图 $\widehat{P}(Q_{\mathrm{elig}})$ 的不相交链覆盖 $\mathcal{C} = \{C_1, \dots, C_r\}$ 给出精确下界 $|Q \setminus Q_{\mathrm{elig}}| + \sum_i (|C_i| - 1) = k^*$，配合原始解 $x^*$ 即成闭合证明。在一般 E 层下，$L_0$ 最小化为 NP-hard，精确证书需采用 VIPR 分支定界有理推导树 或 VeriPB 伪布尔割平面证明日志（若沿用原穷举法则只能给出指数级子集不可行证书列表）。最小撤回证书（Minimum-Cardinality Retraction Certificate）：旨在闭合认证 $|R^*| = r^*$ 或无解 $|R^*| = +\infty$。对于纯 DAG 方案 A+D（$\delta = 0$），可用第八章算法二生成多项式尺寸的“强制撤回见证 + Dilworth 链覆盖”精确证书；对于非单调方案 B+D 或一般 E 层情形，最规范、紧凑且求解器无关的精确证书是基于第 8.2 节紧 MILP 生成的 VIPR 有理数证书（由 viprchk 独立核验，或由 Vorc 黑盒级联有理化构造）。6.2 核心争议裁决：QARC 的 L1 证书能否直接称为 Farkas 证书独立审稿裁决：不能未经限定地直接将对偶乘子 $\lambda$ 称为“Farkas 证书”；必须严格区分所指向的线性系统并精准命名。原因有三：其一，在数学规划与可信验证权威文献（Cheung, Gleixner & Steffy 2017; Schrijver 1986; Boyd & Vandenberghe 2004）中，Farkas 证书特指满足齐次站定条件 $M^\top y = 0,\ y \ge 0,\ d^\top y < 0$ 的矛盾射线；而 QARC 第 4.2 节的 $\lambda$ 满足的是非齐次对偶约束 $A^\top \lambda = -c$（$c \neq 0$），其在原优化问题 $(P_{L_1})$ 中的真实身份是 LP 弱对偶下界证书（LP Weak-Duality Lower-Bound Certificate），对应 VIPR 中的线性不等式推理 $c^\top z \ge -\lambda^\top b$。其二，仅当系统显式扩展为增广预算可行性系统 $(S_\delta) := \{A z \le b,\ c^\top z \le \delta\}$ 且显式拼入单位乘子 $\lambda_0 = 1$ 形成增广向量 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 时，$\tilde{\lambda}$ 才严格满足 Farkas 不可行性判据 $\tilde{A}^\top \tilde{\lambda} = 0,\ \tilde{\lambda} \ge 0,\ \tilde{b}^\top \tilde{\lambda} < 0$。其三，如第 5.4 节所证，若基础系统 $\{A z \le b\}$ 自身不可行，增广系统的 Farkas 证书属于 $\lambda_0 = 0$ 的基础射线分支，而非 $A^\top \lambda = -c$。因此，论文应将 $\lambda$ 准确称为 "LP Dual Lower-Bound Certificate"（LP 对偶下界证书），将 $-\lambda^\top b > \delta$ 对应的 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 准确称为 "Augmented-System Farkas Certificate for Budget Infeasibility"（增广预算系统的 Farkas 不可行性证书），并将基础矛盾情形单独称为 "Base-System Farkas Ray Certificate"（基础约束系统 Farkas 射线证书）。6.3 原始文献证据摘录与独立评注下表汇总六项奠基性与前沿文献的逐字原始证据、精准定位及独立证据边界分析：证据编号原始文献出处、章节、页码与链接简短英文原文摘录中文翻译独立解释、能证明什么与不能证明什么E-1（LP 最优性证书 vs Farkas 证书）Cheung, Gleixner & Steffy (IPCO 2017 / ZIB Report 16-58), Sec. 1–2, pp. 2–4PDF: https://opus4.kobv.de/opus4-zib/files/6104/ZR-16-58-revised.pdf"A certificate of optimality for an LP is a dual feasible solution whose objective function value matches the optimal value... In the case of checking infeasibility, a Farkas certificate will do... Assuming that all problem data is rational, rational multipliers are sufficient to certify infeasibility or optimality."“LP 的最优性证书是目标值与最优值相匹配的对偶可行解……在检验不可行性时，一个 Farkas 证书即可胜任……假设所有问题数据为有理数，有理数乘子足以认证不可行性或最优性。”能证明：数学规划验证界严格区分对偶可行解（最优性/下界证书）与 Farkas 不可行性证书，并以精确有理数算术为正式认证基石。不能证明：浮点近似对偶解可直接作为有效认证证书。E-2（Farkas 第二变体与强对偶推导）EPFL Discrete Optimization Ch. 4（基于 Schrijver 1986）, Sec. 4.3, Theorem 4.4, pp. 40–41; 参见 Boyd & Vandenberghe (2004), §5.8.3 pp. 261–262PDF: https://www.epfl.ch/labs/disopt/wp-content/uploads/2018/09/chapter04.pdf"Theorem 4.4 (Second variant of Farkas’ lemma). Let $A \in \mathbb{R}^{m \times n}$ and $b \in \mathbb{R}^m$. The system $Ax \le b$ has a solution if and only if for all $\lambda \ge 0$ with $\lambda^T A = 0$ one has $\lambda^T b \ge 0$."“定理 4.4（Farkas 引理第二变体）：设 $A \in \mathbb{R}^{m\times n}$ 且 $b \in \mathbb{R}^m$。系统 $Ax \le b$ 有解，当且仅当对所有满足 $\lambda \ge 0$ 且 $\lambda^\top A = 0$ 的 $\lambda$ 均有 $\lambda^\top b \ge 0$。”能证明：增广系统 $\{Az \le b,\ c^\top z \le \delta\}$ 不可行当且仅当存在 $\tilde{\lambda} = (\lambda, \lambda_0) \ge 0$ 使 $A^\top \lambda + \lambda_0 c = 0$ 且 $b^\top \lambda + \lambda_0 \delta < 0$。不能证明：仅检查 $\lambda_0 = 1$（即 $A^\top \lambda = -c$）即可涵盖基础系统自身不可行（$\lambda_0 = 0$）情形。E-3（MCS/MUS 极小与最小基数区分）Marques-Silva et al. (IJCAI 2013), Sec. 1–2, Def. 1–3, pp. 615–616PDF: https://ijcai.org/proceedings/2013/0098.pdf"Definition 2: $C \subseteq F$ is a Minimal Correction Subset (MCS) iff $F \setminus C$ is satisfiable and $\forall c \in C,\ F \setminus (C \setminus \{c\})$ is unsatisfiable... Thus, a largest MSS represents a solution to the MaxSAT problem, which can also be represented as the smallest MCS."“定义 2：$C \subseteq F$ 是极小修正子集（MCS）当且仅当 $F \setminus C$ 可满足且移除 $C$ 中任意元素均不可满足……因此最大的 MSS 表示 MaxSAT 的解，也可表示为基数最小的 MCS。”能证明：MCS 本质上是集合包含意义下的“极小”，基数“最小”对应复杂度更高的 MaxSAT / Smallest MCS 问题。不能证明：MUS-MCS 碰集对偶可直接推广到非单调角色转换问题。E-4（QuickXPlain 严格依赖单调谓词）Rodler (Artif. Intell. Rev. / arXiv:2001.01835v3, 2022), Sec. 1–2, Def. 1PDF: https://arxiv.org/pdf/2001.01835"Definition 1 (Monotone Property). Let $U$ be the universe and $p: 2^U \to \{0,1\}$... $p$ is a monotone property iff $p(\emptyset)=0$ and $\forall X', X'' \subseteq U: X' \subset X'' \implies p(X') \le p(X'')$."“定义 1（单调性质）：设 $U$ 为全集，$p: 2^U \to \{0,1\}$……$p$ 为单调性质当且仅当 $p(\emptyset)=0$ 且对所有 $X' \subset X''$ 有 $p(X') \le p(X'')$。”能证明：MSMP 与 QuickXPlain 的正确性严格依赖谓词单调性，故 QARC 非单调方案 B+D 不能直接套用 QuickXPlain。不能证明：$\delta = 0$（方案 A+D）亦不单调（A+D 实为单调，但 QuickXPlain 仍仅返回极小而非最小基数解）。E-5（可认证算法与独立检验器原则）McConnell, Mehlhorn, Näher & Schweitzer (Computer Science Review 2011), Sec. 1 & 6, pp. 1, 4–5, 32PDF: https://www.cs.colostate.edu/~rmm/cert11.pdf"A certifying algorithm is an algorithm that produces, with each output, a certificate or witness (easy-to-verify proof) that the particular output has not been compromised by a bug... The usage of certifying algorithms protects not only against incorrect programs, but even against incorrect algorithms."“可认证算法是指随每个输出一并生成证书或见证（易于验证的证明）以证实该特定输出未被缺陷破坏的算法……使用可认证算法不仅防范错误程序，甚至防范错误算法。”能证明：真正的可认证性要求验证器独立于复杂求解器且不信任求解器返回状态码。不能证明：若生成器与验证器共享同一建模脚本或浮点容差漏洞，仍可防范建模错误。E-6（DAG $L_0$ 保序回归违背图反链归约）Stout (arXiv:2107.00251v3, 2023), Sec. 2–3, Theorem 1, pp. 2–5PDF: https://arxiv.org/pdf/2107.00251"Given a DAG $G=(V,E)$ and a weighted function $(f,w)$... an $L_0$ isotonic regression can be found in $O(V(G)+F(n, \hat{m}, U))$ time... Any set of vertices $C \subseteq V$ where $f'(v)=f(v)$ can form an isotonic function iff $C$ is an anti-chain in $\hat{G}$."“给定 DAG $G=(V,E)$ 与加权函数 $(f,w)$……$L_0$ 保序回归可在 $O(V(G)+F(n, \hat{m}, U))$ 时间内求得……保持原值的顶点集合 $C$ 可延拓为保序函数，当且仅当 $C$ 是违背 DAG $\hat{G}$ 中的反链。”能证明：纯 DAG 上的 $L_0$ 一致性最小改动属于 P 类，可通过违背图最大反链与网络流精确求解，无需指数级子集枚举。不能证明：叠加一般 E 层互斥约束后仍保持多项式可解。6.4 额外输出二：证书类型—证明能力对应表证书类型证书数据结构（输入给独立检验器）独立检验的核心数学条件检验时间复杂度该证书能够严格证明什么该证书绝对不能证明什么在 QARC 中的适用环节1. 可行解证书向量 $z = (x, t)$$A z \le b$（及 $c^\top z \le \delta$）$O(\mathrm{nnz}(A))$问题（或预算）可行；真实最优值 $p^* \le c^\top z$$z$ 是全局最优解；无更小修复代价$L_1$ / $L_0$ / 撤回可行分支上界验证2. 孤立原始解仅向量 $z^*$（无对偶或证明树）仅能验证 $A z^* \le b$$O(\mathrm{nnz}(A))$仅能证明可行性与上界（同类型 1）不能独立证明最优性（除非穷举或信任黑盒求解器）不可单独作为最优性证书使用3. 原始-对偶最优性证书对 $(z^*, \lambda^*)$$A z^* \le b,\ \lambda^* \ge 0,\ A^\top \lambda^* = -c,\ c^\top z^* = -\lambda^{*\top} b$$O(\mathrm{nnz}(A))$在精确算术下证明 $z^*$ 全局最优且 $p^* = c^\top z^*$最优解 $z^*$ 的唯一性；整数/非凸原问题最优性第 4.2/4.4 节 E 层 $L_1$ 修复最优性认证4. 对偶下界证书乘子 $\lambda$（加安全盒界 $[\ell_z, u_z]$）$\lambda \ge 0,\ A^\top \lambda = -c$（或 Neumaier-Shcherbina 修正）$O(\mathrm{nnz}(A))$任意可行解均满足 $c^\top z \ge -\lambda^\top b$；若 $> \delta$ 则证预算不可行下界是否紧致；原基础系统 $\{A z \le b\}$ 本身是否可行第 4.2 节 $L_1$ 暴露下界与预算拒否判定5. Farkas 不可行性证书射线 $y$（基础系统）或 $\tilde{\lambda}=(\lambda, 1)$（增广预算系统）$M^\top y = 0,\ y \ge 0,\ d^\top y < 0$$O(\mathrm{nnz}(M))$对应线性不等式系统 $M z \le d$ 无可行解冲突约束集是否不可约（非 IIS 极点）；最小撤回集大小$W$-$W$/E 层结构不可行审计；增广预算拒否6. $L_0$ 最小性证书纯 DAG：$(x^*, Q \setminus Q_{\mathrm{elig}}$ 见证$, \mathcal{C}$ 链覆盖$)$一般 E 层：VIPR / VeriPB 证明文件纯 DAG：校验 $W$-冲突、每条链单调逆序与链不相交、$x^*$ 可行一般 E 层：精确有理数规则回放纯 DAG：$O(|V|+|E|)$一般 E 层：与证明树大小线性精确证明 $e_Q^{L_0}(W) = k^*$（上下界完全闭合）纯 DAG 证书不适用含 E 层互斥约束的模型第 4.4 节 $L_0$ 审计与最小修改次数认证7. 最小撤回证书A+D 纯 DAG：$(R^*, x^*, F$ 见证$, \mathcal{C}$ 链覆盖$)$B+D / E 层：紧 MILP 的 VIPR 证书A+D 纯 DAG：校验强制撤回 $F$ 与链覆盖下界B+D：调用 viprchk 精确有理验证纯 DAG A+D：$O(|V|+|E|)$B+D：与 VIPR 文件大小线性精确证明 $R^*= r^*$ 为全局最小撤回基数（或无解 $第七章：独立验证算法7.1 可认证算法与求解器无关检验的理论基础McConnell, Mehlhorn, Näher 与 Schweitzer (2011) 奠定的可认证算法（Certifying Algorithms）范式指出：现代优化求解器（HiGHS、Gurobi、CPLEX、SCIP 等）包含数十万行复杂的预处理、矩阵缩放、割平面与启发式逻辑，对求解器自身做完备形式化软件验证几乎不可行；真正可靠的路径是求解与验证彻底解耦——求解器生成答案与紧凑证书，而代码极简、逻辑透明、完全不信任原求解器状态码的独立检验器（Independent Checker）直接从原始问题数据独立核验正确性。在精确与可验证数学规划领域，学术界已形成四条高度成熟的技术路线：第一是精确有理数单纯形与迭代精炼，包括 Applegate, Cook, Dash 与 Espinoza (2007) 基于增量精度提升的 QSopt_ex、Gleixner, Steffy 与 Wolter (2016) 及 Gleixner 与 Steffy (2020) 基于有限精度神谕的多项式次调用 LP 迭代精炼（集成于 SoPlex / 精确 SCIP）、Eifler, Nicolas-Thouvenin 与 Gleixner (IJOC 2025) 融合精度提升与迭代精炼将精确 LP 求解失败率降至零，以及 Casablanca, Sidaway, Soudjani 与 Zuliani (2026) 在 Delpi 中建立的容差感知精度提升与 $\delta$-完备原-对偶证书。第二是安全对偶界（Safe Dual Bounding），由 Neumaier 与 Shcherbina (Mathematical Programming 2004) 与 Jansson (SIOPT 2004) 分别独立提出，利用显式有限变量盒界与 IEEE-754 定向舍入（Directed Rounding）或区间算术将任意浮点近似对偶解转化为严格有效的下界，并由 Steffy 与 Wolter (IJOC 2013) 引入精确 MIP 求解。第三是独立有理证明格式与黑盒级联有理化，包括 Cheung, Gleixner 与 Steffy (IPCO 2017) 的 VIPR 及独立检验器 viprchk（后由 Eifler & Gleixner 2023, 2024 扩展至安全 Gomory 割验证）、Gocht, McCreesh 与 Nordström (2020) 的伪布尔割平面证明检验器 VeriPB，以及最新突破 Szeider (CP 2026) 的 Vorc——后者把商业浮点 ILP 求解器当作黑盒神谕，通过 13 级分母上界 $D \in \{10^6, 10^7, \dots, 10^{18}\}$ 的级联有理化（Cascaded Rationalization）+ 显式变量界左端修复（LHS Repair），无需精确 LP 求解器即可构造 viprchk 可验的精确有理 VIPR 证书，在 69 个生成基准实例上证书尺寸较精确 SCIP 平均缩小 14.4×（97% 胜率）。第四是定理证明器形式化内核，如 Allamigeon 与 Katz (2018) 在 Coq 中形式化单纯形法与 Farkas 引理 以及 Parsert (2024) 在 Isabelle/HOL 中形式化有理 LP 对偶，配合 Klotz (2014) 对工业病态 LP 数值不稳定的系统诊断框架。7.2 浮点优化器的实证失效与虚假认证攻击构造浮点误差绝非罕见的理论极端情形。Hoen 与 Gleixner (CPAIOR 2025) 对主流学术求解器 SCIP 开展了迄今最系统的精确有理数事后决策审计（逐叶检验整数可行接受、LP 不可行宣布及界剪枝决策）：在常规基准集 FPEasy（57 个实例）上，虽有 55 个实例完全正确（96.5%），但仍有 2 个实例出现对偶数值失效——其中 dano3-4 在仅 29 个叶节点中出现 1 次强间隙错误与 1 次强不可行错误，导致最终解次优；vpm2 在两个排列种子上分别在超过 60 万叶节点中产生了 39 次错误界剪枝加 1 次强不可行错误（种子 0）以及 178 次错误界剪枝（种子 1）。而在数值困难基准集 NumDiff（50 个实例）上，SCIP 在种子 0 和种子 1 上分别仅有 25/50（50%）与 27/50（54%） 遵循了完全正确的求解过程（即 46%–50% 出现错误中间决策），最终可验证精确最优的比例仅 11/50 与 13/50。针对 QARC 第 4.2 节的 $L_1$ 预算不可行判定 $-\lambda^\top b > \delta$，我们构造并复现了一个显式浮点虚假认证攻击：取第 5.2 节的 3 节点 E 层实例（精确最优 $L_1$ 代价为 $p^* = 2/5 = 0.40000000$），令预算恰好为 $\delta = 0.40000000$（因此该预算严格可行！）。若浮点近似对偶向量 $\tilde{\lambda}$ 仅在行 3（$-x_a - t_a \le -0.7$）上存在 $+5 \times 10^{-7}$ 的正向扰动，则朴素浮点校验会全部放行：$\min(\tilde{\lambda}) = 0 \ge 0$，对偶站定残差 $\|A^\top \tilde{\lambda} + c\|_\infty = 5 \times 10^{-7} < 10^{-6}$（轻松通过常见 1e-6 容差），但朴素对偶下界却算出 $-\tilde{\lambda}^\top b = 0.4000003500 > 0.4 = \delta$，从而签发了一份数学上完全错误的“预算不可行证书”！相反，采用 Neumaier-Shcherbina 安全对偶界（2004） 可立即阻断该攻击：记精确对偶残差为 $r := c + A^\top \tilde{\lambda}$。由于全部变量受显式有限盒界 $\ell_j \le z_j \le u_j$ 约束（本例中 $x_v \in [0, 1],\ t_q \in [0, 1]$），对任意原可行点 $z$ 严格满足：$$c^\top z = (-A^\top \tilde{\lambda} + r)^\top z = -\tilde{\lambda}^\top (A z) + r^\top z \;\ge\; -\tilde{\lambda}^\top b + \sum_{j=1}^{n} \min\!\big(r_j \ell_j,\ r_j u_j\big). \tag{NS-Safe}$$代入上述攻击向量，安全修正项为 $\sum_j \min(r_j \cdot 0, r_j \cdot 1) = -1.0 \times 10^{-6}$，算出 Neumaier-Shcherbina 安全下界 = 0.3999993500 <= 0.4，成功拦截虚假不可行误判！下图将上述微观攻击数值与 SCIP 宏观实证失效统计并置呈现：7.3 两级独立验证架构：安全对偶界与级联有理化精确检验为使 QARC 满足求解器无关的独立可验证标准，同时彻底防范“生成器与验证器共享同一建模缺陷”，我们设计如下四步两级独立检验流程：原始数据独立重建（零求解器耦合）：独立检验器（建议以零外部优化依赖的纯 Python fractions.Fraction 或 C++ GMP 实现，代码量控制在 150 行以内）只读取原始业务输入 $(G=(V, E), s, Q, W, \tau, \delta, \text{E层规则清单})$ 与证书文件，绝不复用求解器生成的稀疏矩阵 $(A, b)$，也不读取求解器返回状态码。原始输入分数按统一约定精确转为有理数（通过 Fraction(val) 精确映射二进制浮点或通过十进制字符串解析，彻底消除 0.1 + 0.2 > 0.3 在 IEEE-754 float64 下误判为 True 的表示偏差）。第一级快速防线（定向舍入安全对偶界）：先将浮点乘子投影至非负 $\tilde{\lambda} \leftarrow \max(0, \tilde{\lambda})$，再用向下与向上定向舍入计算残差包围盒 $r = c + A^\top \tilde{\lambda} \in [\underline{r}, \overline{r}]$，结合全部显式有限变量盒界 $z_j \in [\ell_j, u_j]$（含 $t_q \in [0, \bar{t}_q]$）以向下舍入求得安全下界 $\underline{d}_{\mathrm{safe}}$。只要 $\underline{d}_{\mathrm{safe}} > \delta$，即可在亚毫秒级内无浮点舍入风险地确认预算不可行。第二级精确标准（Vorc 风格级联有理化 + 左端精确修复）：借鉴 Szeider (CP 2026) 的 Vorc 流水线，按分母上界级联 $D \in \{10^4, 10^6, 10^8, 10^{12}, 10^{16}\}$ 通过连分数逼近将浮点乘子转化为精确有理数 $\hat{\lambda} \in \mathbb{Q}_{\ge 0}^m$，计算精确有理残差 $r = c + A^\top \hat{\lambda} \in \mathbb{Q}^n$。随后实施左端精确修复（Exact LHS Repair）：对每个变量 $j$，若 $r_j > 0$，将下界行 $-z_j \le -\ell_j$ 的有理乘子 $\hat{\mu}^-_j$ 增加 $r_j$（使站定残差精确归零，同时把 $-\hat{\lambda}^\top b$ 合法调整 $+r_j \ell_j$）；若 $r_j < 0$，将上界行 $z_j \le u_j$ 的有理乘子 $\hat{\mu}^+_j$ 增加 $|r_j|$（使残差精确归零，同时把 $-\hat{\lambda}^\top b$ 保守下移 $+r_j u_j = -|r_j| u_j \le 0$）。修复后的有理乘子 $\hat{\lambda}^{\mathrm{rep}} \in \mathbb{Q}_{\ge 0}^m$ 无条件满足零误差等式 $A^\top \hat{\lambda}^{\mathrm{rep}} = -c$；在 $\mathbb{Q}$ 内核验 $-\hat{\lambda}^{\mathrm{rep}\top} b > \delta$（或对比原可行解有理目标）即可输出零浮点容差的精确数学证明。若在临界边界（如 $p^* - \delta \approx 10^{-12}$）上所有有理化层级均未通过，则回退调用精确有理 LP 求解器（如 SoPlex 或 QSopt_ex）或诚实输出 NUMERICALLY_UNCERTIFIED，绝不越权发证。防范共享建模错误的独立交叉测试：独立编写语义验收测试套件（涵盖合法单调例、单边父子违背、跨层传递违背、$W$-$W$ 死锁与 E 层互斥违背），并用不同范式（例如纯图论遍历校验与有理矩阵检验交叉验证）独立校核生成器与检验器，杜绝双方共犯同一约束方向或索引映射错误。7.4 浮点验证能够支持的 Certified/Verified 声明分级标准若 QARC 当前实现仅在 float64 下用固定容差核对残差，绝不应无限定地宣称为“Mathematically Certified”或“Formally Verified”。论文应严格依照下表四级认证阶梯校准技术措辞：认证等级实现机制允许使用的严谨学术措辞严禁使用的越界措辞Level 0（求解器黑盒信任）仅依赖 linprog 或 Gurobi 返回状态码"Solver-reported optimal / infeasible"Certified, Verified, Provable, Independent CertificateLevel 1（朴素浮点残差检验）独立重建矩阵，在 float64 下检查 $|A^\top \lambda + c|_\infty \le \varepsilon_{\mathrm{tol}}$ 与 $-\lambda^\top b > \delta + \varepsilon_{\mathrm{margin}}$"Numerically audited within tolerance $\varepsilon$" 或 "Floating-point checked dual bound"严禁单独称为 Formally Verified / Exact Certificate / Sound Proof（可被第 7.2 节攻击击穿）Level 2（安全对偶界检验）独立重建 + 显式有限盒界 + 定向舍入 Neumaier-Shcherbina 安全界"Numerically sound / Safe-bounded certificate (rigorous against IEEE-754 rounding errors)"Formally verified in a proof assistant（除非内核经 Coq/Isabelle 证明）Level 3（精确有理数检验）独立重建 + 级联有理化 LHS 修复（或精确有理 LP / VIPR viprchk + Dilworth 链覆盖）在 $\mathbb{Q}$ 上零误差核验"Independently verified exact rational certificate"（对固定有理化输入在 $\mathbb{Q}$ 上零舍入误差）仍需声明输入浮点向有理数的确定性映射约定及检验器软件可信计算基7.5 额外输出三：数值误差及验证风险清单风险编号风险类别具体失效机理与触发场景后果严重度已验证复现证据与缓解措施R-1对偶残差诱发虚假不可行证书浮点下 $r = c + A^\top \tilde{\lambda} \neq 0$；当 $p^* \approx \delta$ 且某行 $b_i < 0$ 时，微小扰动（$5 \times 10^{-7}$）使 $-\tilde{\lambda}^\top b > \delta$ 跨过阈值致命（高）已在第九章 CE-5 构造显式攻击复现；缓解：采用 Neumaier-Shcherbina 安全界或 Vorc 有理化 LHS 修复R-2盒界对偶乘子遗漏或符号翻转调用 SciPy/Gurobi bounds= API 却仅提取 ineqlin.marginals 或误取符号，导致伪造对偶值高于真实最优值致命（高）已在第九章 CE-4 复现（真值 0.5 误算为 0.8）；缓解：将所有上下界显式写入 $(A, b)$ 行并强制检查 $A^\top \lambda + c = 0$R-3无界辅助变量导致安全界坍塌$t_q$ 仅设 $t_q \ge 0$ 无上界时，任意微小负残差 $r_{t_q} < 0$ 乘以 $u_{t_q} = +\infty$ 使安全对偶界崩溃为 $-\infty$高已在独立数值实验中证实；缓解：显式添加冗余有效上界 $t_q \le \max(s_q, 1-s_q) \le 1$R-4二进制浮点十进制表示偏差0.1 + 0.2 > 0.3 在 IEEE-754 float64 下求值为 True（0.30000000000000004 > 0.29999999999999999），引发临界预算误判中高已在独立数值实验中复现；缓解：固定输入有理化编码（Fraction 精确解析十进制或确定性 IEEE 二进制有理数）R-5病态 E 层权重缩放放大误差一般 E 层线性约束若含大系数差异（如 $10^6 x_a - x_b \le 0$），基矩阵条件数骤增导致求解器误报不可行或次优高Klotz (2014) 与 Hoen & Gleixner (2025) NumDiff 46%–50% 决策失误实证；缓解：约束行归一化 + 有理重构检验R-6浮点 MILP 分支定界误剪枝求解一般 E 层 $L_0$ 或方案 B+D 紧 MILP 时，浮点对偶界误差可误剪含更优整数解的子树高Hoen & Gleixner (2025) 在 FPEasy dano3-4 实证强间隙与不可行错判；缓解：导出 VIPR 证明由 viprchk 核验R-7生成器与验证器共享建模缺陷两者共用同一 build_lp() 函数或同一方向约定（如误把父子边反转），验证器永远对错误模型放行致命（高）McConnell et al. (2011) 独立检验原则；缓解：独立从原始 $(G, s, Q, W, \tau, \delta)$ 重建约束并执行语义单元测试R-8基础系统不可行分支遗漏当 $\{A z \le b\}$ 本身不可行时，仅试图求解 $A^\top \lambda = -c$ 会失败，遗漏基础 Farkas 射线 $A^\top y = 0, b^\top y < 0$中高见第 5.4 节推导；缓解：验证协议显式支持 $\lambda_0 = 1$（预算超限）与 $\lambda_0 = 0$（结构不可行射线）双路径第八章：计算复杂度与改进方向8.1 纯 DAG 与一般 E 层问题的计算复杂度精确刻画评估 QARC 当前子集枚举算法的计算复杂度，必须将纯 DAG 单调性（$\mathcal{E} = \emptyset$）与一般 E 层线性约束（$\mathcal{E} \neq \emptyset$）截然分开，二者之间存在 P 与 NP-hard 的本质鸿沟：纯 DAG 下锚点 $L_0$ 修复 $e_Q^{L_0}(W)$：属于精确多项式时间类 P。虽然论文当前使用指数级子集枚举 $O(2^{|Q|}(|V|+|E|))$，第 8.2 节证明它可精确归约为违背偏序图最大二分图匹配，离线预计算层级传递闭包后单次推理仅需 $O(|Q||W| + |Q|^{2.5})$（采用最新近似线性流算法可达 $\tilde{O}(|Q||W| + |\widehat{E}|^{1+o(1)})$）。纯 DAG 下方案 A+D 最小撤回（$\delta = 0$）：同样属于精确多项式时间类 P，可通过第 8.2 节的强制撤回筛选与违背偏序图二分匹配精确求解。纯 DAG 下方案 B+D 最小撤回（$\delta \ge 1$）：由于三态变量角色与预算 $|M| \le \delta$ 的非单调耦合，其在一般 DAG 上的最坏理论复杂度（究竟属于 P 还是 NP-hard）尚属开放问题（待进一步证明），但在实践中无大-$M$ 紧 MILP 可在 5–23 毫秒内精确求解至 $|Q| = 120$。一般 E 层下的 $L_0$ 修复与最小撤回：强 NP-hard。简短归约如下：任给无向图 $H = (U, F)$，令 $Q = U,\ W = \emptyset$ 且所有 $s_u = 1$，对每条无向边 $(u, v) \in F$ 添加 E 层互斥约束 $x_u + x_v \le 1$（无 DAG 边）。则保持原值 $x_u = 1$ 的锚点集恰为 $H$ 的独立集，故最小 $L_0$ 修改数 $e_Q^{L_0}(\emptyset)$ 精确等于 $H$ 的最小顶点覆盖（Karp 1972 NP-完全问题）；而对一般线性不等式系统更直接包含难以近似的 Min-ULR。8.2 重大算法突破：纯 DAG 违背偏序图反链归约与无大-M 紧 MILP算法一：纯 DAG 锚点 $L_0$ 修复的多项式反链归约与 Dilworth 对偶证书（本报告新扩展）通俗理解，违背偏序图（Violator DAG）把所有“父类分反倒低于子类分”的冲突锚点连成有向边；只要挑出两两互不冲突的最大锚点集合（即偏序图中的最大反链）保留原分数不动，其余锚点自由插值就能一次抹平所有层级矛盾，这正是 Dilworth 偏序分解定理（1950） 与 Stout（2021–2023） 保序回归思想的推广。我们将该思想严格扩展至 QARC 含 $\tau$-非锚点集 $W$ 的混合场景，依赖如下基础引理：引理 8.1（纯 DAG 区间单调可行性充要准则）：给定 DAG $G = (V, E)$ 及区间 $[\ell_v, u_v] \subseteq [0, 1]$，存在 $x \in \mathcal{F}_{\mathrm{DAG}}$ 满足 $x_v \in [\ell_v, u_v]\ (\forall v \in V)$，当且仅当对一切 $v \in V$ 有 $\ell_v \le u_v$ 且对一切 $p \succeq_G c$ 有 $u_p \ge \ell_c$；条件成立时规范解 $x^*_v := \max_{w \in \operatorname{desc}(v)} \ell_w$ 必精确可行。定理 8.2（纯 DAG $e_Q^{L_0}(W)$ 的精确多项式反链归约，本报告新定理）设非锚点盒界为 $[\ell_w, u_w] = I_\tau(s_w)\ (\forall w \in W)$，修改锚点自由取值于 $[0, 1]$。首先检查 $W$-$W$ 预可行性：若存在 $w_1 \succeq_G w_2$（$w_1, w_2 \in W$）使 $u_{w_1} < \ell_{w_2}$，则 $e_Q^{L_0}(W) = +\infty$。其次筛选可保持原值的候选锚点集：$$Q_{\mathrm{elig}} := \left\{ q \in Q \;\middle|\; \forall w \in W \cap \operatorname{desc}(q),\ s_q \ge \ell_w \;\land\; \forall w \in W \cap \operatorname{anc}(q),\ u_w \ge s_q \right\};$$凡 $q \in Q \setminus Q_{\mathrm{elig}}$ 若冻结于 $s_q$ 必与某非锚点违背引理 8.1，故必被修改。接着在 $Q_{\mathrm{elig}}$ 上定义二元关系 $q_1 \prec_v q_2 \iff (q_1 \succ_G q_2 \;\land\; s_{q_1} < s_{q_2})$。由 $\succ_G$ 与 $<$ 的双重传递性，$\widehat{P} = (Q_{\mathrm{elig}}, \prec_v)$ 是严格偏序集。因被修改锚点取值于 $[0, 1]$ 不引入新边界冲突，子集 $K \subseteq Q_{\mathrm{elig}}$ 可同时保持不变当且仅当 $K$ 是 $\widehat{P}$ 的一条反链。构造分裂二分图 $B(\widehat{P}) = (Q_{\mathrm{elig}}^L \sqcup Q_{\mathrm{elig}}^R,\ \{(q_1^L, q_2^R) : q_1 \prec_v q_2\})$，记其最大二分图匹配基数为 $\nu(B(\widehat{P}))$。由 Dilworth 定理 (1950) 与 Fulkerson 二分图归约 (1956)，最大反链大小为 $|Q_{\mathrm{elig}}| - \nu(B(\widehat{P}))$，因此精确成立：$$e_Q^{L_0}(W) = |Q \setminus Q_{\mathrm{elig}}| + \nu\big(B(\widehat{P})\big).$$与此同时，最大匹配边首尾串接自动分解出 $k = |Q_{\mathrm{elig}}| - \nu(B(\widehat{P}))$ 条顶点不相交的违背链 $\mathcal{C} = \{C_1, \dots, C_k\}$；每条违背链上至多保留 1 个锚点不动，立得 $O(|Q|)$ 可独立核验的紧致下界证书 $e_Q^{L_0}(W) \ge |Q \setminus Q_{\mathrm{elig}}| + \sum_{i=1}^k (|C_i| - 1) = e_Q^{L_0}(W)$。我们在 1,000 个随机 DAG 上用精确有理数将该多项式算法与暴力子集枚举逐一核验，失配数为 0（1,000/1,000 精确一致）。算法二：纯 DAG 方案 A+D 最小撤回（$\delta = 0$）的精确多项式算法（本报告新定理）在纯 DAG 方案 A+D（$\delta = 0$）下，无论是否被撤回，所有节点均受各自 $\tau$-盒 $[\ell_v, u_v] = I_\tau(s_v)$ 约束。据此执行三步：第一步检查全局全-$\tau$ 可行性，若存在 $u \succeq_G v$ 使 $u_u < \ell_v$，则连 $R = Q$ 都不可行，立得 $|R^*_{A+D}| = +\infty$；第二步识别强制撤回集 $F := \{q \in Q : (\exists v \in \operatorname{desc}(q)\setminus\{q\},\ s_q < \ell_v) \lor (\exists u \in \operatorname{anc}(q)\setminus\{q\},\ u_u < s_q)\}$，因任何 $q \in F$ 即使其余全图退至 $\tau$-盒也绝不可能维持 $x_q = s_q$；第三步在剩余集 $Q_{\mathrm{free}} := Q \setminus F$ 上核查引理 8.1 的四类有序对（$V \setminus K$ 之间由第一步保证，$K$ 与 $V \setminus K$ 之间由 $K \cap F = \emptyset$ 保证），立知 $K \subseteq Q_{\mathrm{free}}$ 可冻结不动当且仅当 $K$ 是 $Q_{\mathrm{free}}$ 上违背偏序图的反链！从而获得精确多项式闭式 $|R^*_{A+D}| = |F| + \nu(B(\widehat{P}(Q_{\mathrm{free}})))$。该算法同样在 1,000 个随机 DAG 上经精确暴力枚举检验，失配数为 0（1,000/1,000 精确一致）。算法三：面向一般 E 层与方案 B+D 的无大-$M$ 紧 MILP（本报告新模型）针对一般 E 层约束 $\mathcal{F}_E$ 及非单调方案 B+D（$\delta \ge 1$），为每个锚点 $q \in Q$ 引入两个 0-1 变量 $r_q \in \{0, 1\}$（是否撤回）与 $m_q \in \{0, 1\}$（是否消耗预算修改），利用自然有效上/下位移界 $\bar{\tau}^+_q := \min(\tau, 1 - s_q)$、$\bar{\tau}^-_q := \min(\tau, s_q)$ 以及 $1 - s_q,\ s_q$，写出零松弛大-$M$ 紧致凸包 MILP：$$\min_{x \in [0,1]^{|V|},\ r,m \in \{0,1\}^{|Q|}} \sum_{q \in Q} r_q \qquad \text{s.t.} \qquad \begin{cases} x \in \mathcal{F}_{E},\quad x_w \in I_\tau(s_w)\ (\forall w \in W), \\ r_q + m_q \le 1, & \forall q \in Q, \\ x_q - \bar{\tau}^+_q r_q - (1 - s_q) m_q \le s_q, & \forall q \in Q, \\ -x_q - \bar{\tau}^-_q r_q - s_q m_q \le -s_q, & \forall q \in Q, \\ \sum_{q \in Q} m_q \le \delta. \end{cases} \tag{Tight-MILP}$$该模型把三态互斥约束 $(0,0) \to x_q = s_q$、$(1,0) \to x_q \in I_\tau(s_q)$、$(0,1) \to x_q \in [0, 1]$ 线性化至单变量精确凸包，无任何人为大-$M$ 造成的松弛松散与数值病态（Tillmann et al. SIAM Review 2024 §3.1），在 300 个随机 DAG 上与精确穷举比对失配数为 0（300/300 精确一致）。8.3 九类算法范式与不同查询束规模复杂度对比下表全面对比九类算法范式的适用边界、最坏复杂度、不同查询束规模 $|Q|$ 下的计算效率及原生证书能力：| 算法范式 | 适用问题范围 | 最坏时间复杂度 | $|Q| \le 12$ | $|Q| \in [15, 30]$ | $|Q| \in [40, 120+]$ | 原生可验证证书 | 实际加速空间评判 |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| 1. 当前子集穷举法 | 任意 E 层 / 任意撤回 | $L_0: O(2^{\|Q\|} T_{\mathrm{feas}})$；$R^*: O(3^{\|Q\|} T_{\mathrm{feas}})$ | 毫秒–秒级（实测 $|Q|=12$ 耗时 0.92 s） | 指数爆炸（$|Q|=16$ 达 1.91 s，$|Q|=20$ 不可行） | 完全不可计算 | 仅指数级穷举列表 | 仅宜作小 $|Q|$ 单元测试基准，必须替换 |
+| 2. 违背图反链 / Dilworth 二分图匹配 | 纯 DAG $e_Q^{L_0}(W)$ 与 A+D 撤回 | $O(\|Q\|\|W\| + \|Q\|^{2.5})$（传递闭包离线预计算） | < 3 ms | ~3 ms | ~6–12 ms（$|Q|=120$ 实测 12.34 ms） | $O(\|Q\|)$ Dilworth 链覆盖对偶证书 | 数量级颠覆性加速（$|Q|=16$ 已快约 659×，$|Q|=120$ 仍毫秒级） |
+| 3. 无大-$M$ 紧 MILP（HiGHS / SCIP） | 任意 E 层 $L_0$ 与 方案 B+D 撤回 | 最坏指数级，但紧凸包松弛极强 | ~9–15 ms | ~8–23 ms | ~5–9 ms（$|Q|=120$ 实测 9.03 ms） | VIPR 精确有理证书 | 当前最优通用精确方案，无缝支持 E 层与非单调 B+D |
+| 4. 专有分支定界（Branch-and-Bound） | 任意 E 层 / B+D 撤回 | 最坏 $O(3^{\|Q\|})$，依赖下界剪枝 | 快 | 较快 | 弱于现代 MILP 预处理与割平面 | 分支定界树 + 叶节点对偶界 | 不如直接采用紧 MILP 或组合 Benders |
+| 5. MaxFS / Min-IIS-Cover 分支切割 | 仅单调删约束语义（A+C1 / A+D） | 最坏指数级，每轮分离 IIS 割平面 | 快 | 较快 | 对稀疏大 E 层（$|Q| \gg 100$）具竞争力 | IIS 集合覆盖下界 + 可行解 | 无法直接用于非单调 B+D；适用于高维 E 层 A+D 扩展 |
+| 6. 冲突驱动 / IHS / 组合 Benders | 单调核（MaxHS/IHS）或 B+D 广义 No-Good 割（Codato & Fischetti 2006） | 主问题 MIP + 子问题 LP/图检验迭代 | 快 | 快 | 当冲突稀疏且 $\|E\|$ 极大时避免全矩阵入 MIP | 冲突割序列 + 主问题 VIPR/VeriPB | 对超大规模本体（如完整 ImageNet-21K + 密集 E 层）具显著加速潜力 |
+| 7. 图论网络流（最大流/最小费用流） | 纯 DAG $L_0$、$L_1$、$L_2$ 与带权反链 | $\tilde{O}(\hat{m}^{1+o(1)})$（理论最优）；Dinic $O(\|Q\|^{2.5})$ | 极快 | 极快 | 极快（$|Q|=10^3$ 仍秒级） | 最大流-最小割对偶 | 与算法 2 同构，适合加权锚点 $L_0$ 与大规模纯 DAG $L_1$ |
+| 8. 保序回归专有算法（PAV / 分治 / 树 DP） | 树形或全序层级上的 $L_0 / L_1 / L_2 / L_\infty$ | 线性序/树 $L_0, L_1: \Theta(n \log n)$；$L_2, L_\infty: \Theta(n)$ | 微秒级 | 微秒级 | 亚毫秒级 | 最优分块中位数 / 最长非降子序列对偶 | 若本体退化为纯树（Tree）而非 DAG，可再降一个数量级 |
+| 9. 动态规划（Dynamic Programming） | 树形层级、链、有界树宽 DAG | 链/树 $O(n \cdot |D|)$；有界树宽 $O(2^{\mathrm{tw}} \cdot \mathrm{poly}(n))$ | 快（树上） | 树上快；一般 DAG 指数爆炸 | 仅限树或低树宽本体 | DP 值函数转移表 | 对 WordNet 等多继承 DAG（高树宽）不适用，但适合树形目录 |在模拟真实带噪层级分数的随机可行 DAG 基准上（高层真实分数约 0.9 向底层约 0.1 递减并叠加扰动，$|Q|$ 从 8 增至 120，$|V| = |Q| + 30$，$\tau = 0.15, \delta = 1$），我们对暴力子集枚举、多项式反链匹配与无大-$M$ 紧 MILP 进行了直接耗时对标，结果如下图所示：8.4 额外输出五：候选可复现算法与原始代码清单下表汇集本阶段经公开代码仓库核验、可直接接入 QARC 复现实验与精确认证管线的开源算法与工具库：候选算法 / 工具名称核心功能定位主要作者 / 对应文献官方开源代码仓库开源协议对 QARC 的具体集成价值HiGHS高性能开源 LP/MILP 求解器（SciPy 默认后端）Qi Huangfu & Julian Hall / ERGO-Codehttps://github.com/ERGO-Code/HiGHSMIT快速求解 E 层 $L_1$ LP 与无大-$M$ 紧 MILP，提供原/对偶解SciPy (scipy.optimize / csgraph)linprog, milp, maximum_bipartite_matchingSciPy Developershttps://github.com/scipy/scipyBSD-3-Clause零门槛实现纯 DAG Dilworth 二分图匹配与紧 MILPSoPlex支持 LP 迭代精炼与精确有理数 LU 分解的单纯形求解器Gleixner, Steffy & Wolter (2016); Eifler et al. (2025)https://github.com/scipopt/soplexApache-2.0临界浮点边界实例的精确有理数 E 层 LP 兜底求解SCIP (Exact Mode)精确有理数混合整数规划求解器（可导出 VIPR 证明）Eifler & Gleixner (2023, 2024)https://github.com/scipopt/scipApache-2.0为一般 E 层 $L_0$ 与 B+D 紧 MILP 直接产出精确有理证明VIPR (viprchk)独立精确有理数 LP/MILP 证书检验器Cheung, Gleixner & Steffy (IPCO 2017)https://github.com/scipopt/vipr开源（详见仓库）业界公认的独立求解器无关检验内核，核验 E 层与撤回最优性Vorc从黑盒浮点 ILP 求解器经级联有理化 + LHS 修复构造 VIPR 证书Szeider (CP 2026)https://github.com/szeider/vorc开源（详见仓库）强烈推荐借鉴：将 QARC 浮点 LP/MILP 结果低成本升级为精确有理 VIPR 证书Delpi / QSopt_ex容差感知精度提升 / 精确有理数 LP 求解器Applegate et al. (2007); Casablanca et al. (2026)https://github.com/TendTo/delpihttps://github.com/jonls/qsopt-exDelpi：详见仓库QSopt_ex：GPL-3.0精确 LP 与 $\delta$-完备原-对偶证书的基准对比工具VeriPB伪布尔割平面与 RUP 独立证明检验器Gocht, McCreesh & Nordström (2020)https://github.com/StephanGocht/VeriPB开源（详见仓库）适合对纯 0-1 冲突编码（如 E 层互斥图 $L_0$ 覆盖）生成独立证明日志SuiteSparse (SPEX)精确稀疏整数保持 LU / Cholesky 线性方程求解Tim Davis; Lourenco & Moreno-Centeno (2022, 2024)https://github.com/DrTimothyAldenDavis/SuiteSparseLGPL/BSD（按子包）加速大规模稀疏 E 层精确有理基解验证PySAT (RC2, MCSls, LBX) / MaxHS核心引导 MaxSAT、MCS 枚举与隐式碰集求解器Marques-Silva et al. (2013); Davies & Bacchus (2011)https://github.com/pysathq/pysathttps://github.com/fbacchus/MaxHS开源（详见仓库）作为方案 A+D / A+C1 的 SAT/MaxSAT 对照基线Google OR-ToolsCP-SAT、Glop、PDLP 组合与线性优化套件Google OR-Toolshttps://github.com/google/or-toolsApache-2.0高效 CP-SAT 对照求解器与大规模图流基线C-HMCNN经典训练期层级一致性神经网络基线Giunchiglia & Lukasiewicz (NeurIPS 2020)https://github.com/EGiunchiglia/C-HMCNNGPL-3.0层级多标签一致性方法的经典训练期对照基线第九章：反例及数值验证为使本报告全部证伪结论、定理修复与数值攻防分析均可独立复核，下表汇总了本阶段经精确有理数引擎（fractions.Fraction）与 SciPy HiGHS 完整验证的八个最小反例与示范算例：算例编号验证目标最小图结构与精确输入数据精确计算结果与关键中间量证伪或证实的核心数学结论CE-1（非单调震荡与崩溃）证伪方案 B+D 撤回谓词 $P_\delta(R)$ 的单调性4 节点树 $p \to c,\ c \to g_1,\ c \to g_2$；$Q=V,\ W=\emptyset,\ \tau=0.05,\ \delta=1$；(a) $s=(0.8, 0.5, 0.6, 0.6)$；(b) $s=(0.8, 0.1, 0.7, 0.7)$(a) $e(\emptyset)=1\ (\text{可行}) \to e(\{c\})=2\ (\text{不可行}) \to e(\{c,g_1\})=1 \to e(\{c,g_1,g_2\})=0$；(b) $e(\emptyset)=1 \to e(\{c\})=2 \to e(\{c,g_1\})=+\infty$严格证伪单调性，证明 QuickXPlain、MSMP 与 MUS-MCS 碰集对偶算法无法直接套用于方案 B+DCE-2a & 2d（分母事件内撤回无解）证伪分母事件 $\mathcal{D}$ 蕴含撤回存在与上界 $|R^*| \le |Q|-1$(2a) 2 节点 $p \to c,\ Q=\{p,c\},\ W=\emptyset,\ s=(0.1, 0.9),\ \tau=0.1,\ \delta=0$；(2d) 4 节点两并行边 $(p_1 \to c_1),(p_2 \to c_2),\ s=(0.1,0.9,0.1,0.9),\ \tau=0.1,\ \delta=1$(2a) $e_Q^{L_0}=1 > \delta=0$，全部 4 个 $R \subseteq Q$ 不可行，$R^*CE-2b & 2e（可行解突破上界 $|Q|-1$）证伪“只要撤回可行必有 $|R^*| \le |Q|-1$”(2b) 2 节点 $p \to c,\ Q=\{p,c\},\ W=\emptyset,\ s=(0.1,0.9),\ \tau=0.45,\ \delta=0$；(2e) 3 节点 $w \to q_1, w \to q_2,\ W=\{w\}, Q=\{q_1,q_2\},\ s=(0.1,0.9,0.9),\ \tau=0.1,\ \delta=0$(2b) $e_Q^{L_0}=1,\QCE-2c（$\delta \ge 1$ 严格超出下界）证伪等式 $|R^*| = e_Q^{L_0} - \delta$ 在一般 DAG 普适4 节点两并行边 $(p_1 \to c_1),(p_2 \to c_2),\ Q=V,\ W=\emptyset,\ s=(0.1,0.9,0.1,0.9),\ \tau=0.45,\ \delta=1$$e_Q^{L_0}=2,\ e_Q^{L_0}-\delta = 1$；预算 1 修复对 2，对 1 必须父子同撤 $R^*={p_1, c_1} \impliesR^*CE-3（四语义严格分离例）证明四种语义 A+C、B+C、A+D、B+D 互不等价6 节点 3 并行边 $(p_i \to c_i)_{i=1}^3,\ Q=V,\ W=\emptyset,\ s_{p_i}=0.1, s_{c_i}=0.9,\ \tau=0.45,\ \delta=1$（及 4 节点链 $r \to a \to b \to c,\ s=(0,0.2,0.5,0.8),\ \tau=0.25,\ \delta=1$）6 节点图：$e_Q^{L_0}=3$，四语义最优值严格分离：B+C = 2 < A+C = 3 < B+D = 4 < A+D = 6；4 节点链：B+C2 = 1 < A+C2 = 2 < B+D = 3 < A+D = $+\infty$（而 B+C1 = 2 < A+C1 = 3）证明论文文字与公式存在实质分歧，并揭示方案 C2 物理删点破坏 DAG 传递性的隐患CE-4（盒界对偶乘子遗漏陷阱）验证求解器 bounds= API 遗漏盒界对偶的致命错误2 节点 $a \to b,\ W=\{a\}, Q=\{b\},\ s_a=0.2, \tau=0.1\ (x_a \in [0.1,0.3]),\ s_b=0.8$真最优 $L_1 = 0.5$（$x=(0.3,0.3)$）。仅取 ineqlin.marginals 算得 $-\lambda_{\mathrm{ub}}^\top b_{\mathrm{ub}} = 0.8 > 0.5$（残差 $[-1,0,0] \neq 0$）；补回 upper.marginals 后精确得 0.5证明必须将全部盒界显式折入 $(A, b)$ 行并独立校验 $A^\top \lambda + c = 0$，否则弱对偶直接失效CE-5（浮点虚假认证攻击与安全界救援）证明朴素浮点容差检验不可靠，验证安全对偶界有效性3 节点 E 层图 $r \to a,\ r \to b,\ x_a + x_b \le 1,\ s=(0.4, 0.7, 0.6),\ \delta = 0.4$（预算严格可行）精确最优 $p^* = 0.4$。扰动 $\tilde{\lambda}_3$ 加 $5 \times 10^{-7}$ 后：$|A^\top \tilde{\lambda}+c|_\infty = 5 \times 10^{-7} < 10^{-6}$，朴素界 0.40000035 > 0.4（虚假不可行）；Neumaier-Shcherbina 安全界 0.39999935 <= 0.4（阻断误判）证明浮点容差检验无法支撑“Exact / Formally Certified”声明，必须升级为安全对偶界或精确有理数检验WE-6（Dilworth 链覆盖 + 精确有理 LP 证书）示范两类零误差独立精确证书的完整核验(a) 5 节点链 $0 \to 1 \to 2 \to 3 \to 4,\ W=\{0\},\ Q=\{1,2,3,4\},\ s=(0.5, 0.7, 0.4, 0.3, 0.45),\ \tau=0.1$；(b) 3 节点 E 层精确有理 LP（同 CE-5）(a) 节点 1 与 $w=0$ 冲突（$u_0=0.6<0.7$）；违背链 $C_1=(2 \to 4), C_2=(3)$ 给出下界 $1 + (2-1) + 0 = 2$，原始解 $(0.5,0.5,0.4,0.3,0.3)$ 改 2 点，闭合认证 $e_Q^{L_0}=2$；(b) 有理乘子 $(1,1,1,1/2,1/2,1/2)$ 精确满足 $A^\top \lambda = -c$ 且在 $\delta=3/10$ 时构成精确增广 Farkas 证书提供可直接写入论文附录、无需黑盒求解器即可手算验证的高标准证书示范第十章：当前论文贡献及风险10.1 理论与算法元素的严格原创性分类按照独立审稿标准，我们将 QARC 第 3.5、4.2、4.4、4.5 节（含本报告补齐与修复的结论）中的全部数学内容严格划归如下学术定位类别（凡依赖 MAKE_初稿.md 原文逐字核对之处均已声明）：已有定理：LP 弱对偶与强对偶定理（Gale, Kuhn & Tucker 1951; Schrijver 1986）；Farkas 不等式择一定理（Farkas 1902; Boyd & Vandenberghe 2004）；偏序链覆盖-反链对偶（Dilworth 1950; Fulkerson 1956）；Neumaier-Shcherbina 安全对偶界（2004）。已有定理的直接推论：E 层 $L_1$ LP 的对偶条件 $A^\top \lambda = -c,\ \lambda \ge 0,\ c^\top z \ge -\lambda^\top b$ 及 $-\lambda^\top b > \delta$ 对应的增广预算系统 Farkas 不可行判据。已有理论的特殊情况：$W = \emptyset$ 且无 E 层约束时，$e_Q^{L_0}(\emptyset)$ 与 $L_1$ 修复分别为 Stout (2021–2023) DAG $L_0$ 保序回归 与 Angelov 等人 (2006) DAG $L_1$ 保序回归 的特例；方案 A+C1 是 MaxFS / Min-ULR 与数据库单调依赖 C-repair 的特例；E 层 $L_1$ LP 属于特定权重的弹性规划。已有方法的组合：将冻结视觉-语言模型输出、DAG/E 层一致性审计、$L_1$/$L_0$ 预算控制与可认证 LP 检验集成为免训练推理期审计工作流。新的问题定义（核心真实原创点）：带“撤回角色降级为 $\tau$-非锚点”及“剩余预算 $\delta$ 耦合”的最小撤回问题 (MR-QARC, 方案 B+D)。该问题不退化为标准约束删除（MaxFS / MCS / C-repair），且在 $\delta \ge 1$ 下具有独特的非单调可行性恢复结构，具备清晰的防作弊审计语义。新的数学结论（经本报告补全/修复后可写入论文的定理贡献）：撤回可行性谓词在 $\delta = 0$（单调）与 $\delta \ge 1$（非单调）间的二分定理（定理 1.1）；可行前提下的紧致区间界 $\max(0, e_Q^{L_0}-\delta) \le |R^*| \le \max(0, |Q|-\delta)$（定理 4.1 & 4.2）；等式 $|R^*| = e_Q^{L_0} - \delta$ 成立的精确充要条件（定理 4.3）；混合锚点/$\tau$-非锚点纯 DAG 上 $e_Q^{L_0}(W)$ 与方案 A+D 最小撤回的多项式时间违背图反链归约（定理 8.2 及算法二）。新的算法贡献（建议采纳以取代原穷举法）：纯 DAG 多项式 Dilworth 匹配与 $O(|Q|)$ 链覆盖证书算法；一般 E 层与非单调 B+D 的零大-$M$ 紧 MILP；“安全对偶界 + 级联有理化 LHS 修复”两级求解器无关检验器。(论文原第 4.4 节的子集枚举法属于朴素穷举，不构成算法创新。)已证伪或尚未证明的研究假设：原论文 $|R^*| \le |Q| - 1$ 的无条件上界（已证伪）；一般 DAG 上 $|R^*| = e_Q^{L_0} - \delta$ 普遍成立的经验推论（已证伪）；纯 DAG 方案 B+D（$\delta \ge 1$）的最坏复杂度归属（开放待证）。10.2 国际期刊审稿视角的核心拒稿风险若初稿未经本阶段修复而直接投往顶会或顶刊（IEEE TPAMI、JMLR、JAIR、AIJ、NeurIPS、ICML），将集中面临四项极高概率触发拒稿的硬伤：第一，数学定理硬伤——第 4.5 节无条件上界 $|R^*| \le |Q| - 1$ 与普适等式推论仅凭 2 节点反例（$s_p=0.1, s_c=0.9, \tau=0.1$）即可当场证伪；第二，建模自相矛盾——正文文字承诺剩余展示标签分数不变（A 语义），公式却允许至多 $\delta$ 次修改（B 语义）；第三，术语越界与伪认证风险——将浮点容差检验的弱对偶下界直接宣称为“Farkas 证书”或“Formally Verified”，会被运筹学与形式化方法审稿人直接质疑基础严谨性；第四，复杂度与文献盲区——对纯 DAG $L_0$（P 类问题）采用指数级子集枚举，且缺少与 DAG $L_0$/$L_1$ 保序回归、MaxFS/RIIS、MCS/MSMP 及安全对偶/VIPR 的系统对比，极易被判定为“低效重造轮子且综述不完备”。10.3 额外输出四：当前数学声明的推荐措辞下表逐条给出高风险原表述与经过独立审计校准后的推荐中英文精确表述，可直接用于修订 MAKE_初稿.md：涉及章节原高风险/有漏洞表述（基于任务书核查点）推荐修订后的精确学术表述（中文）推荐修订后的精确学术表述（英文，可直接入稿）第 3.5 / 4.5 节（撤回定义）撤回若干标签，并保持剩余展示标签分数不变（但公式写作 $e_{Q \setminus R}^{L_0}(W \cup R) \le \delta$）在暴露预算 $\delta \in \mathbb{Z}_{\ge 0}$ 下，最小撤回寻找基数最小的子集 $R^* \subseteq Q$，使得被撤回标签转入受 $\tau$-盒约束的非锚点集 $W \cup R^*$ 后，剩余展示标签 $Q \setminus R^*$ 可通过至多 $\delta$ 次修改恢复全局一致；特别地，当 $\delta = 0$ 时退化为零修改纯弃权撤回。若不存在可行子集则记 $R^*第 4.5 节（上下界定理）$e_Q^{L_0} - \delta \leR^*\le第 4.5 节（等式条件）实验中观察到 $R^*= e_Q^{L_0} - \delta$（避免隐含为普遍性质）第 4.2 节（L1 证书称谓）将 $\lambda$（满足 $A^\top \lambda = -c, \lambda \ge 0, -\lambda^\top b > \delta$）直接称为“Farkas 证书”设所有变量盒界均已显式编码为 $A z \le b$ 的行。任意满足 $\lambda \ge 0,\ A^\top \lambda = -c$ 的乘子构成 LP 弱对偶下界证书（保证 $c^\top z \ge -\lambda^\top b$）；当 $-\lambda^\top b > \delta$ 在精确算术下成立时，增广向量 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 严格构成增广预算系统 $\{A z \le b,\ c^\top z \le \delta\}$ 的 Farkas 不可行性证书。基础系统 $\{A z \le b\}$ 自身的结构不可行性则由基础 Farkas 射线 $y \ge 0,\ A^\top y = 0,\ b^\top y < 0$ 独立认证。With all variable bounds explicitly encoded as rows of $A z \le b$, any $\lambda \ge 0$ satisfying $A^\top \lambda = -c$ serves as an LP weak-duality lower-bound certificate ($c^\top z \ge -\lambda^\top b$). Whenever $-\lambda^\top b > \delta$ holds rigorously, the augmented multiplier $\tilde{\lambda} = (\lambda^\top, 1)^\top$ constitutes an exact Farkas infeasibility certificate for the budget-constrained system $\{A z \le b,\ c^\top z \le \delta\}$. Structural infeasibility of $\{A z \le b\}$ itself is certified separately by a base-system Farkas ray ($y \ge 0,\ A^\top y = 0,\ b^\top y < 0$).第 4.4 节（数值验证等级）笼统宣称浮点校验输出为“Certified / Verified”我们的独立验证器从原始层级数据重建有理数约束，不依赖求解器返回状态；所有 $L_1$ 下界与不可行声明通过级联有理化左端修复（或定向舍入 Neumaier-Shcherbina 安全界）在精确有理数算术 $\mathbb{Q}$ 下完成零残差核验，对数值临界实例回退至精确 LP 或显式标记为未认证。Our solver-independent checker reconstructs all constraints directly from raw instance data without trusting solver status codes. Every $L_1$ bound and infeasibility claim is verified in exact rational arithmetic via cascaded rationalization with bound-based LHS repair (or Neumaier-Shcherbina directed-rounding safe bounds), returning an explicit uncertified flag on numerically borderline instances.第十一章：阶段总结、文献证据库与完整性核查11.1 本阶段核心发现揭示 QARC 最小撤回的非单调本质（定理 1.1）：当 $\delta \ge 1$ 且被撤回锚点转为 $\tau$-非锚点时，撤回可行性谓词 $P_\delta(R)$ 非单调，导致 QuickXPlain、MSMP、Reiter 碰集对偶与经典 MaxFS/MCS 算法不能直接套用；仅当 $\delta = 0$（方案 A+D）时谓词恢复单调。定位并消解撤回定义的图文矛盾与 C1/C2 陷阱：原论文文字（A）与公式（B）互不相容；四种组合在同一 6 节点 DAG 上分离出 4 个严格互异最优值（2, 3, 4, 6）；方案 C1 使撤回退化为 $e_Q^{L_0}$ 的平凡推论，方案 C2 破坏分类学传递性，唯有方案 B+D（主）辅以方案 A+D（零修改特例）具备独立数学深度与防作弊审计意义。证伪原上界 $|R^*| \le |Q| - 1$ 与普适等式假说，补证两项新定理：1,000 个随机 DAG 精确蒙特卡洛审计表明，分母事件内 48.4%（197/407）的实例无可行撤回，可行实例中 5.7%（12/210）违背 $|Q| - 1$、24.8%（52/210）严格超过 $e_Q^{L_0} - \delta$。我们补证了可行前提下的紧致上界 $|R^*| \le \max(0, |Q| - \delta)$（定理 4.2）与等式成立的精确充要条件（定理 4.3）。精准界定 E 层 $L_1$ 证书身份并攻破朴素浮点验证：证实 $A^\top \lambda = -c,\ \lambda \ge 0,\ -\lambda^\top b > \delta$ 是原 LP 的弱对偶下界证书，仅借增广向量 $\tilde{\lambda} = (\lambda^\top, 1)^\top$ 成为增广预算系统的 Farkas 证书，且遗漏基础系统不可行射线（$\lambda_0 = 0$）；显式构造了残差仅 $5 \times 10^{-7}$ 即可伪造不可行证书的攻击，证实 Neumaier-Shcherbina 安全界与 Vorc 级联有理化 LHS 修复可彻底消除该风险。用多项式归约与紧 MILP 彻底解决指数级 $L_0$ 枚举瓶颈：证明纯 DAG 上 $e_Q^{L_0}(W)$ 与方案 A+D 最小撤回均可在多项式时间内借违背偏序图最大二分匹配精确求解（各 1,000 次随机实验 0 失配），并附带 $O(|Q|)$ 独立可核验的 Dilworth 链覆盖证书；一般 E 层与方案 B+D 的零大-$M$ 紧 MILP（300 次随机实验 0 失配）在 $|Q| = 120$ 时耗时仅 9.03 毫秒，多项式反链匹配在 $|Q| = 16$ 时已较暴力枚举提速约 659×。11.2 已确认的理论与实验依据本阶段所有负面反例（CE-1 至 CE-5）、多项式归约一致性检验（两套算法各 1,000 个随机 DAG，均为 0 失配）、紧 MILP 一致性检验（300 个随机 DAG，0 失配）、充要定理检验（121 个分母事件实例，0 失配）、蒙特卡洛界失效率审计（1,000 个随机 DAG）及扩展性计时基准（$|Q| = 8$ 至 120）均通过精确有理数算术及标准开源优化器独立复核。所引用的 78 篇文献横跨 1902–2026 年，全部核心定义、页码、定理与外部实验数值（C-HMCNN Funcat 基准 AU(PRC)、Hoen & Gleixner CPAIOR 2025 SCIP 误差审计表、Szeider CP 2026 Vorc 14.4× 证书压缩比与 MIPLIB 2017 对照表、Stout 2023 DAG $L_0$ 保序回归定理 1、Agmon et al. SIGMOD 2026 定理 4.3）均经全文 PDF 或官方出版页核验无误。11.3 尚未确认的问题MAKE_初稿.md 原文及项目代码逐行对照（待核实）：因当前研究环境未挂载 MAKE_初稿.md 与项目代码仓库，以下细节需研究者自行核对：（a）初稿内层 $L_0$ 被修改锚点 $m \in M$ 的定义域是否为 $[0, 1]$；（b）第 4.2 节 $L_1$ 预算与第 4.4–4.5 节 $L_0$ 预算是否共用符号 $\delta$；（c）第 4.5 节关于 $|R^*| \le |Q| - 1$ 与 $|R^*| = e_Q^{L_0} - \delta$ 的原始推导细节及实验统计表；（d）现有验证代码是否存在 bounds= 盒界乘子遗漏（CE-4）或纯浮点容差漏洞（CE-5）。纯 DAG 方案 B+D 最小撤回（$\delta \ge 1$）的最坏复杂度归属（开放理论问题）：虽然 $\delta = 0$（A+D）已在纯 DAG 上证明属于 P 且紧 MILP 在实践中毫秒级求解至 $|Q| = 120$，但纯 DAG 上非单调方案 B+D（$\delta \ge 1$）究竟属于 P 还是 NP-hard 尚待严格理论定界。真实 VLM 数据集上的撤回不可行率：48.4% 不可行率来自均匀随机分数 DAG 审计；在真实 CLIP / OpenCLIP 对 ImageNet-WordNet、OpenImages 等层级多标签校准输出上的实际不可恢复比例与等式偏离率，仍待项目实测。11.4 对当前论文的修改建议重构第 4.5 节定理体系：删除错误上界 $|R^*| \le |Q| - 1$，改写为本报告定理 1.1（单调性二分）与定理 4.1–4.3（无条件通用下界、可行前提下的紧致上界 $\max(0, |Q|-\delta)$ 及等式成立的精确充要条件），将致命漏洞转化为论文的核心组合优化贡献。统一第 3.5 与 4.5 节的图文语义：以方案 B+D 为主定义重写正文描述，将方案 A+D（$\delta = 0$）单列为零修改纯弃权特例，显式规定无解退避分支（$|R^*| = +\infty$）并区分符号 $\delta_{L_1}$ 与 $\delta_{L_0}$。替换第 4.4 节指数级子集枚举：纯 DAG 场景全面切换至多项式违背图二分图匹配与 Dilworth 链覆盖证书；一般 E 层与方案 B+D 场景采用无大-$M$ 紧 MILP，并补充至 $|Q| = 120$ 的可扩展性评测曲线。升级第 4.2 与 4.4 节证书措辞与独立检验器：依照第 10.3 节推荐措辞精确区分弱对偶下界证书、增广预算系统 Farkas 证书与基础 Farkas 射线；显式将全部变量上下界（含 $t_q \le \max(s_q, 1-s_q)$）写入矩阵行，并升级独立检验器至 Level 2/3（Neumaier-Shcherbina 安全界 + Vorc 级联有理化 LHS 修复）。补全跨领域文献评述：系统引述并与 IIS/RIIS/MaxFS、MUS/MCS/QuickXPlain、单调趋势数据库 C-repair、DAG $L_0$/$L_1$ 保序回归、层级共形弃权 及精确有理认证 划清技术边界。11.5 可能影响创新性的研究以下五类已公开研究与 QARC 存在直接概念重叠或竞争关系，须在论文中开展明确差异化辨析：其一，Stout (2021–2023) 的 DAG $L_0$ 保序回归与次级 $L_{0,p}$ 优化 已覆盖纯 DAG 无 $W$ 预算时的 $L_0$ 最小修改及词典序修复，QARC 需凸显混合 $\tau$-非锚点约束、一般 E 层互斥规则、非单调撤回及独立证书的增量贡献；其二，Agmon 等人 (SIGMOD 2026) 的单调趋势偏离数据库 C-repair 与方案 A+C1 高度同构，QARC 需凸显撤回后留驻 $\tau$-非锚点的防作弊语义差异；其三，Omer & Poss (2021) 的 RIIS 与 Pfetsch (2008) / Chinneck (2008) 的 MaxFS / FeasOpt 体系 覆盖了硬约束背景下的最小删约束与弹性松弛，QARC 应以定理 1.1 的非单调三态角色跃迁确立核心理论护城河；其四，Szeider (CP 2026) 的 Vorc 与 Cheung 等人 (IPCO 2017) 的 VIPR 已将黑盒 LP/ILP 转精确有理证书做到高度成熟，QARC 应定位于将可认证优化引入视觉-语言层级推理审计而非宣称发明新的 LP 认证理论；其五，den Hengst 等人 (2026) 的层级共形分类（HCC）与 NeurIPS 2024 层级选择性分类 在推理期层级弃权叙事上形成竞争，QARC 需阐明“零校准集单实例确定性逻辑修复证书”与“统计覆盖保证”的互补定位。11.6 下一阶段需要解决的问题挂载并逐行审查 MAKE_初稿.md 与项目代码库：逐一核实初稿证明细节、排查求解器 API 盒界乘子与容差风险，并实测真实 VLM 数据集上分母事件内的撤回不可行比例。攻克纯 DAG 方案 B+D（$\delta \ge 1$）的计算复杂度定界：尝试构造 NP-hardness 归约或探索以 $\delta$、DAG 树宽为参数的固定参数可解（FPT）多项式算法。实现并开源 QARC Level-3 独立精确有理数检验器：将 Dilworth 链覆盖检验、Vorc 风格级联有理化 LHS 修复及 viprchk 接口整合为零优化求解器依赖的轻量检验脚本，并在真实 CLIP / OpenCLIP 多标签层级基准上汇报精确认证通过率与端到端推理延迟。构建不可恢复分支（$|R^*| = +\infty$）的最小 $\tau$-扩张退避模型：联合优化撤回集基数与最小非锚点松弛增量 $\Delta \tau$，补全工程闭环。11.7 完整参考文献列表以下 78 篇参考文献严格区分发表状态，所有已核实 DOI、开放获取链接、代码仓库及关键复现/数据集信息均已据实列出，未核实项明确标注。Farkas, J. (1902). Theorie der einfachen Ungleichungen（简单不等式理论）. Journal für die reine und angewandte Mathematik (Crelle's Journal), 124, 1–27. 状态：正式发表论文。DOI：待核实（早期期刊）。开放获取链接：https://eudml.org/doc/149129。Dilworth, R. P. (1950). A Decomposition Theorem for Partially Ordered Sets（偏序集分解定理）. Annals of Mathematics, 51(1), 161–166. 状态：正式发表论文。DOI: 10.2307/1969503。Gale, D., Kuhn, H. W., & Tucker, A. W. (1951). Linear Programming and the Theory of Games（线性规划与博弈论）. In T. C. Koopmans (Ed.), Activity Analysis of Production and Allocation, Cowles Commission Monograph No. 13, pp. 317–329, Wiley. 状态：正式发表论文集章节。Fulkerson, D. R. (1956). Note on Dilworth's Decomposition Theorem for Partially Ordered Sets（关于 Dilworth 偏序集分解定理的注记）. Proceedings of the American Mathematical Society, 7(4), 701–702. 状态：正式发表论文。DOI: 10.1090/S0002-9939-1956-0078334-6。链接：https://geodesic.mathdoc.fr/articles/10.1090/S0002-9939-1956-0078334-6/。Dantzig, G. B. (1963). Linear Programming and Extensions（线性规划及其扩展）. Princeton University Press. 状态：正式出版专著。Karp, R. M. (1972). Reducibility Among Combinatorial Problems（组合问题间的可归约性）. In R. E. Miller & J. W. Thatcher (Eds.), Complexity of Computer Computations, pp. 85–103, Plenum Press. 状态：正式发表会议论文集章节。DOI: 10.1007/978-1-4684-2001-2_9。Barlow, R. E., Bartholomew, D. J., Bremner, J. M., & Brunk, H. D. (1972). Statistical Inference under Order Restrictions: The Theory and Application of Isotonic Regression（序约束下的统计推断：保序回归的理论与应用）. Wiley. ISBN: 978-0-471-04970-8. 状态：正式出版专著。Brown, G. G., & Graves, G. W. (1975). Elastic Programming: A New Approach to Large-Scale Mixed-Integer Optimization（弹性规划：大规模混合整数优化新方法）. Presented at the ORSA/TIMS National Meeting, Las Vegas, NV. 状态：会议报告（原文全文未在线获取，证据限于后续运筹文献引述）。Picard, J.-C. (1976). Maximal Closure of a Graph and Applications to Combinatorial Problems（图的最大闭包及其组合问题应用）. Management Science, 22(11), 1268–1272. 状态：正式发表论文。DOI: 10.1287/mnsc.22.11.1268。van Loon, J. N. M. (1981). Irreducibly Inconsistent Systems of Linear Inequalities（不可约不一致线性不等式系统）. European Journal of Operational Research, 8(3), 283–288. 状态：正式发表论文。DOI: 10.1016/0377-2217(81)90177-6。Schrijver, A. (1986). Theory of Linear and Integer Programming（线性与整数规划理论）. Wiley-Interscience. 状态：正式出版专著（重点核验 §7.3–7.5，pp. 89–90）。Reiter, R. (1987). A Theory of Diagnosis from First Principles（从第一性原理出发的诊断理论）. Artificial Intelligence, 32(1), 57–95. 状态：正式发表论文。DOI: 10.1016/0004-3702(87)90062-2。de Kleer, J., & Williams, B. C. (1987). Diagnosing Multiple Faults（多故障诊断）. Artificial Intelligence, 32(1), 97–130. 状态：正式发表论文。DOI: 10.1016/0004-3702(87)90063-4。Greiner, R., Smith, B. A., & Wilkerson, R. W. (1989). A Correction to the Algorithm in Reiter's Theory of Diagnosis（对 Reiter 诊断理论算法的修正）. Artificial Intelligence, 41(1), 79–88. 状态：正式发表论文。DOI: 10.1016/0004-3702(89)90079-9。Gleeson, J., & Ryan, J. (1990). Identifying Minimally Infeasible Subsystems of Inequalities（识别不等式的极小不可行子系统）. ORSA Journal on Computing, 2(1), 61–63. 状态：正式发表论文。DOI: 10.1287/ijoc.2.1.61。Chinneck, J. W., & Dravnieks, E. W. (1991). Locating Minimal Infeasible Constraint Sets in Linear Programs（定位线性规划中的极小不可行约束集）. ORSA Journal on Computing, 3(2), 157–168. 状态：正式发表论文。DOI: 10.1287/ijoc.3.2.157。Greenberg, H. J., & Murphy, F. H. (1991). Approaches to Diagnosing Infeasible Linear Programs（不可行线性规划诊断方法）. ORSA Journal on Computing, 3(3), 253–261. 状态：正式发表论文。DOI: 10.1287/ijoc.3.3.253。Chakravarti, N. (1994). Some Results Concerning Post-Infeasibility Analysis（不可行后分析的若干结果）. European Journal of Operational Research, 73(1), 139–143. 状态：正式发表论文。DOI: 10.1016/0377-2217(94)90152-X。Amaldi, E., & Kann, V. (1995). The Complexity and Approximability of Finding Maximum Feasible Subsystems of Linear Relations（线性关系最大可行子系统的复杂度与可近似性）. Theoretical Computer Science, 147(1–2), 181–210. 状态：正式发表论文。DOI: 10.1016/0304-3975(94)00254-G。Chinneck, J. W. (1997). Finding a Useful Subset of Constraints for Analysis in an Infeasible Linear Program（在不可行线性规划中寻找用于分析的有用约束子集）. INFORMS Journal on Computing, 9(2), 164–174. 状态：正式发表论文。DOI: 10.1287/ijoc.9.2.164。Bertsimas, D., & Tsitsiklis, J. N. (1997). Introduction to Linear Optimization（线性优化导论）. Athena Scientific. 状态：正式出版教材（Theorem 4.6 Farkas 引理）。Amaldi, E., & Kann, V. (1998). On the Approximability of Minimizing Nonzero Variables or Unsatisfied Relations in Linear Systems（线性系统中最小化非零变量或未满足关系的可近似性）. Theoretical Computer Science, 209(1–2), 237–260. 状态：正式发表论文。DOI: 10.1016/S0304-3975(97)00115-1。Guieu, O., & Chinneck, J. W. (1999). Analyzing Infeasible Mixed-Integer and Integer Linear Programs（分析不可行混合整数与整数线性规划）. INFORMS Journal on Computing, 11(1), 63–77. 状态：正式发表论文。DOI: 10.1287/ijoc.11.1.63。Arenas, M., Bertossi, L. E., & Chomicki, J. (1999). Consistent Query Answers in Inconsistent Databases（不一致数据库中的一致查询回答）. ACM PODS 1999, pp. 68–79. 状态：正式发表会议论文。DOI: 10.1145/303976.303983。Chinneck, J. W. (2001). Fast Heuristics for the Maximum Feasible Subsystem Problem（最大可行子系统问题的快速启发式算法）. INFORMS Journal on Computing, 13(3), 210–223. 状态：正式发表论文。DOI: 10.1287/ijoc.13.3.210.12632。Amaldi, E., Pfetsch, M. E., & Trotter, L. E., Jr. (2003). On the Maximum Feasible Subsystem Problem, IISs and IIS-Hypergraphs（最大可行子系统问题、IIS 与 IIS 超图）. Mathematical Programming, 95(3), 533–554. 状态：正式发表论文。DOI: 10.1007/s10107-002-0363-5。Birnbaum, E., & Lozinskii, E. L. (2003). Consistent Subsets of Inconsistent Systems: Structure and Behaviour（不一致系统的一致子集：结构与行为）. Journal of Experimental & Theoretical Artificial Intelligence, 15(1), 25–46. 状态：正式发表论文。DOI: 10.1080/0952813021000026795。Hochbaum, D. S., & Queyranne, M. (2003). Minimizing a Convex Cost Closure Set（最小化凸代价闭包集）. SIAM Journal on Discrete Mathematics, 16(2), 192–207. 状态：正式发表论文。DOI: 10.1137/S0895480100369584。Boyd, S., & Vandenberghe, L. (2004). Convex Optimization（凸优化）. Cambridge University Press. 状态：正式出版专著。开放获取 PDF：https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf。Neumaier, A., & Shcherbina, O. (2004). Safe Bounds in Linear and Mixed-Integer Linear Programming（线性与混合整数线性规划中的安全界）. Mathematical Programming, 99(2), 283–296. 状态：正式发表论文。DOI: 10.1007/s10107-003-0433-3。开放获取 PDF：https://arnold-neumaier.at/ms/mip.pdf。Jansson, C. (2004). Rigorous Lower and Upper Bounds in Linear Programming（线性规划中的严格上下界）. SIAM Journal on Optimization, 14(3), 914–935. 状态：正式发表论文。DOI: 10.1137/S1052623402416839。Junker, U. (2004). QUICKXPLAIN: Preferred Explanations and Relaxations for Over-Constrained Problems（QuickXPlain：过约束问题的偏好解释与松弛）. AAAI 2004, pp. 167–172. 状态：正式发表会议论文。Bailey, J., & Stuckey, P. J. (2005). Discovery of Minimal Unsatisfiable Subsets of Constraints Using Hitting Set Dualization（基于碰集对偶化的极小不可满足约束子集发现）. PADL 2005, LNCS, pp. 174–186, Springer. 状态：正式发表会议论文。DOI: 10.1007/978-3-540-30557-6_14。Bohannon, P., Flaster, M., Fan, W., & Rastogi, R. (2005). A Cost-Based Model and Effective Heuristic for Repairing Constraints by Value Modification（基于值修改的约束修复代价模型与启发式算法）. ACM SIGMOD 2005, pp. 143–154. 状态：正式发表会议论文。DOI: 10.1145/1066157.1066175。Codato, G., & Fischetti, M. (2006). Combinatorial Benders' Cuts for Mixed-Integer Linear Programming（混合整数线性规划的组合 Benders 割）. Operations Research, 54(4), 756–766. 状态：正式发表论文。DOI: 10.1287/opre.1060.0286。Angelov, S., Harb, B., Kannan, S., & Wang, L.-S. (2006). Weighted Isotonic Regression under the L1 Norm（L1 范数下的加权保序回归）. ACM-SIAM SODA 2006, pp. 783–791. 状态：正式发表会议论文。Applegate, D. L., Cook, W., Dash, S., & Espinoza, D. G. (2007). Exact Solutions to Linear Programming Problems（线性规划问题的精确解）. Operations Research Letters, 35(6), 693–699. 状态：正式发表论文。DOI: 10.1016/j.orl.2006.12.010。开源实现：https://github.com/jonls/qsopt-ex（基于 Netlib 评测）。Chinneck, J. W. (2008). Feasibility and Infeasibility in Optimization: Algorithms and Computational Methods（优化中的可行性与不可行性：算法与计算方法）. International Series in Operations Research & Management Science, Vol. 118, Springer. 状态：正式出版专著。DOI: 10.1007/978-0-387-74932-7。Pfetsch, M. E. (2008). Branch-and-Cut for the Maximum Feasible Subsystem Problem（最大可行子系统问题的分支切割法）. SIAM Journal on Optimization, 19(1), 21–38. 状态：正式发表论文。DOI: 10.1137/050645828。开放获取技术报告（ZIB 05-46）：https://opus4.kobv.de/opus4-zib/frontdoor/index/index/docId/879。Liffiton, M. H., & Sakallah, K. A. (2008). Algorithms for Computing Minimal Unsatisfiable Subsets of Constraints（计算极小不可满足约束子集的算法）. Journal of Automated Reasoning, 40(1), 1–33. 状态：正式发表论文。DOI: 10.1007/s10817-007-9084-z。McConnell, R. M., Mehlhorn, K., Näher, S., & Schweitzer, P. (2011). Certifying Algorithms（可认证算法综述）. Computer Science Review, 5(2), 119–161. 状态：正式发表论文。DOI: 10.1016/j.cosrev.2010.09.009。开放获取 PDF：https://www.cs.colostate.edu/~rmm/cert11.pdf。Bertossi, L. E. (2011). Database Repairing and Consistent Query Answering（数据库修复与一致查询回答）. Morgan & Claypool. 状态：正式出版专著。DOI: 10.2200/S00379ED1V01Y201108DTM020。Bi, W., & Kwok, J. T. (2011). Multi-Label Classification on Tree- and DAG-Structured Hierarchies（树与 DAG 结构层级上的多标签分类）. ICML 2011, pp. 17–24. 状态：正式发表会议论文。Davies, J., & Bacchus, F. (2011). Solving MAXSAT by Solving a Sequence of Simpler SAT Instances（通过求解更简 SAT 序列求解 MaxSAT）. CP 2011, LNCS 6876, pp. 225–239, Springer. 状态：正式发表会议论文。代码：https://github.com/fbacchus/MaxHS。Steffy, D. E., & Wolter, K. (2013). Valid Linear Programming Bounds for Exact Mixed-Integer Programming（面向精确混合整数规划的有效线性规划界）. INFORMS Journal on Computing, 25(2), 271–284. 状态：正式发表论文。DOI: 10.1287/ijoc.1120.0501。Cook, W., Koch, T., Steffy, D. E., & Wolter, K. (2013). A Hybrid Branch-and-Bound Approach for Exact Rational Mixed-Integer Programming（精确有理混合整数规划的混合分支定界方法）. Mathematical Programming Computation, 5(3), 305–344. 状态：正式发表论文。DOI: 10.1007/s12532-013-0055-6。Moreno-Centeno, E., & Karp, R. M. (2013). The Implicit Hitting Set Approach to Solve Combinatorial Optimization Problems with an Application to Multigenome Alignment（求解组合优化问题的隐式碰集方法）. Operations Research, 61(2), 453–468. 状态：正式发表论文。DOI: 10.1287/opre.1120.1139。Marques-Silva, J., Heras, F., Janota, M., Previti, A., & Belov, A. (2013). On Computing Minimal Correction Subsets（论极小修正子集的计算）. IJCAI 2013, pp. 615–621. 状态：正式发表会议论文。开放获取 PDF：https://ijcai.org/proceedings/2013/0098.pdf。Morgado, A., Heras, F., Liffiton, M., Planes, J., & Marques-Silva, J. (2013). Iterative and Core-Guided MaxSAT Solving: A Survey and Assessment（迭代与核心引导 MaxSAT 求解综述与评估）. Constraints, 18(4), 478–534. 状态：正式发表论文。DOI: 10.1007/s10601-013-9146-2。Klotz, E. (2014). Identification, Assessment, and Correction of Ill-Conditioning and Numerical Instability in Linear and Integer Programs（线性与整数规划中病态与数值不稳定的识别、评估与修正）. INFORMS TutORials in Operations Research, pp. 54–108. 状态：正式发表教程论文。DOI: 10.1287/educ.2014.0130。Deng, J., Ding, N., Jia, Y., Frome, A., Murphy, K., Bengio, S., Li, Y., Neven, H., & Adam, H. (2014). Large-Scale Object Classification Using Label Relation Graphs（利用标签关系图的大规模物体分类）. ECCV 2014, LNCS 8689, pp. 48–64, Springer. 状态：正式发表会议论文。DOI: 10.1007/978-3-319-10590-1_4。Bacchus, F., & Katsirelos, G. (2015). Using Minimal Correction Sets to More Efficiently Compute Minimal Unsatisfiable Sets（利用极小修正集更高效计算极小不可满足集）. CAV 2015, LNCS 9207, pp. 70–86, Springer. 状态：正式发表会议论文。DOI: 10.1007/978-3-319-21668-3_5。开放获取 PDF：https://gkatsi.github.io/papers/bkcav15.pdf。Kyng, R., Rao, A., & Sachdeva, S. (2015). Fast, Provable Algorithms for Isotonic Regression in all $L_p$-norms（全 $L_p$ 范数保序回归的快速可证算法）. NeurIPS 2015, Vol. 28, pp. 2719–2727. 状态：正式发表会议论文。官方链接：https://proceedings.neurips.cc/paper_files/paper/2015/hash/be53ee61104935234b174e62a07e53cf-Abstract.html。Gleixner, A. M., Steffy, D. E., & Wolter, K. (2016). Iterative Refinement for Linear Programming（线性规划的迭代精炼）. INFORMS Journal on Computing, 28(3), 449–464. 状态：正式发表论文。DOI: 10.1287/ijoc.2016.0692。开放获取预印本：https://optimization-online.org/wp-content/uploads/2015/06/4948.pdf。代码集成：https://github.com/scipopt/soplex。Cheung, K. K. H., Gleixner, A., & Steffy, D. E. (2017). Verifying Integer Programming Results（整数规划结果验证 / VIPR）. IPCO 2017, LNCS, pp. 148–160, Springer. 状态：正式发表会议论文。DOI: 10.1007/978-3-319-59250-3_13，arXiv: 1611.08832。开放获取 PDF：https://opus4.kobv.de/opus4-zib/files/6104/ZR-16-58-revised.pdf。代码：https://github.com/scipopt/vipr。Marques-Silva, J., Janota, M., & Mencía, C. (2017). Minimal Sets on Propositional Formulae: Problems and Reductions（命题公式上的极小集：问题与归约）. Artificial Intelligence, 252, 22–50. 状态：正式发表论文。DOI: 10.1016/j.artint.2017.07.005。Allamigeon, X., & Katz, R. D. (2018). A Formalization of Convex Polyhedra Based on the Simplex Method（基于单纯形法的凸多面体形式化）. arXiv: 1706.10269v2. 状态：预印本（Coq 形式化）。开放获取 PDF：https://arxiv.org/pdf/1706.10269。Livshits, E., Kimelfeld, B., & Roy, S. (2018 / 2020). Computing Optimal Repairs for Functional Dependencies（计算函数依赖的最优修复）. ACM PODS 2018, pp. 225–237 (10.1145/3196959.3196980); 完整期刊版 ACM Transactions on Database Systems, 45(1), 4:1–4:46, 2020 (10.1145/3360904). 状态：正式发表论文。Gleixner, A. M., & Steffy, D. E. (2020). Linear Programming Using Limited-Precision Oracles（利用有限精度神谕求解线性规划）. Mathematical Programming, 183(1), 525–554. 状态：正式发表论文。DOI: 10.1007/s10107-019-01444-6，arXiv: 1912.12820。开放获取 PDF：https://arxiv.org/pdf/1912.12820。Giunchiglia, E., & Lukasiewicz, T. (2020). Coherent Hierarchical Multi-Label Classification Networks（一致层级多标签分类网络）. NeurIPS 2020, Vol. 33, pp. 9662–9673. 状态：正式发表会议论文。开放获取 PDF：https://proceedings.neurips.cc/paper_files/paper/2020/file/6dd4e10e3296fa63738371ec0d5df818-Paper.pdf。代码与 20 个 HMC 数据集（Funcat/GO/Others）复现脚本：https://github.com/EGiunchiglia/C-HMCNN。Gocht, S., McCreesh, C., & Nordström, J. (2020). VeriPB: The Easy Way to Make Your Combinatorial Search Algorithm Trustworthy（VeriPB：令组合搜索算法可信的便捷工具）. CPTAI 2020 Workshop（方法主体发表于 CP 2020）。开放获取 PDF：https://jakobnordstrom.se/docs/publications/VeriPB_CPTAI2020.pdf。代码：https://github.com/StephanGocht/VeriPB。Ye, M., & Pong, T. K. (2020). A Subgradient-Based Approach for Finding the Maximum Feasible Subsystem with Respect to a Set（基于次梯度的带集合约束最大可行子系统求解方法）. SIAM Journal on Optimization, 30(2). 状态：正式发表论文。DOI: 10.1137/18M1186320。Barratt, S., Angeris, G., & Boyd, S. (2021). Automatic Repair of Convex Optimization Problems（凸优化问题的自动修复）. Optimization and Engineering, 22, 247–259 (online 2020). 状态：正式发表论文。DOI: 10.1007/s11081-020-09508-9。开放获取 PDF：https://web.stanford.edu/~boyd/papers/pdf/auto_repair_cvx.pdf。Omer, J., & Poss, M. (2021). Identifying Relatively Irreducible Infeasible Subsystems of Linear Inequalities（识别线性不等式的相对不可约不可行子系统）. Annals of Operations Research, 304(1–2), 361–379. 状态：正式发表论文。DOI: 10.1007/s10479-021-04126-9。开放获取 HAL：https://hal.science/hal-03251527v1/document（在 Netlib 不可行 LP 基准测试）。Senthooran, I., Klapperstueck, M., Belov, G., Czauderna, T., Leo, K., Wallace, M., Wybrow, M., & Garcia de la Banda, M. (2021 / 2023). Human-Centred Feasibility Restoration（以人为中心的可行性恢复）. CP 2021, LIPIcs Vol. 210, pp. 49:1–49:18 (10.4230/LIPIcs.CP.2021.49); 完整期刊版 Constraints, 28(2), 203–243, 2023 (10.1007/s10601-023-09344-5). 状态：正式发表论文。Rodler, P. (2022). Understanding the QuickXPlain Algorithm: Simple Explanation and Formal Proof（理解 QuickXPlain 算法：简明解释与形式化证明）. Artificial Intelligence Review（预印本 arXiv: 2001.01835v3）. 状态：正式发表论文（核验版为 arXiv 终稿）。开放获取 PDF：https://arxiv.org/pdf/2001.01835。Stout, Q. F. (2021–2023). $L_p$ Isotonic Regression Algorithms Using an $L_0$ Approach（采用 $L_0$ 方法的 $L_p$ 保序回归算法）. arXiv: 2107.00251v3 (2023)；另附技术综述 Isotonic Regression Algorithms (2022, https://web.eecs.umich.edu/~qstout/IsoRegAlg.pdf) 及次级准则研究 L0IsoSecond.pdf。状态：预印本 / 技术报告。Eifler, L., & Gleixner, A. M. (2023 / 2024). A Computational Status Update for Exact Rational Mixed Integer Programming, Mathematical Programming, 197(2), 793–812, 2023 (10.1007/s10107-021-01749-5); 及 Safe and Verified Gomory Mixed-Integer Cuts in a Rational Mixed-Integer Program Framework, SIAM Journal on Optimization, 34(1), 742–763, 2024 (10.1137/23M156046X). 状态：正式发表论文。代码集成：https://github.com/scipopt/scip。Tillmann, A. M., Bienstock, D., Lodi, A., & Schwartz, A. (2024). Cardinality Minimization, Constraints, and Regularization: A Survey（基数最小化、约束与正则化综述）. SIAM Review, 66(3), 403–477. 状态：正式发表论文。DOI: 10.1137/21M142770X，arXiv: 2106.09606。Parsert, J. (2024). Linear Programming in Isabelle/HOL（Isabelle/HOL 中的线性规划形式化）. arXiv: 2403.19639v1. 状态：预印本。开放获取 PDF：https://arxiv.org/pdf/2403.19639。Aanjaneya, M., & Nagarakatte, S. (2024). Maximum Consensus Floating Point Solutions for Infeasible Low-Dimensional Linear Programs with Convex Hull as the Intermediate Representation（以凸包为中间表示的不可行低维线性规划最大一致浮点解）. Proc. ACM Program. Lang. (PLDI 2024), 8, Article 197. 状态：正式发表论文。DOI: 10.1145/3656427。Chen, L., Kyng, R., Liu, Y. P., Peng, R., Probst Gutenberg, M., & Sachdeva, S. (2025). Maximum Flow and Minimum-Cost Flow in Almost-Linear Time（近似线性时间最大流与最小费用流）. Journal of the ACM, 72(3), 19:1–19:103. 状态：正式发表论文。DOI: 10.1145/3728631，arXiv: 2203.00671。Eifler, L., Nicolas-Thouvenin, J., & Gleixner, A. (2025). Combining Precision Boosting with LP Iterative Refinement for Exact Linear Optimization（融合精度提升与 LP 迭代精炼的精确线性优化）. INFORMS Journal on Computing, 37(4), 933–944. 状态：正式发表论文。DOI: 10.1287/ijoc.2023.0409。Hoen, A., & Gleixner, A. (2025). Analyzing the Numerical Correctness of Branch-and-Bound Decisions for Mixed-Integer Programming（混合整数规划分支定界决策的数值正确性分析）. CPAIOR 2025, LNCS, pp. 35–50, Springer. 状态：正式发表会议论文。DOI: 10.1007/978-3-031-95976-9_3，arXiv: 2412.14710v3（基于 FPEasy 57 实例与 NumDiff 50 实例精确事后核验）。Agmon, S., Gal, J., Gilad, A., Livshits, E., Mutay, O., Youngmann, B., & Kimelfeld, B. (2026). Analyzing Deviations from Monotonic Trends through Database Repair（通过数据库修复分析单调趋势偏离）. Proc. ACM Manag. Data (SIGMOD 2026), 4(1), 10:1–10:27. 状态：正式发表论文。预印本 arXiv: 2512.08526。Szeider, S. (2026). VIPR Certificate Construction from Black-Box ILP Solvers（从黑盒 ILP 求解器构造 VIPR 证书）. CP 2026, LIPIcs Vol. 379, pp. 52:1–52:14. 状态：正式发表会议论文。DOI: 10.4230/LIPIcs.CP.2026.52。代码与复现基准（MIPLIB 2017 等）：https://github.com/szeider/vorc。Casablanca, E., Sidaway, M., Soudjani, S., & Zuliani, P. (2026). Verified Linear Programming via Tolerance-Aware Precision Boosting（基于容差感知精度提升的可验证线性规划）. arXiv: 2609.11721v3. 状态：预印本。代码与 69 个 SK 基准评测：https://github.com/TendTo/delpi。den Hengst, F., Blin, I., Mohammadi, M., Shah, S. I., & Younesian, T. (2026). Hierarchical Conformal Classification（层级共形分类）. arXiv: 2508.13288v2. 状态：预印本（在 ImageNet-WordNet、GTZAN 与 DBpedia 层级基准评测）。开放获取 PDF：https://arxiv.org/pdf/2508.13288。11.8 BibTeX 参考文献Code snippet@article{farkas1902theorie,
+  author  = {Farkas, Julius},
+  title   = {Theorie der einfachen Ungleichungen},
+  journal = {Journal f{\"u}r die reine und angewandte Mathematik},
+  volume  = {124},
+  pages   = {1--27},
+  year    = {1902}
+}
+
+@article{dilworth1950decomposition,
+  author  = {Dilworth, Robert P.},
+  title   = {A Decomposition Theorem for Partially Ordered Sets},
+  journal = {Annals of Mathematics},
+  volume  = {51},
+  number  = {1},
+  pages   = {161--166},
+  year    = {1950},
+  doi     = {10.2307/1969503}
+}
+
+@incollection{gale1951linear,
+  author    = {Gale, David and Kuhn, Harold W. and Tucker, Albert W.},
+  title     = {Linear Programming and the Theory of Games},
+  booktitle = {Activity Analysis of Production and Allocation},
+  editor    = {Koopmans, Tjalling C.},
+  series    = {Cowles Commission Monograph},
+  volume    = {13},
+  pages     = {317--329},
+  publisher = {Wiley},
+  year      = {1951}
+}
+
+@article{fulkerson1956note,
+  author  = {Fulkerson, Delbert R.},
+  title   = {Note on Dilworth's Decomposition Theorem for Partially Ordered Sets},
+  journal = {Proceedings of the American Mathematical Society},
+  volume  = {7},
+  number  = {4},
+  pages   = {701--702},
+  year    = {1956},
+  doi     = {10.1090/S0002-9939-1956-0078334-6}
+}
+
+@book{dantzig1963linear,
+  author    = {Dantzig, George B.},
+  title     = {Linear Programming and Extensions},
+  publisher = {Princeton University Press},
+  year      = {1963}
+}
+
+@book{barlow1972statistical,
+  author    = {Barlow, Richard E. and Bartholomew, David J. and Bremner, J. M. and Brunk, H. D.},
+  title     = {Statistical Inference under Order Restrictions: The Theory and Application of Isotonic Regression},
+  publisher = {Wiley},
+  year      = {1972},
+  isbn      = {978-0-471-04970-8}
+}
+
+@incollection{karp1972reducibility,
+  author    = {Karp, Richard M.},
+  title     = {Reducibility Among Combinatorial Problems},
+  booktitle = {Complexity of Computer Computations},
+  editor    = {Miller, Raymond E. and Thatcher, James W.},
+  pages     = {85--103},
+  publisher = {Plenum Press},
+  year      = {1972},
+  doi       = {10.1007/978-1-4684-2001-2_9}
+}
+
+@misc{brown1975elastic,
+  author       = {Brown, Gerald G. and Graves, Glenn W.},
+  title        = {Elastic Programming: A New Approach to Large-Scale Mixed-Integer Optimization},
+  howpublished = {Presented at the ORSA/TIMS National Meeting, Las Vegas, NV},
+  year         = {1975}
+}
+
+@article{picard1976maximal,
+  author  = {Picard, Jean-Claude},
+  title   = {Maximal Closure of a Graph and Applications to Combinatorial Problems},
+  journal = {Management Science},
+  volume  = {22},
+  number  = {11},
+  pages   = {1268--1272},
+  year    = {1976},
+  doi     = {10.1287/mnsc.22.11.1268}
+}
+
+@article{vanloon1981irreducibly,
+  author  = {van Loon, J. N. M.},
+  title   = {Irreducibly Inconsistent Systems of Linear Inequalities},
+  journal = {European Journal of Operational Research},
+  volume  = {8},
+  number  = {3},
+  pages   = {283--288},
+  year    = {1981},
+  doi     = {10.1016/0377-2217(81)90177-6}
+}
+
+@book{schrijver1986theory,
+  author    = {Schrijver, Alexander},
+  title     = {Theory of Linear and Integer Programming},
+  publisher = {Wiley-Interscience},
+  year      = {1986}
+}
+
+@article{reiter1987theory,
+  author  = {Reiter, Raymond},
+  title   = {A Theory of Diagnosis from First Principles},
+  journal = {Artificial Intelligence},
+  volume  = {32},
+  number  = {1},
+  pages   = {57--95},
+  year    = {1987},
+  doi     = {10.1016/0004-3702(87)90062-2}
+}
+
+@article{dekleer1987diagnosing,
+  author  = {de Kleer, Johan and Williams, Brian C.},
+  title   = {Diagnosing Multiple Faults},
+  journal = {Artificial Intelligence},
+  volume  = {32},
+  number  = {1},
+  pages   = {97--130},
+  year    = {1987},
+  doi     = {10.1016/0004-3702(87)90063-4}
+}
+
+@article{greiner1989correction,
+  author  = {Greiner, Russell and Smith, Barbara A. and Wilkerson, Ralph W.},
+  title   = {A Correction to the Algorithm in Reiter's Theory of Diagnosis},
+  journal = {Artificial Intelligence},
+  volume  = {41},
+  number  = {1},
+  pages   = {79--88},
+  year    = {1989},
+  doi     = {10.1016/0004-3702(89)90079-9}
+}
+
+@article{gleeson1990identifying,
+  author  = {Gleeson, John and Ryan, Jennifer},
+  title   = {Identifying Minimally Infeasible Subsystems of Inequalities},
+  journal = {ORSA Journal on Computing},
+  volume  = {2},
+  number  = {1},
+  pages   = {61--63},
+  year    = {1990},
+  doi     = {10.1287/ijoc.2.1.61}
+}
+
+@article{chinneck1991locating,
+  author  = {Chinneck, John W. and Dravnieks, Erik W.},
+  title   = {Locating Minimal Infeasible Constraint Sets in Linear Programs},
+  journal = {ORSA Journal on Computing},
+  volume  = {3},
+  number  = {2},
+  pages   = {157--168},
+  year    = {1991},
+  doi     = {10.1287/ijoc.3.2.157}
+}
+
+@article{greenberg1991approaches,
+  author  = {Greenberg, Harvey J. and Murphy, Frederic H.},
+  title   = {Approaches to Diagnosing Infeasible Linear Programs},
+  journal = {ORSA Journal on Computing},
+  volume  = {3},
+  number  = {3},
+  pages   = {253--261},
+  year    = {1991},
+  doi     = {10.1287/ijoc.3.3.253}
+}
+
+@article{chakravarti1994some,
+  author  = {Chakravarti, Nilotpal},
+  title   = {Some Results Concerning Post-Infeasibility Analysis},
+  journal = {European Journal of Operational Research},
+  volume  = {73},
+  number  = {1},
+  pages   = {139--143},
+  year    = {1994},
+  doi     = {10.1016/0377-2217(94)90152-X}
+}
+
+@article{amaldi1995complexity,
+  author  = {Amaldi, Edoardo and Kann, Viggo},
+  title   = {The Complexity and Approximability of Finding Maximum Feasible Subsystems of Linear Relations},
+  journal = {Theoretical Computer Science},
+  volume  = {147},
+  number  = {1--2},
+  pages   = {181--210},
+  year    = {1995},
+  doi     = {10.1016/0304-3975(94)00254-G}
+}
+
+@article{chinneck1997finding,
+  author  = {Chinneck, John W.},
+  title   = {Finding a Useful Subset of Constraints for Analysis in an Infeasible Linear Program},
+  journal = {INFORMS Journal on Computing},
+  volume  = {9},
+  number  = {2},
+  pages   = {164--174},
+  year    = {1997},
+  doi     = {10.1287/ijoc.9.2.164}
+}
+
+@book{bertsimas1997introduction,
+  author    = {Bertsimas, Dimitris and Tsitsiklis, John N.},
+  title     = {Introduction to Linear Optimization},
+  publisher = {Athena Scientific},
+  year      = {1997}
+}
+
+@article{amaldi1998approximability,
+  author  = {Amaldi, Edoardo and Kann, Viggo},
+  title   = {On the Approximability of Minimizing Nonzero Variables or Unsatisfied Relations in Linear Systems},
+  journal = {Theoretical Computer Science},
+  volume  = {209},
+  number  = {1--2},
+  pages   = {237--260},
+  year    = {1998},
+  doi     = {10.1016/S0304-3975(97)00115-1}
+}
+
+@article{guieu1999analyzing,
+  author  = {Guieu, Olivier and Chinneck, John W.},
+  title   = {Analyzing Infeasible Mixed-Integer and Integer Linear Programs},
+  journal = {INFORMS Journal on Computing},
+  volume  = {11},
+  number  = {1},
+  pages   = {63--77},
+  year    = {1999},
+  doi     = {10.1287/ijoc.11.1.63}
+}
+
+@inproceedings{arenas1999consistent,
+  author    = {Arenas, Marcelo and Bertossi, Leopoldo E. and Chomicki, Jan},
+  title     = {Consistent Query Answers in Inconsistent Databases},
+  booktitle = {Proceedings of the 18th ACM SIGACT-SIGMOD-SIGART Symposium on Principles of Database Systems (PODS)},
+  pages     = {68--79},
+  year      = {1999},
+  doi       = {10.1145/303976.303983}
+}
+
+@article{chinneck2001fast,
+  author  = {Chinneck, John W.},
+  title   = {Fast Heuristics for the Maximum Feasible Subsystem Problem},
+  journal = {INFORMS Journal on Computing},
+  volume  = {13},
+  number  = {3},
+  pages   = {210--223},
+  year    = {2001},
+  doi     = {10.1287/ijoc.13.3.210.12632}
+}
+
+@article{amaldi2003maximum,
+  author  = {Amaldi, Edoardo and Pfetsch, Marc E. and Trotter, Leslie E., Jr.},
+  title   = {On the Maximum Feasible Subsystem Problem, IISs and IIS-Hypergraphs},
+  journal = {Mathematical Programming},
+  volume  = {95},
+  number  = {3},
+  pages   = {533--554},
+  year    = {2003},
+  doi     = {10.1007/s10107-002-0363-5}
+}
+
+@article{birnbaum2003consistent,
+  author  = {Birnbaum, Elazar and Lozinskii, Eliezer L.},
+  title   = {Consistent Subsets of Inconsistent Systems: Structure and Behaviour},
+  journal = {Journal of Experimental \& Theoretical Artificial Intelligence},
+  volume  = {15},
+  number  = {1},
+  pages   = {25--46},
+  year    = {2003},
+  doi     = {10.1080/0952813021000026795}
+}
+
+@article{hochbaum2003minimizing,
+  author  = {Hochbaum, Dorit S. and Queyranne, Maurice},
+  title   = {Minimizing a Convex Cost Closure Set},
+  journal = {SIAM Journal on Discrete Mathematics},
+  volume  = {16},
+  number  = {2},
+  pages   = {192--207},
+  year    = {2003},
+  doi     = {10.1137/S0895480100369584}
+}
+
+@book{boyd2004convex,
+  author    = {Boyd, Stephen and Vandenberghe, Lieven},
+  title     = {Convex Optimization},
+  publisher = {Cambridge University Press},
+  year      = {2004}
+}
+
+@article{neumaier2004safe,
+  author  = {Neumaier, Arnold and Shcherbina, Oleg},
+  title   = {Safe Bounds in Linear and Mixed-Integer Linear Programming},
+  journal = {Mathematical Programming},
+  volume  = {99},
+  number  = {2},
+  pages   = {283--296},
+  year    = {2004},
+  doi     = {10.1007/s10107-003-0433-3}
+}
+
+@article{jansson2004rigorous,
+  author  = {Jansson, Christian},
+  title   = {Rigorous Lower and Upper Bounds in Linear Programming},
+  journal = {SIAM Journal on Optimization},
+  volume  = {14},
+  number  = {3},
+  pages   = {914--935},
+  year    = {2004},
+  doi     = {10.1137/S1052623402416839}
+}
+
+@inproceedings{junker2004quickxplain,
+  author    = {Junker, Ulrich},
+  title     = {{QUICKXPLAIN}: Preferred Explanations and Relaxations for Over-Constrained Problems},
+  booktitle = {Proceedings of the 19th National Conference on Artificial Intelligence (AAAI)},
+  pages     = {167--172},
+  year      = {2004}
+}
+
+@inproceedings{bailey2005discovery,
+  author    = {Bailey, James and Stuckey, Peter J.},
+  title     = {Discovery of Minimal Unsatisfiable Subsets of Constraints Using Hitting Set Dualization},
+  booktitle = {Practical Aspects of Declarative Languages (PADL)},
+  pages     = {174--186},
+  publisher = {Springer},
+  year      = {2005},
+  doi       = {10.1007/978-3-540-30557-6_14}
+}
+
+@inproceedings{bohannon2005cost,
+  author    = {Bohannon, Philip and Flaster, Michael and Fan, Wenfei and Rastogi, Rajeev},
+  title     = {A Cost-Based Model and Effective Heuristic for Repairing Constraints by Value Modification},
+  booktitle = {Proceedings of the ACM SIGMOD International Conference on Management of Data},
+  pages     = {143--154},
+  year      = {2005},
+  doi       = {10.1145/1066157.1066175}
+}
+
+@article{codato2006combinatorial,
+  author  = {Codato, Gianni and Fischetti, Matteo},
+  title   = {Combinatorial Benders' Cuts for Mixed-Integer Linear Programming},
+  journal = {Operations Research},
+  volume  = {54},
+  number  = {4},
+  pages   = {756--766},
+  year    = {2006},
+  doi     = {10.1287/opre.1060.0286}
+}
+
+@inproceedings{angelov2006weighted,
+  author    = {Angelov, Stanislav and Harb, Boulos and Kannan, Sampath and Wang, Li-San},
+  title     = {Weighted Isotonic Regression under the {L1} Norm},
+  booktitle = {Proceedings of the 17th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)},
+  pages     = {783--791},
+  year      = {2006}
+}
+
+@article{applegate2007exact,
+  author  = {Applegate, David L. and Cook, William and Dash, Sanjeeb and Espinoza, Daniel G.},
+  title   = {Exact Solutions to Linear Programming Problems},
+  journal = {Operations Research Letters},
+  volume  = {35},
+  number  = {6},
+  pages   = {693--699},
+  year    = {2007},
+  doi     = {10.1016/j.orl.2006.12.010}
+}
+
+@book{chinneck2008feasibility,
+  author    = {Chinneck, John W.},
+  title     = {Feasibility and Infeasibility in Optimization: Algorithms and Computational Methods},
+  series    = {International Series in Operations Research \& Management Science},
+  volume    = {118},
+  publisher = {Springer},
+  year      = {2008},
+  doi       = {10.1007/978-0-387-74932-7}
+}
+
+@article{pfetsch2008branch,
+  author  = {Pfetsch, Marc E.},
+  title   = {Branch-and-Cut for the Maximum Feasible Subsystem Problem},
+  journal = {SIAM Journal on Optimization},
+  volume  = {19},
+  number  = {1},
+  pages   = {21--38},
+  year    = {2008},
+  doi     = {10.1137/050645828}
+}
+
+@article{liffiton2008algorithms,
+  author  = {Liffiton, Mark H. and Sakallah, Karem A.},
+  title   = {Algorithms for Computing Minimal Unsatisfiable Subsets of Constraints},
+  journal = {Journal of Automated Reasoning},
+  volume  = {40},
+  number  = {1},
+  pages   = {1--33},
+  year    = {2008},
+  doi     = {10.1007/s10817-007-9084-z}
+}
+
+@article{mcconnell2011certifying,
+  author  = {McConnell, Ross M. and Mehlhorn, Kurt and N{\"a}her, Stefan and Schweitzer, Pascal},
+  title   = {Certifying Algorithms},
+  journal = {Computer Science Review},
+  volume  = {5},
+  number  = {2},
+  pages   = {119--161},
+  year    = {2011},
+  doi     = {10.1016/j.cosrev.2010.09.009}
+}
+
+@book{bertossi2011database,
+  author    = {Bertossi, Leopoldo E.},
+  title     = {Database Repairing and Consistent Query Answering},
+  publisher = {Morgan \& Claypool},
+  year      = {2011},
+  doi       = {10.2200/S00379ED1V01Y201108DTM020}
+}
+
+@inproceedings{bi2011multilabel,
+  author    = {Bi, Wei and Kwok, James T.},
+  title     = {Multi-Label Classification on Tree- and {DAG}-Structured Hierarchies},
+  booktitle = {Proceedings of the 28th International Conference on Machine Learning (ICML)},
+  pages     = {17--24},
+  year      = {2011}
+}
+
+@inproceedings{davies2011solving,
+  author    = {Davies, Jessica and Bacchus, Fahiem},
+  title     = {Solving {MAXSAT} by Solving a Sequence of Simpler {SAT} Instances},
+  booktitle = {Principles and Practice of Constraint Programming (CP)},
+  series    = {LNCS},
+  volume    = {6876},
+  pages     = {225--239},
+  publisher = {Springer},
+  year      = {2011}
+}
+
+@article{steffy2013valid,
+  author  = {Steffy, Daniel E. and Wolter, Kati},
+  title   = {Valid Linear Programming Bounds for Exact Mixed-Integer Programming},
+  journal = {INFORMS Journal on Computing},
+  volume  = {25},
+  number  = {2},
+  pages   = {271--284},
+  year    = {2013},
+  doi     = {10.1287/ijoc.1120.0501}
+}
+
+@article{cook2013hybrid,
+  author  = {Cook, William and Koch, Thorsten and Steffy, Daniel E. and Wolter, Kati},
+  title   = {A Hybrid Branch-and-Bound Approach for Exact Rational Mixed-Integer Programming},
+  journal = {Mathematical Programming Computation},
+  volume  = {5},
+  number  = {3},
+  pages   = {305--344},
+  year    = {2013},
+  doi     = {10.1007/s12532-013-0055-6}
+}
+
+@article{morenocenteno2013implicit,
+  author  = {Moreno-Centeno, Erick and Karp, Richard M.},
+  title   = {The Implicit Hitting Set Approach to Solve Combinatorial Optimization Problems with an Application to Multigenome Alignment},
+  journal = {Operations Research},
+  volume  = {61},
+  number  = {2},
+  pages   = {453--468},
+  year    = {2013},
+  doi     = {10.1287/opre.1120.1139}
+}
+
+@inproceedings{marquessilva2013mcs,
+  author    = {Marques-Silva, Jo{\~a}o and Heras, Federico and Janota, Mikol{\'a}{\v{s}} and Previti, Alessandro and Belov, Anton},
+  title     = {On Computing Minimal Correction Subsets},
+  booktitle = {Proceedings of the 23rd International Joint Conference on Artificial Intelligence (IJCAI)},
+  pages     = {615--621},
+  year      = {2013}
+}
+
+@article{morgado2013iterative,
+  author  = {Morgado, Ant{\'o}nio and Heras, Federico and Liffiton, Mark and Planes, Jordi and Marques-Silva, Jo{\~a}o},
+  title   = {Iterative and Core-Guided {MaxSAT} Solving: A Survey and Assessment},
+  journal = {Constraints},
+  volume  = {18},
+  number  = {4},
+  pages   = {478--534},
+  year    = {2013},
+  doi     = {10.1007/s10601-013-9146-2}
+}
+
+@incollection{klotz2014identification,
+  author    = {Klotz, Ed},
+  title     = {Identification, Assessment, and Correction of Ill-Conditioning and Numerical Instability in Linear and Integer Programs},
+  booktitle = {Bridging Data and Decisions},
+  series    = {INFORMS TutORials in Operations Research},
+  pages     = {54--108},
+  publisher = {INFORMS},
+  year      = {2014},
+  doi       = {10.1287/educ.2014.0130}
+}
+
+@inproceedings{deng2014large,
+  author    = {Deng, Jia and Ding, Nan and Jia, Yangqing and Frome, Andrea and Murphy, Kevin and Bengio, Samy and Li, Yuan and Neven, Hartmut and Adam, Hartwig},
+  title     = {Large-Scale Object Classification Using Label Relation Graphs},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  series    = {LNCS},
+  volume    = {8689},
+  pages     = {48--64},
+  publisher = {Springer},
+  year      = {2014},
+  doi       = {10.1007/978-3-319-10590-1_4}
+}
+
+@inproceedings{bacchus2015using,
+  author    = {Bacchus, Fahiem and Katsirelos, George},
+  title     = {Using Minimal Correction Sets to More Efficiently Compute Minimal Unsatisfiable Sets},
+  booktitle = {Computer Aided Verification (CAV)},
+  series    = {LNCS},
+  volume    = {9207},
+  pages     = {70--86},
+  publisher = {Springer},
+  year      = {2015},
+  doi       = {10.1007/978-3-319-21668-3_5}
+}
+
+@inproceedings{kyng2015fast,
+  author    = {Kyng, Rasmus and Rao, Anup and Sachdeva, Sushant},
+  title     = {Fast, Provable Algorithms for Isotonic Regression in all {$L_p$}-norms},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {28},
+  pages     = {2719--2727},
+  year      = {2015}
+}
+
+@article{gleixner2016iterative,
+  author  = {Gleixner, Ambros M. and Steffy, Daniel E. and Wolter, Kati},
+  title   = {Iterative Refinement for Linear Programming},
+  journal = {INFORMS Journal on Computing},
+  volume  = {28},
+  number  = {3},
+  pages   = {449--464},
+  year    = {2016},
+  doi     = {10.1287/ijoc.2016.0692}
+}
+
+@inproceedings{cheung2017verifying,
+  author    = {Cheung, Kevin K. H. and Gleixner, Ambros and Steffy, Daniel E.},
+  title     = {Verifying Integer Programming Results},
+  booktitle = {Integer Programming and Combinatorial Optimization (IPCO)},
+  pages     = {148--160},
+  publisher = {Springer},
+  year      = {2017},
+  doi       = {10.1007/978-3-319-59250-3_13}
+}
+
+@article{marquessilva2017minimal,
+  author  = {Marques-Silva, Jo{\~a}o and Janota, Mikol{\'a}{\v{s}} and Menc{\'i}a, Carlos},
+  title   = {Minimal Sets on Propositional Formulae: Problems and Reductions},
+  journal = {Artificial Intelligence},
+  volume  = {252},
+  pages   = {22--50},
+  year    = {2017},
+  doi     = {10.1016/j.artint.2017.07.005}
+}
+
+@misc{allamigeon2018formalization,
+  author        = {Allamigeon, Xavier and Katz, Ricardo D.},
+  title         = {A Formalization of Convex Polyhedra Based on the Simplex Method},
+  year          = {2018},
+  eprint        = {1706.10269},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LO}
+}
+
+@inproceedings{livshits2018computing,
+  author    = {Livshits, Ester and Kimelfeld, Benny and Roy, Sudeepa},
+  title     = {Computing Optimal Repairs for Functional Dependencies},
+  booktitle = {Proceedings of the 37th ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)},
+  pages     = {225--237},
+  year      = {2018},
+  doi       = {10.1145/3196959.3196980}
+}
+
+@article{livshits2020computing,
+  author  = {Livshits, Ester and Kimelfeld, Benny and Roy, Sudeepa},
+  title   = {Computing Optimal Repairs for Functional Dependencies},
+  journal = {ACM Transactions on Database Systems},
+  volume  = {45},
+  number  = {1},
+  pages   = {4:1--4:46},
+  year    = {2020},
+  doi     = {10.1145/3360904}
+}
+
+@article{gleixner2020limited,
+  author  = {Gleixner, Ambros M. and Steffy, Daniel E.},
+  title   = {Linear Programming Using Limited-Precision Oracles},
+  journal = {Mathematical Programming},
+  volume  = {183},
+  number  = {1},
+  pages   = {525--554},
+  year    = {2020},
+  doi     = {10.1007/s10107-019-01444-6}
+}
+
+@inproceedings{giunchiglia2020coherent,
+  author    = {Giunchiglia, Eleonora and Lukasiewicz, Thomas},
+  title     = {Coherent Hierarchical Multi-Label Classification Networks},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {33},
+  pages     = {9662--9673},
+  year      = {2020}
+}
+
+@inproceedings{gocht2020veripb,
+  author    = {Gocht, Stephan and McCreesh, Ciaran and Nordstr{\"o}m, Jakob},
+  title     = {{VeriPB}: The Easy Way to Make Your Combinatorial Search Algorithm Trustworthy},
+  booktitle = {Workshop on Constraint Programming and Machine Learning / CPTAI},
+  year      = {2020}
+}
+
+@article{ye2020subgradient,
+  author  = {Ye, Minglu and Pong, Ting Kei},
+  title   = {A Subgradient-Based Approach for Finding the Maximum Feasible Subsystem with Respect to a Set},
+  journal = {SIAM Journal on Optimization},
+  volume  = {30},
+  number  = {2},
+  year    = {2020},
+  doi     = {10.1137/18M1186320}
+}
+
+@article{barratt2021automatic,
+  author  = {Barratt, Shane and Angeris, Guillermo and Boyd, Stephen},
+  title   = {Automatic Repair of Convex Optimization Problems},
+  journal = {Optimization and Engineering},
+  volume  = {22},
+  pages   = {247--259},
+  year    = {2021},
+  doi     = {10.1007/s11081-020-09508-9}
+}
+
+@article{omer2021identifying,
+  author  = {Omer, J{\'e}r{\'e}my and Poss, Michael},
+  title   = {Identifying Relatively Irreducible Infeasible Subsystems of Linear Inequalities},
+  journal = {Annals of Operations Research},
+  volume  = {304},
+  number  = {1--2},
+  pages   = {361--379},
+  year    = {2021},
+  doi     = {10.1007/s10479-021-04126-9}
+}
+
+@inproceedings{senthooran2021human,
+  author    = {Senthooran, Ilankaikone and Klapperstueck, Matthias and Belov, Gleb and Czauderna, Tobias and Leo, Kevin and Wallace, Mark and Wybrow, Michael and Garcia de la Banda, Maria},
+  title     = {Human-Centred Feasibility Restoration},
+  booktitle = {27th International Conference on Principles and Practice of Constraint Programming (CP)},
+  series    = {LIPIcs},
+  volume    = {210},
+  pages     = {49:1--49:18},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  year      = {2021},
+  doi       = {10.4230/LIPIcs.CP.2021.49}
+}
+
+@article{senthooran2023human,
+  author  = {Senthooran, Ilankaikone and Klapperstueck, Matthias and Belov, Gleb and Czauderna, Tobias and Leo, Kevin and Wallace, Mark and Wybrow, Michael and Garcia de la Banda, Maria},
+  title   = {Human-Centred Feasibility Restoration in Practice},
+  journal = {Constraints},
+  volume  = {28},
+  number  = {2},
+  pages   = {203--243},
+  year    = {2023},
+  doi     = {10.1007/s10601-023-09344-5}
+}
+
+@misc{rodler2022quickxplain,
+  author        = {Rodler, Patrick},
+  title         = {Understanding the {QuickXPlain} Algorithm: Simple Explanation and Formal Proof},
+  year          = {2022},
+  eprint        = {2001.01835},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@misc{stout2023lp,
+  author        = {Stout, Quentin F.},
+  title         = {{$L_p$} Isotonic Regression Algorithms Using an {$L_0$} Approach},
+  year          = {2023},
+  eprint        = {2107.00251},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DS}
+}
+
+@article{eifler2023computational,
+  author  = {Eifler, Leon and Gleixner, Ambros M.},
+  title   = {A Computational Status Update for Exact Rational Mixed Integer Programming},
+  journal = {Mathematical Programming},
+  volume  = {197},
+  number  = {2},
+  pages   = {793--812},
+  year    = {2023},
+  doi     = {10.1007/s10107-021-01749-5}
+}
+
+@article{eifler2024safe,
+  author  = {Eifler, Leon and Gleixner, Ambros M.},
+  title   = {Safe and Verified Gomory Mixed-Integer Cuts in a Rational Mixed-Integer Program Framework},
+  journal = {SIAM Journal on Optimization},
+  volume  = {34},
+  number  = {1},
+  pages   = {742--763},
+  year    = {2024},
+  doi     = {10.1137/23M156046X}
+}
+
+@article{tillmann2024cardinality,
+  author  = {Tillmann, Andreas M. and Bienstock, Daniel and Lodi, Andrea and Schwartz, Alexandra},
+  title   = {Cardinality Minimization, Constraints, and Regularization: A Survey},
+  journal = {SIAM Review},
+  volume  = {66},
+  number  = {3},
+  pages   = {403--477},
+  year    = {2024},
+  doi     = {10.1137/21M142770X}
+}
+
+@misc{parsert2024linear,
+  author        = {Parsert, Julian},
+  title         = {Linear Programming in {Isabelle/HOL}},
+  year          = {2024},
+  eprint        = {2403.19639},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LO}
+}
+
+@article{aanjaneya2024maximum,
+  author  = {Aanjaneya, Mridul and Nagarakatte, Santosh},
+  title   = {Maximum Consensus Floating Point Solutions for Infeasible Low-Dimensional Linear Programs with Convex Hull as the Intermediate Representation},
+  journal = {Proceedings of the ACM on Programming Languages},
+  volume  = {8},
+  number  = {PLDI},
+  pages   = {197:1--197:25},
+  year    = {2024},
+  doi     = {10.1145/3656427}
+}
+
+@article{chen2025maximum,
+  author  = {Chen, Li and Kyng, Rasmus and Liu, Yang P. and Peng, Richard and Probst Gutenberg, Maximilian and Sachdeva, Sushant},
+  title   = {Maximum Flow and Minimum-Cost Flow in Almost-Linear Time},
+  journal = {Journal of the ACM},
+  volume  = {72},
+  number  = {3},
+  pages   = {19:1--19:103},
+  year    = {2025},
+  doi     = {10.1145/3728631}
+}
+
+@article{eifler2025combining,
+  author  = {Eifler, Leon and Nicolas-Thouvenin, Jules and Gleixner, Ambros},
+  title   = {Combining Precision Boosting with {LP} Iterative Refinement for Exact Linear Optimization},
+  journal = {INFORMS Journal on Computing},
+  volume  = {37},
+  number  = {4},
+  pages   = {933--944},
+  year    = {2025},
+  doi     = {10.1287/ijoc.2023.0409}
+}
+
+@inproceedings{hoen2025analyzing,
+  author    = {Hoen, Alexander and Gleixner, Ambros},
+  title     = {Analyzing the Numerical Correctness of Branch-and-Bound Decisions for Mixed-Integer Programming},
+  booktitle = {Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR)},
+  pages     = {35--50},
+  publisher = {Springer},
+  year      = {2025},
+  doi       = {10.1007/978-3-031-95976-9_3}
+}
+
+@article{agmon2026analyzing,
+  author  = {Agmon, Shunit and Gal, Jonathan and Gilad, Amir and Livshits, Ester and Mutay, Or and Youngmann, Brit and Kimelfeld, Benny},
+  title   = {Analyzing Deviations from Monotonic Trends through Database Repair},
+  journal = {Proceedings of the ACM on Management of Data},
+  volume  = {4},
+  number  = {1},
+  pages   = {10:1--10:27},
+  year    = {2026}
+}
+
+@inproceedings{szeider2026vipr,
+  author    = {Szeider, Stefan},
+  title     = {{VIPR} Certificate Construction from Black-Box {ILP} Solvers},
+  booktitle = {32nd International Conference on Principles and Practice of Constraint Programming (CP)},
+  series    = {LIPIcs},
+  volume    = {379},
+  pages     = {52:1--52:14},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  year      = {2026},
+  doi       = {10.4230/LIPIcs.CP.2026.52}
+}
+
+@misc{casablanca2026verified,
+  author        = {Casablanca, Ernesto and Sidaway, Martin and Soudjani, Sadegh and Zuliani, Paolo},
+  title         = {Verified Linear Programming via Tolerance-Aware Precision Boosting},
+  year          = {2026},
+  eprint        = {2609.11721},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.OC}
+}
+
+@misc{denhengst2026hierarchical,
+  author        = {den Hengst, Floris and Blin, In{\`e}s and Mohammadi, Majid and Shah, Syed Ihtesham and Younesian, Taranah},
+  title         = {Hierarchical Conformal Classification},
+  year          = {2026},
+  eprint        = {2508.13288},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+11.9 检索记录、访问限制说明及实际使用的关键词本次调研覆盖的公开学术来源包括 arXiv、DBLP、LIPIcs (Dagstuhl)、INFORMS PubsOnline、SIAM Publications、SpringerLink、ACM Digital Library（PODS / SIGMOD / JACM）、NeurIPS / ICLR / IJCAI / AAAI Proceedings、OpenReview、ZIB OPUS 技术报告库、HAL Science、Semantic Scholar、高校与学者官方主页（Stanford、University of Michigan、Colorado State、ZIB、TU Darmstadt）及官方 GitHub 代码仓库。受限于订阅权限，部分商业出版商付费墙内全文（如部分 IEEE Xplore、ScienceDirect、SpringerLink 正式排版 PDF 以及 Brown & Graves 1975 会议原稿）未能直接下载出版商终版，均已通过官方公开预印本（arXiv / ZIB / 作者主页 PDF）或官方元数据页完成交叉核验并在参考文献中标注证据局限；本地工作目录未挂载 MAKE_初稿.md 及项目代码。实际迭代使用的核心检索关键词簇如下：可行性恢复与不可行诊断："Irreducible Infeasible Subsystem" Chinneck、"Maximum Feasible Subsystem" Amaldi Kann、"On the maximum feasible subsystem problem, IISs, and IIS-hypergraphs" Pfetsch、"Identifying relatively irreducible infeasible subsystems"、"Elastic programming" Brown Graves、"FeasOpt" CPLEX "feasRelax" Gurobi、"Automatic repair of convex optimization problems" Boyd、"Human-Centred Feasibility Restoration" CP 2021。SAT/CSP、诊断与数据库修复："Minimal Unsatisfiable Subsets" Liffiton Sakallah、"On Computing Minimal Correction Subsets" Marques-Silva、"Minimal sets on propositional formulae" MSMP、"QUICKXPLAIN" Junker 2004、Reiter 1987 "A theory of diagnosis from first principles"、"Solving MAXSAT" MaxHS Davies Bacchus、"Implicit Hitting Set" Moreno-Centeno Karp、"Combinatorial Benders' Cuts" Codato Fischetti、"Consistent Query Answers" Arenas Bertossi Chomicki、"Computing Optimal Repairs" Livshits Kimelfeld Roy、"Analyzing Deviations from Monotonic Trends through Database Repair" SIGMOD 2026。线性对偶、可认证算法与精确优化：Farkas 1902 "Theorie der einfachen Ungleichungen"、"Theory of Linear and Integer Programming" Schrijver、"Convex Optimization" Boyd Vandenberghe 5.8、"Safe bounds in linear and mixed-integer linear programming" Neumaier Shcherbina、"Rigorous lower and upper bounds" Jansson、"Exact Solutions to Linear Programming Problems" QSopt_ex、"Iterative Refinement for Linear Programming" Gleixner Steffy Wolter、"Verifying Integer Programming Results" VIPR、"Certifying algorithms" McConnell Mehlhorn、"Analyzing the numerical correctness of branch-and-bound" Hoen Gleixner、"VIPR Certificate Construction from Black-Box" Szeider 2026、"Verified Linear Programming via Tolerance-Aware Precision Boosting" 2026、"Linear Programming in Isabelle/HOL"、"Cardinality Minimization, Constraints, and Regularization" Tillmann SIAM Review 2024。层级多标签预测、保序回归与图论反链："Coherent Hierarchical Multi-Label Classification Networks" Giunchiglia Lukasiewicz、"Label Relation Graphs" Deng 2014、"Hierarchical Conformal Classification" DAG 2025 2026、"Isotonic regression" DAG L0 L1 Stout、"Weighted isotonic regression under the L1 norm" Angelov、"Minimizing a Convex Cost Closure Set" Hochbaum Queyranne、"Maximum Flow and Minimum-Cost Flow in Almost-Linear Time" JACM 2025、Dilworth 1950、Fulkerson 1956。11.10 全文章节完整性检查核查项目任务书要求本报告对应位置完成状态十章完整结构第一章至第十章全部主题第一章至第十章完整交付，无删略或跳节已完成额外输出 1撤回问题与已有方法等价性矩阵第 2.4 节（10 类跨学科方法全景矩阵）已完成额外输出 2证书类型—证明能力对应表第 6.4 节（7 类证书精确证明边界表）已完成额外输出 3数值误差及验证风险清单第 7.5 节（8 项实证风险清单与缓解措施）已完成额外输出 4当前数学声明的推荐措辞第 10.3 节（5 条中英文对照可入稿措辞）已完成额外输出 5候选可复现算法与原始代码清单第 8.4 节（12 个已核验开源仓库与协议表）已完成核心数学专题核验非单调建模、4 语义分离、10 项上下界审查、E 层 LP 与 Farkas 争议、独立验证、9 类复杂度第一至第九章均给出严格证明、精确反例与数值核验已完成报告末尾十项强制清单核心发现、已确认依据、未确认问题、修改建议、影响创新性研究、下阶段问题、完整参考文献、BibTeX、检索记录、完整性检查第 11.1 节至第 11.10 节逐项完整交付已完成图表与 Mermaid 规范Mermaid 流程图/关系图 + 高信息密度数据可视化2 幅 Mermaid 架构/谱系图 + 4 幅数据驱动可视化图表已完成

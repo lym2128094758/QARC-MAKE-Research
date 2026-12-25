@@ -1,0 +1,17 @@
+{
+  "local_repository_commit": "488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e",
+  "isolated_remote_repository_commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "frozen_repro_git_tree_on_both_commits": "203445ccb56f287e336b2f822a6eecb0ee40cdf3",
+  "handoff_path_at_remote_commit": "paper-MAKE-E-L0/NEXT_AUTHOR_HANDOFF_20261223.md",
+  "baseline_git_status_short": ["?? START_HERE.md"],
+  "local_start_here_sha256_before_delivery": "cb8cff36c5e0500f99fae900427f83e3afc882c0e5e5dcd4c644a0a2acbfb07f",
+  "user_draft_sha256": "68cacc930c3c874015aeb6ded3fa22c2e1ae24c5a10f131565dca9ab47eeed61",
+  "source_attachment_sha256": "f4cacac00ed5c0b3faf73a85faa61abb7de61b0e1acfd910d68d3df5c1c5d888",
+  "attachment_entry_sha256": {
+    "Codex_首轮任务.txt": "fca2fe8ac040353268789e812984bd184693aff2b6b1494af79261e54f8847bc",
+    "results.json": "129cd65b1397bc74ce1bff917108e0a8a251e9632c4810a2b95f90652520983b",
+    "README.md": "22e32ed9b2591cb4b5f4a3632f748908b07d17e7e9f6ef5cf32f9553a16ab694",
+    "verify.py": "706b20bd095a3bb40d8f78aefecbd732b3b9d987ce9f60252f5f34937d7b1d64",
+    "QARC_八阶段交叉审查与实验路线.md": "161004b2cdde7211eef62ca7298f863b8d85aecbcdc174ea1be4aad9906742cc"
+  }
+}

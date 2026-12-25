@@ -1,0 +1,9 @@
+{
+  "input_cases": 1375,
+  "different_records": 424,
+  "budgets": 3540,
+  "milp_different_withdrawals": 57,
+  "grid_cases": 3456,
+  "grid_mismatches": 0,
+  "timing_groups": 8
+}

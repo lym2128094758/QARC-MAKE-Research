@@ -1,0 +1,38 @@
+{
+  "format": "deduplicated-components-v1",
+  "original_schema": 1,
+  "original_sha256": "a147e537b3d2d9a8caf673048e51117fb8bc35210fb589f1a228621edc11988e",
+  "reconstruction": "python -B codex-audit/reproducibility/results.py --out complete-results.json",
+  "components": {
+    "validation": {
+      "path": "../../evidence/windows-summary.json",
+      "format": "json",
+      "sha256": "1ab03e7a29640e264471a7ae70dbc4eceb5ebd3e1c34b200ba073437d69a551f"
+    },
+    "cases": {
+      "path": "../../evidence/windows-cases.jsonl.gz",
+      "format": "jsonl.gz",
+      "sha256": "94533fc23876c6ca405f53d71d1ff918165f47d8ea59c7770f88857340faf0a8"
+    },
+    "legacy": {
+      "path": "../../evidence/legacy_audit.json",
+      "format": "json",
+      "sha256": "48a0f5ae5a0a82c5989b2179f326786b3db83a1c8c7c79ac733974d750182d27"
+    },
+    "benchmark": {
+      "path": "../../evidence/timings.json",
+      "format": "json",
+      "sha256": "8b19050117ba1073889d3b5e6eb059cd43ff1e4033102a677cbf20dc8ecdc5d4"
+    },
+    "initial_smoke": {
+      "path": "../evidence/initial-smoke/summary.json",
+      "format": "json",
+      "sha256": "85419afd95e41abf95876d1aa7c3ce77a97d94a94688f89401a3fa4b7d5f5296"
+    },
+    "first_full_validation": {
+      "path": "../evidence/first-full/summary.json",
+      "format": "json",
+      "sha256": "b551b3d2bce12cc742e566303d369c2c01512af31629f482ca03066278df6d11"
+    }
+  }
+}

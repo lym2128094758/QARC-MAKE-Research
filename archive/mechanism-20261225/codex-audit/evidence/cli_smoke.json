@@ -1,0 +1,18 @@
+{
+  "status": "optimal",
+  "value": 0,
+  "scores": [
+    "1",
+    "4/5",
+    "39/50",
+    "19/25"
+  ],
+  "changed": [
+    0
+  ],
+  "withdrawn": [],
+  "lower": null,
+  "detail": "",
+  "dual": [],
+  "independent_check": true
+}

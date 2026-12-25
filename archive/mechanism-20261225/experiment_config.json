@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "seeds": [83017, 20261226, 6721901, 501211, 942739],
+  "cases_per_seed": 240,
+  "families": ["tree", "forest", "dag", "diamond", "shared_ancestor", "shared_descendant", "chain", "disconnected", "antichain", "empty_edges"],
+  "sizes": [1, 2, 4, 6, 8, 9, 10],
+  "withdrawal_budgets": [0, 1, 2, 4],
+  "background_budgets": ["0", "0.025", "0.1", "0.2", "0.35", "0.5", "1"],
+  "benchmark_seed": 290101,
+  "benchmark_repeats": 7
+}
