@@ -1,0 +1,252 @@
+{
+  "upstream_ref": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "frozen_manifest": "paper-MAKE-E-L0/audit/round2/Audit-Baseline-SHA256.csv",
+  "environment": {
+    "QARC_WORK": "unset",
+    "QARC_VAL_DIR": "unset",
+    "QARC_PAPERS_DIR": "unset",
+    "QARC_MODEL_DIR": "unset",
+    "QARC_BASE_SCORES": "unset",
+    "QARC_RN50_SCORES": "unset",
+    "QARC_JPEG_SCORES": "unset",
+    "QARC_NOISE_BLUR_SCORES": "unset"
+  },
+  "assets": {
+    "work/openimages_sample3000/candidate_rankings_41620.csv": {
+      "expected_sha256": "75c77f4a56adf774cbebb0d98d5a3636721cb8061bf6572240925d5bb97bfd8e",
+      "size": 6693983,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/download_manifest.csv": {
+      "expected_sha256": "a14c8ebc9c42d00ada0eed0b2c93a51930257555ab2b8c70db913f459f9d12f6",
+      "size": 1120554,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/sample_quota_3000.csv": {
+      "expected_sha256": "b6f1071962300908a7e435614630ec266257c445d98563434c8e28db1da6cf8a",
+      "size": 478477,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/selected_3000.csv": {
+      "expected_sha256": "6a744bb557a1db01f028c37a394e949286066a1f05eabe63a142cdd4a4788b47",
+      "size": 122102,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/strata_allocation.csv": {
+      "expected_sha256": "c1c3114a87b7ab240acc284107be48b411b5d61533e612b716bd1eb542d00c11",
+      "size": 2969,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/calibration_metadata.json": {
+      "expected_sha256": "cb7e8995b91cb744aed999ccf030585d58a514ddf519bcbdd5d73c3afbff56f2",
+      "size": 348194,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/l0_hidden_split.json": {
+      "expected_sha256": "d9613e02e052681f35c02517a1e56c300e757c15b1a0cbbb02f73327c29f5423",
+      "size": 168151,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m4_l1_certificates.json": {
+      "expected_sha256": "8b82cb29839d96215983a975b56daa01412429e12edb987e6c479cc75713d2f2",
+      "size": 113920,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m4_m5_l0_results.json": {
+      "expected_sha256": "6ffe2545e875e9ab3d8cb45a212919ebe12d0d8c2477bdabce77c29fa6a0a66f",
+      "size": 247937,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m5_eval_results.json": {
+      "expected_sha256": "170f220cc3758d579c83277bcf137ef9a01a0732686f6a0f8da9f9f57c26bafe",
+      "size": 8040,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m6_extended_results.json": {
+      "expected_sha256": "5359a4694a1bbf1d7beb1a8234e6664842d86acc9e9f57cd79e873167bd940b5",
+      "size": 23934,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/rn50_eval_results.json": {
+      "expected_sha256": "9a2af99a2abd10298b664e70556d839830e9e7f778a51b93243c4f74539fd202",
+      "size": 560,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/scores601_crossfit_1000.npz.calibration.json": {
+      "expected_sha256": "4a4030bf49804f939102372fdca272e82b5591f9b7a0ac841c5dabd19834de2a",
+      "size": 100157,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/scores601_rn50_crossfit_1020.npz.calibration.json": {
+      "expected_sha256": "4791c1c7826859bc9f2cbbbee076802b3b9fdce497f009247d1bafa8738007ca",
+      "size": 100156,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/step0_confirm_results.json": {
+      "expected_sha256": "2e442507047aa508b2f789f649ade9635d76e06b5ef3c42d3b477843aef6a500",
+      "size": 4715,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m6_jpeg_crossfit.npz": {
+      "expected_sha256": "5fb55679ba8e3c56f70e25158d679fcd436fb672cc79d970d7853e1cd8eb91d4",
+      "size": 72404854,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/m6_noise_blur_crossfit.npz": {
+      "expected_sha256": "1be8bdd2fdb372302a31cb5c91f1db755cefe7eb7ef6252137859072d67957b2",
+      "size": 86829034,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/scores601_crossfit_1000.npz": {
+      "expected_sha256": "c1ac0c995150fbad04f41aaf238576a873eaa078e5ecf3628e4e5b5272d4e3f5",
+      "size": 14708576,
+      "status": "missing",
+      "copies": []
+    },
+    "work/openimages_sample3000/scores601_rn50_crossfit_1020.npz": {
+      "expected_sha256": "6a21fd8eb3075c0cb4fc902cecacfd5894c85d8441eb260b150b268425f8abed",
+      "size": 14708576,
+      "status": "missing",
+      "copies": []
+    },
+    "work/papers/bbox_labels_600_hierarchy.json": {
+      "expected_sha256": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612",
+      "size": 86291,
+      "status": "hash_verified",
+      "copies": [
+        {
+          "source": "official_public",
+          "bytes": 86291,
+          "sha256": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612",
+          "byte_identical": true
+        }
+      ]
+    },
+    "work/papers/class-descriptions-boxable.csv": {
+      "expected_sha256": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52",
+      "size": 11255,
+      "status": "hash_verified",
+      "copies": [
+        {
+          "source": "official_public",
+          "bytes": 11255,
+          "sha256": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52",
+          "byte_identical": true
+        }
+      ]
+    },
+    "work/papers/validation-annotations-human-imagelabels-boxable.csv": {
+      "expected_sha256": "d9b5b64223577b19d8c81174e5b5c3f825d3be1cfc217d9058d6d803961128d4",
+      "size": 7012717,
+      "status": "hash_mismatch",
+      "copies": [
+        {
+          "source": "official_annotation_candidate_1",
+          "bytes": 8792832,
+          "sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77",
+          "byte_identical": false
+        },
+        {
+          "source": "official_annotation_candidate_2",
+          "bytes": 10649275,
+          "sha256": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417",
+          "byte_identical": false
+        }
+      ]
+    },
+    "work/papers/validation-images-with-rotation.csv": {
+      "expected_sha256": "840dbb86041e8a52d655147632c5743e70aba39d6f418c7ca62b8d3d2cd3d624",
+      "size": 8172130,
+      "status": "missing",
+      "copies": []
+    },
+    "work/papers/validation-images-with-rotation.full.csv": {
+      "expected_sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+      "size": 15245485,
+      "status": "hash_verified",
+      "copies": [
+        {
+          "source": "official_public",
+          "bytes": 15245485,
+          "sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+          "byte_identical": true
+        }
+      ]
+    }
+  },
+  "expected_shapes": {
+    "clean_scores": [
+      3000,
+      601
+    ],
+    "jpeg_scores": [
+      5,
+      3000,
+      601
+    ],
+    "noise_blur_scores": [
+      6,
+      3000,
+      601
+    ]
+  },
+  "model_files": {
+    "ViT-B-32.pt": false,
+    "RN50.pt": false
+  },
+  "openimages_graph": {
+    "vocabulary": 601,
+    "raw_subcategory_nodes": 602,
+    "edges": 557,
+    "roots": 90,
+    "multiple_parents": 45,
+    "max_indegree": 3,
+    "weak_components": 77,
+    "isolated": 63,
+    "largest_component": 423,
+    "is_dag": true,
+    "ignored_part_links": 39,
+    "vocabulary_nodes_absent_from_subcategory_tree": 0
+  },
+  "validation_rows": 41620,
+  "unique_validation_ids": 41620,
+  "frozen_ids": null,
+  "public_annotations": [
+    {
+      "sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77",
+      "rows": 211780,
+      "in_scope_rows": 211780,
+      "annotated_images": 39984,
+      "positive_images": 36742
+    },
+    {
+      "sha256": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417",
+      "rows": 256707,
+      "in_scope_rows": 256707,
+      "annotated_images": 41151,
+      "positive_images": 37306
+    }
+  ],
+  "counts": {
+    "missing": 20,
+    "hash_verified": 3,
+    "hash_mismatch": 1
+  }
+}

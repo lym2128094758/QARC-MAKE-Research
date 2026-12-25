@@ -1,0 +1,66 @@
+{
+  "task": "QARC-NEXT-001",
+  "state": "draft_requires_author_signoff",
+  "author_approval": null,
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "data": {
+    "historical_replay": "Open Images 2018_04 frozen 3000, SHA-256 gated",
+    "historical_sample_seed": 20261217,
+    "primary_confirmation_dataset": "Open Images, version and split to sign off",
+    "second_primary_domain": null,
+    "second_primary_candidates": ["MIMIC-CXR-JPG 2.1.0 with independently reviewed ontology", "other available multi-label dataset with verified independent domain and hierarchy"],
+    "auxiliary_taxonomic_control": "iNaturalist 2021 validation, one species annotation per image",
+    "multimedia_candidate": "Sapsucker Woods 60 audio/video pairs",
+    "split_artifact_sha256": null,
+    "mapping_sha256": null
+  },
+  "models": {
+    "primary_replay_anchor": "OpenAI CLIP ViT-B/32",
+    "frozen_artifact_sha256": null,
+    "architecture_control": "CLIP RN50",
+    "different_family": {
+      "id": "google/siglip-base-patch16-224",
+      "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed"
+    },
+    "supervised_multilabel": null
+  },
+  "query": {
+    "main": "top-k",
+    "k_main": 4,
+    "k_sensitivity": [1, 2, 4, 8],
+    "secondary_families": ["threshold", "uniform_without_replacement", "antichain", "shared_ancestor", "shared_descendant"],
+    "candidate_threshold": 0.5,
+    "threshold_max_k": 8,
+    "tie_order": "stable ascending MID after descending score",
+    "random_seed": 20261226
+  },
+  "budgets": {
+    "epsilon": "0.10",
+    "tau": ["0.15", "0.20", "0.30"],
+    "l0_delta": 1,
+    "l1_delta": ["0.15", "0.30"],
+    "strict_withdrawal_delta": 0,
+    "main_withdrawal_semantics": null,
+    "withdrawal_candidate_tie_break": "minimum withdrawal count, then minimum edit count, then minimum displayed L1 displacement, then stable MID",
+    "historical_replay_tie_policy": "frozen np.argsort and original order for historical comparison"
+  },
+  "calibration": {
+    "folds": 5,
+    "seed": 2027,
+    "training_partition": "clean images from four other folds",
+    "grouping": "original image or dataset-specific patient or media group",
+    "candidate_primary": "score standardization using mean and standard deviation followed by sigmoid",
+    "controls": ["raw model logits", "global sigmoid", "held-out temperature or Platt fit"],
+    "degraded_variants_reuse_clean_fold_and_calibrator": true
+  },
+  "statistics": {
+    "primary_endpoint": "P(joint L0 exceeds delta | all singleton L0 problems are within delta)",
+    "record": ["image", "unique_image_query_bundle", "bundle_budget_evaluation", "event"],
+    "marginal_interval": "Wilson 95%",
+    "paired_interval": "original-group clustered bootstrap 95%",
+    "bootstrap_seed": 20261227,
+    "bootstrap_draws": 2000,
+    "paired_test_population": "common support with exits and entries reported separately",
+    "missing_denominator": "not estimable"
+  }
+}

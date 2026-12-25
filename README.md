@@ -5,6 +5,7 @@
 ## 当前任务入口
 
 - [NEXT_TASK.md](tasks/NEXT_TASK.md) — 先查真实实验资产，然后回到原作者 Phase 0–3 计划。
+- [QARC-NEXT-001 执行归档](runs/QARC-NEXT-001/README.md) · [最小材料移交清单](runs/QARC-NEXT-001/06_需要原作者提供的材料.md)
 - [Phase 0 历史表格校订](phase0/Phase0.md) · [三张历史预览图](phase0/Figures.pdf) · [绘图脚本](phase0/build.py)
 - [独立机制审计](archive/mechanism-20261225/README.md) · [九项发现](archive/mechanism-20261225/KEY_FINDINGS.md) · [Codex 审计](archive/mechanism-20261225/codex-audit/README.md) · [八阶段调研](archive/mechanism-20261225/literature/README.md)
 
@@ -14,8 +15,8 @@
 |---|---|
 | 原作者 v1（3,000 图） | 历史冻结报告存在，逐图结果需取得并复核 |
 | 独立机制审计 | 合成案例 1,375、撤回预算对照 3,540；有新反例和修补候选；实图影响未知 |
-| Phase 0 | 历史汇总校订与三张预览图已做，参考文献核验及逐图重算待做 |
-| Phase 1–3 | 待数据、模型、实验口径锁定 |
+| Phase 0 | 历史汇总与三张预览重建通过，参考文献和主张映射已核对，逐图重算待冻结输入 |
+| Phase 1–3 | 已完成公开资产与候选资源预检，实施方案待作者签核 |
 
 历史归档保留原文件，链接中的上游相对路径可能需要跳转至原作者仓库。以前在上游研究分支/PR 中上传的记录仍保留，未删除、未合并。审核前不要将旧结果或合成结果当作 v2 确认性实证。
 

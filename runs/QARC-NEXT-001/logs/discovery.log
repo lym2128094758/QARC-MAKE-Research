@@ -1,0 +1,26 @@
+Git branch probes and local inventory
+Independent repository baseline cc775f87b6bf689416d479cf9d218ccc686f260e
+Before commit, independent main advanced to 8ae0543 (AGENTS.md only); fetched and fast-forwarded without touching staged research files
+Upstream main dfa52ae267cc1b1599f05e4836398f72c62e552c
+Upstream research cc1088da2d56e5521a8d6bfce3fcb795cfb865e5
+Local CASM checkout 488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e
+QARC_WORK unset
+QARC_VAL_DIR unset
+QARC_PAPERS_DIR unset
+QARC_MODEL_DIR unset
+QARC_BASE_SCORES unset
+QARC_RN50_SCORES unset
+QARC_JPEG_SCORES unset
+QARC_NOISE_BLUR_SCORES unset
+Historic F: work and model volume unavailable
+Filename scan over accessible D: and E: paths and common user document/download locations
+No required frozen scores, selected_3000.csv, calibration sidecars or per-event certificate payload found
+rg directory access denied for system volume information and Config.Msi; recorded as search scope limits
+Upstream tracked tree scan found no matching frozen array, selected IDs, calibration or historical result JSON
+GPU NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB total, 5996 MiB free, NVIDIA driver 596.21
+Torch 2.12.0+cpu, compiled CUDA None, cuda.is_available() False
+E: free bytes 72243195904 before metadata materialization
+Public alternate annotation endpoints attempted: top-level v4, v6, v7 and 2018_04 paths returned HTTP 403
+Public alternate 2018_04 all-label CSV available, 23008122 bytes, digest 5373774bcf38e0b6348f14ef97c1f03c8f086761592f97454778f9817e7be765
+Public v5 class CSV available, 12011 bytes, digest 2fa47fb1b87e71c90b9fbee2dc1184eb8c59601bb811ea4424b200653cedff8e; use frozen-matching 2018_04 instead
+Author-target ML-Decoder public checkpoint HEAD status 403

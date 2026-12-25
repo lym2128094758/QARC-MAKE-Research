@@ -1,0 +1,35 @@
+Python 3.14.5 | Windows 11
+upstream main pinned = dfa52ae267cc1b1599f05e4836398f72c62e552c
+PARSE asset_preflight.py PASS
+PARSE frozen_replay.py PASS
+PARSE phase0_check.py PASS
+PARSE public_metadata.py PASS
+SMOKE frozen star: legacy L0=4, corrected L0=1, corrected strict=4, corrected delta=1 withdrawal=0
+SMOKE old L1 row adapter: perturbed support did not establish over-budget; independently recovered upper=0.15
+ASSETS {"missing": 20, "hash_verified": 3, "hash_mismatch": 1}; validation rows=41620
+SAMPLING v4 exit=0, frozen output hashes 0/3
+metadata rows 41620
+roots 90
+nonempty strata 91
+quota sum 3000
+no_positive_label population/quota 4878 355
+min/max root quota 1 363
+SAMPLING v5 exit=0, frozen output hashes 0/3
+metadata rows 41620
+roots 90
+nonempty strata 91
+quota sum 3000
+no_positive_label population/quota 4314 314
+min/max root quota 1 373
+INAT official validation MD5, 100000 images, 16343 taxonomy nodes and 16340 edges verified
+REPLAY vit exit=2 blocked: missing frozen asset: selected_3000.csv
+REPLAY rn50 exit=2 blocked: missing frozen asset: selected_3000.csv
+REPLAY withdrawal exit=2 blocked: missing frozen asset: selected_3000.csv
+REPLAY jpeg exit=2 blocked: missing frozen asset: selected_3000.csv
+REPLAY noise-blur exit=2 blocked: missing frozen asset: selected_3000.csv
+REPLAY l1-certificates exit=2 blocked: missing frozen asset: selected_3000.csv
+PHASE0 historical six-cell Wilson recompute and three-page preview rebuild passed; unresolved anti4 allocation and M6 paired test recorded
+RESOURCES SigLIP model metadata 200; ML-Decoder weight HEAD 403
+BIBLIOGRAPHY Crossref exploratory queries returned HTTP 429 for some titles; cited publisher, proceedings, preprint and author pages used instead
+LINKS 43 repository paths checked
+No frozen per-image or confirmatory runs executed; six historical entrypoints fail at the missing input gate.

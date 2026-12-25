@@ -1,0 +1,140 @@
+{
+  "upstream_ref": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "sources": {
+    "bbox_labels_600_hierarchy.json": {
+      "url": "https://storage.googleapis.com/openimages/2018_04/bbox_labels_600_hierarchy.json",
+      "bytes": 86291,
+      "sha256": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612"
+    },
+    "class-descriptions-boxable.csv": {
+      "url": "https://storage.googleapis.com/openimages/2018_04/class-descriptions-boxable.csv",
+      "bytes": 11255,
+      "sha256": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52"
+    },
+    "validation-images-with-rotation.full.csv": {
+      "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+      "bytes": 15245485,
+      "sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17"
+    },
+    "annotations-v4.csv": {
+      "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-annotations-human-imagelabels-boxable.csv",
+      "bytes": 8792832,
+      "sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77"
+    },
+    "annotations-v5.csv": {
+      "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-human-imagelabels-boxable.csv",
+      "bytes": 10649275,
+      "sha256": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417"
+    },
+    "inat2021-val.tar.gz": {
+      "url": "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/val.json.tar.gz",
+      "bytes": 9797665,
+      "sha256": "d63dfdb2e5fbc0262373833ed3fd02030787bd4b5cf2bd4ff3caea6d3f4e2970"
+    }
+  },
+  "sampling": {
+    "v4": {
+      "returncode": 0,
+      "stdout": [
+        "metadata rows 41620",
+        "roots 90",
+        "nonempty strata 91",
+        "quota sum 3000",
+        "no_positive_label population/quota 4878 355",
+        "min/max root quota 1 363"
+      ],
+      "stderr": "",
+      "outputs": {
+        "candidate_rankings_41620.csv": {
+          "bytes": 6623165,
+          "sha256": "a07c30f1860c75616be51730d43243aa335759286a6b3a9b8731e5264a6928b7",
+          "expected_sha256": "75c77f4a56adf774cbebb0d98d5a3636721cb8061bf6572240925d5bb97bfd8e",
+          "matches_frozen": false
+        },
+        "sample_quota_3000.csv": {
+          "bytes": 473648,
+          "sha256": "e2a0ef592561a92e83dff957df6dfca30b227677039e26ad123e3ddac96ac789",
+          "expected_sha256": "b6f1071962300908a7e435614630ec266257c445d98563434c8e28db1da6cf8a",
+          "matches_frozen": false
+        },
+        "strata_allocation.csv": {
+          "bytes": 2975,
+          "sha256": "87a68f74189959f545b9bd8450b4bc59543b7a46b57695b37e2833edf23ae420",
+          "expected_sha256": "c1c3114a87b7ab240acc284107be48b411b5d61533e612b716bd1eb542d00c11",
+          "matches_frozen": false
+        }
+      }
+    },
+    "v5": {
+      "returncode": 0,
+      "stdout": [
+        "metadata rows 41620",
+        "roots 90",
+        "nonempty strata 91",
+        "quota sum 3000",
+        "no_positive_label population/quota 4314 314",
+        "min/max root quota 1 373"
+      ],
+      "stderr": "",
+      "outputs": {
+        "candidate_rankings_41620.csv": {
+          "bytes": 6618725,
+          "sha256": "a65431267cb7241ee7cce944cd237faf89c38e7ee0c458be5fdf55cfd457ea3c",
+          "expected_sha256": "75c77f4a56adf774cbebb0d98d5a3636721cb8061bf6572240925d5bb97bfd8e",
+          "matches_frozen": false
+        },
+        "sample_quota_3000.csv": {
+          "bytes": 473394,
+          "sha256": "7952b8be54452c75298dc479f1e62e55c85cafcfab5aeebd34dd949c1c89f316",
+          "expected_sha256": "b6f1071962300908a7e435614630ec266257c445d98563434c8e28db1da6cf8a",
+          "matches_frozen": false
+        },
+        "strata_allocation.csv": {
+          "bytes": 2984,
+          "sha256": "7853f04f570f831c03daf90cea35f3b9719333d48d09143354ef1def22f0fc1c",
+          "expected_sha256": "c1c3114a87b7ab240acc284107be48b411b5d61533e612b716bd1eb542d00c11",
+          "matches_frozen": false
+        }
+      }
+    }
+  },
+  "inaturalist_preflight": {
+    "publisher_md5": "4d761e0f6a86cc63e8f7afc91f6a8f0b",
+    "taxonomy_nodes": 16343,
+    "taxonomy_edges": 16340,
+    "rank_counts": {
+      "name": 10000,
+      "genus": 4900,
+      "class": 51,
+      "family": 1103,
+      "order": 273,
+      "phylum": 13,
+      "kingdom": 3
+    },
+    "roots": 3,
+    "multiple_parents": 0,
+    "is_dag": true,
+    "image_rows": 100000,
+    "distinct_image_ids": 100000,
+    "annotated_images": 100000,
+    "images_with_multiple_species_annotations": 0,
+    "license_counts": {
+      "2": 1591,
+      "1": 89150,
+      "3": 1365,
+      "0": 5227,
+      "5": 101,
+      "6": 700,
+      "4": 1866
+    },
+    "licenses": {
+      "0": "Attribution License",
+      "1": "Attribution-NonCommercial License",
+      "2": "Attribution-NonCommercial-NoDerivatives License",
+      "3": "Attribution-NonCommercial-ShareAlike License",
+      "4": "Public Domain Dedication",
+      "5": "Attribution-NoDerivatives License",
+      "6": "Attribution-ShareAlike License"
+    }
+  }
+}

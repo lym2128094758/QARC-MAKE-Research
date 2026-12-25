@@ -1,0 +1,27 @@
+{
+  "siglip_model_api": {
+    "url": "https://huggingface.co/api/models/google/siglip-base-patch16-224",
+    "http_status": 200,
+    "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "gated": false,
+    "private": false,
+    "license": "apache-2.0"
+  },
+  "ml_decoder_openimages": {
+    "url": "https://miil-public-eu.oss-eu-central-1.aliyuncs.com/model-zoo/ML_Decoder/tresnet_m_open_images_200_groups_86_8.pth",
+    "http_status": 403,
+    "error": "HTTPError"
+  },
+  "ram_project": {
+    "url": "https://github.com/xinyu1205/recognize-anything",
+    "http_status": 200
+  },
+  "ssw60_project": {
+    "url": "https://github.com/visipedia/ssw60",
+    "http_status": 200
+  },
+  "mimic_metadata_page": {
+    "url": "https://physionet.org/content/mimic-cxr-jpg/2.1.0/",
+    "http_status": 200
+  }
+}
