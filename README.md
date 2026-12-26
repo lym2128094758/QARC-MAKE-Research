@@ -2,11 +2,9 @@
 
 本仓库属于后续研究团队，用于交接调研、审计、实验协议、执行记录和可复验结果。原作者仓库 [Deep-FlowQuiet/CASM](https://github.com/Deep-FlowQuiet/CASM) 作为只读上游参考。不要把我们的新文件推送到上游，也不要把旧 CASM 知识追踪项目混入 QARC/MAKE。
 
-## 论文写作
-
-[第 5、6 节中文初稿 · 实验设计与结果](paper/MAKE-sections-5-6-zh.md) — 正式主终点与探索结果分列，附证据索引。尚待合稿与文献编号核对。
-
 ## 当前任务入口
+
+**Phase 1、2 仍有缺项。** [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md) 为当前入口。NEXT-007 仅完成单项发生率。第 5、6 节的[阶段性结果摘录](paper/MAKE-sections-5-6-zh.md) 暂缓合稿，不作为 v2 验收依据。
 
 - [QARC-NEXT-008 执行报告](runs/QARC-NEXT-008/README.md) · [任务书](tasks/QARC-NEXT-008.md) · [论文主张—证据表](runs/QARC-NEXT-008/主张与证据.md) — 完成 225 个真实事件的 M5、3,998 张 COCO-Stuff 的真实 JPEG M6 和修复基线；NEXT-007 保持冻结。
 
@@ -28,12 +26,12 @@
 - [Phase 0 历史表格校订](phase0/Phase0.md) · [三张历史预览图](phase0/Figures.pdf) · [绘图脚本](phase0/build.py)
 - [独立机制审计](archive/mechanism-20261225/README.md) · [九项发现](archive/mechanism-20261225/KEY_FINDINGS.md) · [Codex 审计](archive/mechanism-20261225/codex-audit/README.md) · [八阶段调研](archive/mechanism-20261225/literature/README.md)
 
-## 状态（2026-12-26）
+## 状态（2026-12-27）
 
 | 工作 | 状态 |
 |---|---|
 | 原作者 v1（3,000 图） | 历史冻结报告存在，逐图结果需取得并复核 |
-| 独立机制审计 | 合成案例 1,375、撤回预算对照 3,540；有新反例和修补候选；实图影响未知 |
+| 独立机制审计 | 合成案例 1,375、撤回预算对照 3,540；有新反例和修补候选；COCO-Stuff 已观察到旧限幅引起的事件翻转 |
 | Phase 0 | 历史汇总与三张预览重建通过，参考文献和主张映射已核对，逐图重算待冻结输入 |
 | Phase 1–3 | 三套模型独立拟合与确认性流程演练已完成，COCO-Stuff 第二视觉数据验证已交付。Open Images 官方 test 单项主实验已完成，独立审计通过。其余正式扩展另行确定 |
 
