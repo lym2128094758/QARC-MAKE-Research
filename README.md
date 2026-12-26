@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-006 任务与验收](tasks/QARC-NEXT-006.md) — 待执行，独立拟合与旧图演练，官方 test 评测候选保持未打分。
+
 - [QARC-NEXT-005 执行报告](runs/QARC-NEXT-005/README.md) · [任务与验收](tasks/QARC-NEXT-005.md) — 尺度检验、真实反例、独立留出候选和音频探索。
 
 - [QARC-NEXT-004 执行报告](runs/QARC-NEXT-004/README.md) · [任务与验收](tasks/QARC-NEXT-004.md) — 已完成校准敏感性、真实修复边界、JPEG pilot 与独立领域资产预检。
