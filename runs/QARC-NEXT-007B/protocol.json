@@ -1,0 +1,108 @@
+{
+  "task": "QARC-NEXT-007B",
+  "utc": "2026-12-26T11:54:37.237639+00:00",
+  "base_commit": "e0dc2f22e792879c45bf5245a512fb83413690d9",
+  "scope": "external verification on an independent real visual corpus, fixed accessible COCO validation cohort",
+  "source_release": "COCO-Stuff 164K and COCO 2017 official val, JPEGs plus indexed stuffthingmaps PNG",
+  "graph_sha256": "c28f5f33c4b1625857be706ac3aba63f5e97f6501f4844c8a02bb2a11d3ea94f",
+  "edge_sha256": "31d31a3411f0297a0954af37f975b666cf570a05da5eaa2c911097a68e360126",
+  "publisher_edge_audit_sha256": "3368cc7ecd990c4b22f346fcab5ddda96c6d485c932442888d9d6f7c56898732",
+  "cohort_sha256": "656c6f655a4e504b679436e590bce24e64e89237308a0f06cb9716f30fc458e3",
+  "cohort_summary_sha256": "30e2ac121f28382076199b194b0c3a52defbc892c2672fd0b1cfb9a6594f62c2",
+  "input_acquisition_sha256": {
+    "jpg": "d9ae50ea3fbe72ff55373d273a4f15cd646d1b8e7ab32bc2dfb2b801bb742403",
+    "png": "5d4ddffcd89e00b85b519f7aa9d9d632f8a92ec805d279d39f65da3c0542a9d5",
+    "meta": "9e3a1a78ecab0679e641fac123f8c2bf600827a1c6c028275a8bf55faf49f4a6"
+  },
+  "annotation_aggregates_sha256": "04702ce9cd2094da31162efe3024135e29cfa5869c91dbb1a182b3fd66f4cbf7",
+  "graph_sources": {
+    "cooc_stuff_164k_commit": "5ca37b5a352cf8a4cd1fa39eaf5e2e36c00595db",
+    "hierarchy_commit": "5fe3850d547ae4b21d73307dd156dfc5c5c61c5c",
+    "hierarchy_matlab": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m",
+    "hierarchy_png": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/cocostuff-labelhierarchy.png",
+    "sha256": {
+      "labels_txt": "227acc434d24436a31da9d0b474feda4f15609807a210d5d32d2df0c0b203705",
+      "hierarchy_matlab": "8acda56288125da9caece0c254b71f04fa94281a0f0e7ea79430ba0ab7d2444b",
+      "hierarchy_png": "45bfa27143d4dbf92dc83476d37338d60050fc061890c99d74ccf0852af54737",
+      "labels_md": "fa1ad2eb0192834884d50dd0d3866ff8c9f590d957f9e794ddc4939c07bd783d",
+      "readme": "2e36a09f21d0b4707754d499e74c72aab7e47b85281849f3ff686e71e90e5353"
+    }
+  },
+  "dedup_evidence_sha256": "5c700889ed167bce055abc7a7fc255bb49c7bfca865106d858d8a3f959598437",
+  "counts": {
+    "fit": 1000,
+    "analysis": 3998
+  },
+  "sample_order": "deterministic SHA-256(seed + colon + indexed COCO ImageID)",
+  "seed": "QARC-NEXT-007B-cocostuff-v1-20261226",
+  "dedup": "IDs, verified media SHA-256, union of exact/near pairs with pHash <=6 AND dHash <=10; any external match excludes group; one representative internally; no group crosses roles",
+  "labels": "PNG uint8 indexed pixel +1 = publisher labels.txt; 255 void; original area/void recorded; absent is not explicit negative; ancestors only inferred for separate coverage",
+  "model": "OpenAI CLIP ViT-B/32 FP32 CUDA no TF32, frozen NEXT-006 prompt and preprocessing, encode each parent and child from its own text",
+  "optional_replication": "OpenAI CLIP RN50 FP32 on exactly the same split and class axis",
+  "batch": 16,
+  "decode_workers": 3,
+  "next006_protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "archived_precision_compat_sha256": "5374d1df73f308da6df846a4c4309ddff2172bff993e79600fe1757132e93685",
+  "calibration": "pooled all fit-only cosine image/node cells, float64 population standard deviation, sigmoid((x-mu)/sigma), independent fsum reconstruction",
+  "sensitivity": "native sigmoid of pretrained logits; own ranking and fixed budget units; compare second visual corpus, not strict causal model/dataset effect",
+  "query": "top own mapped score, stable taxonomy IDs break exact ties; both edit semantics use the identical ordered query",
+  "epsilon": ".10",
+  "delta_l0": 1,
+  "primary": {
+    "k": 4,
+    "tau": ".20",
+    "mapping": "standardized",
+    "model": "vit"
+  },
+  "cells": [
+    {
+      "k": 4,
+      "tau": ".20"
+    },
+    {
+      "k": 1,
+      "tau": ".20"
+    },
+    {
+      "k": 8,
+      "tau": ".20"
+    },
+    {
+      "k": 4,
+      "tau": ".15"
+    },
+    {
+      "k": 4,
+      "tau": ".30"
+    }
+  ],
+  "semantics": {
+    "new": "editable anchors [0,1], fixed anchors equal observation, background clipped tau boxes",
+    "old": "selected editable anchors keep clipped tau boxes",
+    "singletons": "other query candidates resume role of background nodes"
+  },
+  "outcome": "D all singleton optima finite and <=1; K joint >1 or infeasible among D; Wilson is descriptive only; report finite-only, K/N, D/N, paired common D and event transitions",
+  "statistics": {
+    "bootstrap_seed": 20261227,
+    "draws": 2000,
+    "cluster": "COCO ImageID after near-duplicate grouping",
+    "inference": "descriptive/exploratory comparisons, no data-dependent test choices"
+  },
+  "independent": "each image 16 subsets at top4 tau=.20 for both maps and compared semantics, same-arm feasible witness independently checked; expand every unique same-action baseline gap",
+  "baseline": "existing largest-gap local greedy and lowest-score confidence-order, same revised domains and checked recoveries",
+  "budget_cutoff_precision": "exact decimal tolerances on integer grid; require mapped scores finite; flag near either-score quantization boundary, record numerical unresolved",
+  "stops": [
+    "stop affected stage if source SHA, axis, cohorts, model or precision proof differ",
+    "retain per-image and asset errors, zeroes, exact mismatches and infeasible rows",
+    "no test pixels/labels and no formal NEXT-007 inference",
+    "no post-result thresholds, prompt edits or graph reconstruction"
+  ],
+  "source_code_sha256": {
+    "acquire.py": "ac6aaaea9aeaed9196a4d9e77357c9fa8ee76cd0533bef7abe6763f06733ef7a",
+    "cohort.py": "bd75cabbde2141244129157c5ce3bcd76044b4d8b918ae35a9950d63f3e32e65",
+    "hierarchy.py": "3588b91c05728e17a63ab9d6e7f0296cc5d321879d75b9ddedd96fbc27e854c9",
+    "score.py": "be937dd83c74acc05da22d097a80de7058487cc95cd6ac5e9b4a4dff8a5f691c",
+    "solve.py": "1df6fd65541f275cae8caaf931eec8c1062b3b00377f9021f6efa108a61520c3",
+    "freeze.py": "173cce38cde25deb55d7e918a1cc1dd7edfe13ccfe8389d6719ebfcf28705332"
+  }
+}

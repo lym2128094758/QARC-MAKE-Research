@@ -1,0 +1,3278 @@
+[
+  {
+    "label_id": 1,
+    "label": "person",
+    "publisher_parent": "person-things",
+    "code_line": 105,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      481
+    ],
+    "target_point": [
+      387,
+      481
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.24742268041237114
+  },
+  {
+    "label_id": 2,
+    "label": "bicycle",
+    "publisher_parent": "vehicle-things",
+    "code_line": 106,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      470
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 3,
+    "label": "car",
+    "publisher_parent": "vehicle-things",
+    "code_line": 107,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      459
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 4,
+    "label": "motorcycle",
+    "publisher_parent": "vehicle-things",
+    "code_line": 108,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      447
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.24742268041237114
+  },
+  {
+    "label_id": 5,
+    "label": "airplane",
+    "publisher_parent": "vehicle-things",
+    "code_line": 109,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      436
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 6,
+    "label": "bus",
+    "publisher_parent": "vehicle-things",
+    "code_line": 110,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      425
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.24742268041237114
+  },
+  {
+    "label_id": 7,
+    "label": "train",
+    "publisher_parent": "vehicle-things",
+    "code_line": 111,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      414
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 8,
+    "label": "truck",
+    "publisher_parent": "vehicle-things",
+    "code_line": 112,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      403
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 9,
+    "label": "boat",
+    "publisher_parent": "vehicle-things",
+    "code_line": 113,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      431
+    ],
+    "target_point": [
+      387,
+      391
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 10,
+    "label": "traffic light",
+    "publisher_parent": "outdoor-things",
+    "code_line": 114,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      380
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 11,
+    "label": "fire hydrant",
+    "publisher_parent": "outdoor-things",
+    "code_line": 115,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      369
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 12,
+    "label": "street sign",
+    "publisher_parent": "outdoor-things",
+    "code_line": 116,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      358
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 13,
+    "label": "stop sign",
+    "publisher_parent": "outdoor-things",
+    "code_line": 117,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      347
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 14,
+    "label": "parking meter",
+    "publisher_parent": "outdoor-things",
+    "code_line": 118,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      335
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 15,
+    "label": "bench",
+    "publisher_parent": "outdoor-things",
+    "code_line": 119,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      352
+    ],
+    "target_point": [
+      387,
+      324
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 16,
+    "label": "bird",
+    "publisher_parent": "animal-things",
+    "code_line": 120,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      313
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 17,
+    "label": "cat",
+    "publisher_parent": "animal-things",
+    "code_line": 121,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      302
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 18,
+    "label": "dog",
+    "publisher_parent": "animal-things",
+    "code_line": 122,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      291
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 19,
+    "label": "horse",
+    "publisher_parent": "animal-things",
+    "code_line": 123,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      279
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 20,
+    "label": "sheep",
+    "publisher_parent": "animal-things",
+    "code_line": 124,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      268
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 21,
+    "label": "cow",
+    "publisher_parent": "animal-things",
+    "code_line": 125,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      257
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 22,
+    "label": "elephant",
+    "publisher_parent": "animal-things",
+    "code_line": 126,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      246
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 23,
+    "label": "bear",
+    "publisher_parent": "animal-things",
+    "code_line": 127,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      235
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 24,
+    "label": "zebra",
+    "publisher_parent": "animal-things",
+    "code_line": 128,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      223
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 25,
+    "label": "giraffe",
+    "publisher_parent": "animal-things",
+    "code_line": 129,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      263
+    ],
+    "target_point": [
+      387,
+      212
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 26,
+    "label": "hat",
+    "publisher_parent": "accessory-things",
+    "code_line": 130,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      201
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 27,
+    "label": "backpack",
+    "publisher_parent": "accessory-things",
+    "code_line": 131,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      190
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 28,
+    "label": "umbrella",
+    "publisher_parent": "accessory-things",
+    "code_line": 132,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      179
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 29,
+    "label": "shoe",
+    "publisher_parent": "accessory-things",
+    "code_line": 133,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      167
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 30,
+    "label": "eye glasses",
+    "publisher_parent": "accessory-things",
+    "code_line": 134,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      156
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 31,
+    "label": "handbag",
+    "publisher_parent": "accessory-things",
+    "code_line": 135,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      145
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 32,
+    "label": "tie",
+    "publisher_parent": "accessory-things",
+    "code_line": 136,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      134
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 33,
+    "label": "suitcase",
+    "publisher_parent": "accessory-things",
+    "code_line": 137,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      162
+    ],
+    "target_point": [
+      387,
+      123
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 34,
+    "label": "frisbee",
+    "publisher_parent": "sports-things",
+    "code_line": 138,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      111
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 35,
+    "label": "skis",
+    "publisher_parent": "sports-things",
+    "code_line": 139,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      100
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 36,
+    "label": "snowboard",
+    "publisher_parent": "sports-things",
+    "code_line": 140,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      89
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 37,
+    "label": "sports ball",
+    "publisher_parent": "sports-things",
+    "code_line": 141,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      78
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 38,
+    "label": "kite",
+    "publisher_parent": "sports-things",
+    "code_line": 142,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      67
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 39,
+    "label": "baseball bat",
+    "publisher_parent": "sports-things",
+    "code_line": 143,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      55
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 40,
+    "label": "baseball glove",
+    "publisher_parent": "sports-things",
+    "code_line": 144,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      44
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 41,
+    "label": "skateboard",
+    "publisher_parent": "sports-things",
+    "code_line": 145,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      33
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 42,
+    "label": "surfboard",
+    "publisher_parent": "sports-things",
+    "code_line": 146,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      22
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.3402061855670103
+  },
+  {
+    "label_id": 43,
+    "label": "tennis racket",
+    "publisher_parent": "sports-things",
+    "code_line": 147,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      61
+    ],
+    "target_point": [
+      387,
+      11
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 44,
+    "label": "bottle",
+    "publisher_parent": "kitchen-things",
+    "code_line": 148,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      1018
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 45,
+    "label": "plate",
+    "publisher_parent": "kitchen-things",
+    "code_line": 149,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      1007
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 46,
+    "label": "wine glass",
+    "publisher_parent": "kitchen-things",
+    "code_line": 150,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      996
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 47,
+    "label": "cup",
+    "publisher_parent": "kitchen-things",
+    "code_line": 151,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      985
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 48,
+    "label": "fork",
+    "publisher_parent": "kitchen-things",
+    "code_line": 152,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      974
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 49,
+    "label": "knife",
+    "publisher_parent": "kitchen-things",
+    "code_line": 153,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      962
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 50,
+    "label": "spoon",
+    "publisher_parent": "kitchen-things",
+    "code_line": 154,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      951
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 51,
+    "label": "bowl",
+    "publisher_parent": "kitchen-things",
+    "code_line": 155,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      979
+    ],
+    "target_point": [
+      387,
+      940
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 52,
+    "label": "banana",
+    "publisher_parent": "food-things",
+    "code_line": 156,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      929
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 53,
+    "label": "apple",
+    "publisher_parent": "food-things",
+    "code_line": 157,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      918
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 54,
+    "label": "sandwich",
+    "publisher_parent": "food-things",
+    "code_line": 158,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      906
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 55,
+    "label": "orange",
+    "publisher_parent": "food-things",
+    "code_line": 159,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      895
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 56,
+    "label": "broccoli",
+    "publisher_parent": "food-things",
+    "code_line": 160,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      884
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 57,
+    "label": "carrot",
+    "publisher_parent": "food-things",
+    "code_line": 161,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      873
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 58,
+    "label": "hot dog",
+    "publisher_parent": "food-things",
+    "code_line": 162,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      862
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 59,
+    "label": "pizza",
+    "publisher_parent": "food-things",
+    "code_line": 163,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      850
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 60,
+    "label": "donut",
+    "publisher_parent": "food-things",
+    "code_line": 164,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      839
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 61,
+    "label": "cake",
+    "publisher_parent": "food-things",
+    "code_line": 165,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      878
+    ],
+    "target_point": [
+      387,
+      828
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 62,
+    "label": "chair",
+    "publisher_parent": "furniture-things",
+    "code_line": 166,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      817
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 63,
+    "label": "couch",
+    "publisher_parent": "furniture-things",
+    "code_line": 167,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      806
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 64,
+    "label": "potted plant",
+    "publisher_parent": "furniture-things",
+    "code_line": 168,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      794
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 65,
+    "label": "bed",
+    "publisher_parent": "furniture-things",
+    "code_line": 169,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      783
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 66,
+    "label": "mirror",
+    "publisher_parent": "furniture-things",
+    "code_line": 170,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      772
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 67,
+    "label": "dining table",
+    "publisher_parent": "furniture-things",
+    "code_line": 171,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      761
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 68,
+    "label": "window",
+    "publisher_parent": "furniture-things",
+    "code_line": 172,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      750
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 69,
+    "label": "desk",
+    "publisher_parent": "furniture-things",
+    "code_line": 173,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      738
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 70,
+    "label": "toilet",
+    "publisher_parent": "furniture-things",
+    "code_line": 174,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      727
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 71,
+    "label": "door",
+    "publisher_parent": "furniture-things",
+    "code_line": 175,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      766
+    ],
+    "target_point": [
+      387,
+      716
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 72,
+    "label": "tv",
+    "publisher_parent": "electronic-things",
+    "code_line": 176,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      705
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 73,
+    "label": "laptop",
+    "publisher_parent": "electronic-things",
+    "code_line": 177,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      694
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 74,
+    "label": "mouse",
+    "publisher_parent": "electronic-things",
+    "code_line": 178,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      682
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 75,
+    "label": "remote",
+    "publisher_parent": "electronic-things",
+    "code_line": 179,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      671
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 76,
+    "label": "keyboard",
+    "publisher_parent": "electronic-things",
+    "code_line": 180,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      660
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 77,
+    "label": "cell phone",
+    "publisher_parent": "electronic-things",
+    "code_line": 181,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      677
+    ],
+    "target_point": [
+      387,
+      649
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 78,
+    "label": "microwave",
+    "publisher_parent": "appliance-things",
+    "code_line": 182,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      638
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 79,
+    "label": "oven",
+    "publisher_parent": "appliance-things",
+    "code_line": 183,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      626
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 80,
+    "label": "toaster",
+    "publisher_parent": "appliance-things",
+    "code_line": 184,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      615
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 81,
+    "label": "sink",
+    "publisher_parent": "appliance-things",
+    "code_line": 185,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      604
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 82,
+    "label": "refrigerator",
+    "publisher_parent": "appliance-things",
+    "code_line": 186,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      593
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 83,
+    "label": "blender",
+    "publisher_parent": "appliance-things",
+    "code_line": 187,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      610
+    ],
+    "target_point": [
+      387,
+      582
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 84,
+    "label": "book",
+    "publisher_parent": "indoor-things",
+    "code_line": 188,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      570
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 85,
+    "label": "clock",
+    "publisher_parent": "indoor-things",
+    "code_line": 189,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      559
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 86,
+    "label": "vase",
+    "publisher_parent": "indoor-things",
+    "code_line": 190,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      548
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 87,
+    "label": "scissors",
+    "publisher_parent": "indoor-things",
+    "code_line": 191,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      537
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 88,
+    "label": "teddy bear",
+    "publisher_parent": "indoor-things",
+    "code_line": 192,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      526
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 89,
+    "label": "hair drier",
+    "publisher_parent": "indoor-things",
+    "code_line": 193,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      515
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 90,
+    "label": "toothbrush",
+    "publisher_parent": "indoor-things",
+    "code_line": 194,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      503
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 91,
+    "label": "hair brush",
+    "publisher_parent": "indoor-things",
+    "code_line": 195,
+    "keep_edge": false,
+    "reason": "publisher unannotated thing placeholder",
+    "source_point": [
+      270,
+      532
+    ],
+    "target_point": [
+      387,
+      492
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 92,
+    "label": "banner",
+    "publisher_parent": "textile-stuff",
+    "code_line": 268,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      559
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 93,
+    "label": "blanket",
+    "publisher_parent": "textile-stuff",
+    "code_line": 266,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      582
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 94,
+    "label": "branch",
+    "publisher_parent": "plant-stuff",
+    "code_line": 291,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      313
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 95,
+    "label": "bridge",
+    "publisher_parent": "building-stuff",
+    "code_line": 277,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      470
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 96,
+    "label": "building-other",
+    "publisher_parent": "building-stuff",
+    "code_line": 280,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      436
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 97,
+    "label": "bush",
+    "publisher_parent": "plant-stuff",
+    "code_line": 288,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      347
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 98,
+    "label": "cabinet",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 252,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      738
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 99,
+    "label": "cage",
+    "publisher_parent": "structural-stuff",
+    "code_line": 282,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      403
+    ],
+    "target_point": [
+      892,
+      414
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 100,
+    "label": "cardboard",
+    "publisher_parent": "rawmaterial-stuff",
+    "code_line": 227,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      1002
+    ],
+    "target_point": [
+      892,
+      1018
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 101,
+    "label": "carpet",
+    "publisher_parent": "floor-stuff",
+    "code_line": 240,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      873
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 102,
+    "label": "ceiling-other",
+    "publisher_parent": "ceiling-stuff",
+    "code_line": 239,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      890
+    ],
+    "target_point": [
+      892,
+      884
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 103,
+    "label": "ceiling-tile",
+    "publisher_parent": "ceiling-stuff",
+    "code_line": 238,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      890
+    ],
+    "target_point": [
+      892,
+      895
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 104,
+    "label": "cloth",
+    "publisher_parent": "textile-stuff",
+    "code_line": 264,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      604
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 105,
+    "label": "clothes",
+    "publisher_parent": "textile-stuff",
+    "code_line": 263,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      615
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 106,
+    "label": "clouds",
+    "publisher_parent": "sky-stuff",
+    "code_line": 295,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      263
+    ],
+    "target_point": [
+      892,
+      268
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 107,
+    "label": "counter",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 255,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      705
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 108,
+    "label": "cupboard",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 253,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      727
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 109,
+    "label": "curtain",
+    "publisher_parent": "textile-stuff",
+    "code_line": 265,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      593
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 110,
+    "label": "desk-stuff",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 249,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      772
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 111,
+    "label": "dirt",
+    "publisher_parent": "ground-stuff",
+    "code_line": 305,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      156
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 112,
+    "label": "door-stuff",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 248,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      783
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 113,
+    "label": "fence",
+    "publisher_parent": "structural-stuff",
+    "code_line": 281,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      403
+    ],
+    "target_point": [
+      892,
+      425
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 114,
+    "label": "floor-marble",
+    "publisher_parent": "floor-stuff",
+    "code_line": 243,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      839
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 115,
+    "label": "floor-other",
+    "publisher_parent": "floor-stuff",
+    "code_line": 245,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      817
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 116,
+    "label": "floor-stone",
+    "publisher_parent": "floor-stuff",
+    "code_line": 244,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      828
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 117,
+    "label": "floor-tile",
+    "publisher_parent": "floor-stuff",
+    "code_line": 241,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      862
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 118,
+    "label": "floor-wood",
+    "publisher_parent": "floor-stuff",
+    "code_line": 242,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      845
+    ],
+    "target_point": [
+      892,
+      850
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 119,
+    "label": "flower",
+    "publisher_parent": "plant-stuff",
+    "code_line": 290,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      324
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 120,
+    "label": "fog",
+    "publisher_parent": "water-stuff",
+    "code_line": 314,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      33
+    ],
+    "target_point": [
+      892,
+      55
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 121,
+    "label": "food-other",
+    "publisher_parent": "food-stuff",
+    "code_line": 273,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      521
+    ],
+    "target_point": [
+      892,
+      503
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 122,
+    "label": "fruit",
+    "publisher_parent": "food-stuff",
+    "code_line": 270,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      521
+    ],
+    "target_point": [
+      892,
+      537
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 123,
+    "label": "furniture-other",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 258,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      671
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 124,
+    "label": "grass",
+    "publisher_parent": "plant-stuff",
+    "code_line": 286,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      369
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 125,
+    "label": "gravel",
+    "publisher_parent": "ground-stuff",
+    "code_line": 307,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      134
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 126,
+    "label": "ground-other",
+    "publisher_parent": "ground-stuff",
+    "code_line": 313,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      67
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.3402061855670103
+  },
+  {
+    "label_id": 127,
+    "label": "hill",
+    "publisher_parent": "solid-stuff",
+    "code_line": 301,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      201
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 128,
+    "label": "house",
+    "publisher_parent": "building-stuff",
+    "code_line": 275,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      492
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 129,
+    "label": "leaves",
+    "publisher_parent": "plant-stuff",
+    "code_line": 289,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      335
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 130,
+    "label": "light",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 256,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      694
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 131,
+    "label": "mat",
+    "publisher_parent": "textile-stuff",
+    "code_line": 260,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      649
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 132,
+    "label": "metal",
+    "publisher_parent": "rawmaterial-stuff",
+    "code_line": 230,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      1002
+    ],
+    "target_point": [
+      892,
+      985
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 133,
+    "label": "mirror-stuff",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 254,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      716
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 134,
+    "label": "moss",
+    "publisher_parent": "plant-stuff",
+    "code_line": 292,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      302
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 135,
+    "label": "mountain",
+    "publisher_parent": "solid-stuff",
+    "code_line": 300,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      212
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 136,
+    "label": "mud",
+    "publisher_parent": "ground-stuff",
+    "code_line": 306,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      145
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 137,
+    "label": "napkin",
+    "publisher_parent": "textile-stuff",
+    "code_line": 262,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      626
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 138,
+    "label": "net",
+    "publisher_parent": "structural-stuff",
+    "code_line": 283,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      403
+    ],
+    "target_point": [
+      892,
+      403
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 139,
+    "label": "paper",
+    "publisher_parent": "rawmaterial-stuff",
+    "code_line": 228,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      1002
+    ],
+    "target_point": [
+      892,
+      1007
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.3402061855670103
+  },
+  {
+    "label_id": 140,
+    "label": "pavement",
+    "publisher_parent": "ground-stuff",
+    "code_line": 309,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      111
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 141,
+    "label": "pillow",
+    "publisher_parent": "textile-stuff",
+    "code_line": 267,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      570
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 142,
+    "label": "plant-other",
+    "publisher_parent": "plant-stuff",
+    "code_line": 294,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      279
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 143,
+    "label": "plastic",
+    "publisher_parent": "rawmaterial-stuff",
+    "code_line": 229,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      1002
+    ],
+    "target_point": [
+      892,
+      996
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 144,
+    "label": "platform",
+    "publisher_parent": "ground-stuff",
+    "code_line": 311,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      89
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 145,
+    "label": "playingfield",
+    "publisher_parent": "ground-stuff",
+    "code_line": 312,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      78
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 146,
+    "label": "railing",
+    "publisher_parent": "structural-stuff",
+    "code_line": 284,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      403
+    ],
+    "target_point": [
+      892,
+      391
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 147,
+    "label": "railroad",
+    "publisher_parent": "ground-stuff",
+    "code_line": 310,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      100
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 148,
+    "label": "river",
+    "publisher_parent": "water-stuff",
+    "code_line": 315,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      33
+    ],
+    "target_point": [
+      892,
+      44
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 149,
+    "label": "road",
+    "publisher_parent": "ground-stuff",
+    "code_line": 308,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      123
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 150,
+    "label": "rock",
+    "publisher_parent": "solid-stuff",
+    "code_line": 298,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      235
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 151,
+    "label": "roof",
+    "publisher_parent": "building-stuff",
+    "code_line": 279,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      447
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 152,
+    "label": "rug",
+    "publisher_parent": "textile-stuff",
+    "code_line": 259,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      660
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 153,
+    "label": "salad",
+    "publisher_parent": "food-stuff",
+    "code_line": 271,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      521
+    ],
+    "target_point": [
+      892,
+      526
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 154,
+    "label": "sand",
+    "publisher_parent": "ground-stuff",
+    "code_line": 303,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      179
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 155,
+    "label": "sea",
+    "publisher_parent": "water-stuff",
+    "code_line": 316,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      33
+    ],
+    "target_point": [
+      892,
+      33
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 156,
+    "label": "shelf",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 251,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      750
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 157,
+    "label": "sky-other",
+    "publisher_parent": "sky-stuff",
+    "code_line": 296,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      263
+    ],
+    "target_point": [
+      892,
+      257
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 158,
+    "label": "skyscraper",
+    "publisher_parent": "building-stuff",
+    "code_line": 276,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      481
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 159,
+    "label": "snow",
+    "publisher_parent": "ground-stuff",
+    "code_line": 304,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      123
+    ],
+    "target_point": [
+      892,
+      167
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 160,
+    "label": "solid-other",
+    "publisher_parent": "solid-stuff",
+    "code_line": 302,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      190
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 161,
+    "label": "stairs",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 257,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      682
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 162,
+    "label": "stone",
+    "publisher_parent": "solid-stuff",
+    "code_line": 299,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      223
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.25773195876288657
+  },
+  {
+    "label_id": 163,
+    "label": "straw",
+    "publisher_parent": "plant-stuff",
+    "code_line": 293,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      291
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.26804123711340205
+  },
+  {
+    "label_id": 164,
+    "label": "structural-other",
+    "publisher_parent": "structural-stuff",
+    "code_line": 285,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      403
+    ],
+    "target_point": [
+      892,
+      380
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 165,
+    "label": "table",
+    "publisher_parent": "furniture-stuff",
+    "code_line": 250,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      728
+    ],
+    "target_point": [
+      892,
+      761
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 166,
+    "label": "tent",
+    "publisher_parent": "building-stuff",
+    "code_line": 278,
+    "keep_edge": false,
+    "reason": "compound, material, part-of or ambiguous grouping; independent leaf retained",
+    "source_point": [
+      775,
+      465
+    ],
+    "target_point": [
+      892,
+      459
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 167,
+    "label": "textile-other",
+    "publisher_parent": "textile-stuff",
+    "code_line": 269,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      548
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 168,
+    "label": "towel",
+    "publisher_parent": "textile-stuff",
+    "code_line": 261,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      605
+    ],
+    "target_point": [
+      892,
+      638
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 169,
+    "label": "tree",
+    "publisher_parent": "plant-stuff",
+    "code_line": 287,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      324
+    ],
+    "target_point": [
+      892,
+      358
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 170,
+    "label": "vegetable",
+    "publisher_parent": "food-stuff",
+    "code_line": 272,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      521
+    ],
+    "target_point": [
+      892,
+      515
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 171,
+    "label": "wall-brick",
+    "publisher_parent": "wall-stuff",
+    "code_line": 234,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      940
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.27835051546391754
+  },
+  {
+    "label_id": 172,
+    "label": "wall-concrete",
+    "publisher_parent": "wall-stuff",
+    "code_line": 236,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      918
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.32989690721649484
+  },
+  {
+    "label_id": 173,
+    "label": "wall-other",
+    "publisher_parent": "wall-stuff",
+    "code_line": 237,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      906
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 174,
+    "label": "wall-panel",
+    "publisher_parent": "wall-stuff",
+    "code_line": 232,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      962
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.28865979381443296
+  },
+  {
+    "label_id": 175,
+    "label": "wall-stone",
+    "publisher_parent": "wall-stuff",
+    "code_line": 235,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      929
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.31958762886597936
+  },
+  {
+    "label_id": 176,
+    "label": "wall-tile",
+    "publisher_parent": "wall-stuff",
+    "code_line": 231,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      974
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 177,
+    "label": "wall-wood",
+    "publisher_parent": "wall-stuff",
+    "code_line": 233,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      940
+    ],
+    "target_point": [
+      892,
+      951
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 178,
+    "label": "water-other",
+    "publisher_parent": "water-stuff",
+    "code_line": 318,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      33
+    ],
+    "target_point": [
+      892,
+      11
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 179,
+    "label": "waterdrops",
+    "publisher_parent": "water-stuff",
+    "code_line": 317,
+    "keep_edge": true,
+    "reason": "",
+    "source_point": [
+      775,
+      33
+    ],
+    "target_point": [
+      892,
+      22
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 180,
+    "label": "window-blind",
+    "publisher_parent": "window-stuff",
+    "code_line": 246,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      801
+    ],
+    "target_point": [
+      892,
+      806
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.30927835051546393
+  },
+  {
+    "label_id": 181,
+    "label": "window-other",
+    "publisher_parent": "window-stuff",
+    "code_line": 247,
+    "keep_edge": false,
+    "reason": "open-ended -other residual class",
+    "source_point": [
+      775,
+      801
+    ],
+    "target_point": [
+      892,
+      794
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  },
+  {
+    "label_id": 182,
+    "label": "wood",
+    "publisher_parent": "solid-stuff",
+    "code_line": 297,
+    "keep_edge": false,
+    "reason": "publisher contextual, artificial, self-duplicate or ambiguous grouping",
+    "source_point": [
+      775,
+      218
+    ],
+    "target_point": [
+      892,
+      246
+    ],
+    "red_trace_fraction": 1.0,
+    "next_candidate_fraction": 0.29896907216494845
+  }
+]

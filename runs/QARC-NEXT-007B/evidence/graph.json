@@ -1,0 +1,2391 @@
+{
+  "nodes": [
+    {
+      "id": "leaf:001",
+      "label": "person",
+      "prompt_name": "person",
+      "label_id": 1,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:002",
+      "label": "bicycle",
+      "prompt_name": "bicycle",
+      "label_id": 2,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:003",
+      "label": "car",
+      "prompt_name": "car",
+      "label_id": 3,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:004",
+      "label": "motorcycle",
+      "prompt_name": "motorcycle",
+      "label_id": 4,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:005",
+      "label": "airplane",
+      "prompt_name": "airplane",
+      "label_id": 5,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:006",
+      "label": "bus",
+      "prompt_name": "bus",
+      "label_id": 6,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:007",
+      "label": "train",
+      "prompt_name": "train",
+      "label_id": 7,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:008",
+      "label": "truck",
+      "prompt_name": "truck",
+      "label_id": 8,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:009",
+      "label": "boat",
+      "prompt_name": "boat",
+      "label_id": 9,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:010",
+      "label": "traffic light",
+      "prompt_name": "traffic light",
+      "label_id": 10,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:011",
+      "label": "fire hydrant",
+      "prompt_name": "fire hydrant",
+      "label_id": 11,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:013",
+      "label": "stop sign",
+      "prompt_name": "stop sign",
+      "label_id": 13,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:014",
+      "label": "parking meter",
+      "prompt_name": "parking meter",
+      "label_id": 14,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:015",
+      "label": "bench",
+      "prompt_name": "bench",
+      "label_id": 15,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:016",
+      "label": "bird",
+      "prompt_name": "bird",
+      "label_id": 16,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:017",
+      "label": "cat",
+      "prompt_name": "cat",
+      "label_id": 17,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:018",
+      "label": "dog",
+      "prompt_name": "dog",
+      "label_id": 18,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:019",
+      "label": "horse",
+      "prompt_name": "horse",
+      "label_id": 19,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:020",
+      "label": "sheep",
+      "prompt_name": "sheep",
+      "label_id": 20,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:021",
+      "label": "cow",
+      "prompt_name": "cow",
+      "label_id": 21,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:022",
+      "label": "elephant",
+      "prompt_name": "elephant",
+      "label_id": 22,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:023",
+      "label": "bear",
+      "prompt_name": "bear",
+      "label_id": 23,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:024",
+      "label": "zebra",
+      "prompt_name": "zebra",
+      "label_id": 24,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:025",
+      "label": "giraffe",
+      "prompt_name": "giraffe",
+      "label_id": 25,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:027",
+      "label": "backpack",
+      "prompt_name": "backpack",
+      "label_id": 27,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:028",
+      "label": "umbrella",
+      "prompt_name": "umbrella",
+      "label_id": 28,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:031",
+      "label": "handbag",
+      "prompt_name": "handbag",
+      "label_id": 31,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:032",
+      "label": "tie",
+      "prompt_name": "tie",
+      "label_id": 32,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:033",
+      "label": "suitcase",
+      "prompt_name": "suitcase",
+      "label_id": 33,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:034",
+      "label": "frisbee",
+      "prompt_name": "frisbee",
+      "label_id": 34,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:035",
+      "label": "skis",
+      "prompt_name": "pair of skis",
+      "label_id": 35,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:036",
+      "label": "snowboard",
+      "prompt_name": "snowboard",
+      "label_id": 36,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:037",
+      "label": "sports ball",
+      "prompt_name": "sports ball",
+      "label_id": 37,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:038",
+      "label": "kite",
+      "prompt_name": "kite",
+      "label_id": 38,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:039",
+      "label": "baseball bat",
+      "prompt_name": "baseball bat",
+      "label_id": 39,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:040",
+      "label": "baseball glove",
+      "prompt_name": "baseball glove",
+      "label_id": 40,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:041",
+      "label": "skateboard",
+      "prompt_name": "skateboard",
+      "label_id": 41,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:042",
+      "label": "surfboard",
+      "prompt_name": "surfboard",
+      "label_id": 42,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:043",
+      "label": "tennis racket",
+      "prompt_name": "tennis racket",
+      "label_id": 43,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:044",
+      "label": "bottle",
+      "prompt_name": "bottle",
+      "label_id": 44,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:046",
+      "label": "wine glass",
+      "prompt_name": "wine glass",
+      "label_id": 46,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:047",
+      "label": "cup",
+      "prompt_name": "cup",
+      "label_id": 47,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:048",
+      "label": "fork",
+      "prompt_name": "fork",
+      "label_id": 48,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:049",
+      "label": "knife",
+      "prompt_name": "knife",
+      "label_id": 49,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:050",
+      "label": "spoon",
+      "prompt_name": "spoon",
+      "label_id": 50,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:051",
+      "label": "bowl",
+      "prompt_name": "bowl",
+      "label_id": 51,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:052",
+      "label": "banana",
+      "prompt_name": "banana",
+      "label_id": 52,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:053",
+      "label": "apple",
+      "prompt_name": "apple",
+      "label_id": 53,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:054",
+      "label": "sandwich",
+      "prompt_name": "sandwich",
+      "label_id": 54,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:055",
+      "label": "orange",
+      "prompt_name": "orange fruit",
+      "label_id": 55,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:056",
+      "label": "broccoli",
+      "prompt_name": "broccoli",
+      "label_id": 56,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:057",
+      "label": "carrot",
+      "prompt_name": "carrot",
+      "label_id": 57,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:058",
+      "label": "hot dog",
+      "prompt_name": "hot dog",
+      "label_id": 58,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:059",
+      "label": "pizza",
+      "prompt_name": "pizza",
+      "label_id": 59,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:060",
+      "label": "donut",
+      "prompt_name": "donut",
+      "label_id": 60,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:061",
+      "label": "cake",
+      "prompt_name": "cake",
+      "label_id": 61,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:062",
+      "label": "chair",
+      "prompt_name": "chair",
+      "label_id": 62,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:063",
+      "label": "couch",
+      "prompt_name": "couch",
+      "label_id": 63,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:064",
+      "label": "potted plant",
+      "prompt_name": "potted plant",
+      "label_id": 64,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:065",
+      "label": "bed",
+      "prompt_name": "bed",
+      "label_id": 65,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:067",
+      "label": "dining table",
+      "prompt_name": "dining table",
+      "label_id": 67,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:070",
+      "label": "toilet",
+      "prompt_name": "toilet",
+      "label_id": 70,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:072",
+      "label": "tv",
+      "prompt_name": "television",
+      "label_id": 72,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:073",
+      "label": "laptop",
+      "prompt_name": "laptop",
+      "label_id": 73,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:074",
+      "label": "mouse",
+      "prompt_name": "computer mouse",
+      "label_id": 74,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:075",
+      "label": "remote",
+      "prompt_name": "remote control",
+      "label_id": 75,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:076",
+      "label": "keyboard",
+      "prompt_name": "keyboard",
+      "label_id": 76,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:077",
+      "label": "cell phone",
+      "prompt_name": "cell phone",
+      "label_id": 77,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:078",
+      "label": "microwave",
+      "prompt_name": "microwave",
+      "label_id": 78,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:079",
+      "label": "oven",
+      "prompt_name": "oven",
+      "label_id": 79,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:080",
+      "label": "toaster",
+      "prompt_name": "toaster",
+      "label_id": 80,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:081",
+      "label": "sink",
+      "prompt_name": "sink",
+      "label_id": 81,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:082",
+      "label": "refrigerator",
+      "prompt_name": "refrigerator",
+      "label_id": 82,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:084",
+      "label": "book",
+      "prompt_name": "book",
+      "label_id": 84,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:085",
+      "label": "clock",
+      "prompt_name": "clock",
+      "label_id": 85,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:086",
+      "label": "vase",
+      "prompt_name": "vase",
+      "label_id": 86,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:087",
+      "label": "scissors",
+      "prompt_name": "scissors",
+      "label_id": 87,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:088",
+      "label": "teddy bear",
+      "prompt_name": "teddy bear",
+      "label_id": 88,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:089",
+      "label": "hair drier",
+      "prompt_name": "hair dryer",
+      "label_id": 89,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:090",
+      "label": "toothbrush",
+      "prompt_name": "toothbrush",
+      "label_id": 90,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:092",
+      "label": "banner",
+      "prompt_name": "banner",
+      "label_id": 92,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:093",
+      "label": "blanket",
+      "prompt_name": "blanket",
+      "label_id": 93,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:094",
+      "label": "branch",
+      "prompt_name": "branch",
+      "label_id": 94,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:095",
+      "label": "bridge",
+      "prompt_name": "bridge",
+      "label_id": 95,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:097",
+      "label": "bush",
+      "prompt_name": "bush",
+      "label_id": 97,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:098",
+      "label": "cabinet",
+      "prompt_name": "cabinet",
+      "label_id": 98,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:099",
+      "label": "cage",
+      "prompt_name": "cage",
+      "label_id": 99,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:100",
+      "label": "cardboard",
+      "prompt_name": "cardboard",
+      "label_id": 100,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:101",
+      "label": "carpet",
+      "prompt_name": "carpet",
+      "label_id": 101,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:103",
+      "label": "ceiling-tile",
+      "prompt_name": "tiled ceiling",
+      "label_id": 103,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:104",
+      "label": "cloth",
+      "prompt_name": "cloth",
+      "label_id": 104,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:105",
+      "label": "clothes",
+      "prompt_name": "clothes",
+      "label_id": 105,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:106",
+      "label": "clouds",
+      "prompt_name": "clouds",
+      "label_id": 106,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:107",
+      "label": "counter",
+      "prompt_name": "countertop",
+      "label_id": 107,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:108",
+      "label": "cupboard",
+      "prompt_name": "cupboard",
+      "label_id": 108,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:109",
+      "label": "curtain",
+      "prompt_name": "curtain",
+      "label_id": 109,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:110",
+      "label": "desk-stuff",
+      "prompt_name": "desk",
+      "label_id": 110,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:111",
+      "label": "dirt",
+      "prompt_name": "dirt",
+      "label_id": 111,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:112",
+      "label": "door-stuff",
+      "prompt_name": "door",
+      "label_id": 112,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:113",
+      "label": "fence",
+      "prompt_name": "fence",
+      "label_id": 113,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:114",
+      "label": "floor-marble",
+      "prompt_name": "marble floor",
+      "label_id": 114,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:116",
+      "label": "floor-stone",
+      "prompt_name": "stone floor",
+      "label_id": 116,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:117",
+      "label": "floor-tile",
+      "prompt_name": "tiled floor",
+      "label_id": 117,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:118",
+      "label": "floor-wood",
+      "prompt_name": "wooden floor",
+      "label_id": 118,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:119",
+      "label": "flower",
+      "prompt_name": "flower",
+      "label_id": 119,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:120",
+      "label": "fog",
+      "prompt_name": "fog",
+      "label_id": 120,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:122",
+      "label": "fruit",
+      "prompt_name": "fruit",
+      "label_id": 122,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:124",
+      "label": "grass",
+      "prompt_name": "grass",
+      "label_id": 124,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:125",
+      "label": "gravel",
+      "prompt_name": "gravel",
+      "label_id": 125,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:127",
+      "label": "hill",
+      "prompt_name": "hill",
+      "label_id": 127,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:128",
+      "label": "house",
+      "prompt_name": "house",
+      "label_id": 128,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:129",
+      "label": "leaves",
+      "prompt_name": "leaves",
+      "label_id": 129,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:130",
+      "label": "light",
+      "prompt_name": "light fixture",
+      "label_id": 130,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:131",
+      "label": "mat",
+      "prompt_name": "mat",
+      "label_id": 131,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:132",
+      "label": "metal",
+      "prompt_name": "metal",
+      "label_id": 132,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:133",
+      "label": "mirror-stuff",
+      "prompt_name": "mirror",
+      "label_id": 133,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:134",
+      "label": "moss",
+      "prompt_name": "moss",
+      "label_id": 134,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:135",
+      "label": "mountain",
+      "prompt_name": "mountain",
+      "label_id": 135,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:136",
+      "label": "mud",
+      "prompt_name": "mud",
+      "label_id": 136,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:137",
+      "label": "napkin",
+      "prompt_name": "napkin",
+      "label_id": 137,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:138",
+      "label": "net",
+      "prompt_name": "net",
+      "label_id": 138,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:139",
+      "label": "paper",
+      "prompt_name": "paper",
+      "label_id": 139,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:140",
+      "label": "pavement",
+      "prompt_name": "pavement",
+      "label_id": 140,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:141",
+      "label": "pillow",
+      "prompt_name": "pillow",
+      "label_id": 141,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:143",
+      "label": "plastic",
+      "prompt_name": "plastic",
+      "label_id": 143,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:144",
+      "label": "platform",
+      "prompt_name": "platform",
+      "label_id": 144,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:145",
+      "label": "playingfield",
+      "prompt_name": "playing field",
+      "label_id": 145,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:146",
+      "label": "railing",
+      "prompt_name": "railing",
+      "label_id": 146,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:147",
+      "label": "railroad",
+      "prompt_name": "railroad",
+      "label_id": 147,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:148",
+      "label": "river",
+      "prompt_name": "river",
+      "label_id": 148,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:149",
+      "label": "road",
+      "prompt_name": "road",
+      "label_id": 149,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:150",
+      "label": "rock",
+      "prompt_name": "rock",
+      "label_id": 150,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:151",
+      "label": "roof",
+      "prompt_name": "roof",
+      "label_id": 151,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:152",
+      "label": "rug",
+      "prompt_name": "rug",
+      "label_id": 152,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:153",
+      "label": "salad",
+      "prompt_name": "salad",
+      "label_id": 153,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:154",
+      "label": "sand",
+      "prompt_name": "sand",
+      "label_id": 154,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:155",
+      "label": "sea",
+      "prompt_name": "sea",
+      "label_id": 155,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:156",
+      "label": "shelf",
+      "prompt_name": "shelf",
+      "label_id": 156,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:158",
+      "label": "skyscraper",
+      "prompt_name": "skyscraper",
+      "label_id": 158,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:159",
+      "label": "snow",
+      "prompt_name": "snow",
+      "label_id": 159,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:161",
+      "label": "stairs",
+      "prompt_name": "stairs",
+      "label_id": 161,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:162",
+      "label": "stone",
+      "prompt_name": "stone",
+      "label_id": 162,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:163",
+      "label": "straw",
+      "prompt_name": "straw",
+      "label_id": 163,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:165",
+      "label": "table",
+      "prompt_name": "table",
+      "label_id": 165,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:166",
+      "label": "tent",
+      "prompt_name": "tent",
+      "label_id": 166,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:168",
+      "label": "towel",
+      "prompt_name": "towel",
+      "label_id": 168,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:169",
+      "label": "tree",
+      "prompt_name": "tree",
+      "label_id": 169,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:170",
+      "label": "vegetable",
+      "prompt_name": "vegetable",
+      "label_id": 170,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:171",
+      "label": "wall-brick",
+      "prompt_name": "brick wall",
+      "label_id": 171,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:172",
+      "label": "wall-concrete",
+      "prompt_name": "concrete wall",
+      "label_id": 172,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:174",
+      "label": "wall-panel",
+      "prompt_name": "paneled wall",
+      "label_id": 174,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:175",
+      "label": "wall-stone",
+      "prompt_name": "stone wall",
+      "label_id": 175,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:176",
+      "label": "wall-tile",
+      "prompt_name": "tiled wall",
+      "label_id": 176,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:177",
+      "label": "wall-wood",
+      "prompt_name": "wooden wall",
+      "label_id": 177,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:179",
+      "label": "waterdrops",
+      "prompt_name": "water droplets",
+      "label_id": 179,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:180",
+      "label": "window-blind",
+      "prompt_name": "window blind",
+      "label_id": 180,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "leaf:182",
+      "label": "wood",
+      "prompt_name": "wood",
+      "label_id": 182,
+      "kind": "annotated_leaf"
+    },
+    {
+      "id": "super:accessory",
+      "label": "accessory",
+      "prompt_name": "personal accessory",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:animal",
+      "label": "animal",
+      "prompt_name": "animal",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:appliance",
+      "label": "appliance",
+      "prompt_name": "household appliance",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:building",
+      "label": "building",
+      "prompt_name": "building",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:ceiling",
+      "label": "ceiling",
+      "prompt_name": "ceiling",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:electronic",
+      "label": "electronic",
+      "prompt_name": "electronic device",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:floor",
+      "label": "floor",
+      "prompt_name": "floor",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:food",
+      "label": "food",
+      "prompt_name": "food",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:furniture",
+      "label": "furniture",
+      "prompt_name": "furniture",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:kitchen",
+      "label": "kitchen",
+      "prompt_name": "kitchenware",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:plant",
+      "label": "plant",
+      "prompt_name": "plant",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:rawmaterial",
+      "label": "rawmaterial",
+      "prompt_name": "raw material",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:sports",
+      "label": "sports",
+      "prompt_name": "sports equipment",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:textile",
+      "label": "textile",
+      "prompt_name": "textile",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:vehicle",
+      "label": "vehicle",
+      "prompt_name": "vehicle",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:wall",
+      "label": "wall",
+      "prompt_name": "wall",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    },
+    {
+      "id": "super:water",
+      "label": "water",
+      "prompt_name": "water",
+      "label_id": null,
+      "kind": "publisher_supercategory"
+    }
+  ],
+  "edges": [
+    {
+      "parent": "super:accessory",
+      "child": "leaf:027",
+      "label": "backpack",
+      "publisher_parent": "accessory-things",
+      "code_line": 131,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L131"
+    },
+    {
+      "parent": "super:accessory",
+      "child": "leaf:028",
+      "label": "umbrella",
+      "publisher_parent": "accessory-things",
+      "code_line": 132,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L132"
+    },
+    {
+      "parent": "super:accessory",
+      "child": "leaf:031",
+      "label": "handbag",
+      "publisher_parent": "accessory-things",
+      "code_line": 135,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L135"
+    },
+    {
+      "parent": "super:accessory",
+      "child": "leaf:032",
+      "label": "tie",
+      "publisher_parent": "accessory-things",
+      "code_line": 136,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L136"
+    },
+    {
+      "parent": "super:accessory",
+      "child": "leaf:033",
+      "label": "suitcase",
+      "publisher_parent": "accessory-things",
+      "code_line": 137,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L137"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:016",
+      "label": "bird",
+      "publisher_parent": "animal-things",
+      "code_line": 120,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L120"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:017",
+      "label": "cat",
+      "publisher_parent": "animal-things",
+      "code_line": 121,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L121"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:018",
+      "label": "dog",
+      "publisher_parent": "animal-things",
+      "code_line": 122,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L122"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:019",
+      "label": "horse",
+      "publisher_parent": "animal-things",
+      "code_line": 123,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L123"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:020",
+      "label": "sheep",
+      "publisher_parent": "animal-things",
+      "code_line": 124,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L124"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:021",
+      "label": "cow",
+      "publisher_parent": "animal-things",
+      "code_line": 125,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L125"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:022",
+      "label": "elephant",
+      "publisher_parent": "animal-things",
+      "code_line": 126,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L126"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:023",
+      "label": "bear",
+      "publisher_parent": "animal-things",
+      "code_line": 127,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L127"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:024",
+      "label": "zebra",
+      "publisher_parent": "animal-things",
+      "code_line": 128,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L128"
+    },
+    {
+      "parent": "super:animal",
+      "child": "leaf:025",
+      "label": "giraffe",
+      "publisher_parent": "animal-things",
+      "code_line": 129,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L129"
+    },
+    {
+      "parent": "super:appliance",
+      "child": "leaf:078",
+      "label": "microwave",
+      "publisher_parent": "appliance-things",
+      "code_line": 182,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L182"
+    },
+    {
+      "parent": "super:appliance",
+      "child": "leaf:079",
+      "label": "oven",
+      "publisher_parent": "appliance-things",
+      "code_line": 183,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L183"
+    },
+    {
+      "parent": "super:appliance",
+      "child": "leaf:080",
+      "label": "toaster",
+      "publisher_parent": "appliance-things",
+      "code_line": 184,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L184"
+    },
+    {
+      "parent": "super:appliance",
+      "child": "leaf:082",
+      "label": "refrigerator",
+      "publisher_parent": "appliance-things",
+      "code_line": 186,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L186"
+    },
+    {
+      "parent": "super:building",
+      "child": "leaf:128",
+      "label": "house",
+      "publisher_parent": "building-stuff",
+      "code_line": 275,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L275"
+    },
+    {
+      "parent": "super:building",
+      "child": "leaf:158",
+      "label": "skyscraper",
+      "publisher_parent": "building-stuff",
+      "code_line": 276,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L276"
+    },
+    {
+      "parent": "super:ceiling",
+      "child": "leaf:103",
+      "label": "ceiling-tile",
+      "publisher_parent": "ceiling-stuff",
+      "code_line": 238,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L238"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:072",
+      "label": "tv",
+      "publisher_parent": "electronic-things",
+      "code_line": 176,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L176"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:073",
+      "label": "laptop",
+      "publisher_parent": "electronic-things",
+      "code_line": 177,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L177"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:074",
+      "label": "mouse",
+      "publisher_parent": "electronic-things",
+      "code_line": 178,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L178"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:075",
+      "label": "remote",
+      "publisher_parent": "electronic-things",
+      "code_line": 179,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L179"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:076",
+      "label": "keyboard",
+      "publisher_parent": "electronic-things",
+      "code_line": 180,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L180"
+    },
+    {
+      "parent": "super:electronic",
+      "child": "leaf:077",
+      "label": "cell phone",
+      "publisher_parent": "electronic-things",
+      "code_line": 181,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L181"
+    },
+    {
+      "parent": "super:floor",
+      "child": "leaf:114",
+      "label": "floor-marble",
+      "publisher_parent": "floor-stuff",
+      "code_line": 243,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L243"
+    },
+    {
+      "parent": "super:floor",
+      "child": "leaf:116",
+      "label": "floor-stone",
+      "publisher_parent": "floor-stuff",
+      "code_line": 244,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L244"
+    },
+    {
+      "parent": "super:floor",
+      "child": "leaf:117",
+      "label": "floor-tile",
+      "publisher_parent": "floor-stuff",
+      "code_line": 241,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L241"
+    },
+    {
+      "parent": "super:floor",
+      "child": "leaf:118",
+      "label": "floor-wood",
+      "publisher_parent": "floor-stuff",
+      "code_line": 242,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L242"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:052",
+      "label": "banana",
+      "publisher_parent": "food-things",
+      "code_line": 156,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L156"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:053",
+      "label": "apple",
+      "publisher_parent": "food-things",
+      "code_line": 157,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L157"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:054",
+      "label": "sandwich",
+      "publisher_parent": "food-things",
+      "code_line": 158,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L158"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:055",
+      "label": "orange",
+      "publisher_parent": "food-things",
+      "code_line": 159,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L159"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:056",
+      "label": "broccoli",
+      "publisher_parent": "food-things",
+      "code_line": 160,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L160"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:057",
+      "label": "carrot",
+      "publisher_parent": "food-things",
+      "code_line": 161,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L161"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:058",
+      "label": "hot dog",
+      "publisher_parent": "food-things",
+      "code_line": 162,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L162"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:059",
+      "label": "pizza",
+      "publisher_parent": "food-things",
+      "code_line": 163,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L163"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:060",
+      "label": "donut",
+      "publisher_parent": "food-things",
+      "code_line": 164,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L164"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:061",
+      "label": "cake",
+      "publisher_parent": "food-things",
+      "code_line": 165,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L165"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:122",
+      "label": "fruit",
+      "publisher_parent": "food-stuff",
+      "code_line": 270,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L270"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:153",
+      "label": "salad",
+      "publisher_parent": "food-stuff",
+      "code_line": 271,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L271"
+    },
+    {
+      "parent": "super:food",
+      "child": "leaf:170",
+      "label": "vegetable",
+      "publisher_parent": "food-stuff",
+      "code_line": 272,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L272"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:062",
+      "label": "chair",
+      "publisher_parent": "furniture-things",
+      "code_line": 166,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L166"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:063",
+      "label": "couch",
+      "publisher_parent": "furniture-things",
+      "code_line": 167,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L167"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:065",
+      "label": "bed",
+      "publisher_parent": "furniture-things",
+      "code_line": 169,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L169"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:067",
+      "label": "dining table",
+      "publisher_parent": "furniture-things",
+      "code_line": 171,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L171"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:098",
+      "label": "cabinet",
+      "publisher_parent": "furniture-stuff",
+      "code_line": 252,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L252"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:108",
+      "label": "cupboard",
+      "publisher_parent": "furniture-stuff",
+      "code_line": 253,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L253"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:110",
+      "label": "desk-stuff",
+      "publisher_parent": "furniture-stuff",
+      "code_line": 249,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L249"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:156",
+      "label": "shelf",
+      "publisher_parent": "furniture-stuff",
+      "code_line": 251,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L251"
+    },
+    {
+      "parent": "super:furniture",
+      "child": "leaf:165",
+      "label": "table",
+      "publisher_parent": "furniture-stuff",
+      "code_line": 250,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L250"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:044",
+      "label": "bottle",
+      "publisher_parent": "kitchen-things",
+      "code_line": 148,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L148"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:046",
+      "label": "wine glass",
+      "publisher_parent": "kitchen-things",
+      "code_line": 150,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L150"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:047",
+      "label": "cup",
+      "publisher_parent": "kitchen-things",
+      "code_line": 151,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L151"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:048",
+      "label": "fork",
+      "publisher_parent": "kitchen-things",
+      "code_line": 152,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L152"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:049",
+      "label": "knife",
+      "publisher_parent": "kitchen-things",
+      "code_line": 153,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L153"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:050",
+      "label": "spoon",
+      "publisher_parent": "kitchen-things",
+      "code_line": 154,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L154"
+    },
+    {
+      "parent": "super:kitchen",
+      "child": "leaf:051",
+      "label": "bowl",
+      "publisher_parent": "kitchen-things",
+      "code_line": 155,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L155"
+    },
+    {
+      "parent": "super:plant",
+      "child": "leaf:097",
+      "label": "bush",
+      "publisher_parent": "plant-stuff",
+      "code_line": 288,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L288"
+    },
+    {
+      "parent": "super:plant",
+      "child": "leaf:124",
+      "label": "grass",
+      "publisher_parent": "plant-stuff",
+      "code_line": 286,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L286"
+    },
+    {
+      "parent": "super:plant",
+      "child": "leaf:134",
+      "label": "moss",
+      "publisher_parent": "plant-stuff",
+      "code_line": 292,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L292"
+    },
+    {
+      "parent": "super:plant",
+      "child": "leaf:169",
+      "label": "tree",
+      "publisher_parent": "plant-stuff",
+      "code_line": 287,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L287"
+    },
+    {
+      "parent": "super:rawmaterial",
+      "child": "leaf:100",
+      "label": "cardboard",
+      "publisher_parent": "rawmaterial-stuff",
+      "code_line": 227,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L227"
+    },
+    {
+      "parent": "super:rawmaterial",
+      "child": "leaf:132",
+      "label": "metal",
+      "publisher_parent": "rawmaterial-stuff",
+      "code_line": 230,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L230"
+    },
+    {
+      "parent": "super:rawmaterial",
+      "child": "leaf:139",
+      "label": "paper",
+      "publisher_parent": "rawmaterial-stuff",
+      "code_line": 228,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L228"
+    },
+    {
+      "parent": "super:rawmaterial",
+      "child": "leaf:143",
+      "label": "plastic",
+      "publisher_parent": "rawmaterial-stuff",
+      "code_line": 229,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L229"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:034",
+      "label": "frisbee",
+      "publisher_parent": "sports-things",
+      "code_line": 138,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L138"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:035",
+      "label": "skis",
+      "publisher_parent": "sports-things",
+      "code_line": 139,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L139"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:036",
+      "label": "snowboard",
+      "publisher_parent": "sports-things",
+      "code_line": 140,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L140"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:037",
+      "label": "sports ball",
+      "publisher_parent": "sports-things",
+      "code_line": 141,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L141"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:039",
+      "label": "baseball bat",
+      "publisher_parent": "sports-things",
+      "code_line": 143,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L143"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:040",
+      "label": "baseball glove",
+      "publisher_parent": "sports-things",
+      "code_line": 144,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L144"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:041",
+      "label": "skateboard",
+      "publisher_parent": "sports-things",
+      "code_line": 145,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L145"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:042",
+      "label": "surfboard",
+      "publisher_parent": "sports-things",
+      "code_line": 146,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L146"
+    },
+    {
+      "parent": "super:sports",
+      "child": "leaf:043",
+      "label": "tennis racket",
+      "publisher_parent": "sports-things",
+      "code_line": 147,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L147"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:093",
+      "label": "blanket",
+      "publisher_parent": "textile-stuff",
+      "code_line": 266,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L266"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:104",
+      "label": "cloth",
+      "publisher_parent": "textile-stuff",
+      "code_line": 264,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L264"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:105",
+      "label": "clothes",
+      "publisher_parent": "textile-stuff",
+      "code_line": 263,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L263"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:109",
+      "label": "curtain",
+      "publisher_parent": "textile-stuff",
+      "code_line": 265,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L265"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:152",
+      "label": "rug",
+      "publisher_parent": "textile-stuff",
+      "code_line": 259,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L259"
+    },
+    {
+      "parent": "super:textile",
+      "child": "leaf:168",
+      "label": "towel",
+      "publisher_parent": "textile-stuff",
+      "code_line": 261,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L261"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:002",
+      "label": "bicycle",
+      "publisher_parent": "vehicle-things",
+      "code_line": 106,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L106"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:003",
+      "label": "car",
+      "publisher_parent": "vehicle-things",
+      "code_line": 107,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L107"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:004",
+      "label": "motorcycle",
+      "publisher_parent": "vehicle-things",
+      "code_line": 108,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L108"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:005",
+      "label": "airplane",
+      "publisher_parent": "vehicle-things",
+      "code_line": 109,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L109"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:006",
+      "label": "bus",
+      "publisher_parent": "vehicle-things",
+      "code_line": 110,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L110"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:007",
+      "label": "train",
+      "publisher_parent": "vehicle-things",
+      "code_line": 111,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L111"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:008",
+      "label": "truck",
+      "publisher_parent": "vehicle-things",
+      "code_line": 112,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L112"
+    },
+    {
+      "parent": "super:vehicle",
+      "child": "leaf:009",
+      "label": "boat",
+      "publisher_parent": "vehicle-things",
+      "code_line": 113,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L113"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:171",
+      "label": "wall-brick",
+      "publisher_parent": "wall-stuff",
+      "code_line": 234,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L234"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:172",
+      "label": "wall-concrete",
+      "publisher_parent": "wall-stuff",
+      "code_line": 236,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L236"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:174",
+      "label": "wall-panel",
+      "publisher_parent": "wall-stuff",
+      "code_line": 232,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L232"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:175",
+      "label": "wall-stone",
+      "publisher_parent": "wall-stuff",
+      "code_line": 235,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L235"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:176",
+      "label": "wall-tile",
+      "publisher_parent": "wall-stuff",
+      "code_line": 231,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L231"
+    },
+    {
+      "parent": "super:wall",
+      "child": "leaf:177",
+      "label": "wall-wood",
+      "publisher_parent": "wall-stuff",
+      "code_line": 233,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L233"
+    },
+    {
+      "parent": "super:water",
+      "child": "leaf:148",
+      "label": "river",
+      "publisher_parent": "water-stuff",
+      "code_line": 315,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L315"
+    },
+    {
+      "parent": "super:water",
+      "child": "leaf:155",
+      "label": "sea",
+      "publisher_parent": "water-stuff",
+      "code_line": 316,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L316"
+    },
+    {
+      "parent": "super:water",
+      "child": "leaf:179",
+      "label": "waterdrops",
+      "publisher_parent": "water-stuff",
+      "code_line": 317,
+      "source": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m#L317"
+    }
+  ],
+  "annotations_all_labels": {
+    "0": "unlabeled",
+    "1": "person",
+    "2": "bicycle",
+    "3": "car",
+    "4": "motorcycle",
+    "5": "airplane",
+    "6": "bus",
+    "7": "train",
+    "8": "truck",
+    "9": "boat",
+    "10": "traffic light",
+    "11": "fire hydrant",
+    "12": "street sign",
+    "13": "stop sign",
+    "14": "parking meter",
+    "15": "bench",
+    "16": "bird",
+    "17": "cat",
+    "18": "dog",
+    "19": "horse",
+    "20": "sheep",
+    "21": "cow",
+    "22": "elephant",
+    "23": "bear",
+    "24": "zebra",
+    "25": "giraffe",
+    "26": "hat",
+    "27": "backpack",
+    "28": "umbrella",
+    "29": "shoe",
+    "30": "eye glasses",
+    "31": "handbag",
+    "32": "tie",
+    "33": "suitcase",
+    "34": "frisbee",
+    "35": "skis",
+    "36": "snowboard",
+    "37": "sports ball",
+    "38": "kite",
+    "39": "baseball bat",
+    "40": "baseball glove",
+    "41": "skateboard",
+    "42": "surfboard",
+    "43": "tennis racket",
+    "44": "bottle",
+    "45": "plate",
+    "46": "wine glass",
+    "47": "cup",
+    "48": "fork",
+    "49": "knife",
+    "50": "spoon",
+    "51": "bowl",
+    "52": "banana",
+    "53": "apple",
+    "54": "sandwich",
+    "55": "orange",
+    "56": "broccoli",
+    "57": "carrot",
+    "58": "hot dog",
+    "59": "pizza",
+    "60": "donut",
+    "61": "cake",
+    "62": "chair",
+    "63": "couch",
+    "64": "potted plant",
+    "65": "bed",
+    "66": "mirror",
+    "67": "dining table",
+    "68": "window",
+    "69": "desk",
+    "70": "toilet",
+    "71": "door",
+    "72": "tv",
+    "73": "laptop",
+    "74": "mouse",
+    "75": "remote",
+    "76": "keyboard",
+    "77": "cell phone",
+    "78": "microwave",
+    "79": "oven",
+    "80": "toaster",
+    "81": "sink",
+    "82": "refrigerator",
+    "83": "blender",
+    "84": "book",
+    "85": "clock",
+    "86": "vase",
+    "87": "scissors",
+    "88": "teddy bear",
+    "89": "hair drier",
+    "90": "toothbrush",
+    "91": "hair brush",
+    "92": "banner",
+    "93": "blanket",
+    "94": "branch",
+    "95": "bridge",
+    "96": "building-other",
+    "97": "bush",
+    "98": "cabinet",
+    "99": "cage",
+    "100": "cardboard",
+    "101": "carpet",
+    "102": "ceiling-other",
+    "103": "ceiling-tile",
+    "104": "cloth",
+    "105": "clothes",
+    "106": "clouds",
+    "107": "counter",
+    "108": "cupboard",
+    "109": "curtain",
+    "110": "desk-stuff",
+    "111": "dirt",
+    "112": "door-stuff",
+    "113": "fence",
+    "114": "floor-marble",
+    "115": "floor-other",
+    "116": "floor-stone",
+    "117": "floor-tile",
+    "118": "floor-wood",
+    "119": "flower",
+    "120": "fog",
+    "121": "food-other",
+    "122": "fruit",
+    "123": "furniture-other",
+    "124": "grass",
+    "125": "gravel",
+    "126": "ground-other",
+    "127": "hill",
+    "128": "house",
+    "129": "leaves",
+    "130": "light",
+    "131": "mat",
+    "132": "metal",
+    "133": "mirror-stuff",
+    "134": "moss",
+    "135": "mountain",
+    "136": "mud",
+    "137": "napkin",
+    "138": "net",
+    "139": "paper",
+    "140": "pavement",
+    "141": "pillow",
+    "142": "plant-other",
+    "143": "plastic",
+    "144": "platform",
+    "145": "playingfield",
+    "146": "railing",
+    "147": "railroad",
+    "148": "river",
+    "149": "road",
+    "150": "rock",
+    "151": "roof",
+    "152": "rug",
+    "153": "salad",
+    "154": "sand",
+    "155": "sea",
+    "156": "shelf",
+    "157": "sky-other",
+    "158": "skyscraper",
+    "159": "snow",
+    "160": "solid-other",
+    "161": "stairs",
+    "162": "stone",
+    "163": "straw",
+    "164": "structural-other",
+    "165": "table",
+    "166": "tent",
+    "167": "textile-other",
+    "168": "towel",
+    "169": "tree",
+    "170": "vegetable",
+    "171": "wall-brick",
+    "172": "wall-concrete",
+    "173": "wall-other",
+    "174": "wall-panel",
+    "175": "wall-stone",
+    "176": "wall-tile",
+    "177": "wall-wood",
+    "178": "water-other",
+    "179": "waterdrops",
+    "180": "window-blind",
+    "181": "window-other",
+    "182": "wood"
+  },
+  "unannotated_thing_ids": [
+    12,
+    26,
+    29,
+    30,
+    45,
+    66,
+    68,
+    69,
+    71,
+    83,
+    91
+  ],
+  "exclusions": [
+    {
+      "label_id": 0,
+      "label": "unlabeled",
+      "reason": "void"
+    },
+    {
+      "label_id": 12,
+      "label": "street sign",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 26,
+      "label": "hat",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 29,
+      "label": "shoe",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 30,
+      "label": "eye glasses",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 45,
+      "label": "plate",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 66,
+      "label": "mirror",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 68,
+      "label": "window",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 69,
+      "label": "desk",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 71,
+      "label": "door",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 83,
+      "label": "blender",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 91,
+      "label": "hair brush",
+      "reason": "publisher unannotated thing placeholder"
+    },
+    {
+      "label_id": 96,
+      "label": "building-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 102,
+      "label": "ceiling-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 115,
+      "label": "floor-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 121,
+      "label": "food-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 123,
+      "label": "furniture-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 126,
+      "label": "ground-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 142,
+      "label": "plant-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 157,
+      "label": "sky-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 160,
+      "label": "solid-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 164,
+      "label": "structural-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 167,
+      "label": "textile-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 173,
+      "label": "wall-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 178,
+      "label": "water-other",
+      "reason": "open-ended -other residual class"
+    },
+    {
+      "label_id": 181,
+      "label": "window-other",
+      "reason": "open-ended -other residual class"
+    }
+  ],
+  "source": {
+    "cooc_stuff_164k_commit": "5ca37b5a352cf8a4cd1fa39eaf5e2e36c00595db",
+    "hierarchy_commit": "5fe3850d547ae4b21d73307dd156dfc5c5c61c5c",
+    "hierarchy_matlab": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/code/CocoStuffClasses.m",
+    "hierarchy_png": "https://github.com/nightrome/cocostuff10k/blob/5fe3850d547ae4b21d73307dd156dfc5c5c61c5c/dataset/cocostuff-labelhierarchy.png",
+    "sha256": {
+      "labels_txt": "227acc434d24436a31da9d0b474feda4f15609807a210d5d32d2df0c0b203705",
+      "hierarchy_matlab": "8acda56288125da9caece0c254b71f04fa94281a0f0e7ea79430ba0ab7d2444b",
+      "hierarchy_png": "45bfa27143d4dbf92dc83476d37338d60050fc061890c99d74ccf0852af54737",
+      "labels_md": "fa1ad2eb0192834884d50dd0d3866ff8c9f590d957f9e794ddc4939c07bd783d",
+      "readme": "2e36a09f21d0b4707754d499e74c72aab7e47b85281849f3ff686e71e90e5353"
+    }
+  },
+  "source_overlap": {
+    "leaf_names_checked": 182,
+    "raster_edges_checked": 182,
+    "minimum_red_agreement": 1.0
+  },
+  "dropped_internal_groups": [
+    "ground-stuff",
+    "indoor-things",
+    "outdoor-things",
+    "person-things",
+    "sky-stuff",
+    "solid-stuff",
+    "structural-stuff",
+    "window-stuff"
+  ],
+  "policy": "publisher-only edges; no contractions through contextual roots; keep clear isolated leaves"
+}

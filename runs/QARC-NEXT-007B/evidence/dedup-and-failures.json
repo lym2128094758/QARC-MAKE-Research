@@ -1,0 +1,37 @@
+{
+  "invalid": [],
+  "excluded": [
+    {
+      "id": "000000284623",
+      "reason": "cross_source_exact_or_joint_near_hash_group",
+      "group": [
+        "000000284623"
+      ]
+    },
+    {
+      "id": "000000552902",
+      "reason": "cross_source_exact_or_joint_near_hash_group",
+      "group": [
+        "000000552902"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "000000284623",
+      "other_id": "c1e0bbb5268a0497",
+      "other_cohort": "open_images_old",
+      "exact": false,
+      "ph_distance": 0,
+      "dh_distance": 1
+    },
+    {
+      "id": "000000552902",
+      "other_id": "f420ee0b168de5f3",
+      "other_cohort": "open_images_old",
+      "exact": false,
+      "ph_distance": 0,
+      "dh_distance": 0
+    }
+  ]
+}
