@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-008 真实撤回与 JPEG 补充分析](tasks/QARC-NEXT-008.md) — 待执行，沿用探索数据及 COCO-Stuff，保持 NEXT-007 主实验冻结。
+
 - [QARC-NEXT-007B 执行报告](runs/QARC-NEXT-007B/README.md) · [任务与验收](tasks/QARC-NEXT-007B.md) — COCO-Stuff 官方 val，1,000 图拟合与 3,998 图独立分析。ViT-B/32 和 RN50 均在预设主映射观察到隐藏事件，原生 sigmoid 各格为零。
 
 - [QARC-NEXT-007 正式结果](runs/QARC-NEXT-007/README.md) · [任务书](tasks/QARC-NEXT-007.md) · [运行说明](runs/QARC-NEXT-007/RUN.md) — 3,000 张 Open Images 官方 test 已完成，主终点 118/2,751（4.29%），全量独立核验通过。
