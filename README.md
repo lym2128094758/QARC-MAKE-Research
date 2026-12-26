@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-007B 第二套真实视觉数据验证](tasks/QARC-NEXT-007B.md) — 优先执行。首选 COCO-Stuff，使用真实图像、真实模型分数和公开层级，避免新增合成实验。
+
 - [QARC-NEXT-007 主实验建议与执行步骤](tasks/QARC-NEXT-007.md) — 待作者审定，尚未授权 test 打分。
 
 - [QARC-NEXT-006 执行报告](runs/QARC-NEXT-006/README.md) · [作者决策单](runs/QARC-NEXT-006/作者决策单.md) · [任务与验收](tasks/QARC-NEXT-006.md) — 已完成 1,000 张图的三模型独立拟合、旧 3,000 图演练与音频聚类复核。官方 test 3,000 张仍未打分，NEXT-007 配置待签核。
