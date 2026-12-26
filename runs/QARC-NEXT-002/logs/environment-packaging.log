@@ -1,0 +1,8 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting packaging
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl (140 kB)
+Installing collected packages: packaging
+Successfully installed packaging-26.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: E:\QARC-Research-Assets\public-rebuild-v1\.venv\Scripts\python.exe -m pip install --upgrade pip

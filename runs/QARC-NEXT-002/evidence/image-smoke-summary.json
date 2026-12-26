@@ -1,0 +1,15 @@
+{
+  "status": "smoke",
+  "rows": 16,
+  "quota_target": 16,
+  "total_attempted": 16,
+  "failed_candidates": 0,
+  "successful_sources": {
+    "cvdf": 16
+  },
+  "licenses": {
+    "https://creativecommons.org/licenses/by/2.0/": 16
+  },
+  "image_bytes": 4099615,
+  "distinct_image_hashes": 16
+}

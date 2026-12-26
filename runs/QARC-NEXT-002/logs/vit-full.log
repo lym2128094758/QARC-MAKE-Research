@@ -1,0 +1,100 @@
+ViT-B/32 full 128/3000
+ViT-B/32 full 256/3000
+ViT-B/32 full 384/3000
+ViT-B/32 full 512/3000
+ViT-B/32 full 640/3000
+ViT-B/32 full 768/3000
+ViT-B/32 full 896/3000
+ViT-B/32 full 1024/3000
+ViT-B/32 full 1152/3000
+ViT-B/32 full 1280/3000
+ViT-B/32 full 1408/3000
+ViT-B/32 full 1536/3000
+ViT-B/32 full 1664/3000
+ViT-B/32 full 1792/3000
+ViT-B/32 full 1920/3000
+ViT-B/32 full 2048/3000
+ViT-B/32 full 2176/3000
+ViT-B/32 full 2304/3000
+ViT-B/32 full 2432/3000
+ViT-B/32 full 2560/3000
+ViT-B/32 full 2688/3000
+ViT-B/32 full 2816/3000
+ViT-B/32 full 2944/3000
+ViT-B/32 full 3000/3000
+{
+  "backbone": "ViT-B/32",
+  "mode": "full",
+  "source_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "weights_url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+  "weights_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "weights_bytes": 353976522,
+  "shape": [
+    3000,
+    601
+  ],
+  "logit_scale": 100.0,
+  "dtype": "float32",
+  "cosine_range": [
+    0.012655459344387054,
+    0.3649458885192871
+  ],
+  "logits_range": [
+    1.2655459642410278,
+    36.494590759277344
+  ],
+  "device": "cuda",
+  "batch_size": 16,
+  "elapsed_seconds": 13.283446100002038,
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "numpy": "2.5.5",
+  "cuda_runtime": "12.8",
+  "python": "3.12.14",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "cuda_peak_allocated_bytes": 531750912,
+  "scores_sha256": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+  "folds": [
+    {
+      "fold": 0,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.18249770998954773,
+      "sigma": 0.02732645906507969
+    },
+    {
+      "fold": 1,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.18271325528621674,
+      "sigma": 0.02737053669989109
+    },
+    {
+      "fold": 2,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.18309973180294037,
+      "sigma": 0.027311086654663086
+    },
+    {
+      "fold": 3,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.18272432684898376,
+      "sigma": 0.027462895959615707
+    },
+    {
+      "fold": 4,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.18332752585411072,
+      "sigma": 0.027347588911652565
+    }
+  ],
+  "fold_seed": 2027,
+  "reconstruction_max_abs_error": 0.0,
+  "calibrated_range": [
+    0.0019444209756329656,
+    0.9986883997917175
+  ]
+}

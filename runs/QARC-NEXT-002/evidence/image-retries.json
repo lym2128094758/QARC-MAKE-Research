@@ -1,0 +1,200 @@
+[
+  {
+    "ImageID": "8c5957cc9ba43e9f",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/8c5957cc9ba43e9f.jpg",
+        "try_number": 1,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/8c5957cc9ba43e9f.jpg",
+        "try_number": 2,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c5.staticflickr.com/5/4003/4532358220_c2e1f51d55_z.jpg",
+    "final_url": "https://c5.staticflickr.com/5/4003/4532358220_c2e1f51d55_z.jpg",
+    "sha256": "0f1bf3a0f7da9ecb16c5c409b3b608cd6b14b215026e7a4583d4613b6842a947",
+    "bytes": 50520,
+    "dimensions": [
+      640,
+      360
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/02wbm",
+    "candidate_rank": 83
+  },
+  {
+    "ImageID": "4f9fde4c5bc5921f",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/4f9fde4c5bc5921f.jpg",
+        "try_number": 1,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/4f9fde4c5bc5921f.jpg",
+        "try_number": 2,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c6.staticflickr.com/3/2932/14517140799_b6a3702ab5_z.jpg",
+    "final_url": "https://c6.staticflickr.com/3/2932/14517140799_b6a3702ab5_z.jpg",
+    "sha256": "d8d9a7e19e7b89fe65945cc768ed517b4d9aef7835efa2f6965b2873f7b9d681",
+    "bytes": 114399,
+    "dimensions": [
+      640,
+      427
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/09j2d",
+    "candidate_rank": 17
+  },
+  {
+    "ImageID": "ac9dbbe1e4b0607c",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/ac9dbbe1e4b0607c.jpg",
+        "try_number": 1,
+        "error": "CVDF image exceeds expected long edge",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/ac9dbbe1e4b0607c.jpg",
+        "try_number": 2,
+        "error": "CVDF image exceeds expected long edge",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c8.staticflickr.com/8/7681/16636023203_b0308073f4_z.jpg",
+    "final_url": "https://c8.staticflickr.com/8/7681/16636023203_b0308073f4_z.jpg",
+    "sha256": "49e6110601d783530b07597a50435bd49c5bf269ded90ba496f23e05f3b43658",
+    "bytes": 73179,
+    "dimensions": [
+      639,
+      307
+    ],
+    "original_rotation": "",
+    "stratum": "/m/0cgh4",
+    "candidate_rank": 21
+  },
+  {
+    "ImageID": "982dc7ae6449ef6d",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/982dc7ae6449ef6d.jpg",
+        "try_number": 1,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/982dc7ae6449ef6d.jpg",
+        "try_number": 2,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c4.staticflickr.com/1/279/19161573664_6c95890565_z.jpg",
+    "final_url": "https://c4.staticflickr.com/1/279/19161573664_6c95890565_z.jpg",
+    "sha256": "0dd27d4b497c064e129a36ca2e338185007cb87acf13057c39dcbdf3a9e0b330",
+    "bytes": 60621,
+    "dimensions": [
+      640,
+      480
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/0jbk",
+    "candidate_rank": 97
+  },
+  {
+    "ImageID": "bd5c4b6253c459bc",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/bd5c4b6253c459bc.jpg",
+        "try_number": 1,
+        "error": "CVDF image exceeds expected long edge",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/bd5c4b6253c459bc.jpg",
+        "try_number": 2,
+        "error": "CVDF image exceeds expected long edge",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c8.staticflickr.com/9/8785/16661658053_bc8c860697_z.jpg",
+    "final_url": "https://c8.staticflickr.com/9/8785/16661658053_bc8c860697_z.jpg",
+    "sha256": "e28094cb573596359ebcf4465e60be172dfcad00e710260ee29502cfe8bd01d7",
+    "bytes": 74728,
+    "dimensions": [
+      640,
+      427
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/0jbk",
+    "candidate_rank": 331
+  },
+  {
+    "ImageID": "4082e55b75462ecc",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/4082e55b75462ecc.jpg",
+        "try_number": 1,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      },
+      {
+        "source": "cvdf",
+        "url": "https://open-images-dataset.s3.amazonaws.com/validation/4082e55b75462ecc.jpg",
+        "try_number": 2,
+        "error": "expected a decodable JPEG",
+        "http_status": null
+      }
+    ],
+    "source": "v4-thumbnail",
+    "url": "https://c4.staticflickr.com/8/7333/9541955503_7fda495459_z.jpg",
+    "final_url": "https://c4.staticflickr.com/8/7333/9541955503_7fda495459_z.jpg",
+    "sha256": "470f3f8bf1f66fc34809c9e76eb9d226b33eec52b883499b54890b877e9e4c1e",
+    "bytes": 107547,
+    "dimensions": [
+      640,
+      480
+    ],
+    "original_rotation": "0.0",
+    "stratum": "no_positive_label",
+    "candidate_rank": 354
+  }
+]

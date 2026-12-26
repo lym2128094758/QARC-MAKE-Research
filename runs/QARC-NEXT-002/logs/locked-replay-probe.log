@@ -1,0 +1,34 @@
+[
+  {
+    "ImageID": "ec25a842c66f77c8",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/ec25a842c66f77c8.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/ec25a842c66f77c8.jpg",
+    "sha256": "b61d4b6c3ad1897a58de2a93b9a0e2abacac8206eee72df1571588a0409b6549",
+    "bytes": 327080,
+    "dimensions": [
+      1024,
+      683
+    ],
+    "original_rotation": "0.0"
+  },
+  {
+    "ImageID": "8c5957cc9ba43e9f",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "v4-thumbnail",
+    "url": "https://c5.staticflickr.com/5/4003/4532358220_c2e1f51d55_z.jpg",
+    "final_url": "https://c5.staticflickr.com/5/4003/4532358220_c2e1f51d55_z.jpg",
+    "sha256": "0f1bf3a0f7da9ecb16c5c409b3b608cd6b14b215026e7a4583d4613b6842a947",
+    "bytes": 50520,
+    "dimensions": [
+      640,
+      360
+    ],
+    "original_rotation": "0.0"
+  }
+]

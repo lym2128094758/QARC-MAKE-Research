@@ -1,0 +1,180 @@
+{
+  "scope": "individual solver-interface checks on fixed smoke rows",
+  "epsilon": ".10",
+  "tau": ".20",
+  "k": 4,
+  "checks": [
+    {
+      "model": "ViT-B/32",
+      "row": 0,
+      "ImageID": "ec25a842c66f77c8",
+      "query_mids": [
+        "/m/029b3",
+        "/m/018xm",
+        "/m/025dyy",
+        "/m/0f8s22"
+      ],
+      "a_status": "optimal",
+      "a_value": "8968665599823/100000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "ViT-B/32",
+      "row": 5,
+      "ImageID": "d6c5271e96ec1a61",
+      "query_mids": [
+        "/m/015qbp",
+        "/m/0h8lkj8",
+        "/m/050k8",
+        "/m/01prls"
+      ],
+      "a_status": "optimal",
+      "a_value": "47319231331348423/200000000000000000",
+      "l0_status": "infeasible",
+      "l0_value": null,
+      "l0_witness_verified": true,
+      "l1_status": "infeasible",
+      "l1_certificate": null
+    },
+    {
+      "model": "ViT-B/32",
+      "row": 10,
+      "ImageID": "cb3bf3a4c2945191",
+      "query_mids": [
+        "/m/03kt2w",
+        "/m/0199g",
+        "/m/03p3bw",
+        "/m/0qmmr"
+      ],
+      "a_status": "optimal",
+      "a_value": "1717664480209351/10000000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "ViT-B/32",
+      "row": 15,
+      "ImageID": "097c86aea267dfe2",
+      "query_mids": [
+        "/m/01jfsr",
+        "/m/0dtln",
+        "/m/0f8s22",
+        "/m/04h7h"
+      ],
+      "a_status": "optimal",
+      "a_value": "112525776028633/1250000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "RN50",
+      "row": 0,
+      "ImageID": "ec25a842c66f77c8",
+      "query_mids": [
+        "/m/029b3",
+        "/m/03jbxj",
+        "/m/08dz3q",
+        "/m/0fz0h"
+      ],
+      "a_status": "optimal",
+      "a_value": "10887092910707/156250000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "RN50",
+      "row": 5,
+      "ImageID": "d6c5271e96ec1a61",
+      "query_mids": [
+        "/m/015qbp",
+        "/m/050k8",
+        "/m/01_bhs",
+        "/m/0pg52"
+      ],
+      "a_status": "optimal",
+      "a_value": "1940297126770019/10000000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "RN50",
+      "row": 10,
+      "ImageID": "cb3bf3a4c2945191",
+      "query_mids": [
+        "/m/03kt2w",
+        "/m/0199g",
+        "/m/0f6nr",
+        "/m/03p3bw"
+      ],
+      "a_status": "optimal",
+      "a_value": "30269455909729/250000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    },
+    {
+      "model": "RN50",
+      "row": 15,
+      "ImageID": "097c86aea267dfe2",
+      "query_mids": [
+        "/m/01jfsr",
+        "/m/0f8s22",
+        "/m/0dtln",
+        "/m/04h7h"
+      ],
+      "a_status": "optimal",
+      "a_value": "5957992374897/125000000000000",
+      "l0_status": "optimal",
+      "l0_value": 0,
+      "l0_witness_verified": true,
+      "l1_status": "uncertain",
+      "l1_certificate": {
+        "status": "valid_bound",
+        "lower": "0",
+        "upper": "1/2500000000"
+      }
+    }
+  ]
+}

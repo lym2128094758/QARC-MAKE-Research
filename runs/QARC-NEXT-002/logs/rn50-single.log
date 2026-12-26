@@ -1,0 +1,35 @@
+RN50 single 1/1
+{
+  "backbone": "RN50",
+  "mode": "single",
+  "source_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "weights_url": "https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt",
+  "weights_sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+  "weights_bytes": 255827503,
+  "shape": [
+    1,
+    601
+  ],
+  "logit_scale": 100.0,
+  "dtype": "float32",
+  "cosine_range": [
+    0.09627094119787216,
+    0.25033068656921387
+  ],
+  "logits_range": [
+    9.627094268798828,
+    25.033069610595703
+  ],
+  "device": "cuda",
+  "batch_size": 1,
+  "elapsed_seconds": 0.7802850000007311,
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "numpy": "2.5.5",
+  "cuda_runtime": "12.8",
+  "python": "3.12.14",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "cuda_peak_allocated_bytes": 429421056,
+  "scores_sha256": "4f47c5173e43649ee2407af671f96a9b3c820158b1373a497af662cf2472500a",
+  "folds": []
+}

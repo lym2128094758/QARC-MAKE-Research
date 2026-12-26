@@ -1,0 +1,86 @@
+{
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "sampling_seed": 20261217,
+  "metadata": {
+    "bbox_labels_600_hierarchy.json": {
+      "file": "bbox_labels_600_hierarchy.json",
+      "url": "https://storage.googleapis.com/openimages/2018_04/bbox_labels_600_hierarchy.json",
+      "sha256": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612",
+      "bytes": 86291
+    },
+    "class-descriptions-boxable.csv": {
+      "file": "class-descriptions-boxable.csv",
+      "url": "https://storage.googleapis.com/openimages/2018_04/class-descriptions-boxable.csv",
+      "sha256": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52",
+      "bytes": 11255
+    },
+    "validation-images-with-rotation.full.csv": {
+      "file": "validation-images-with-rotation.full.csv",
+      "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+      "sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+      "bytes": 15245485,
+      "columns": [
+        "ImageID",
+        "Subset",
+        "OriginalURL",
+        "OriginalLandingURL",
+        "License",
+        "AuthorProfileURL",
+        "Author",
+        "Title",
+        "OriginalSize",
+        "OriginalMD5",
+        "Thumbnail300KURL",
+        "Rotation"
+      ]
+    },
+    "validation-annotations-human-imagelabels-boxable.csv": {
+      "file": "validation-annotations-human-imagelabels-boxable.csv",
+      "url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-annotations-human-imagelabels-boxable.csv",
+      "sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77",
+      "bytes": 8792832,
+      "columns": [
+        "ImageID",
+        "Source",
+        "LabelName",
+        "Confidence"
+      ]
+    }
+  },
+  "sampling_scripts": {
+    "select_sample_3000.py": "1f320849e21258743315eec2aaa1901794c602025cbacf236e2b8b88e99d8e20",
+    "qarc_paths.py": "12d4ac91bd8e1e03dc51cb5d3db1e6d866e646a582f0d66cabef39576d9982a8"
+  },
+  "sampling": {
+    "candidate_rankings_41620.csv": {
+      "sha256": "a07c30f1860c75616be51730d43243aa335759286a6b3a9b8731e5264a6928b7",
+      "frozen_sha256": "75c77f4a56adf774cbebb0d98d5a3636721cb8061bf6572240925d5bb97bfd8e",
+      "matches_frozen": false
+    },
+    "sample_quota_3000.csv": {
+      "sha256": "e2a0ef592561a92e83dff957df6dfca30b227677039e26ad123e3ddac96ac789",
+      "frozen_sha256": "b6f1071962300908a7e435614630ec266257c445d98563434c8e28db1da6cf8a",
+      "matches_frozen": false
+    },
+    "strata_allocation.csv": {
+      "sha256": "87a68f74189959f545b9bd8450b4bc59543b7a46b57695b37e2833edf23ae420",
+      "frozen_sha256": "c1c3114a87b7ab240acc284107be48b411b5d61533e612b716bd1eb542d00c11",
+      "matches_frozen": false
+    }
+  },
+  "official_clip": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "weights": {
+    "ViT-B/32": {
+      "file": "ViT-B-32.pt",
+      "url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+      "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "bytes": 353976522
+    },
+    "RN50": {
+      "file": "RN50.pt",
+      "url": "https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt",
+      "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+      "bytes": 255827503
+    }
+  }
+}

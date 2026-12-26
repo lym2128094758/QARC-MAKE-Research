@@ -1,0 +1,290 @@
+[
+  {
+    "ImageID": "ec25a842c66f77c8",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/ec25a842c66f77c8.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/ec25a842c66f77c8.jpg",
+    "sha256": "b61d4b6c3ad1897a58de2a93b9a0e2abacac8206eee72df1571588a0409b6549",
+    "bytes": 327080,
+    "dimensions": [
+      1024,
+      683
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/0138tl",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "ab1dc0d73d09ebe4",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/ab1dc0d73d09ebe4.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/ab1dc0d73d09ebe4.jpg",
+    "sha256": "900a4d4a430391906358f887f2a19da238bc8f79c83d35f7d9c939f1a9681173",
+    "bytes": 342150,
+    "dimensions": [
+      1024,
+      680
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/01432t",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "a91e88cf66ea7d49",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/a91e88cf66ea7d49.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/a91e88cf66ea7d49.jpg",
+    "sha256": "50909004b88d48e594fd6199329c75ff0ab34af5e7a541f85576452840bc015b",
+    "bytes": 265050,
+    "dimensions": [
+      1024,
+      765
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/014sv8",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "23e12b741c9cd993",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/23e12b741c9cd993.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/23e12b741c9cd993.jpg",
+    "sha256": "fc57b7ccc3270b7d1e812fe82890220052d03010fb03596e73aec17ff3473df2",
+    "bytes": 148709,
+    "dimensions": [
+      1024,
+      683
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/014trl",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "9c256b63cdc6ad2f",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9c256b63cdc6ad2f.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/9c256b63cdc6ad2f.jpg",
+    "sha256": "db7f7c75529abb7d906f83caff83008c0e87629ee697040d131bef989cedd3ab",
+    "bytes": 91315,
+    "dimensions": [
+      768,
+      1024
+    ],
+    "original_rotation": "",
+    "stratum": "/m/015h_t",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "d6c5271e96ec1a61",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/d6c5271e96ec1a61.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/d6c5271e96ec1a61.jpg",
+    "sha256": "3bd22662ac6fb326c64987bbd69370950a38ba73719d92fa3eaa6b04a22544b7",
+    "bytes": 358042,
+    "dimensions": [
+      765,
+      1024
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/015qbp",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "c7b1e6f7c38fa1a0",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/c7b1e6f7c38fa1a0.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/c7b1e6f7c38fa1a0.jpg",
+    "sha256": "a8891e9060fe5db00956bf8e6669eeb1bdaf2e3a4f43594db335436c906e7c3c",
+    "bytes": 239051,
+    "dimensions": [
+      1024,
+      768
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/015qff",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "d5698f99d02fa939",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/d5698f99d02fa939.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/d5698f99d02fa939.jpg",
+    "sha256": "d7e463452483f446c03941721e43f686c57857666882a862f2e84aa22e407576",
+    "bytes": 233160,
+    "dimensions": [
+      1024,
+      683
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/016m2d",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "a10ea74b5eb3c47d",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/a10ea74b5eb3c47d.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/a10ea74b5eb3c47d.jpg",
+    "sha256": "dbaff5febc0bcb912cb74b7d6ca10d1ee267501c242a61a1bb8e762d438cada0",
+    "bytes": 231575,
+    "dimensions": [
+      1024,
+      773
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/019dx1",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "db46e0a40b88e6ec",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/db46e0a40b88e6ec.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/db46e0a40b88e6ec.jpg",
+    "sha256": "d5574d5c9f32a20c2ea1c4b789d052f9fe31658d04a163129423ae5d3265ae44",
+    "bytes": 295577,
+    "dimensions": [
+      1024,
+      766
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/01b7fy",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "cb3bf3a4c2945191",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/cb3bf3a4c2945191.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/cb3bf3a4c2945191.jpg",
+    "sha256": "f3890274f26bf0730c07764f6c2592939c1a117d73618181d8e6c03b32fb2e87",
+    "bytes": 223912,
+    "dimensions": [
+      1024,
+      819
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/01bqk0",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "9179c65d79619957",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9179c65d79619957.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/9179c65d79619957.jpg",
+    "sha256": "9c6a70450c70b0b31efd8a9da0a2076b414d80da9fcbae198d71fc0f027cf7ef",
+    "bytes": 497586,
+    "dimensions": [
+      683,
+      1024
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/01c648",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "1e262476034c7766",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/1e262476034c7766.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/1e262476034c7766.jpg",
+    "sha256": "bf2d844a88229a5bd99a0655052c968b8c93250a6fc08623dc187acc1e87b628",
+    "bytes": 468876,
+    "dimensions": [
+      1024,
+      683
+    ],
+    "original_rotation": "",
+    "stratum": "/m/01g317",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "c551aea05b9a7c57",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/c551aea05b9a7c57.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/c551aea05b9a7c57.jpg",
+    "sha256": "8945b693956970a685fdcd8be27c66eb00bbd8b53a985e86eff79a3e45cd8a9a",
+    "bytes": 127441,
+    "dimensions": [
+      1024,
+      821
+    ],
+    "original_rotation": "",
+    "stratum": "/m/01gllr",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "9a95650fee0f9af6",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9a95650fee0f9af6.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/9a95650fee0f9af6.jpg",
+    "sha256": "20c8833499e710d9827c777623f5b00f16e7dc152ae7ee8f90db93254b7bdd83",
+    "bytes": 193495,
+    "dimensions": [
+      1024,
+      768
+    ],
+    "original_rotation": "0.0",
+    "stratum": "/m/01j61q",
+    "candidate_rank": 1
+  },
+  {
+    "ImageID": "097c86aea267dfe2",
+    "status": "ok",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "attempts": [],
+    "source": "cvdf",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/097c86aea267dfe2.jpg",
+    "final_url": "https://open-images-dataset.s3.amazonaws.com/validation/097c86aea267dfe2.jpg",
+    "sha256": "7919ba86ed93c2ba9940342ec9bec6cbee146d418e2db0e622d485b7fa2e7e9e",
+    "bytes": 56596,
+    "dimensions": [
+      768,
+      1024
+    ],
+    "original_rotation": "",
+    "stratum": "/m/01jfsr",
+    "candidate_rank": 1
+  }
+]

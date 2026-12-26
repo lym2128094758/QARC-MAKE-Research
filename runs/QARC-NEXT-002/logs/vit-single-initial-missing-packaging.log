@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-002\score.py", line 171, in <module>
+    score(parser.parse_args())
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-002\score.py", line 61, in score
+    import clip
+  File "E:\QARC-Research-Assets\public-rebuild-v1\openai-clip\clip\__init__.py", line 1, in <module>
+    from .clip import *
+  File "E:\QARC-Research-Assets\public-rebuild-v1\openai-clip\clip\clip.py", line 5, in <module>
+    from packaging import version
+ModuleNotFoundError: No module named 'packaging'

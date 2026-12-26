@@ -1,0 +1,76 @@
+{
+  "backbone": "RN50",
+  "mode": "full",
+  "source_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "weights_url": "https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt",
+  "weights_sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+  "weights_bytes": 255827503,
+  "shape": [
+    3000,
+    601
+  ],
+  "logit_scale": 100.0,
+  "dtype": "float32",
+  "cosine_range": [
+    -0.05564432591199875,
+    0.3091607987880707
+  ],
+  "logits_range": [
+    -5.564432621002197,
+    30.916080474853516
+  ],
+  "device": "cuda",
+  "batch_size": 16,
+  "elapsed_seconds": 13.789031899999827,
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "numpy": "2.5.5",
+  "cuda_runtime": "12.8",
+  "python": "3.12.14",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "cuda_peak_allocated_bytes": 429421056,
+  "scores_sha256": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+  "folds": [
+    {
+      "fold": 0,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.13097931444644928,
+      "sigma": 0.027972623705863953
+    },
+    {
+      "fold": 1,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.13109709322452545,
+      "sigma": 0.028081735596060753
+    },
+    {
+      "fold": 2,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.1315818727016449,
+      "sigma": 0.027869371697306633
+    },
+    {
+      "fold": 3,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.13094371557235718,
+      "sigma": 0.028147555887699127
+    },
+    {
+      "fold": 4,
+      "n_train": 2400,
+      "n_test": 600,
+      "mu": 0.13154125213623047,
+      "sigma": 0.028066469356417656
+    }
+  ],
+  "fold_seed": 2027,
+  "reconstruction_max_abs_error": 0.0,
+  "calibrated_range": [
+    0.0012647025287151337,
+    0.998290479183197
+  ]
+}

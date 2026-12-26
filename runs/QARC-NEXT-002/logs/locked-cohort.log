@@ -1,0 +1,54 @@
+checked=100 accepted=100
+checked=200 accepted=200
+checked=300 accepted=300
+checked=400 accepted=400
+checked=500 accepted=500
+checked=600 accepted=600
+checked=700 accepted=700
+checked=800 accepted=800
+checked=900 accepted=900
+checked=1000 accepted=1000
+checked=1100 accepted=1100
+checked=1200 accepted=1200
+checked=1300 accepted=1300
+checked=1400 accepted=1400
+checked=1500 accepted=1500
+checked=1600 accepted=1600
+checked=1700 accepted=1700
+checked=1800 accepted=1800
+checked=1900 accepted=1900
+checked=2000 accepted=2000
+checked=2100 accepted=2100
+checked=2200 accepted=2200
+checked=2300 accepted=2300
+checked=2400 accepted=2400
+checked=2500 accepted=2500
+checked=2600 accepted=2600
+checked=2700 accepted=2700
+checked=2800 accepted=2800
+checked=2900 accepted=2900
+checked=3000 accepted=3000
+{
+  "status": "complete",
+  "rows": 3000,
+  "quota_target": 3000,
+  "total_attempted": 3000,
+  "failed_candidates": 0,
+  "successful_sources": {
+    "cvdf": 2994,
+    "v4-thumbnail": 6
+  },
+  "licenses": {
+    "https://creativecommons.org/licenses/by/2.0/": 3000
+  },
+  "image_bytes": 922350147,
+  "distinct_image_hashes": 3000,
+  "labels": {
+    "positive": 10213,
+    "negative": 4968,
+    "unknown": 1787819,
+    "images_with_annotations": 2885,
+    "images_with_positive": 2645,
+    "conflicting_cells": 0
+  }
+}
