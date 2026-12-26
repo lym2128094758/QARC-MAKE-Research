@@ -1,0 +1,11 @@
+{
+  "rule": "manual artifact inspection only; no rejected candidate restored",
+  "pair": {
+    "holdout_candidate": "08a3f4151684cb4e",
+    "exploration_match": "078c666aaad404b3",
+    "phash_distance": 6,
+    "dhash_distance": 4,
+    "review": "Near-identical pickup catalog composition, white backdrop, same viewpoint and visually similar vehicle. Details differ; the same source photograph cannot be confirmed. Retain conservative exclusion, which may be a false positive under an exact same-capture definition."
+  },
+  "publication": "Contact sheet retained on the authorized data drive; no image pixels committed."
+}

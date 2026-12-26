@@ -1,0 +1,98 @@
+[
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+    "start": 1682099596,
+    "end": 1682427520,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(287860 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+    "start": 2438711210,
+    "end": 2439205449,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(463911 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+    "start": 1793627740,
+    "end": 1793893672,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(253760 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+    "start": 2596233985,
+    "end": 2596527069,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(282554 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+    "start": 1544062965,
+    "end": 1544408726,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(300276 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+    "start": 811183815,
+    "end": 812296288,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(1074609 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+    "start": 410044680,
+    "end": 410365826,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(302838 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+    "start": 2306937357,
+    "end": 2308455226,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(1470959 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+    "start": 2306937357,
+    "end": 2308455226,
+    "attempt": 2,
+    "code": null,
+    "error": "IncompleteRead(1509116 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+    "start": 935720466,
+    "end": 936530645,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(788738 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+    "start": 1505873966,
+    "end": 1507229398,
+    "attempt": 1,
+    "code": null,
+    "error": "IncompleteRead(1348361 bytes read)"
+  },
+  {
+    "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+    "start": 1505873966,
+    "end": 1507229398,
+    "attempt": 2,
+    "code": null,
+    "error": "IncompleteRead(1349689 bytes read)"
+  }
+]

@@ -4,7 +4,7 @@
 
 ## 当前任务入口
 
-- [QARC-NEXT-005 任务与验收](tasks/QARC-NEXT-005.md) — 待执行，检验分数尺度、回放真实反例、准备独立留出集并开展音频探索。
+- [QARC-NEXT-005 执行报告](runs/QARC-NEXT-005/README.md) · [任务与验收](tasks/QARC-NEXT-005.md) — 尺度检验、真实反例、独立留出候选和音频探索。
 
 - [QARC-NEXT-004 执行报告](runs/QARC-NEXT-004/README.md) · [任务与验收](tasks/QARC-NEXT-004.md) — 已完成校准敏感性、真实修复边界、JPEG pilot 与独立领域资产预检。
 

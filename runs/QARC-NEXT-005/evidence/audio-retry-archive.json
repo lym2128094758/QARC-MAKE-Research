@@ -1,0 +1,29 @@
+{
+  "volumes": {
+    "FSD50K.dev_audio.z01": 3221225472,
+    "FSD50K.dev_audio.z02": 3221225472,
+    "FSD50K.dev_audio.z03": 3221225472,
+    "FSD50K.dev_audio.z04": 3221225472,
+    "FSD50K.dev_audio.z05": 3221225472,
+    "FSD50K.dev_audio.zip": 2306663327
+  },
+  "members": 40966,
+  "requests": [
+    {
+      "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+      "start": 2306597770,
+      "end": 2306663326,
+      "status": 206,
+      "bytes": 65557,
+      "attempts": 1
+    },
+    {
+      "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+      "start": 2302700512,
+      "end": 2306663228,
+      "status": 206,
+      "bytes": 3962717,
+      "attempts": 1
+    }
+  ]
+}

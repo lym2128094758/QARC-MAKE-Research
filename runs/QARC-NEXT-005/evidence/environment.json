@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "Pillow": "13.0.0",
+  "torch": "2.9.1+cu128",
+  "torchaudio": "2.9.1+cu128",
+  "transformers": "4.57.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+}

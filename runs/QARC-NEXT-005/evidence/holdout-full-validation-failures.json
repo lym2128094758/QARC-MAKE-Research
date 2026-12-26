@@ -1,0 +1,44 @@
+[
+  {
+    "id": "692b7cd4cca2ee3c",
+    "pos": 1,
+    "neg": 2,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/01g317",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/692b7cd4cca2ee3c.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "9479eee43904176f",
+    "pos": 2,
+    "neg": 1,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/09j2d",
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9479eee43904176f.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  }
+]

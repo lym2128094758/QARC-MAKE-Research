@@ -1,0 +1,3866 @@
+{
+  "rows": [
+    {
+      "id": "386244",
+      "role": "fit",
+      "mids": [
+        "/m/07k1x"
+      ],
+      "source_split": "train",
+      "source_group": "4da2917479e29b0738f393b3bf82d42652a782fbafe290b08d76aa5101f5a678",
+      "uploader_group": "ae17b3d8a12e76ebd1397d1cef00e491940e2ed9f72ee36f76e7112091e56107",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.0,
+      "source_peak": 0.960205078125,
+      "resampled_peak": 0.7022156119346619,
+      "source_pcm_sha256": "300be0a98a78439c294942566a77ecf43cdfb4208e03222751eefe35ccb49008",
+      "bytes": 264678,
+      "sha256": "1d316bff8597519b89874f050140464302fbeb2e89213a62157b4eb896606018",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2482386792,
+          "end": 2482386821,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2482386877,
+          "end": 2482506533,
+          "status": 206,
+          "bytes": 119657
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340635",
+      "role": "fit",
+      "mids": [
+        "/m/02mk9",
+        "/m/07q2z82"
+      ],
+      "source_split": "train",
+      "source_group": "791628417f67d6bf5f080838734f54fd1c60500dd916be11306c6bf651507eb6",
+      "uploader_group": "1aa9267c32aab67f4bfebb2b8002ff6e3d600188beb4057dea36f6ee162a6bcc",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 4.524331065759637,
+      "source_peak": 0.67926025390625,
+      "resampled_peak": 0.6866260170936584,
+      "source_pcm_sha256": "fe33743bbecb2fd9d4c74088ee76a1aa20b9a5f6a48bef122ad2ad0be36022ea",
+      "bytes": 399124,
+      "sha256": "ea66839607a2236dbd374aa1778cd1518f0acc1a2928aae47e7350f9826595d8",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1464543002,
+          "end": 1464543031,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1464543087,
+          "end": 1464923282,
+          "status": 206,
+          "bytes": 380196
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "335502",
+      "role": "fit",
+      "mids": [
+        "/m/081rb",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "2f04f8aa9f51f5a38a77be1c1edf7a8befa108d794ad229fce2fd8e2346788f0",
+      "uploader_group": "9d828af07f9993e6534056faa2027cf9a2b83894daeed3fcbe0edf6aa3922e4e",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.0,
+      "source_peak": 0.27374267578125,
+      "resampled_peak": 0.1525207906961441,
+      "source_pcm_sha256": "554ce59a9c986dc103e0da46ce00076bc03250c23ea8668ffa32314a7421f66c",
+      "bytes": 88278,
+      "sha256": "3ce0283b994e0e642b2fb54ef3e249cae4595736eb753207ed74e8b3f8e46ba2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 2627801775,
+          "end": 2627801804,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 2627801860,
+          "end": 2627864556,
+          "status": 206,
+          "bytes": 62697
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "404072",
+      "role": "fit",
+      "mids": [
+        "/m/02dgv",
+        "/m/07q6cd_",
+        "/m/07rjzl8",
+        "/t/dd00071"
+      ],
+      "source_split": "val",
+      "source_group": "82aab5e3d7f4c898e7d8672bea4e2e4354d51042a0c4005b14a3a322f91a7c17",
+      "uploader_group": "e8528d180cc8d73fef4797f4da0152d1efe1f85373613c73fe8421d6e3af5ab2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 4.273378684807256,
+      "source_peak": 0.314971923828125,
+      "resampled_peak": 0.3069928288459778,
+      "source_pcm_sha256": "6bb2772c959c0aaeb560feb7d8be004eb74859ec3d2c9bf46786c4b3dd63ef70",
+      "bytes": 376990,
+      "sha256": "384c2c157439db148987697d601653b89fdfecc17b9ce42fb82d7f25f91af010",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1986697714,
+          "end": 1986697743,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1986697799,
+          "end": 1986915807,
+          "status": 206,
+          "bytes": 218009
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "386257",
+      "role": "fit",
+      "mids": [
+        "/m/01d380",
+        "/m/07k1x",
+        "/m/0_ksk"
+      ],
+      "source_split": "train",
+      "source_group": "a0a79ccfd70c7b7eb8fb9e58453cea5ac9b8193dd35d9987c086ac527e585491",
+      "uploader_group": "ae17b3d8a12e76ebd1397d1cef00e491940e2ed9f72ee36f76e7112091e56107",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 12.0,
+      "source_peak": 0.94207763671875,
+      "resampled_peak": 0.8346275091171265,
+      "source_pcm_sha256": "f2c1a11d1a5dcd533ecaee4c044e4011f33a8df6e888022bec76df37f76d553e",
+      "bytes": 1058478,
+      "sha256": "37b18f143e41e1f6be40009b52c98764eb03efa193803a095b408680e57cf7ad",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 458789566,
+          "end": 458789595,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 458789651,
+          "end": 459450173,
+          "status": 206,
+          "bytes": 660523
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "371719",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "136215be77a540aaae1acf7487cb1f9463876bfc031edc327b135eb4d457fb9a",
+      "uploader_group": "99800a308b447be9c80748a131495f99dda942392cfcff897cd006816764bb53",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 14.088004535147393,
+      "source_peak": 0.59051513671875,
+      "resampled_peak": 0.5845853686332703,
+      "source_pcm_sha256": "ac792bc372d4cf613875ae21aab0ebefc053f3a1949e6870b921197aa4ec45ad",
+      "bytes": 1242640,
+      "sha256": "bdfab90e533c432e1e30ea4b0e5fd0daec6d9a931ce0a816c9b2424ea1a4e5f2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1940401081,
+          "end": 1940401110,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1940401166,
+          "end": 1941530787,
+          "status": 206,
+          "bytes": 1129622
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "422863",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "428627d3d5c6d053006a91ca4978d5d1e6a1e9712988d6a737ec117e86751aba",
+      "uploader_group": "bf0204d489444314715cc96038d49fc99acc9edab58295271789bcf19210ad58",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.903469387755102,
+      "source_peak": 0.066680908203125,
+      "resampled_peak": 0.06674937903881073,
+      "source_pcm_sha256": "cd545113205aa19dbff794480d91a81e8d276d4374793d4aad0b3cf83c71d55b",
+      "bytes": 697164,
+      "sha256": "eeed236cbca5239fd5460d8217f083e55d0ac7cddf3a56da133f2542d09b547d",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 225298490,
+          "end": 225298519,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 225298575,
+          "end": 225700320,
+          "status": 206,
+          "bytes": 401746
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "182921",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "8be330ff02a488f1405deeeb2e2d3cceffd907be747622af833a1ee7f78ea7a3",
+      "uploader_group": "171020600bad09143d9f7d0b5ee33c10da5014506e7fe20c4966af509a18647d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 12.649591836734693,
+      "source_peak": 0.304046630859375,
+      "resampled_peak": 0.3033371865749359,
+      "source_pcm_sha256": "4fe2f7724a6e635fcb6b0fc34ab674bd7f140df899aafe62c57e2234bc456823",
+      "bytes": 1115772,
+      "sha256": "6e67e98dd4774c5f20c4d54890ff0b8cefd6121361f01baab6a7f3e6e23d384d",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2337574832,
+          "end": 2337574861,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2337574917,
+          "end": 2338437963,
+          "status": 206,
+          "bytes": 863047
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "390583",
+      "role": "fit",
+      "mids": [
+        "/m/07pbtc8"
+      ],
+      "source_split": "train",
+      "source_group": "bb1a5eb4e9b7e1b0bd58f4cdeeb67d00fd0bd2e01bbb444a0cfae646917ab44d",
+      "uploader_group": "7a2031f41a6aee6c332cf45eb9590cbe069dc6b5308b3867be020d19aef35d52",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 0.9506802721088435,
+      "source_peak": 0.800567626953125,
+      "resampled_peak": 0.8181915283203125,
+      "source_pcm_sha256": "fc589f3c01b9dc707915d8706ab83f71bbe4e70fc50d942daadf1885c55695e7",
+      "bytes": 83928,
+      "sha256": "0372f3849d5eee9f6c6bfb695f8effd786c5076dd9cfbfe01aad7dbd664b4d72",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1269021158,
+          "end": 1269021187,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1269021243,
+          "end": 1269079556,
+          "status": 206,
+          "bytes": 58314
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "380685",
+      "role": "fit",
+      "mids": [
+        "/m/06d_3",
+        "/m/07jdr",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "7b1676ecc1af0b452b4721ffeab4298eb38817ebe527cb0af7f102ef33ac1801",
+      "uploader_group": "1e92786c17a0262e8f7b2cb4843414128a727b2cc6b5f5a08a6a09b93450a907",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 16.0,
+      "source_peak": 0.14190673828125,
+      "resampled_peak": 0.13860531151294708,
+      "source_pcm_sha256": "e36a8109008bddb10d262f91a426eba829df8958d25c8585240ab9241fd9316d",
+      "bytes": 1411278,
+      "sha256": "7648df050ac89991733c89b3491b6798fb4031429e5962b4487710aacd7680f4",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2010156344,
+          "end": 2010156373,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2010156429,
+          "end": 2011050131,
+          "status": 206,
+          "bytes": 893703
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "341880",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/015p6",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "a56fca7731992f2141704437dd60d6cd9c81557464d2811682b12580f4679e93",
+      "uploader_group": "373b9fc8ae1f4796ead61ef27cdef6d1b7adb86f4dba626aefbf04e7abfe5259",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.853378684807256,
+      "source_peak": 0.48883056640625,
+      "resampled_peak": 0.4891541600227356,
+      "source_pcm_sha256": "073880c81758b3f6ba254a19af2f337e572720db98c83aecfc21741b3dfa7eb5",
+      "bytes": 692746,
+      "sha256": "8080004b6908783be00d0ecfca693900cbf5b9d7030cff010dfd29d1a81fd125",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 528613958,
+          "end": 528613987,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 528614043,
+          "end": 529235341,
+          "status": 206,
+          "bytes": 621299
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "386355",
+      "role": "fit",
+      "mids": [
+        "/m/07k1x"
+      ],
+      "source_split": "train",
+      "source_group": "da6f52db738222aba30b73305b0bcafeceb472ced3fe73d36daff01fe7547074",
+      "uploader_group": "ae17b3d8a12e76ebd1397d1cef00e491940e2ed9f72ee36f76e7112091e56107",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.967233560090703,
+      "source_peak": 1.0,
+      "resampled_peak": 1.0094796419143677,
+      "source_pcm_sha256": "043f661dd95e0c5c9e37ae1a565aa0ba2c7dc1743d021f4f651094919e28aaa5",
+      "bytes": 173588,
+      "sha256": "435c30e1b7b52e138aa74035d25d95b7cfb332d7a1f17bc69dcb5ab9f4b016c0",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 2610088250,
+          "end": 2610088279,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 2610088335,
+          "end": 2610205401,
+          "status": 206,
+          "bytes": 117067
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "370277",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/02mk9",
+        "/m/07pb8fc",
+        "/m/07q2z82",
+        "/m/07yv9",
+        "/m/0k4j",
+        "/m/0ltv"
+      ],
+      "source_split": "train",
+      "source_group": "d58dae5ebec4bf7d6996d7afea94da8777b488b1cfe2dc372997be599e5ca007",
+      "uploader_group": "f10401308be2d3ffb4474971b65a28cc52bfd830336e93680fb65df8b71c834b",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 26.66455782312925,
+      "source_peak": 0.814666748046875,
+      "resampled_peak": 0.825400710105896,
+      "source_pcm_sha256": "9e31ec1e0a37011511beb358de5311bff85f603271eee1df5393bd6d41f64723",
+      "bytes": 2351892,
+      "sha256": "ad9396c7dd8aa6f1de67e59cb5116e2af287d3921b59fc4cd312c9ee5004f4c6",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 3114477202,
+          "end": 3114477231,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 3114477287,
+          "end": 3116611485,
+          "status": 206,
+          "bytes": 2134199
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "404298",
+      "role": "fit",
+      "mids": [
+        "/m/0316dw",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "42a9798127b8930b77c29cd36c2169f5bcb4847e5616b66dcd7e98d50138f449",
+      "uploader_group": "42894770f470003876beecf1565ca17d3d919c80947410f6a01762e9c0759cb8",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 16.64580498866213,
+      "source_peak": 0.535308837890625,
+      "resampled_peak": 0.3429177403450012,
+      "source_pcm_sha256": "a18594a92ec5922f2a3f4e8aea9e0752b0deb90abe0c7f99e3a4bc644bd66930",
+      "bytes": 1468238,
+      "sha256": "afd5e813204e340abc0ef2dfb04704ede67feb0724eefd5ef4d52a0801ac46db",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 131433526,
+          "end": 131433555,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 131433611,
+          "end": 132363925,
+          "status": 206,
+          "bytes": 930315
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "386434",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07rrlb6"
+      ],
+      "source_split": "train",
+      "source_group": "2a86ecbf89dc2022a5ca9b83749673f36a64813a06c9db201ff0ec0a74c4b6e7",
+      "uploader_group": "71e77310e8dd63ec9df28874640c356347432a7611aec37729cd2c4f813535eb",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 14.291224489795919,
+      "source_peak": 0.09478759765625,
+      "resampled_peak": 0.08782950043678284,
+      "source_pcm_sha256": "5ba5652055082889b32120ac355ae8b38a6aff354d035ffff8e6abff67dba61f",
+      "bytes": 1260564,
+      "sha256": "1a94f59614d09fd953ee6d39ea500970514aadd58fc19f1d161a69c9d0fbb0c2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 535606349,
+          "end": 535606378,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 535606434,
+          "end": 536180479,
+          "status": 206,
+          "bytes": 574046
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "191234",
+      "role": "fit",
+      "mids": [
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "41a3ff3e928a878ff63663cacece1f86d961ca02be420721de1296a900a75fb2",
+      "uploader_group": "b21069a058b1bc60f631b4103cd8b5a1ef98fa67e088fdc1eb4f25fc84857905",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 29.70122448979592,
+      "source_peak": 0.201812744140625,
+      "resampled_peak": 0.18210582435131073,
+      "source_pcm_sha256": "1e3f672361749463d0bac736a1106d28555ea1920f420f6e4f74fcec7e181189",
+      "bytes": 2619726,
+      "sha256": "84ca083004941470017b5fb908b16c55e51ba835d1c502c4a0871d7be4ed1415",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3120671124,
+          "end": 3120671153,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3120671209,
+          "end": 3122648527,
+          "status": 206,
+          "bytes": 1977319
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340628",
+      "role": "fit",
+      "mids": [
+        "/m/02mk9",
+        "/m/07q2z82"
+      ],
+      "source_split": "train",
+      "source_group": "48a21a359fb6913dd974d8b7d876c62fd574e98a43f0a9910673fb88f03bf64c",
+      "uploader_group": "1aa9267c32aab67f4bfebb2b8002ff6e3d600188beb4057dea36f6ee162a6bcc",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.041746031746032,
+      "source_peak": 0.4891357421875,
+      "resampled_peak": 0.4335629642009735,
+      "source_pcm_sha256": "66c0210a9bd540a246d12ca0fc77f1b4a2e64bb03351fdf9985d3a334e59e108",
+      "bytes": 268360,
+      "sha256": "1dac3bce8bcfaca67cfcc65ebd37d78b289d0b8ba2693bdb1bce520e458c12e3",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2534268393,
+          "end": 2534268422,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2534268478,
+          "end": 2534494240,
+          "status": 206,
+          "bytes": 225763
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "219102",
+      "role": "fit",
+      "mids": [
+        "/m/07qcx4z"
+      ],
+      "source_split": "train",
+      "source_group": "4bd157c97407dcce602980598f1bc6ab814dbe5f6efb294e078f60f6550bea9a",
+      "uploader_group": "58a743249767355918b96b2024111db6bced07f09946463b42670e40bce31d7f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 9.409410430839003,
+      "source_peak": 0.289459228515625,
+      "resampled_peak": 0.30141353607177734,
+      "source_pcm_sha256": "bf3a3366fea697c84dff6f1524f8c7b9adedb95d816f6fbac1321f6eb6d41ecd",
+      "bytes": 829988,
+      "sha256": "c699d09481aa99ba49e68e2f7f0a3718e5051e90f1798d92ee35c7ba249e73ce",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2228100297,
+          "end": 2228100326,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2228100382,
+          "end": 2228617571,
+          "status": 206,
+          "bytes": 517190
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "179855",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/015p6",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "b9cd1f3598a270a5357926671e43fff1a664c6c280d44f33396567368a9a8d0f",
+      "uploader_group": "171020600bad09143d9f7d0b5ee33c10da5014506e7fe20c4966af509a18647d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 4.089682539682539,
+      "source_peak": 0.0946044921875,
+      "resampled_peak": 0.09118839353322983,
+      "source_pcm_sha256": "9bacd26cbc1cf2f0566326fa54fc6f6525df090b508a0e0391024537c62a2bca",
+      "bytes": 360788,
+      "sha256": "94dcb4294f891e057bd8b5589fa2cd6b63a36ff7f78c4709047203f9d1f599ef",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 1860099356,
+          "end": 1860099385,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 1860099441,
+          "end": 1860359433,
+          "status": 206,
+          "bytes": 259993
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "182911",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "096d1608b0a06487db84be0b8dad18e33ebbb20f35ddcaf487f5d6c26ddb8b2f",
+      "uploader_group": "171020600bad09143d9f7d0b5ee33c10da5014506e7fe20c4966af509a18647d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.286167800453514,
+      "source_peak": 0.08917236328125,
+      "resampled_peak": 0.0867377519607544,
+      "source_pcm_sha256": "b0a7f44fd9d462186fe5ebd7d191d839073ff9c00f941865fcc81bfafc1b0c70",
+      "bytes": 907318,
+      "sha256": "cfa4cb854de2c673c1de0f15e156292b97506370360f4bea5b00e9b111cbff4b",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 686040102,
+          "end": 686040131,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 686040187,
+          "end": 686724415,
+          "status": 206,
+          "bytes": 684229
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "409643",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/015p6",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "a349b5a601dd93da254c153ec53900baecf486c9ef4e456cc033613c6b27554b",
+      "uploader_group": "0e85445c22435a4c82c3635c4a5641c595093b762bbdbc3a22148b35d3c26d90",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 0.39390022675736963,
+      "source_peak": 0.10675048828125,
+      "resampled_peak": 0.10322260111570358,
+      "source_pcm_sha256": "ec11fd783a784b00e1a8a9dcb4d4d8669739b3546ba9eff43d161c1b1e893dfd",
+      "bytes": 34820,
+      "sha256": "0740ce266421e7ad8152a2aeb478ef607156d49a0692b3ced2ecfe70e2def8f4",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 553929609,
+          "end": 553929638,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 553929694,
+          "end": 553954509,
+          "status": 206,
+          "bytes": 24816
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "129678",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/03vt0",
+        "/m/09xqv",
+        "/m/0jbk"
+      ],
+      "source_split": "val",
+      "source_group": "ccf56c3eec3ef62e03edabc258c60bad9240e75652c492d3b92ecc426a1c4e00",
+      "uploader_group": "eb5a95c45a2c14e9ca412faa084c7290e8ca0d381400f12c315e1e5acd2059f4",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 15.6,
+      "source_peak": 0.113861083984375,
+      "resampled_peak": 0.10751709342002869,
+      "source_pcm_sha256": "7dd7578a9c9fdfe7c9c3d82c30d849589a82f4196d05e54277ba58729a7916fe",
+      "bytes": 1375998,
+      "sha256": "2875becefd985961d637e4497b4b3f6c2affba80cbe90488eb60696f5b1d16e3",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 822454228,
+          "end": 822454257,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 822454313,
+          "end": 823595114,
+          "status": 206,
+          "bytes": 1140802
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "154725",
+      "role": "fit",
+      "mids": [
+        "/m/02dgv",
+        "/m/02y_763",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "e2498bc9e64a1b263accca693b5ddcb3c7c4ebd77d4476df9a2b7520d781284d",
+      "uploader_group": "816e9f2480edb5e4be4652288f772e1536058b3e10d7ccda3380fd9388730081",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.2115419501133786,
+      "source_peak": 0.04229736328125,
+      "resampled_peak": 0.042023152112960815,
+      "source_pcm_sha256": "42e1c10e64bbb6bb66f22484d0027517fedfba36950d29ac4d57b3b12cc2d0e3",
+      "bytes": 283336,
+      "sha256": "e38418a2b67fddf4a886c4933475b1a7669e9a3470a729afab75acc03489bf19",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1850735028,
+          "end": 1850735057,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1850735113,
+          "end": 1850901305,
+          "status": 206,
+          "bytes": 166193
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "179860",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/07pp_mv",
+        "/m/07yv9",
+        "/m/0912c9",
+        "/m/0btp2",
+        "/m/0k4j"
+      ],
+      "source_split": "train",
+      "source_group": "07147fd1dcfca9c6ec60662aa314d0bb1735226d1d6fee53c0a80c9076eb9047",
+      "uploader_group": "171020600bad09143d9f7d0b5ee33c10da5014506e7fe20c4966af509a18647d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 2.462040816326531,
+      "source_peak": 0.214080810546875,
+      "resampled_peak": 0.21544547379016876,
+      "source_pcm_sha256": "b64c8a358e88be6f75db5a51ddf5da79ae06c75bb76e8765ea94c812425866b6",
+      "bytes": 217230,
+      "sha256": "b924bc820b740a359fc90779e225c8bf8de9da7d5b39615ebd7092a75c628be8",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2069356567,
+          "end": 2069356596,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2069356652,
+          "end": 2069525536,
+          "status": 206,
+          "bytes": 168885
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "232537",
+      "role": "fit",
+      "mids": [
+        "/m/01jt3m",
+        "/m/04k94",
+        "/m/07r5v4s",
+        "/t/dd00071"
+      ],
+      "source_split": "val",
+      "source_group": "01f3524d345e434a587c3d4f14efec7f627e2d3a68ee15aa6195f3e405c6fa98",
+      "uploader_group": "00815d98d0e9863ad0a47982aba995b75b3d71708491af4eaf72dac6d23bd467",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 18.43777777777778,
+      "source_peak": 0.09454345703125,
+      "resampled_peak": 0.09398667514324188,
+      "source_pcm_sha256": "b83449efbe190ed4f849be18a9badd436c49aac185c3341dd313060a77d9c4ff",
+      "bytes": 1626290,
+      "sha256": "8eb052a1ab9c048975337e533a05ad9faac101ad947899e0675772920aac64bd",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 440463517,
+          "end": 440463546,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 440463602,
+          "end": 441451762,
+          "status": 206,
+          "bytes": 988161
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "199492",
+      "role": "fit",
+      "mids": [
+        "/m/04k94"
+      ],
+      "source_split": "train",
+      "source_group": "aa89932a59cbf7b8681328176b980cade61914b67a5eab8a2319dc9b8102754e",
+      "uploader_group": "723c6078dd20f16f40f5c241cf647b09d91305138f6badd33fd0010a76959bb9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 19.552879818594104,
+      "source_peak": 0.387664794921875,
+      "resampled_peak": 0.21240997314453125,
+      "source_pcm_sha256": "d3de6ff7e78414598147318a73fc610eaac44e34f024276eaa4acad4300d2c64",
+      "bytes": 1724642,
+      "sha256": "c98ca6c1afa1cd2fa6997afd25cc552de0942f0627ace0cd120fb2dda3b8a47a",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2638574959,
+          "end": 2638574988,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2638575044,
+          "end": 2639561771,
+          "status": 206,
+          "bytes": 986728
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "398731",
+      "role": "fit",
+      "mids": [
+        "/m/068hy",
+        "/m/0bt9lr",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "f0c7f19a70c444bea4a31f3da19968d54be7b144dfca731c43b4c39e311fb46b",
+      "uploader_group": "e7194ca8350a17f8cdf9a45c7353432d06b89576db1df8688e7f9b61378c0827",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 5.044671201814059,
+      "source_peak": 0.36932373046875,
+      "resampled_peak": 0.2809523344039917,
+      "source_pcm_sha256": "b36179c70021c74a830ddf14571c94808d67faee5788b583980aa6d6c0babdd6",
+      "bytes": 445018,
+      "sha256": "7646d8fe62c7d32f36192247ce80ce830dc790f589fc1053557f2cc3a4127d05",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1743875427,
+          "end": 1743875456,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1743875512,
+          "end": 1744162202,
+          "status": 206,
+          "bytes": 286691
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "219366",
+      "role": "fit",
+      "mids": [
+        "/m/081rb",
+        "/t/dd00071"
+      ],
+      "source_split": "val",
+      "source_group": "7cd23dacfd81a7ede2629ac2fcdfd3d8f9cd74bdfd2ab626f1b80e36283df978",
+      "uploader_group": "d37f268ceae967bfddf47e0cc2e3120e97d89f979d6d9d5765892cc814b97faa",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 15.438367346938776,
+      "source_peak": 9.1552734375e-05,
+      "resampled_peak": 6.999127072049305e-05,
+      "source_pcm_sha256": "2f2fefa328f1cf662c6c9affeebb9c8c3952f4bb6ed25ac3bd2ca2b3ce17d900",
+      "bytes": 1361742,
+      "sha256": "727ee3d7e164976d8a3968e99dd146fe302dbad0d6e322adba6aae20ac31861d",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2898539552,
+          "end": 2898539581,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2898539637,
+          "end": 2898707276,
+          "status": 206,
+          "bytes": 167640
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "426816",
+      "role": "fit",
+      "mids": [
+        "/t/dd00112"
+      ],
+      "source_split": "train",
+      "source_group": "b9f8fd86f3f44ca0f87f8133801dd33d26230653a5b814fb342da9987f97b090",
+      "uploader_group": "bb5d6d807fb8565d8574dce8d0967f3276bdc486bd5d54a53f756a3b0a918a74",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.4249433106575964,
+      "source_peak": 0.144927978515625,
+      "resampled_peak": 0.10825783759355545,
+      "source_pcm_sha256": "331e4ddb4ff144ec548b62b3f71f2f078a3b835b4953b39eed4aeebed41805e0",
+      "bytes": 302158,
+      "sha256": "fa46cd85690ebd26fb5b6a36c70cda2116587150fa0bfe737ea3967470a91623",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1137559747,
+          "end": 1137559776,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1137559832,
+          "end": 1137801083,
+          "status": 206,
+          "bytes": 241252
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "199345",
+      "role": "fit",
+      "mids": [
+        "/m/04k94"
+      ],
+      "source_split": "train",
+      "source_group": "3e0eb7632e36f84e96ec8ffa6b84dc62c31c04f7e7d4c4a3f3d24ffe72da0ba3",
+      "uploader_group": "723c6078dd20f16f40f5c241cf647b09d91305138f6badd33fd0010a76959bb9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.570249433106576,
+      "source_peak": 0.373443603515625,
+      "resampled_peak": 0.3487907648086548,
+      "source_pcm_sha256": "7fbe2817e1ca820630e975d68c3dc652888eb9ae688eab6121e6f58c36f8091b",
+      "bytes": 314974,
+      "sha256": "160968b0cf4fedc42b9b821a1dabd13c1c9c42f181dc3d2609d492cf6e8feb3b",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1917834342,
+          "end": 1917834371,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1917834427,
+          "end": 1917978411,
+          "status": 206,
+          "bytes": 143985
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "132861",
+      "role": "fit",
+      "mids": [
+        "/m/014zdl"
+      ],
+      "source_split": "train",
+      "source_group": "b759c7091b4aadba8fc934428b17c69dd4f9e63cbf3a1166b348d9deb441a0e9",
+      "uploader_group": "2a48ed58ee2c0639fb7ef16547993e3b25bce9926a09176cc0769364d8f997a9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 5.403151927437642,
+      "source_peak": 0.99261474609375,
+      "resampled_peak": 0.9930342435836792,
+      "source_pcm_sha256": "d3764c2943b80cf25245d741a746a9417aa52e98b4ab7af13e37a9589cb51929",
+      "bytes": 476636,
+      "sha256": "9a23cc1f321ae289a0bf3b153da158303c6c0a15e58e5ef8599d58ef624b26bc",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1625705007,
+          "end": 1625705036,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1625705092,
+          "end": 1626027314,
+          "status": 206,
+          "bytes": 322223
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "364369",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "ca110a08cdf881e9237a4e1922bfb84d739c7f6acbaba48cf49bd5fb061ab4a2",
+      "uploader_group": "dc15c8ac57826cf3b9f7c5d32ae712dbdfcd71a588ade2e6b4374b6cac4c87e0",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.066984126984127,
+      "source_peak": 0.671600341796875,
+      "resampled_peak": 0.6354091167449951,
+      "source_pcm_sha256": "45f090eeb69c41f3959499b7407c2de312c1a1c4ca5e4dc3e667bbeee688a3ea",
+      "bytes": 94186,
+      "sha256": "fa35da434cd8b563653a3cd8484dabe2722dba5c4938f20a8dc06e4c95a9a931",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2309444309,
+          "end": 2309444338,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2309444394,
+          "end": 2309496314,
+          "status": 206,
+          "bytes": 51921
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "151776",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/03vt0",
+        "/m/09xqv",
+        "/m/0jbk"
+      ],
+      "source_split": "val",
+      "source_group": "0eff565984a895b2cd0b559655abd0c8a68fb10fde07039548a1ffa9ed5f9961",
+      "uploader_group": "7dee3edca2cce6ae359bdb4c2e4ef2dd153763dd1cdf71970b740773d586831c",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 24.77233560090703,
+      "source_peak": 0.5357666015625,
+      "resampled_peak": 0.5359849333763123,
+      "source_pcm_sha256": "65ee952ecf906216c827ed78cb810f42552a2731a3fb4ebfc8e20eb36da96a4c",
+      "bytes": 2184998,
+      "sha256": "a91c90516660937193308f2b7478d3b8c7cf338fdaf9f9803b2295f0ec4c035f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2525199333,
+          "end": 2525199362,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2525199418,
+          "end": 2527065926,
+          "status": 206,
+          "bytes": 1866509
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "406270",
+      "role": "fit",
+      "mids": [
+        "/m/07qcpgn"
+      ],
+      "source_split": "train",
+      "source_group": "af4f2d8e2c6539186026f0e9f9e9005e8232470bc41a11b1fae2203a76940f76",
+      "uploader_group": "e7194ca8350a17f8cdf9a45c7353432d06b89576db1df8688e7f9b61378c0827",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 0.660453514739229,
+      "source_peak": 0.71636962890625,
+      "resampled_peak": 0.7487462759017944,
+      "source_pcm_sha256": "9bab8ddf980a3b609cda1f014b551e74d6aa38c501d304771f610fb7f4b3c403",
+      "bytes": 58330,
+      "sha256": "3f118df443ba1d7ff0090e6bd456090830b287e64f45b6d0518a7c7914d07d44",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3002579480,
+          "end": 3002579509,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3002579565,
+          "end": 3002606122,
+          "status": 206,
+          "bytes": 26558
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "386359",
+      "role": "fit",
+      "mids": [
+        "/m/07k1x"
+      ],
+      "source_split": "train",
+      "source_group": "f278b238afe58f61b852e81bdb2bdd8d3503820041b29083c2ac59fe11948531",
+      "uploader_group": "ae17b3d8a12e76ebd1397d1cef00e491940e2ed9f72ee36f76e7112091e56107",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.9344444444444444,
+      "source_peak": 0.927337646484375,
+      "resampled_peak": 0.8621550798416138,
+      "source_pcm_sha256": "c60d28c3528eae0342708856c9b61eab88a62ce006bf89775c40be3b357f97a6",
+      "bytes": 347096,
+      "sha256": "6a5f583d544fd9c0b00445cd11c20fe6546b310d560b89ca7a794cdc159c8b23",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1843474939,
+          "end": 1843474968,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1843475024,
+          "end": 1843789381,
+          "status": 206,
+          "bytes": 314358
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "409727",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "7eb7e09c9ed794fd3707d03c12ed2b0502b5150b1702e3d9d7799bb5948d68cf",
+      "uploader_group": "0e85445c22435a4c82c3635c4a5641c595093b762bbdbc3a22148b35d3c26d90",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.3773242630385487,
+      "source_peak": 0.015289306640625,
+      "resampled_peak": 0.01524397637695074,
+      "source_pcm_sha256": "bf62b36f19fbc140df0809a2a7a759970c7a8bd55721cc347d8969d4fb6cd5b7",
+      "bytes": 121558,
+      "sha256": "c70c11c61da5222ea065b02335e0d0024c5585e93f66a468336e095776de5e20",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1945878386,
+          "end": 1945878415,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1945878471,
+          "end": 1945940867,
+          "status": 206,
+          "bytes": 62397
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340640",
+      "role": "fit",
+      "mids": [
+        "/m/02mk9"
+      ],
+      "source_split": "train",
+      "source_group": "827cd7e36d47d6e5843e3407054fd09eb64c21d1294a9c5ef3bafd01bdc8dd49",
+      "uploader_group": "1aa9267c32aab67f4bfebb2b8002ff6e3d600188beb4057dea36f6ee162a6bcc",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 5.434897959183673,
+      "source_peak": 0.55975341796875,
+      "resampled_peak": 0.5179396867752075,
+      "source_pcm_sha256": "aac77068c2178bafb60f1afa45224c3fe4ca80df6abcccf88d181c1c4e8fe7e8",
+      "bytes": 479436,
+      "sha256": "f97741eb435318efee4340462b7c0a23397036181383cc0e8f3e75f4739adf9c",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 968655117,
+          "end": 968655146,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 968655202,
+          "end": 969099362,
+          "status": 206,
+          "bytes": 444161
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "261846",
+      "role": "fit",
+      "mids": [
+        "/m/019jd",
+        "/m/02mk9",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "ca3ae3d4e1fee86cf5a9269620e86a8b31130cb682018652b18e796b4f00049e",
+      "uploader_group": "310fdf6884f3519e9c6c5719db460f42b68c64edc16dd5abc2788de1d4bafcd6",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 5.295102040816326,
+      "source_peak": 0.126434326171875,
+      "resampled_peak": 0.12613710761070251,
+      "source_pcm_sha256": "0cfc7196759cf97bda83f0d7663acb43b9069de7a3ec15da21e78606bbe57bc4",
+      "bytes": 467106,
+      "sha256": "b05c2c66307a90544128fcf401702a37a97c9fc71052c004ea75dd87455d668d",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1111116908,
+          "end": 1111116937,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1111116993,
+          "end": 1111492450,
+          "status": 206,
+          "bytes": 375458
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "386251",
+      "role": "fit",
+      "mids": [
+        "/m/01d380",
+        "/m/07k1x",
+        "/m/0_ksk"
+      ],
+      "source_split": "train",
+      "source_group": "5274ae1fecc968e59b8b906d47a6159f8138dce08dddcd4a38e098d982e32409",
+      "uploader_group": "ae17b3d8a12e76ebd1397d1cef00e491940e2ed9f72ee36f76e7112091e56107",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 12.0,
+      "source_peak": 0.94598388671875,
+      "resampled_peak": 0.962776780128479,
+      "source_pcm_sha256": "ecc43265ad8ec12a13b49b2932e75717987de807f8d1448ae1248e49de29c901",
+      "bytes": 1058478,
+      "sha256": "3a007d0d7d4fc75c04db5b2498e16928ceba3a836589cad24a24fcc94ccde632",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 432090853,
+          "end": 432090882,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 432090938,
+          "end": 432386976,
+          "status": 206,
+          "bytes": 296039
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "218291",
+      "role": "fit",
+      "mids": [
+        "/m/06h7j"
+      ],
+      "source_split": "train",
+      "source_group": "f68e45075814b7c2bf5b5b0a57c87f77b3bda7d7deff25d63c8be5dc549987cd",
+      "uploader_group": "505a79e4ea77b9b18b9f0e3543e20b2027925d599845581b7f49c1ac9e1448f5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 18.13766439909297,
+      "source_peak": 0.741943359375,
+      "resampled_peak": 0.7386731505393982,
+      "source_pcm_sha256": "5fd925fd5725a5ffd50cad6a7a2070711f4007a4820a2a7d3f6171d6f3a3f827",
+      "bytes": 1599820,
+      "sha256": "d6ff296e90cda4b40bc424b6700efe8c73b70debb77d5d55e6b5ec1ddee05216",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2216059345,
+          "end": 2216059374,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2216059430,
+          "end": 2217082056,
+          "status": 206,
+          "bytes": 1022627
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "89739",
+      "role": "fit",
+      "mids": [
+        "/m/02dgv",
+        "/m/07rjzl8",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "67eda25882733d28144d76d2f9b9ac0e8afa7820b5d231072a8ed0c83bffea04",
+      "uploader_group": "3d3ce53039fb204028b42549aa31c13123e1d8a7c20f371f371c895e86060b51",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.2346031746031747,
+      "source_peak": 0.173980712890625,
+      "resampled_peak": 0.16621744632720947,
+      "source_pcm_sha256": "08998ddb71adb0b09b5a33e3d12d9212cd2fa79aaeb4a013f6e3870ac23e6233",
+      "bytes": 108970,
+      "sha256": "efd73a82512face6ebb0b3bd08d74171d3f25eaafa8bb130be953c065e0e9a34",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2269584488,
+          "end": 2269584517,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2269584572,
+          "end": 2269643503,
+          "status": 206,
+          "bytes": 58932
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340298",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07p7b8y",
+        "/m/07pqc89",
+        "/m/07prgkl"
+      ],
+      "source_split": "train",
+      "source_group": "832c9da6e50afba5e1c7106852196974700638b1111d09968f7b22bb611775ef",
+      "uploader_group": "e9b8d904d3bc5a017dba5c5d9f8181f0732b76b379a2eefb88956d854800ff2c",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 9.0,
+      "source_peak": 0.4100341796875,
+      "resampled_peak": 0.37349164485931396,
+      "source_pcm_sha256": "861b03506b5df3fe32770346c7255fa7367cc2b25302c14588d41c4bd6b9ea54",
+      "bytes": 793878,
+      "sha256": "c1126e5d6537304d7b07d3db13a0c2a63e92a7b65666636610754e28abffa91e",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 217322156,
+          "end": 217322185,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 217322241,
+          "end": 217981915,
+          "status": 206,
+          "bytes": 659675
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "406076",
+      "role": "fit",
+      "mids": [
+        "/m/07plct2"
+      ],
+      "source_split": "train",
+      "source_group": "c282a5ae7e511140715a00e826cf4c7a9247b00a078808d0e8601ceeedb0d557",
+      "uploader_group": "e7194ca8350a17f8cdf9a45c7353432d06b89576db1df8688e7f9b61378c0827",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 0.6082086167800453,
+      "source_peak": 0.703826904296875,
+      "resampled_peak": 0.7382349371910095,
+      "source_pcm_sha256": "8b0cc836256fed34ffb3d839e80e94010f2e2d68aa0aafc35fe3353846df9ae3",
+      "bytes": 53722,
+      "sha256": "447ca24486b3dcea9808f3ce431c03f19a1ca2e97e72494614755a4c6e5d1e76",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1671780285,
+          "end": 1671780314,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1671780370,
+          "end": 1671817464,
+          "status": 206,
+          "bytes": 37095
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "343799",
+      "role": "fit",
+      "mids": [
+        "/m/0316dw",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "9202c1cbbe867c6d11d5cba2084cf8fe4e0c60d339959e22c353d3adf3e86428",
+      "uploader_group": "442038ec019191db827b922737345f74c3bba00b8952d3b6c8593b8b5707cc56",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 28.23548752834467,
+      "source_peak": 0.28619384765625,
+      "resampled_peak": 0.21445220708847046,
+      "source_pcm_sha256": "d8a3351f2af6f2f532dabd87329f21712c7393159986488b41a680f46d2d2d6c",
+      "bytes": 2490448,
+      "sha256": "8483a9eafdb5344f751148f041b8612d132740c204c0614646a21f435453693b",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3049410431,
+          "end": 3049410460,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3049410516,
+          "end": 3050899621,
+          "status": 206,
+          "bytes": 1489106
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "268869",
+      "role": "fit",
+      "mids": [
+        "/m/09hlz4",
+        "/m/0lyf6"
+      ],
+      "source_split": "train",
+      "source_group": "0796ba424b9e0b76484cd37dc8fb3290c44c97f0d59b56794805021ddb3bfb4d",
+      "uploader_group": "687ad94c3a9e28436fd2b45cf23390d94f32379151b699369b27eb8e1d85ed66",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 8.359183673469389,
+      "source_peak": 0.081695556640625,
+      "resampled_peak": 0.08069518953561783,
+      "source_pcm_sha256": "96cb351028b34cb013c758efcf2a5b3aa27e5e9549d0a06654d040526ff257a9",
+      "bytes": 737358,
+      "sha256": "ea4e2d15cb3ca5699eb42a1bb290ef6872963bf172b8ad1139e700b49c801420",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1209836684,
+          "end": 1209836713,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1209836769,
+          "end": 1210345824,
+          "status": 206,
+          "bytes": 509056
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "184802",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/0dv3j"
+      ],
+      "source_split": "val",
+      "source_group": "6e4e8248285562b5e5059f160f844c6337cc65aa4df055dd2cae4078b0f75997",
+      "uploader_group": "3d359e04a3cedac90d155542d856e71a857b4929cd47e6d72bab4f8c07fc36bd",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 16.687891156462584,
+      "source_peak": 0.2750244140625,
+      "resampled_peak": 0.20585012435913086,
+      "source_pcm_sha256": "53bea26e9ad74420854170eea2effa334e0b8a1907d97f63414c6c8b37c185b0",
+      "bytes": 1471950,
+      "sha256": "8c786f8dd6ebe427981d20b76764d2cf62551ad955d316f587e6bb52b63f67b3",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3061050850,
+          "end": 3061050879,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3061050935,
+          "end": 3062172743,
+          "status": 206,
+          "bytes": 1121809
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "202149",
+      "role": "fit",
+      "mids": [
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "47f4b9b8f2c8d07510ec331f2b76b87de6766c7c98eae7d4b6b500ee4ce1f145",
+      "uploader_group": "c36bd9fc1f5fd012fdd160adbbbfb1ed84e5f0907a51a5b0ceb9d48c18027016",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.708049886621315,
+      "source_peak": 0.011627197265625,
+      "resampled_peak": 0.011482775211334229,
+      "source_pcm_sha256": "4c948811e34d801e63c14d35bb1f41dbe6e99ee2a90794a534a1d3b44f9aec8b",
+      "bytes": 679928,
+      "sha256": "91384e7fe7a09f86132bf42e667e50637d1127a508df6913c832a1012178c94f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1837284835,
+          "end": 1837284864,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1837284920,
+          "end": 1837610518,
+          "status": 206,
+          "bytes": 325599
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340699",
+      "role": "fit",
+      "mids": [
+        "/m/02mk9"
+      ],
+      "source_split": "train",
+      "source_group": "a69deff1b96f2444a77e20d92918aaff95136292196d2f7c745bb7939e6928a9",
+      "uploader_group": "1aa9267c32aab67f4bfebb2b8002ff6e3d600188beb4057dea36f6ee162a6bcc",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 18.194149659863946,
+      "source_peak": 0.821533203125,
+      "resampled_peak": 0.8218110203742981,
+      "source_pcm_sha256": "5a55ba4859cb06c65f2dd55bacde61325ccca9f0b9a69eb9047b99a3560f8d23",
+      "bytes": 1604802,
+      "sha256": "111409311a24e629020681c00746beed9208decdb17a0b9faa6ac4f35c50a843",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 436143001,
+          "end": 436143030,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 436143086,
+          "end": 437658187,
+          "status": 206,
+          "bytes": 1515102
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "201838",
+      "role": "fit",
+      "mids": [
+        "/m/07qcx4z"
+      ],
+      "source_split": "train",
+      "source_group": "4c330e92e136ef1b41d7dea153b0fd4561566284bc9bfb1b8f42946df52996da",
+      "uploader_group": "d08b98a03098c0b25162dfdc6481d496a4e981fa78121fa38bae39948318a364",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.2301360544217688,
+      "source_peak": 0.141815185546875,
+      "resampled_peak": 0.1160542368888855,
+      "source_pcm_sha256": "07490a651ce43df5b72f6bf230546f355b36f9b964f67270aa54304d88d854f5",
+      "bytes": 108576,
+      "sha256": "d8091f44ccb318f4514c86eac5181b177722772dd82684067b20490c203e5ddd",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2413331376,
+          "end": 2413331405,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2413331461,
+          "end": 2413404772,
+          "status": 206,
+          "bytes": 73312
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "430173",
+      "role": "fit",
+      "mids": [
+        "/m/07pbtc8"
+      ],
+      "source_split": "train",
+      "source_group": "879c4caae2e8797e703c10909074ec2e1299b2b249ece9ab596aa79bf4fbcf67",
+      "uploader_group": "806623d007ae74df6be2218c84408ba83f45a7a94e6e3790aa92c55d07e59e7f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 4.2260317460317465,
+      "source_peak": 0.855682373046875,
+      "resampled_peak": 0.8526398539543152,
+      "source_pcm_sha256": "9c676051261ba68e003f084f590fcc6e5464e481b83e1ff628bdca8f2ada1754",
+      "bytes": 372814,
+      "sha256": "ce09ece93cc4ac875c1a33d032afe89d62db97df388d3ecc593afc9976df8aba",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1663013525,
+          "end": 1663013554,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1663013610,
+          "end": 1663236605,
+          "status": 206,
+          "bytes": 222996
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "243554",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07pqc89",
+        "/m/07prgkl"
+      ],
+      "source_split": "val",
+      "source_group": "37820417c759a343056fa78c117ab4fd87278cde51b218ffd77dc9b732aca644",
+      "uploader_group": "6dde27bc1ada4970344fadcab3b27ee6460fd838a8aa3ad26035728a09de31f1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.165963718820862,
+      "source_peak": 0.871856689453125,
+      "resampled_peak": 0.8444507122039795,
+      "source_pcm_sha256": "f128fab7a4960f1e2bbec6d1431e964035c65501fe5a71bbfd8b66604389ee88",
+      "bytes": 896716,
+      "sha256": "03d7eb7a653fefcb420f871bf0fb7a10cedae7887b069fc3d91655d546e66449",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 797333432,
+          "end": 797333461,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 797333517,
+          "end": 797986896,
+          "status": 206,
+          "bytes": 653380
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "174796",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07rrlb6"
+      ],
+      "source_split": "train",
+      "source_group": "863771667619b2f11e3a7cb9893eaa1323f3fcbede2d298e01b2fd75da838410",
+      "uploader_group": "171020600bad09143d9f7d0b5ee33c10da5014506e7fe20c4966af509a18647d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 2.024875283446712,
+      "source_peak": 0.91583251953125,
+      "resampled_peak": 0.829982578754425,
+      "source_pcm_sha256": "da7b4660a99f5e014a4c3959083e17f2dba974b76ee66d5722172d6baf8998a4",
+      "bytes": 178672,
+      "sha256": "5baf3bf59cb0706a71afc0712b907174e10b6de388dd66daa36da3f081aeb73b",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 656814658,
+          "end": 656814687,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 656814743,
+          "end": 656947169,
+          "status": 206,
+          "bytes": 132427
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "203232",
+      "role": "fit",
+      "mids": [
+        "/m/06mb1",
+        "/m/0838f"
+      ],
+      "source_split": "train",
+      "source_group": "ab278edb8b4b7d7e85763c6f21ae75f4dcd2bd946d4058dc5c3e37f2436b74c3",
+      "uploader_group": "10c9e4ec6c354e7ca8ff0a35b9ef9dbe9c26b55428d4e9e6f8f100f80afb2492",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 27.897006802721087,
+      "source_peak": 0.444183349609375,
+      "resampled_peak": 0.4385910928249359,
+      "source_pcm_sha256": "da1e20e9a17ec2436485f3a8f4a1fefb5d503ec6526d39d7df504a34195fabf0",
+      "bytes": 2460594,
+      "sha256": "bb78336b4ad6bd6cbd7897ed3cc5c8e0dfa6c5960ea6d025040d8fd1b183e212",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1461470749,
+          "end": 1461470778,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1461470834,
+          "end": 1463717542,
+          "status": 206,
+          "bytes": 2246709
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "199653",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07swgks",
+        "/m/0838f"
+      ],
+      "source_split": "train",
+      "source_group": "0b6f1da1f4f330b7200087fc483e09fc4d42ba99dc18e02c700e4fd3a3a8289d",
+      "uploader_group": "723c6078dd20f16f40f5c241cf647b09d91305138f6badd33fd0010a76959bb9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 15.464444444444444,
+      "source_peak": 0.10003662109375,
+      "resampled_peak": 0.09287837892770767,
+      "source_pcm_sha256": "3782a41f85542055f1d14cf5f9be8f4ecb29e33e689749297ee30b57202bd5f9",
+      "bytes": 1364042,
+      "sha256": "cbed1899e23f1d68f2d718fcc1509f7836fd21adb793a93d2635cc3b4282738f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 3043030878,
+          "end": 3043030907,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 3043030963,
+          "end": 3043864458,
+          "status": 206,
+          "bytes": 833496
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "369834",
+      "role": "fit",
+      "mids": [
+        "/m/06h7j"
+      ],
+      "source_split": "train",
+      "source_group": "92e76d8ffdec8f71de8731b277fbc8d77afd2020600d2c53f3a6c0cc40ab8ad9",
+      "uploader_group": "505a79e4ea77b9b18b9f0e3543e20b2027925d599845581b7f49c1ac9e1448f5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.620839002267573,
+      "source_peak": 0.68023681640625,
+      "resampled_peak": 0.6778976917266846,
+      "source_pcm_sha256": "e5a7e23d2a7da332e0e07429ae319ce6923eefd895c42ed4fe60e3c7529006df",
+      "bytes": 936836,
+      "sha256": "aa8e3a2d50ca7f43f72b153c0a3abf879baf13c9e076689d588b3218ba490025",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2179053698,
+          "end": 2179053727,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2179053783,
+          "end": 2179735343,
+          "status": 206,
+          "bytes": 681561
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "403047",
+      "role": "fit",
+      "mids": [
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "c4b3c7f0b16aaf7902050d282cea71af0acc980340beb35cf31b80392b9be533",
+      "uploader_group": "2bab21686f75733f684df94d0646d3f32e2e83ddeea2f144d026abb2eb3075ec",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 8.0,
+      "source_peak": 0.53509521484375,
+      "resampled_peak": 0.47854503989219666,
+      "source_pcm_sha256": "6733cb487f47b8b0b5f9490b0618d56cd85d8a35e5669758763be5c02f8ffea7",
+      "bytes": 705678,
+      "sha256": "494ae3fc9a90ddb95532723ef1115a4f08e8f4ac6b648b4c7a95eace94254be2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1083957273,
+          "end": 1083957302,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1083957358,
+          "end": 1084533831,
+          "status": 206,
+          "bytes": 576474
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "194240",
+      "role": "fit",
+      "mids": [
+        "/m/02dgv",
+        "/m/02y_763",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "6bb43fefa01b048b8f70fcf7fe370ad66313ee6abff6f20bdaf72879f2b44aa2",
+      "uploader_group": "2142eb38a7c4ef3018ca13b6911db0ba004246777432c715899a3c8b51a669a8",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 15.018684807256236,
+      "source_peak": 0.199554443359375,
+      "resampled_peak": 0.1659393459558487,
+      "source_pcm_sha256": "4874087e1c49159c035247c0b0e247cafa60086b893c4f0ee9fc7fd5dbe8aeb4",
+      "bytes": 1324726,
+      "sha256": "ad7f7036f7a94d1caafc9e81bb23013934bd83cc03b0e0b05cb0eb494127fb6a",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2339310607,
+          "end": 2339310636,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2339310692,
+          "end": 2340000531,
+          "status": 206,
+          "bytes": 689840
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "419932",
+      "role": "fit",
+      "mids": [
+        "/m/06d_3",
+        "/m/07jdr",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "a07ad2e95edff51ca4afe4e1bff8b0878f017af650867054b4152a914ae0d629",
+      "uploader_group": "7e3b294cd2992a39aca9ae3bc5072b080b6ccf81fcc5eb129e0f7559f0b15554",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 19.003945578231292,
+      "source_peak": 0.30926513671875,
+      "resampled_peak": 0.2814411222934723,
+      "source_pcm_sha256": "50fb55455a34e90cecdea7473ae78d716cbe93819a99b95bfc52054f3a69e9f3",
+      "bytes": 1676226,
+      "sha256": "864c91c7d68e5d2f6ecc34f3a417a65508b469bb88072cbf920b1f206b760bca",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3173281812,
+          "end": 3173281841,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3173281897,
+          "end": 3174674593,
+          "status": 206,
+          "bytes": 1392697
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "112339",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/03vt0",
+        "/m/09xqv",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "737847f8d841331d1bf7922bb175939544d7f6d568488f4d199fe629b4eb697f",
+      "uploader_group": "c33d80b8bce4306abec1cad35e9fccb126bede419011f6323ae0433639d00541",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 29.28326530612245,
+      "source_peak": 0.489410400390625,
+      "resampled_peak": 0.4544123709201813,
+      "source_pcm_sha256": "660023914ea60c9b8a9250b4b0eebdb6efd39f5774bec171404456d9541d70c4",
+      "bytes": 2582862,
+      "sha256": "d0b05fef70d099beb5c27ac71cf7252ccd42d62b10d66672acc5c8af03a95e13",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1631869064,
+          "end": 1631869093,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1631869149,
+          "end": 1633757085,
+          "status": 206,
+          "bytes": 1887937
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "238393",
+      "role": "fit",
+      "mids": [
+        "/m/03dnzn",
+        "/t/dd00071"
+      ],
+      "source_split": "val",
+      "source_group": "05d4df56d28688319e6c734756726ef308b6cd1a9f8cd9b68f45b5698a03df58",
+      "uploader_group": "5b70c8b4de180d057d9ecf89b785f11f670a80ff390671f66723fc584bbc7657",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 12.160997732426305,
+      "source_peak": 0.162506103515625,
+      "resampled_peak": 0.09282301366329193,
+      "source_pcm_sha256": "16717f0d0846ff61a9ec9d866053c791fbd5dec452e03947504184c5463922b3",
+      "bytes": 1072678,
+      "sha256": "9a0f82beba2848303d2e456b6abd899eaea4a665fb9990ee662058ed6a138854",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 46490782,
+          "end": 46490811,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 46490867,
+          "end": 47339950,
+          "status": 206,
+          "bytes": 849084
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "340299",
+      "role": "fit",
+      "mids": [
+        "/m/07q6cd_"
+      ],
+      "source_split": "val",
+      "source_group": "dd520bb055d4db2799b06a4f9a59f26cac1d4b18c3e1f236f4fa1d39741876bc",
+      "uploader_group": "e9b8d904d3bc5a017dba5c5d9f8181f0732b76b379a2eefb88956d854800ff2c",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.5180725623582765,
+      "source_peak": 0.987762451171875,
+      "resampled_peak": 0.9774618148803711,
+      "source_pcm_sha256": "32460ca6e10c02ca2d8e02941eaf5e0a529b3984eceb63bcd3e0fb52785398f0",
+      "bytes": 310372,
+      "sha256": "d92f3abdee3d456d1721c170fae4c2e3f995d442ceb956b93923274ed4c52976",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 618226985,
+          "end": 618227014,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 618227070,
+          "end": 618469795,
+          "status": 206,
+          "bytes": 242726
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "404087",
+      "role": "fit",
+      "mids": [
+        "/m/02jz0l",
+        "/m/03dnzn",
+        "/m/04k94",
+        "/m/07pqc89",
+        "/m/07prgkl",
+        "/m/07r5v4s",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "90f5f2a8dd1bf07420f823661b06e73e591b529119a9aa5e4dd654b06aac4c21",
+      "uploader_group": "e8528d180cc8d73fef4797f4da0152d1efe1f85373613c73fe8421d6e3af5ab2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 20.778548752834467,
+      "source_peak": 0.166839599609375,
+      "resampled_peak": 0.15189705789089203,
+      "source_pcm_sha256": "2c5facc7507261edc2f3ecf94c79c3e1e3511064222469e4b4883157ff8fc6ca",
+      "bytes": 1832746,
+      "sha256": "86f80498e918a0e21d1a2624d15439caea71692975306827ba91cd36c4fda517",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 1926474122,
+          "end": 1926474151,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 1926474207,
+          "end": 1927788163,
+          "status": 206,
+          "bytes": 1313957
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "125349",
+      "role": "fit",
+      "mids": [
+        "/t/dd00077"
+      ],
+      "source_split": "train",
+      "source_group": "799548f8df80347880251ecc70c469d775b43fed4436222424fab6df08bb368d",
+      "uploader_group": "0e09073ca082dd4b57569de09c24dc96e6b390087e70a4a8488b53dfd75b7817",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 5.2719727891156465,
+      "source_peak": 0.095062255859375,
+      "resampled_peak": 0.07562502473592758,
+      "source_pcm_sha256": "2ef52092042d99d052f9a2a26aa89372ec2b0d1146f855dcfe52b2f0b97fbf80",
+      "bytes": 465066,
+      "sha256": "f6256a7f7467008f7f25dc8735bfa27d68d0c0937a451388c302fe0bdf3db7c4",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2733059751,
+          "end": 2733059780,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 2733059836,
+          "end": 2733382513,
+          "status": 206,
+          "bytes": 322678
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "276001",
+      "role": "fit",
+      "mids": [
+        "/m/0199g",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "af61da7eef29acb416ddabdf85c9103e97267ef96ff47168f5a38a18aeada569",
+      "uploader_group": "9e850b542a705ecd1c186af061d83db0091b8ecdea7fe551416bf7301ddd475f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.224172335600906,
+      "source_peak": 0.98779296875,
+      "resampled_peak": 0.9894726872444153,
+      "source_pcm_sha256": "6a1304c540dadd00aeaca53dc4ef4c8131e5a556bebc6b78ddeb972695104752",
+      "bytes": 901850,
+      "sha256": "ab032a8ae9d68ba8a17f921625ee2fc0c1a2b284129701773dc085aa2f1b88a7",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2869982447,
+          "end": 2869982476,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2869982532,
+          "end": 2870593398,
+          "status": 206,
+          "bytes": 610867
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "261847",
+      "role": "fit",
+      "mids": [
+        "/m/019jd",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "df565303e711ddba6accc3aae344a9de355833156fd2c8ba5b9fbbd69d1de5e3",
+      "uploader_group": "310fdf6884f3519e9c6c5719db460f42b68c64edc16dd5abc2788de1d4bafcd6",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.437596371882086,
+      "source_peak": 0.695526123046875,
+      "resampled_peak": 0.6957917809486389,
+      "source_pcm_sha256": "71fad75592cbad9783135d363b3cdbcf207a757e319eb18882c8f36034c42764",
+      "bytes": 303274,
+      "sha256": "61c3fe64ca56d4398853f696a84959f489717dff528d22e6b2009af9895c74f2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 649273356,
+          "end": 649273385,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 649273441,
+          "end": 649558276,
+          "status": 206,
+          "bytes": 284836
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "405137",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07pqc89",
+        "/m/07prgkl",
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "3258cf4db6b54e1335c4bc3c936ee947df14388f35e9fe149141db4022e1a002",
+      "uploader_group": "09f8ef68226462eb89f6441f9f2454ba89146974cb8137a672f3fcebe07406a1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 27.769274376417233,
+      "source_peak": 0.416046142578125,
+      "resampled_peak": 0.3054537773132324,
+      "source_pcm_sha256": "c48bded0d7c4a00ea7acac18babc99ed7949530607a85dd6f4296f6938598486",
+      "bytes": 2449328,
+      "sha256": "96a2c8827d7a6bd2d1ba93f1862e1636a38f008f6bf015d3527129bfcd4c7882",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1222101759,
+          "end": 1222101788,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1222101844,
+          "end": 1224095630,
+          "status": 206,
+          "bytes": 1993787
+        }
+      ],
+      "reused": true
+    },
+    {
+      "id": "154696",
+      "role": "fit",
+      "mids": [
+        "/m/02dgv",
+        "/m/02y_763",
+        "/m/07rjzl8",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "5df5cab7327be0b4cb47470986f29fe0d2964ef8c2565206b13532e9b4dadf41",
+      "uploader_group": "816e9f2480edb5e4be4652288f772e1536058b3e10d7ccda3380fd9388730081",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 2.5441950113378686,
+      "source_peak": 0.4130859375,
+      "resampled_peak": 0.401794970035553,
+      "source_pcm_sha256": "1eb693ac6afad2eacf070d6f096dd0d2e80b1c83016290e674491070d02c44d7",
+      "bytes": 224476,
+      "sha256": "06c0d2ad41c40758662d4d004e20a327ed2d3bc34ca5e1419161de7e43eac893",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2978786230,
+          "end": 2978786259,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2978786315,
+          "end": 2978934523,
+          "status": 206,
+          "bytes": 148209,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "199450",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07rrlb6"
+      ],
+      "source_split": "train",
+      "source_group": "2caad046ecc2711e3afb1646cb35d34e720e477a5dca112cc19df8c3d418f537",
+      "uploader_group": "723c6078dd20f16f40f5c241cf647b09d91305138f6badd33fd0010a76959bb9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 23.79045351473923,
+      "source_peak": 0.402679443359375,
+      "resampled_peak": 0.39172428846359253,
+      "source_pcm_sha256": "c5de8f670f45414c5323fcd8bf5dd1d70f1a7e26a91c8965e25fbbab9bb3d269",
+      "bytes": 2098396,
+      "sha256": "af96ff177a666afd7825ad03d754a729e697f966461071fb8f122f88692ada44",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 350667723,
+          "end": 350667752,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 350667808,
+          "end": 351771231,
+          "status": 206,
+          "bytes": 1103424,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "218298",
+      "role": "fit",
+      "mids": [
+        "/m/0199g",
+        "/m/07yv9",
+        "/t/dd00077"
+      ],
+      "source_split": "train",
+      "source_group": "1e9ac586dcad9d401adcd53f26a63636890490f398c730aebe33117add846de6",
+      "uploader_group": "505a79e4ea77b9b18b9f0e3543e20b2027925d599845581b7f49c1ac9e1448f5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 25.55734693877551,
+      "source_peak": 0.255828857421875,
+      "resampled_peak": 0.11936656385660172,
+      "source_pcm_sha256": "42d208372a19d559b77ad4c8be1b1001e558c6da1856e72015fb2409eeaf1430",
+      "bytes": 2254236,
+      "sha256": "bac370af92fb9b31eba80a79de10cdb038928ae7e175ac38ebaee7d59de2e326",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1647787189,
+          "end": 1647787218,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1647787274,
+          "end": 1649083017,
+          "status": 206,
+          "bytes": 1295744,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "170501",
+      "role": "fit",
+      "mids": [
+        "/m/06h7j"
+      ],
+      "source_split": "train",
+      "source_group": "4e3a910cc378f4ad64e0c3efa164ec296a64ab980e16bf74da7cd6bd0625e983",
+      "uploader_group": "505a79e4ea77b9b18b9f0e3543e20b2027925d599845581b7f49c1ac9e1448f5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 18.07385487528345,
+      "source_peak": 0.483306884765625,
+      "resampled_peak": 0.40466058254241943,
+      "source_pcm_sha256": "b5142dee7576f41ac4475ef8b25a07cf8999e707b1e510ff12df21ff1fcd9f7e",
+      "bytes": 1594192,
+      "sha256": "97f4fc9aaadbaf2654431e4dbfc3c683490569f47c287a5df10e5f8bfa28f54f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2565197847,
+          "end": 2565197876,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2565197932,
+          "end": 2566075344,
+          "status": 206,
+          "bytes": 877413,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "10422",
+      "role": "fit",
+      "mids": [
+        "/m/07qcx4z"
+      ],
+      "source_split": "train",
+      "source_group": "7ab59381481d37984fd3db7bb7c74df427b76ec540af3eb24b25c75374a86464",
+      "uploader_group": "83a1b1945ed29d90dcad89f4755957f2242e002cf75ad73d957a821bfa371e11",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.471315192743765,
+      "source_peak": 0.293121337890625,
+      "resampled_peak": 0.2787216305732727,
+      "source_pcm_sha256": "cd626dfac1170a0d428421c46236470afa09a081dfbf0a90e44dd2fb2b41d9de",
+      "bytes": 923648,
+      "sha256": "41cb18c8fe7ed4ac9c27df8e1a0347ba113fc11c816980551e07a639013810d8",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 704319270,
+          "end": 704319299,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 704319354,
+          "end": 705059108,
+          "status": 206,
+          "bytes": 739755,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "86233",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/07yv9",
+        "/m/0k4j"
+      ],
+      "source_split": "train",
+      "source_group": "3e9d084ed776e29d365ad0491b583a2b2fd9bcd3b0b906c97177aa257733df10",
+      "uploader_group": "45bb603477c8915930c449219eef38a748884eff974db0b7aa47c38d0ef6fa06",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.023310657596372,
+      "source_peak": 0.19671630859375,
+      "resampled_peak": 0.20406904816627502,
+      "source_pcm_sha256": "e5ce46ed5a1ec2d2206115b1dd7da86bafc1cab88715dbcf345ba5f9c5a8e22b",
+      "bytes": 266734,
+      "sha256": "1ba0439e3776c0f2da0e5f19f54577006e45758e2bc3a988062110043cbf0756",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2282482023,
+          "end": 2282482052,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2282482107,
+          "end": 2282657235,
+          "status": 206,
+          "bytes": 175129,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "111639",
+      "role": "fit",
+      "mids": [
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "36e6b53357eabdfc51c8dc65fdd66fdf58e6c12bbfc0c94931905742a0031aeb",
+      "uploader_group": "4e2f3e382960dfca9f43c10b320af052380b9cc3754ec95f07f6fdfa539426c0",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 20.32,
+      "source_peak": 0.838592529296875,
+      "resampled_peak": 0.8178147077560425,
+      "source_pcm_sha256": "bd17987bf904dbf0a5111f2fceb49b91b2ebdb67cf59d940c5b367b5f6373dce",
+      "bytes": 1792302,
+      "sha256": "3244845bcd642c5223d7492ccba6c2ce6411f4d72bc30d8ddd23725affdf0fb6",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 82537930,
+          "end": 82537959,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z04",
+          "start": 82538015,
+          "end": 84129955,
+          "status": 206,
+          "bytes": 1591941,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "16593",
+      "role": "fit",
+      "mids": [
+        "/m/01jt3m",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "d4be490694a2e363abff9146249f4a5c4d7575f011e6bece0b31f976b653d484",
+      "uploader_group": "4aace904464a5d1911b54f6c36c4f0f5738c93007dd644c525b00c22bd67a6d1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 9.274943310657596,
+      "source_peak": 0.7276611328125,
+      "resampled_peak": 0.7779369354248047,
+      "source_pcm_sha256": "93701cce119741db2499c189cb8c29b8d91e6623a3225417f968ba97b5338dc0",
+      "bytes": 818128,
+      "sha256": "625a8c5b22c92c63d7b5733cc3ab8d34f45c593b010531bcba3d01a3090abbbc",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3169863751,
+          "end": 3169863780,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 3169863835,
+          "end": 3170611989,
+          "status": 206,
+          "bytes": 748155,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "335176",
+      "role": "fit",
+      "mids": [
+        "/m/07pbtc8"
+      ],
+      "source_split": "train",
+      "source_group": "6ca7119a0c06478a617ee34c6450c232b9ead8da7c0a3768cdf9903b3cad0e09",
+      "uploader_group": "b638e2642cb7e2e150bc94c14f53c03161fc98a54704806a87d5a8c3648584b2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.032018140589569,
+      "source_peak": 0.314727783203125,
+      "resampled_peak": 0.3145599663257599,
+      "source_pcm_sha256": "2d79785197a6042e9ea0ca7b19fc249146dcacb84563b4b1c2fc3ed10822fb43",
+      "bytes": 620302,
+      "sha256": "48b7bb2d09213f20a4b1137f0982c5f1b05aac2a3b642c19174235f9ee049dbb",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 313820697,
+          "end": 313820726,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 313820782,
+          "end": 314318040,
+          "status": 206,
+          "bytes": 497259,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "404071",
+      "role": "fit",
+      "mids": [
+        "/m/02x984l",
+        "/t/dd00077"
+      ],
+      "source_split": "val",
+      "source_group": "28d9dccad7feda9d0d908d36392e5fab303269526356fc5ce0043765ceb9f6f0",
+      "uploader_group": "e8528d180cc8d73fef4797f4da0152d1efe1f85373613c73fe8421d6e3af5ab2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 13.72578231292517,
+      "source_peak": 0.562347412109375,
+      "resampled_peak": 0.5613370537757874,
+      "source_pcm_sha256": "57db143b6384a1dfd573b65a9ef1a72f3286465ad30a967161cc1fff589f4441",
+      "bytes": 1210692,
+      "sha256": "a990568dd747008a9deeda55462b45ee2a4600d68037afcc1e04fda98a6f1396",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 876247228,
+          "end": 876247257,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 876247313,
+          "end": 877187370,
+          "status": 206,
+          "bytes": 940058,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "337096",
+      "role": "fit",
+      "mids": [
+        "/m/07k1x"
+      ],
+      "source_split": "train",
+      "source_group": "75c69a671d94c3ddef5e3401193617b181ed937613553f387024c508ce552142",
+      "uploader_group": "7d985a98f8e96d5a629ec77eb16e071b0e9174d172e85ab104c622bdeb23f11a",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 25.124013605442176,
+      "source_peak": 0.847900390625,
+      "resampled_peak": 0.8471297025680542,
+      "source_pcm_sha256": "ebf5c4a5c780253b2ce49ace1a4c38c5c85ea5972205b326994e47112781562c",
+      "bytes": 2216016,
+      "sha256": "4ba8f07c81bc1f2a5e1669df71cafd62739de0db9b077c5bdd84a77b3463afb1",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1499063630,
+          "end": 1499063659,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 1499063715,
+          "end": 1500936824,
+          "status": 206,
+          "bytes": 1873110,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "337084",
+      "role": "fit",
+      "mids": [
+        "/m/081rb",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "a3548f9c296ec1a14d3aaf6d916f5e7ae1f41135decd2c83356e8cbe5d1690d9",
+      "uploader_group": "e7194ca8350a17f8cdf9a45c7353432d06b89576db1df8688e7f9b61378c0827",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 8.350362811791383,
+      "source_peak": 0.034576416015625,
+      "resampled_peak": 0.021405430510640144,
+      "source_pcm_sha256": "460d370227598afcc5513c0bfc3a8bd4cd01df7a94a7e844f890190866ee6c89",
+      "bytes": 736580,
+      "sha256": "8a007d9287dfb238368a81490a78e7c59a3646630991e92eb9d25a9eb4a8428f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1542733536,
+          "end": 1542733565,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1542733621,
+          "end": 1543177461,
+          "status": 206,
+          "bytes": 443841,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "335954",
+      "role": "fit",
+      "mids": [
+        "/m/07q6cd_",
+        "/m/081rb",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "82e4df5ebf93b29ebef8437c910632588fdc21b1bb7a77064eaa8eef9cd0c08c",
+      "uploader_group": "9d828af07f9993e6534056faa2027cf9a2b83894daeed3fcbe0edf6aa3922e4e",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 6.75,
+      "source_peak": 0.280731201171875,
+      "resampled_peak": 0.27179691195487976,
+      "source_pcm_sha256": "5fea2d375666f24c1d7f8391e6567d94a8c276912504cdffff1910b74a41f5f6",
+      "bytes": 595428,
+      "sha256": "24cfc56b4b6377802f95ea14a771d379c37cd1c1ab3d2806fd9c1c75ba256a08",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1925672365,
+          "end": 1925672394,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1925672450,
+          "end": 1925982752,
+          "status": 206,
+          "bytes": 310303,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "350578",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "val",
+      "source_group": "bdad661ad08ca280dd22852e287dd6145e0cd88a6f0d906098d97434cdf4e3cf",
+      "uploader_group": "addd74d8349273e716d83b1300b78edfb51628c935d9c077caf31100c9d6708b",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.695827664399093,
+      "source_peak": 0.163055419921875,
+      "resampled_peak": 0.16271395981311798,
+      "source_pcm_sha256": "628edc735b6aae96c7568b34f77eb12822faf656474c186fa7e965ec0e9840e1",
+      "bytes": 943450,
+      "sha256": "d4c1e1054c516ae57b50cae9a800533e870c4e87740edd2dcdae2d11a82eac7a",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 3210742758,
+          "end": 3210742787,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 3210742843,
+          "end": 3211527882,
+          "status": 206,
+          "bytes": 785040,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "426823",
+      "role": "fit",
+      "mids": [
+        "/m/01lsmm",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "6ec258e89b09d56905c5e197e3b984de9e47f9f6bc62746c83f38f0984020ebc",
+      "uploader_group": "bb5d6d807fb8565d8574dce8d0967f3276bdc486bd5d54a53f756a3b0a918a74",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.3235374149659864,
+      "source_peak": 0.999969482421875,
+      "resampled_peak": 1.0858895778656006,
+      "source_pcm_sha256": "162643ec3d4882c05ad87d29910ae8f485db6d17f3f6e72387b3591b32f98cb4",
+      "bytes": 116814,
+      "sha256": "af02505fa25e18680c6521d34782c0fbeb4a3cccb22a4757fea98f5590fc5e65",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1509676544,
+          "end": 1509676573,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 1509676629,
+          "end": 1509772639,
+          "status": 206,
+          "bytes": 96011,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "394860",
+      "role": "fit",
+      "mids": [
+        "/m/06h7j"
+      ],
+      "source_split": "val",
+      "source_group": "d861366ec5a139a3b2f088ee45dd7dc41a1a41e41b58d30beaff58ff621f03bc",
+      "uploader_group": "3e5246acd16a688fb5b39fdffa0c34e28b39f8aa0fd7363f63c798c847f893d7",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 13.323514739229024,
+      "source_peak": 1.0,
+      "resampled_peak": 1.030302882194519,
+      "source_pcm_sha256": "d213312d6816e0c36613fa5926da4c9daa28f4da4087fe2c6f10a5f8c0accf8c",
+      "bytes": 1175212,
+      "sha256": "563f7269c530af5920e7360ffd0dd179dfc5bbe1b1734f4f57aecd1e377e5434",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1918208616,
+          "end": 1918208645,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1918208701,
+          "end": 1919205083,
+          "status": 206,
+          "bytes": 996383,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "380716",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/02mk9",
+        "/m/07yv9",
+        "/m/0k4j"
+      ],
+      "source_split": "train",
+      "source_group": "902e42fe769fc8e6cbb663e0d24c9adbf939dc3465c8a7c37ed27c334c2c2e2e",
+      "uploader_group": "3a291588369606dc9cd951b628679ed37ca153e102cbecaf09831313f7dd98d3",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 9.019365079365079,
+      "source_peak": 0.210357666015625,
+      "resampled_peak": 0.21022562682628632,
+      "source_pcm_sha256": "10cbf66330db44d3664f0ca105812886045ae9d0f62b81df61b66bd9b65355c8",
+      "bytes": 795586,
+      "sha256": "3da1a75a34dd2890b6a1f08bd350c8469408ca8b63d7268943ab861745d5906a",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 155070618,
+          "end": 155070647,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 155070703,
+          "end": 155635601,
+          "status": 206,
+          "bytes": 564899,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "411148",
+      "role": "fit",
+      "mids": [
+        "/m/06h7j"
+      ],
+      "source_split": "val",
+      "source_group": "1416e028b029eacae0b38a568e5d731674f5674e708ad78ac5add5cd196bf36a",
+      "uploader_group": "4fbb11ecf1fd9a87447235cd2fc5d0fa43754b4950b76ff886a26689f1e38eab",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 2.1942857142857144,
+      "source_peak": 0.053436279296875,
+      "resampled_peak": 0.04196604713797569,
+      "source_pcm_sha256": "0d13152f8de0606b9a461039004b281a6a176159de738dc6465946b1ef4dafbf",
+      "bytes": 193614,
+      "sha256": "efa4042fb1d2532046a6b72f2f39a2703acaa6943935825d5b09a094be49181c",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2966690716,
+          "end": 2966690745,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2966690801,
+          "end": 2966827092,
+          "status": 206,
+          "bytes": 136292,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "340633",
+      "role": "fit",
+      "mids": [
+        "/t/dd00077"
+      ],
+      "source_split": "train",
+      "source_group": "74a67c4600e4ce931da1c275c1c4c88f5ee1fda7ca0c6460e5140b19cc7e79e5",
+      "uploader_group": "1aa9267c32aab67f4bfebb2b8002ff6e3d600188beb4057dea36f6ee162a6bcc",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 8.986167800453515,
+      "source_peak": 0.64166259765625,
+      "resampled_peak": 0.6259069442749023,
+      "source_pcm_sha256": "134c89d7d506467663ab80d7f48dfe1259c1a35a6da4d5d4a95f291e00bc6c16",
+      "bytes": 792658,
+      "sha256": "bfcf2865fe728f05d9205f3f22da2def109752e5edb2fe0988b41141f13b3fd2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3183613385,
+          "end": 3183613414,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 3183613470,
+          "end": 3184319392,
+          "status": 206,
+          "bytes": 705923,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "46918",
+      "role": "fit",
+      "mids": [
+        "/m/02mk9",
+        "/t/dd00130"
+      ],
+      "source_split": "val",
+      "source_group": "a847081984090ac61204930adb03fafebf0bca9df45b3630926b546416b0ca0c",
+      "uploader_group": "bf725dccd802a1d2bb5222597e5f1cca4090b95a54bde526b4637b0902b3bc4b",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 14.740362811791384,
+      "source_peak": 0.862274169921875,
+      "resampled_peak": 0.8348564505577087,
+      "source_pcm_sha256": "2821dc113703729c8100df67db7eb998bb86f45d93448585741f8ef2cb9f7733",
+      "bytes": 1300178,
+      "sha256": "5e55469d91ea40cccb2bcda321e5c798be1e7a5b00cf2dd018fccece2746acbe",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1267975370,
+          "end": 1267975399,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1267975454,
+          "end": 1268844583,
+          "status": 206,
+          "bytes": 869130,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "405632",
+      "role": "fit",
+      "mids": [
+        "/m/07pbtc8"
+      ],
+      "source_split": "train",
+      "source_group": "32fb7c0973326dcf017577314d99c21edeca09f46cdca0a6257f4c5d4208cbcd",
+      "uploader_group": "e7194ca8350a17f8cdf9a45c7353432d06b89576db1df8688e7f9b61378c0827",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 1.9587074829931972,
+      "source_peak": 0.832183837890625,
+      "resampled_peak": 0.8184312582015991,
+      "source_pcm_sha256": "f6175d23641e883f86bf466da9a1d7434c66a2c973d18db104cf1455570f174b",
+      "bytes": 172836,
+      "sha256": "fb4a08315b4509bc0caebbd13b76bca275059e0bda57ffdc6b128811980a5785",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 272412003,
+          "end": 272412032,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 272412088,
+          "end": 272527807,
+          "status": 206,
+          "bytes": 115720,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "153331",
+      "role": "fit",
+      "mids": [
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "3d637cb7d70c73709a2f132fad8886719f4a3a156ad9cbc309c3f9423b126fa7",
+      "uploader_group": "15a5581047e177013ac230f58182e8b9797f4e40277975be0c9a6a47d5c53863",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.546757369614513,
+      "source_peak": 0.453765869140625,
+      "resampled_peak": 0.4050147831439972,
+      "source_pcm_sha256": "65e16b7e9fd2ce210b6cb1fdfe82e09313d6e06db0d1f9b45797a80343965e02",
+      "bytes": 665702,
+      "sha256": "abff4b8bddccd9a620db5f17cce37df65f4e34b9bbdff04d850529967a63b484",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1671279578,
+          "end": 1671279607,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1671279663,
+          "end": 1671837553,
+          "status": 206,
+          "bytes": 557891,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "403893",
+      "role": "fit",
+      "mids": [
+        "/m/0199g",
+        "/m/07yv9"
+      ],
+      "source_split": "train",
+      "source_group": "5917a2058d07f88b0ce3e18fee6975f17105bf112f510ce31f66eec7cc3756bf",
+      "uploader_group": "6cdc07681780e8f08da00af9c67ed3964a925fb4375155c99770577355d7855c",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 18.91156462585034,
+      "source_peak": 0.503753662109375,
+      "resampled_peak": 0.485968679189682,
+      "source_pcm_sha256": "a371669d7d9912005520758f090f5a871174809a30c30d1871b45f3d4aca21dc",
+      "bytes": 1668078,
+      "sha256": "8b22f7d6a7f8cf1d5782829810575521f89ec59b8cbbd3b8ae20fd140c6b1a38",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 115944936,
+          "end": 115944965,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 115945021,
+          "end": 117296347,
+          "status": 206,
+          "bytes": 1351327,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "342164",
+      "role": "fit",
+      "mids": [
+        "/m/01280g",
+        "/m/015p6",
+        "/m/0jbk"
+      ],
+      "source_split": "train",
+      "source_group": "0599de8d33006dd06b164d276fde14a4be43ec085217915ab2f8eb0bf9b06855",
+      "uploader_group": "e65f3f18e6046b4c522a4262c08681325d2abe8c9079d8625195e50b7c46434f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.436553287981859,
+      "source_peak": 0.275604248046875,
+      "resampled_peak": 0.278663694858551,
+      "source_pcm_sha256": "ca1814a56090ca0e94376e0d6f564feaf61e48a622de3f687e2585b103a39ae4",
+      "bytes": 303182,
+      "sha256": "c73e21abd95ad9c4032dbc45d5a684a306da2e1e2b2092c999ba6de4a6a2b9fa",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1375997788,
+          "end": 1375997817,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1375997873,
+          "end": 1376205382,
+          "status": 206,
+          "bytes": 207510,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "135584",
+      "role": "fit",
+      "mids": [
+        "/m/07cx4",
+        "/m/07pp_mv"
+      ],
+      "source_split": "train",
+      "source_group": "5f374bcdf0bb28ead759091fed73f3b6161121440a1c37f4f4e416165cca4fd9",
+      "uploader_group": "d08b98a03098c0b25162dfdc6481d496a4e981fa78121fa38bae39948318a364",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 3.0,
+      "source_peak": 0.29998779296875,
+      "resampled_peak": 0.30018410086631775,
+      "source_pcm_sha256": "cf1ca52fdb528121c00562c1aabcc63d78e7c664bd9fe4c6fb733b390d3ead54",
+      "bytes": 264678,
+      "sha256": "e5c795cc706201236b4446cacd74129434f3f6451131cf1903b9cdbf9b602068",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 265783343,
+          "end": 265783372,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 265783428,
+          "end": 265905491,
+          "status": 206,
+          "bytes": 122064,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "341874",
+      "role": "fit",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "source_split": "train",
+      "source_group": "602dcc9de2f30bbddb9a2101cb43f92c350829998060704e4094271f523afd70",
+      "uploader_group": "373b9fc8ae1f4796ead61ef27cdef6d1b7adb86f4dba626aefbf04e7abfe5259",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 9.392857142857142,
+      "source_peak": 0.950164794921875,
+      "resampled_peak": 0.9491803050041199,
+      "source_pcm_sha256": "102861a1f61ae79a3e1329033ef135d350795134a260349cc10c3133727fb488",
+      "bytes": 828528,
+      "sha256": "b883504c89ea691c3484d1aba8238c3c13aecfd37a103c5c5b2710b7ecadeaf8",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1413603207,
+          "end": 1413603236,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z02",
+          "start": 1413603292,
+          "end": 1414329897,
+          "status": 206,
+          "bytes": 726606,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "207568",
+      "role": "fit",
+      "mids": [
+        "/m/02jz0l",
+        "/t/dd00071"
+      ],
+      "source_split": "val",
+      "source_group": "cdb353ac1e5631e569e8ee31e06a65960d8f0ce9fa87e99dd435edeae3bc3394",
+      "uploader_group": "7ba67880f1340f81205be4bf90f36ac27eb88eb85a6dbe08f99aea7a01122131",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 26.2853514739229,
+      "source_peak": 0.060089111328125,
+      "resampled_peak": 0.04448063299059868,
+      "source_pcm_sha256": "9e52038a6f9eb69169c78410546dd282f20bdd6c014c80a16db006e44db6ce58",
+      "bytes": 2318446,
+      "sha256": "84b25310856e1257cf5cf3d420f8b67520c93075b2a38d4ae61b02ba9ffe4a68",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2445152959,
+          "end": 2445152988,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2445153044,
+          "end": 2446912487,
+          "status": 206,
+          "bytes": 1759444,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "199486",
+      "role": "fit",
+      "mids": [
+        "/m/04k94"
+      ],
+      "source_split": "train",
+      "source_group": "7d1e1d57b2525360107577d68d65daa67205521d35960ce9af52038522059986",
+      "uploader_group": "723c6078dd20f16f40f5c241cf647b09d91305138f6badd33fd0010a76959bb9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 10.343673469387754,
+      "source_peak": 0.116668701171875,
+      "resampled_peak": 0.11507365107536316,
+      "source_pcm_sha256": "defa2b11060bd13cab3edca7c0b28156f322fcba2f70530c682c3cea2aed4d5a",
+      "bytes": 912390,
+      "sha256": "78d03c3d75981bfe2e43122e1e5671e5f0f83a2ee8b49dbcdfa6a62828cf6ab4",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 98580423,
+          "end": 98580452,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 98580508,
+          "end": 99091597,
+          "status": 206,
+          "bytes": 511090,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "395417",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07pqc89",
+        "/m/07prgkl",
+        "/m/0838f",
+        "/m/0j6m2"
+      ],
+      "source_split": "train",
+      "source_group": "68263568580482fec63167c56bc62ac80611ca114bb3f439ca30c48daf687865",
+      "uploader_group": "628dc518040660a45d909af235a725676be517f6d2e21d6ed7d237d4c36e436a",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 19.87734693877551,
+      "source_peak": 0.146270751953125,
+      "resampled_peak": 0.06729112565517426,
+      "source_pcm_sha256": "2b8feef1ea006c3a2db329b93f4dd83969e2f2077d4ebfd1b55ddebc0b2353c7",
+      "bytes": 1753260,
+      "sha256": "37d578bde0eb01ee599c4e5b2c0edea21f1f4201678b2a40b76b7cc66de61f24",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2877488432,
+          "end": 2877488461,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 2877488517,
+          "end": 2878750906,
+          "status": 206,
+          "bytes": 1262390,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "371830",
+      "role": "fit",
+      "mids": [
+        "/m/04k94",
+        "/m/07r5v4s"
+      ],
+      "source_split": "train",
+      "source_group": "dd661d24072d0362b4c3c13c9001678eb0ea6dc839435021e9a504295c76b6b6",
+      "uploader_group": "99800a308b447be9c80748a131495f99dda942392cfcff897cd006816764bb53",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 4.963265306122449,
+      "source_peak": 0.7059326171875,
+      "resampled_peak": 0.6204695701599121,
+      "source_pcm_sha256": "80c86a04961866d4f23d41f48d878d15e61935cad85d058895faf014ba36e591",
+      "bytes": 437838,
+      "sha256": "e2293eabae9783c5404151dcbf5e140db42c26166755291abb2a99ca67b658d9",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1177354547,
+          "end": 1177354576,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 1177354632,
+          "end": 1177638096,
+          "status": 206,
+          "bytes": 283465,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "344063",
+      "role": "fit",
+      "mids": [
+        "/m/07q6cd_"
+      ],
+      "source_split": "train",
+      "source_group": "5390346f62f6df1ddaf18c218cafd6bb857fe8c22e6c387694f201dcacc0e250",
+      "uploader_group": "c714cf043a889dc853d81b6849bbdac740c1eadf225c61162be6059b671501fd",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 0.4865079365079365,
+      "source_peak": 0.67169189453125,
+      "resampled_peak": 0.7080155611038208,
+      "source_pcm_sha256": "6da9172547b009d84a400390edbaa5a7cb0593c956dda482cb109c5fc540d4bc",
+      "bytes": 42988,
+      "sha256": "e2166c402b5151e203c58041d7f4db65dc6c8ba4d92594fe935ea4d65f68e653",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 585411076,
+          "end": 585411105,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 585411161,
+          "end": 585447472,
+          "status": 206,
+          "bytes": 36312,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "21069",
+      "role": "fit",
+      "mids": [
+        "/m/02jz0l",
+        "/t/dd00071"
+      ],
+      "source_split": "train",
+      "source_group": "3dbbf33406e1fa14b9fd43e27b53dd23ec861b781d7ffafa0ac611b67def2411",
+      "uploader_group": "0b8ff41c2710fee833e135e99690d6d8ba2462182d7595b7b85ec0bfa517b167",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 17.0,
+      "source_peak": 0.8856201171875,
+      "resampled_peak": 0.7464296221733093,
+      "source_pcm_sha256": "d57e06c1e94d690981b37960846e6f40e72337eb39f05cc6b6d2610c0f47f6e0",
+      "bytes": 1499478,
+      "sha256": "a42425991c45d414aff115dc4fe44e1eca1bc7bde82f9c4203bb0a371b6843c2",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2096219797,
+          "end": 2096219826,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z01",
+          "start": 2096219881,
+          "end": 2097408330,
+          "status": 206,
+          "bytes": 1188450,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "325666",
+      "role": "fit",
+      "mids": [
+        "/m/014zdl",
+        "/m/0g6b5"
+      ],
+      "source_split": "val",
+      "source_group": "08515773ffcd8c0e0bfa25d2628c661e2659a68ad1e990f2280ad8b818a3151d",
+      "uploader_group": "723b45cc2ccffc17ee0f7154922718354e78797d4990df457c70776c0bc7475e",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 7.328004535147392,
+      "source_peak": 1.0,
+      "resampled_peak": 1.2907980680465698,
+      "source_pcm_sha256": "f5739d5285530427a0c83dacb355200241e8798cb6f22e8a13caa276e01a554c",
+      "bytes": 646408,
+      "sha256": "29e375f3dc71b6212c95789ef2a83563aa0bb0ce03bfcde919814faa8218818f",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1805346650,
+          "end": 1805346679,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z03",
+          "start": 1805346735,
+          "end": 1805659394,
+          "status": 206,
+          "bytes": 312660,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "274962",
+      "role": "fit",
+      "mids": [
+        "/m/012f08",
+        "/m/02mk9",
+        "/m/04_sv",
+        "/m/07yv9",
+        "/t/dd00130"
+      ],
+      "source_split": "train",
+      "source_group": "fb2ff3d21cc07fa98ab3c916ae5f402711f0637a4a5a3c39e9298a934d072466",
+      "uploader_group": "e29a34e00c52df9833b1caef2089fc978b10f37cc01d0256bfac5d8a9cd896c6",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "channels": 1,
+      "rate": 44100,
+      "sample_width": 2,
+      "duration": 20.114285714285714,
+      "source_peak": 0.405426025390625,
+      "resampled_peak": 0.4087715446949005,
+      "source_pcm_sha256": "1b1bffc1a008a8dbca927cfcbb9a0cf8f581be92053c69f875f55706741e238c",
+      "bytes": 1774158,
+      "sha256": "4fb807592b96b8e8ab31ad28c4cd0ab20e36f45470d33d458bec67530128a8a3",
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2200179309,
+          "end": 2200179338,
+          "status": 206,
+          "bytes": 30,
+          "attempts": 1
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.z05",
+          "start": 2200179394,
+          "end": 2201810038,
+          "status": 206,
+          "bytes": 1630645,
+          "attempts": 1
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": "399327",
+      "role": "fit",
+      "reason": "duplicate source PCM or uploader cap"
+    }
+  ]
+}

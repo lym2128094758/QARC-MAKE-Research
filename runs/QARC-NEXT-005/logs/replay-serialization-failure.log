@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-005\replay.py", line 231, in <module>
+    replay(graph,ids,scores,a.n4,a.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-005\replay.py", line 129, in replay
+    save_rows(out/"replay-subsets.jsonl.gz",records)
+    ^^^^^^^^^
+NameError: name 'save_rows' is not defined

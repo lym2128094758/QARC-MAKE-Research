@@ -1,0 +1,48 @@
+{
+  "test": {
+    "total": 125436,
+    "excluded": {},
+    "eligible": 125436,
+    "image_metadata_sha256": "de55c6b8cbda32a79f4a20f28572d54e9c49d527a4006725675764074a51a36d",
+    "annotations_sha256": "2b8d32a3483b7900705b81ddad13945a3f9209b4f38004a3026115a3dce2738d",
+    "columns": [
+      "ImageID",
+      "Subset",
+      "OriginalURL",
+      "OriginalLandingURL",
+      "License",
+      "AuthorProfileURL",
+      "Author",
+      "Title",
+      "OriginalSize",
+      "OriginalMD5",
+      "Thumbnail300KURL",
+      "Rotation"
+    ],
+    "with_any_known": 120366
+  },
+  "validation": {
+    "total": 41620,
+    "excluded": {
+      "exploration_id": 3000
+    },
+    "eligible": 38620,
+    "image_metadata_sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+    "annotations_sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77",
+    "columns": [
+      "ImageID",
+      "Subset",
+      "OriginalURL",
+      "OriginalLandingURL",
+      "License",
+      "AuthorProfileURL",
+      "Author",
+      "Title",
+      "OriginalSize",
+      "OriginalMD5",
+      "Thumbnail300KURL",
+      "Rotation"
+    ],
+    "with_any_known": 37099
+  }
+}

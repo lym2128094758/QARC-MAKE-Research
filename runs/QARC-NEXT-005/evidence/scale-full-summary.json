@@ -1,0 +1,4409 @@
+{
+  "cells": [
+    {
+      "model": "vit",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "sync",
+      "rows_sha256": "7edde042228b48fff82a0ff528d442f92d747a30bd287358e69a4756ce9e734a",
+      "reference": {
+        "N": 3000,
+        "D": 1745,
+        "K": 112,
+        "D_over_N": {
+          "num": 1745,
+          "den": 3000,
+          "rate": 0.5816666666666667,
+          "wilson95": [
+            0.5639215392049617,
+            0.599202915503235
+          ]
+        },
+        "inclusive": {
+          "num": 112,
+          "den": 1745,
+          "rate": 0.06418338108882521,
+          "wilson95": [
+            0.053614577202344915,
+            0.07666679145547253
+          ]
+        },
+        "finite_only": {
+          "num": 112,
+          "den": 1745,
+          "rate": 0.06418338108882521,
+          "wilson95": [
+            0.053614577202344915,
+            0.07666679145547253
+          ]
+        },
+        "all_joint_infeasible": 1143,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 71,
+          "den": 112,
+          "rate": 0.6339285714285714,
+          "wilson95": [
+            0.5416508182333701,
+            0.7173238209451269
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 112,
+          "den": 3000,
+          "rate": 0.037333333333333336,
+          "wilson95": [
+            0.03111977038239726,
+            0.04473025763810437
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 1745,
+      "K": 112,
+      "D_over_N": {
+        "num": 1745,
+        "den": 3000,
+        "rate": 0.5816666666666667,
+        "wilson95": [
+          0.5639215392049617,
+          0.599202915503235
+        ]
+      },
+      "inclusive": {
+        "num": 112,
+        "den": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "finite_only": {
+        "num": 112,
+        "den": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "all_joint_infeasible": 1143,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 71,
+        "den": 112,
+        "rate": 0.6339285714285714,
+        "wilson95": [
+          0.5416508182333701,
+          0.7173238209451269
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 112,
+        "den": 3000,
+        "rate": 0.037333333333333336,
+        "wilson95": [
+          0.03111977038239726,
+          0.04473025763810437
+        ]
+      },
+      "A": {
+        "finite": 2959,
+        "infeasible": 41,
+        "no_query_component": 0,
+        "mean": 0.08695794432309127,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 1745,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "fixed",
+      "rows_sha256": "c2c76ac872dd21b1bce2fa2b7c18472fbc34e70d10e14d7f37797d77aeb890d6",
+      "reference": {
+        "N": 3000,
+        "D": 1745,
+        "K": 112,
+        "D_over_N": {
+          "num": 1745,
+          "den": 3000,
+          "rate": 0.5816666666666667,
+          "wilson95": [
+            0.5639215392049617,
+            0.599202915503235
+          ]
+        },
+        "inclusive": {
+          "num": 112,
+          "den": 1745,
+          "rate": 0.06418338108882521,
+          "wilson95": [
+            0.053614577202344915,
+            0.07666679145547253
+          ]
+        },
+        "finite_only": {
+          "num": 112,
+          "den": 1745,
+          "rate": 0.06418338108882521,
+          "wilson95": [
+            0.053614577202344915,
+            0.07666679145547253
+          ]
+        },
+        "all_joint_infeasible": 1143,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 71,
+          "den": 112,
+          "rate": 0.6339285714285714,
+          "wilson95": [
+            0.5416508182333701,
+            0.7173238209451269
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 112,
+          "den": 3000,
+          "rate": 0.037333333333333336,
+          "wilson95": [
+            0.03111977038239726,
+            0.04473025763810437
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 2,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "finite_only": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "A": {
+        "finite": 2999,
+        "infeasible": 1,
+        "no_query_component": 0,
+        "mean": 0.054606710715022495,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 1255,
+        "old_D_exit": 0,
+        "common_D": 1745,
+        "new_events_among_enters": 2,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 112,
+        "common_rate_diff": -0.06418338108882521,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.07544261541630547,
+            -0.05225736412758367
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.07582035416837614,
+            -0.05323950945626478
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "sync",
+      "rows_sha256": "f8c5104d042a6f391c4f0e45a781bbd3a57d8c2544db1a1d584566a165006546",
+      "reference": {
+        "N": 3000,
+        "D": 2791,
+        "K": 134,
+        "D_over_N": {
+          "num": 2791,
+          "den": 3000,
+          "rate": 0.9303333333333333,
+          "wilson95": [
+            0.920662192315892,
+            0.9389038118811774
+          ]
+        },
+        "inclusive": {
+          "num": 134,
+          "den": 2791,
+          "rate": 0.04801146542457901,
+          "wilson95": [
+            0.040682336875469814,
+            0.05658309403573466
+          ]
+        },
+        "finite_only": {
+          "num": 134,
+          "den": 2791,
+          "rate": 0.04801146542457901,
+          "wilson95": [
+            0.040682336875469814,
+            0.05658309403573466
+          ]
+        },
+        "all_joint_infeasible": 158,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 81,
+          "den": 134,
+          "rate": 0.6044776119402985,
+          "wilson95": [
+            0.5198870516142258,
+            0.6832448670374967
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 134,
+          "den": 3000,
+          "rate": 0.04466666666666667,
+          "wilson95": [
+            0.03783887191533797,
+            0.052659066323858875
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 2791,
+      "K": 134,
+      "D_over_N": {
+        "num": 2791,
+        "den": 3000,
+        "rate": 0.9303333333333333,
+        "wilson95": [
+          0.920662192315892,
+          0.9389038118811774
+        ]
+      },
+      "inclusive": {
+        "num": 134,
+        "den": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.040682336875469814,
+          0.05658309403573466
+        ]
+      },
+      "finite_only": {
+        "num": 134,
+        "den": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.040682336875469814,
+          0.05658309403573466
+        ]
+      },
+      "all_joint_infeasible": 158,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 81,
+        "den": 134,
+        "rate": 0.6044776119402985,
+        "wilson95": [
+          0.5198870516142258,
+          0.6832448670374967
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 134,
+        "den": 3000,
+        "rate": 0.04466666666666667,
+        "wilson95": [
+          0.03783887191533797,
+          0.052659066323858875
+        ]
+      },
+      "A": {
+        "finite": 2959,
+        "infeasible": 41,
+        "no_query_component": 0,
+        "mean": 0.08695794432309127,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 2791,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "fixed",
+      "rows_sha256": "c36e50feb37ab848aab39820d3907c6946fb3c1f24a42b374aae6f28f763ff12",
+      "reference": {
+        "N": 3000,
+        "D": 2791,
+        "K": 134,
+        "D_over_N": {
+          "num": 2791,
+          "den": 3000,
+          "rate": 0.9303333333333333,
+          "wilson95": [
+            0.920662192315892,
+            0.9389038118811774
+          ]
+        },
+        "inclusive": {
+          "num": 134,
+          "den": 2791,
+          "rate": 0.04801146542457901,
+          "wilson95": [
+            0.040682336875469814,
+            0.05658309403573466
+          ]
+        },
+        "finite_only": {
+          "num": 134,
+          "den": 2791,
+          "rate": 0.04801146542457901,
+          "wilson95": [
+            0.040682336875469814,
+            0.05658309403573466
+          ]
+        },
+        "all_joint_infeasible": 158,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 81,
+          "den": 134,
+          "rate": 0.6044776119402985,
+          "wilson95": [
+            0.5198870516142258,
+            0.6832448670374967
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 134,
+          "den": 3000,
+          "rate": 0.04466666666666667,
+          "wilson95": [
+            0.03783887191533797,
+            0.052659066323858875
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 2,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "finite_only": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 2,
+        "den": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954395,
+          0.0024276338392159843
+        ]
+      },
+      "A": {
+        "finite": 2999,
+        "infeasible": 1,
+        "no_query_component": 0,
+        "mean": 0.054606710715022495,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 209,
+        "old_D_exit": 0,
+        "common_D": 2791,
+        "new_events_among_enters": 2,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 134,
+        "common_rate_diff": -0.04801146542457901,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.055483628924160394,
+            -0.03971936936936938
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.05621296548942608,
+            -0.040460156083820205
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "sync",
+      "rows_sha256": "1c0106ba4a8d4f7deae493c0dc9d01bae2f9be778ec135ca495c20691b7d4e51",
+      "reference": {
+        "N": 3000,
+        "D": 2999,
+        "K": 43,
+        "D_over_N": {
+          "num": 2999,
+          "den": 3000,
+          "rate": 0.9996666666666667,
+          "wilson95": [
+            0.9981141811156959,
+            0.9999411560581286
+          ]
+        },
+        "inclusive": {
+          "num": 43,
+          "den": 2999,
+          "rate": 0.014338112704234745,
+          "wilson95": [
+            0.010662269543138255,
+            0.01925654570326425
+          ]
+        },
+        "finite_only": {
+          "num": 43,
+          "den": 2999,
+          "rate": 0.014338112704234745,
+          "wilson95": [
+            0.010662269543138255,
+            0.01925654570326425
+          ]
+        },
+        "all_joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 25,
+          "den": 43,
+          "rate": 0.5813953488372093,
+          "wilson95": [
+            0.4332857738696422,
+            0.7161544907215082
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 43,
+          "den": 3000,
+          "rate": 0.014333333333333333,
+          "wilson95": [
+            0.01065870981448653,
+            0.019250145247380092
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 2999,
+      "K": 43,
+      "D_over_N": {
+        "num": 2999,
+        "den": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156959,
+          0.9999411560581286
+        ]
+      },
+      "inclusive": {
+        "num": 43,
+        "den": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138255,
+          0.01925654570326425
+        ]
+      },
+      "finite_only": {
+        "num": 43,
+        "den": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138255,
+          0.01925654570326425
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 25,
+        "den": 43,
+        "rate": 0.5813953488372093,
+        "wilson95": [
+          0.4332857738696422,
+          0.7161544907215082
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 43,
+        "den": 3000,
+        "rate": 0.014333333333333333,
+        "wilson95": [
+          0.01065870981448653,
+          0.019250145247380092
+        ]
+      },
+      "A": {
+        "finite": 2959,
+        "infeasible": 41,
+        "no_query_component": 0,
+        "mean": 0.08695794432309127,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 2999,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "fixed",
+      "rows_sha256": "47003741ce734d4c696caedfcd462104191073100a2d685fdf2648463735cf5a",
+      "reference": {
+        "N": 3000,
+        "D": 2999,
+        "K": 43,
+        "D_over_N": {
+          "num": 2999,
+          "den": 3000,
+          "rate": 0.9996666666666667,
+          "wilson95": [
+            0.9981141811156959,
+            0.9999411560581286
+          ]
+        },
+        "inclusive": {
+          "num": 43,
+          "den": 2999,
+          "rate": 0.014338112704234745,
+          "wilson95": [
+            0.010662269543138255,
+            0.01925654570326425
+          ]
+        },
+        "finite_only": {
+          "num": 43,
+          "den": 2999,
+          "rate": 0.014338112704234745,
+          "wilson95": [
+            0.010662269543138255,
+            0.01925654570326425
+          ]
+        },
+        "all_joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 25,
+          "den": 43,
+          "rate": 0.5813953488372093,
+          "wilson95": [
+            0.4332857738696422,
+            0.7161544907215082
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 43,
+          "den": 3000,
+          "rate": 0.014333333333333333,
+          "wilson95": [
+            0.01065870981448653,
+            0.019250145247380092
+          ]
+        },
+        "A": {
+          "finite": 2959,
+          "infeasible": 41,
+          "no_query_component": 825,
+          "mean": 0.17391588864618254
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "A": {
+        "finite": 2999,
+        "infeasible": 1,
+        "no_query_component": 0,
+        "mean": 0.054606710715022495,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 1,
+        "old_D_exit": 0,
+        "common_D": 2999,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 43,
+        "common_rate_diff": -0.014338112704234745,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.018693218218218215,
+            -0.010333333333333333
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.018693218218218215,
+            -0.010333333333333333
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "sync",
+      "rows_sha256": "7ea1747e41b917a342d64d47b7a99d827eb05d331ef8a852514afed9de1b7f48",
+      "reference": {
+        "N": 3000,
+        "D": 2100,
+        "K": 63,
+        "D_over_N": {
+          "num": 2100,
+          "den": 3000,
+          "rate": 0.7,
+          "wilson95": [
+            0.6833544880214235,
+            0.7161339724884461
+          ]
+        },
+        "inclusive": {
+          "num": 63,
+          "den": 2100,
+          "rate": 0.03,
+          "wilson95": [
+            0.02351850345002776,
+            0.03819786699048851
+          ]
+        },
+        "finite_only": {
+          "num": 63,
+          "den": 2100,
+          "rate": 0.03,
+          "wilson95": [
+            0.02351850345002776,
+            0.03819786699048851
+          ]
+        },
+        "all_joint_infeasible": 835,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 33,
+          "den": 63,
+          "rate": 0.5238095238095238,
+          "wilson95": [
+            0.4027035643673724,
+            0.6421787594617299
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 63,
+          "den": 3000,
+          "rate": 0.021,
+          "wilson95": [
+            0.01644854964331183,
+            0.026776587435550444
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 2100,
+      "K": 63,
+      "D_over_N": {
+        "num": 2100,
+        "den": 3000,
+        "rate": 0.7,
+        "wilson95": [
+          0.6833544880214235,
+          0.7161339724884461
+        ]
+      },
+      "inclusive": {
+        "num": 63,
+        "den": 2100,
+        "rate": 0.03,
+        "wilson95": [
+          0.02351850345002776,
+          0.03819786699048851
+        ]
+      },
+      "finite_only": {
+        "num": 63,
+        "den": 2100,
+        "rate": 0.03,
+        "wilson95": [
+          0.02351850345002776,
+          0.03819786699048851
+        ]
+      },
+      "all_joint_infeasible": 835,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 33,
+        "den": 63,
+        "rate": 0.5238095238095238,
+        "wilson95": [
+          0.4027035643673724,
+          0.6421787594617299
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 63,
+        "den": 3000,
+        "rate": 0.021,
+        "wilson95": [
+          0.01644854964331183,
+          0.026776587435550444
+        ]
+      },
+      "A": {
+        "finite": 2875,
+        "infeasible": 125,
+        "no_query_component": 0,
+        "mean": 0.07608040282693893,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 2100,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "fixed",
+      "rows_sha256": "000d8327228d9dbfdd1b4fa504129120fdedc40270281e03cd67a2fd635fff14",
+      "reference": {
+        "N": 3000,
+        "D": 2100,
+        "K": 63,
+        "D_over_N": {
+          "num": 2100,
+          "den": 3000,
+          "rate": 0.7,
+          "wilson95": [
+            0.6833544880214235,
+            0.7161339724884461
+          ]
+        },
+        "inclusive": {
+          "num": 63,
+          "den": 2100,
+          "rate": 0.03,
+          "wilson95": [
+            0.02351850345002776,
+            0.03819786699048851
+          ]
+        },
+        "finite_only": {
+          "num": 63,
+          "den": 2100,
+          "rate": 0.03,
+          "wilson95": [
+            0.02351850345002776,
+            0.03819786699048851
+          ]
+        },
+        "all_joint_infeasible": 835,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 33,
+          "den": 63,
+          "rate": 0.5238095238095238,
+          "wilson95": [
+            0.4027035643673724,
+            0.6421787594617299
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 63,
+          "den": 3000,
+          "rate": 0.021,
+          "wilson95": [
+            0.01644854964331183,
+            0.026776587435550444
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 5,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 5,
+        "den": 3000,
+        "rate": 0.0016666666666666668,
+        "wilson95": [
+          0.0007121039409388158,
+          0.0038958152886360608
+        ]
+      },
+      "finite_only": {
+        "num": 5,
+        "den": 3000,
+        "rate": 0.0016666666666666668,
+        "wilson95": [
+          0.0007121039409388158,
+          0.0038958152886360608
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 2,
+        "den": 5,
+        "rate": 0.4,
+        "wilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 5,
+        "den": 3000,
+        "rate": 0.0016666666666666668,
+        "wilson95": [
+          0.0007121039409388158,
+          0.0038958152886360608
+        ]
+      },
+      "A": {
+        "finite": 2984,
+        "infeasible": 16,
+        "no_query_component": 0,
+        "mean": 0.04625295812529999,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 900,
+        "old_D_exit": 0,
+        "common_D": 2100,
+        "new_events_among_enters": 5,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 63,
+        "common_rate_diff": -0.03,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.03585714285714286,
+            -0.021299825550967533
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.03733503488003146,
+            -0.022999245465911033
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "sync",
+      "rows_sha256": "2aba403864814ca3b66c780426efa3de8c66746648527212fa010d66f3cf7a88",
+      "reference": {
+        "N": 3000,
+        "D": 2852,
+        "K": 101,
+        "D_over_N": {
+          "num": 2852,
+          "den": 3000,
+          "rate": 0.9506666666666667,
+          "wilson95": [
+            0.942324406712057,
+            0.9578562576368491
+          ]
+        },
+        "inclusive": {
+          "num": 101,
+          "den": 2852,
+          "rate": 0.03541374474053296,
+          "wilson95": [
+            0.02923136410722639,
+            0.04284597694576586
+          ]
+        },
+        "finite_only": {
+          "num": 101,
+          "den": 2852,
+          "rate": 0.03541374474053296,
+          "wilson95": [
+            0.02923136410722639,
+            0.04284597694576586
+          ]
+        },
+        "all_joint_infeasible": 106,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 56,
+          "den": 101,
+          "rate": 0.5544554455445545,
+          "wilson95": [
+            0.45729983104573313,
+            0.6476204945938867
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 101,
+          "den": 3000,
+          "rate": 0.033666666666666664,
+          "wilson95": [
+            0.027785326467104215,
+            0.04074074644404979
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 2852,
+      "K": 101,
+      "D_over_N": {
+        "num": 2852,
+        "den": 3000,
+        "rate": 0.9506666666666667,
+        "wilson95": [
+          0.942324406712057,
+          0.9578562576368491
+        ]
+      },
+      "inclusive": {
+        "num": 101,
+        "den": 2852,
+        "rate": 0.03541374474053296,
+        "wilson95": [
+          0.02923136410722639,
+          0.04284597694576586
+        ]
+      },
+      "finite_only": {
+        "num": 101,
+        "den": 2852,
+        "rate": 0.03541374474053296,
+        "wilson95": [
+          0.02923136410722639,
+          0.04284597694576586
+        ]
+      },
+      "all_joint_infeasible": 106,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 56,
+        "den": 101,
+        "rate": 0.5544554455445545,
+        "wilson95": [
+          0.45729983104573313,
+          0.6476204945938867
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 101,
+        "den": 3000,
+        "rate": 0.033666666666666664,
+        "wilson95": [
+          0.027785326467104215,
+          0.04074074644404979
+        ]
+      },
+      "A": {
+        "finite": 2875,
+        "infeasible": 125,
+        "no_query_component": 0,
+        "mean": 0.07608040282693893,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 2852,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "fixed",
+      "rows_sha256": "e7a1a94e9fe31a491bffbe525fdeb6b65bc76172a9df08ca3d6ea60cf3ecf6dd",
+      "reference": {
+        "N": 3000,
+        "D": 2852,
+        "K": 101,
+        "D_over_N": {
+          "num": 2852,
+          "den": 3000,
+          "rate": 0.9506666666666667,
+          "wilson95": [
+            0.942324406712057,
+            0.9578562576368491
+          ]
+        },
+        "inclusive": {
+          "num": 101,
+          "den": 2852,
+          "rate": 0.03541374474053296,
+          "wilson95": [
+            0.02923136410722639,
+            0.04284597694576586
+          ]
+        },
+        "finite_only": {
+          "num": 101,
+          "den": 2852,
+          "rate": 0.03541374474053296,
+          "wilson95": [
+            0.02923136410722639,
+            0.04284597694576586
+          ]
+        },
+        "all_joint_infeasible": 106,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 56,
+          "den": 101,
+          "rate": 0.5544554455445545,
+          "wilson95": [
+            0.45729983104573313,
+            0.6476204945938867
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 101,
+          "den": 3000,
+          "rate": 0.033666666666666664,
+          "wilson95": [
+            0.027785326467104215,
+            0.04074074644404979
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "A": {
+        "finite": 2984,
+        "infeasible": 16,
+        "no_query_component": 0,
+        "mean": 0.04625295812529999,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 148,
+        "old_D_exit": 0,
+        "common_D": 2852,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 101,
+        "common_rate_diff": -0.03541374474053296,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.04207647449619842,
+            -0.028832123551894587
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.04207647449619842,
+            -0.028832123551894587
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "sync",
+      "rows_sha256": "50738979b788c5367e93e07eb7c4db487ccfa3e6c19175cc4dbab086509ccd7e",
+      "reference": {
+        "N": 3000,
+        "D": 3000,
+        "K": 42,
+        "D_over_N": {
+          "num": 3000,
+          "den": 3000,
+          "rate": 1.0,
+          "wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "inclusive": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "finite_only": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "all_joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 16,
+          "den": 42,
+          "rate": 0.38095238095238093,
+          "wilson95": [
+            0.24999725763955144,
+            0.5318595973284732
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 42,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 42,
+        "den": 3000,
+        "rate": 0.014,
+        "wilson95": [
+          0.010374225398683868,
+          0.01886881556233297
+        ]
+      },
+      "finite_only": {
+        "num": 42,
+        "den": 3000,
+        "rate": 0.014,
+        "wilson95": [
+          0.010374225398683868,
+          0.01886881556233297
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 16,
+        "den": 42,
+        "rate": 0.38095238095238093,
+        "wilson95": [
+          0.24999725763955144,
+          0.5318595973284732
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 42,
+        "den": 3000,
+        "rate": 0.014,
+        "wilson95": [
+          0.010374225398683868,
+          0.01886881556233297
+        ]
+      },
+      "A": {
+        "finite": 2875,
+        "infeasible": 125,
+        "no_query_component": 0,
+        "mean": 0.07608040282693893,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 3000,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "fixed",
+      "rows_sha256": "8cd3d8d74a4a3fec71dd2d0ce42d28025c84e4b9d243c417f251f3efbe5971cb",
+      "reference": {
+        "N": 3000,
+        "D": 3000,
+        "K": 42,
+        "D_over_N": {
+          "num": 3000,
+          "den": 3000,
+          "rate": 1.0,
+          "wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "inclusive": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "finite_only": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "all_joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 16,
+          "den": 42,
+          "rate": 0.38095238095238093,
+          "wilson95": [
+            0.24999725763955144,
+            0.5318595973284732
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 42,
+          "den": 3000,
+          "rate": 0.014,
+          "wilson95": [
+            0.010374225398683868,
+            0.01886881556233297
+          ]
+        },
+        "A": {
+          "finite": 2875,
+          "infeasible": 125,
+          "no_query_component": 891,
+          "mean": 0.15216080565387785
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "A": {
+        "finite": 2984,
+        "infeasible": 16,
+        "no_query_component": 0,
+        "mean": 0.04625295812529999,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 3000,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 42,
+        "common_rate_diff": -0.014,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.018333333333333333,
+            -0.01
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.018333333333333333,
+            -0.01
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "sync",
+      "rows_sha256": "515fa7bd6307189616d58d35704a8d39039c8fb5cb2da93e027ffd3238d76137",
+      "reference": {
+        "N": 3000,
+        "D": 6,
+        "K": 1,
+        "D_over_N": {
+          "num": 6,
+          "den": 3000,
+          "rate": 0.002,
+          "wilson95": [
+            0.000916930269583324,
+            0.004356803060841335
+          ]
+        },
+        "inclusive": {
+          "num": 1,
+          "den": 6,
+          "rate": 0.16666666666666666,
+          "wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "finite_only": {
+          "num": 1,
+          "den": 6,
+          "rate": 0.16666666666666666,
+          "wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "all_joint_infeasible": 2991,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1.0
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 1,
+          "den": 3000,
+          "rate": 0.0003333333333333333,
+          "wilson95": [
+            5.8843941871566355e-05,
+            0.0018858188843041794
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 6,
+      "K": 1,
+      "D_over_N": {
+        "num": 6,
+        "den": 3000,
+        "rate": 0.002,
+        "wilson95": [
+          0.000916930269583324,
+          0.004356803060841335
+        ]
+      },
+      "inclusive": {
+        "num": 1,
+        "den": 6,
+        "rate": 0.16666666666666666,
+        "wilson95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "finite_only": {
+        "num": 1,
+        "den": 6,
+        "rate": 0.16666666666666666,
+        "wilson95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "all_joint_infeasible": 2991,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 1,
+        "den": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.0018858188843041794
+        ]
+      },
+      "A": {
+        "finite": 2561,
+        "infeasible": 439,
+        "no_query_component": 0,
+        "mean": 0.16261040225578854,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 6,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 1995
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 1995
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "tau": 0.15,
+      "lane": "fixed",
+      "rows_sha256": "e8a594751026101e7e20cc37a19934e2376f70345b29fd0088de3c5d31a3bccb",
+      "reference": {
+        "N": 3000,
+        "D": 6,
+        "K": 1,
+        "D_over_N": {
+          "num": 6,
+          "den": 3000,
+          "rate": 0.002,
+          "wilson95": [
+            0.000916930269583324,
+            0.004356803060841335
+          ]
+        },
+        "inclusive": {
+          "num": 1,
+          "den": 6,
+          "rate": 0.16666666666666666,
+          "wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "finite_only": {
+          "num": 1,
+          "den": 6,
+          "rate": 0.16666666666666666,
+          "wilson95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "all_joint_infeasible": 2991,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1.0
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 1,
+          "den": 3000,
+          "rate": 0.0003333333333333333,
+          "wilson95": [
+            5.8843941871566355e-05,
+            0.0018858188843041794
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 2886,
+      "K": 84,
+      "D_over_N": {
+        "num": 2886,
+        "den": 3000,
+        "rate": 0.962,
+        "wilson95": [
+          0.9545463246765623,
+          0.9682720191012365
+        ]
+      },
+      "inclusive": {
+        "num": 84,
+        "den": 2886,
+        "rate": 0.029106029106029108,
+        "wilson95": [
+          0.023571121694338323,
+          0.03589285280716265
+        ]
+      },
+      "finite_only": {
+        "num": 84,
+        "den": 2886,
+        "rate": 0.029106029106029108,
+        "wilson95": [
+          0.023571121694338323,
+          0.03589285280716265
+        ]
+      },
+      "all_joint_infeasible": 89,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 38,
+        "den": 84,
+        "rate": 0.4523809523809524,
+        "wilson95": [
+          0.3503572014157933,
+          0.5585696298617934
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 84,
+        "den": 3000,
+        "rate": 0.028,
+        "wilson95": [
+          0.022673228760591496,
+          0.03453400443611621
+        ]
+      },
+      "A": {
+        "finite": 2802,
+        "infeasible": 198,
+        "no_query_component": 0,
+        "mean": 0.11872450816376914,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 2880,
+        "old_D_exit": 0,
+        "common_D": 6,
+        "new_events_among_enters": 84,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 1,
+        "common_rate_diff": -0.16666666666666666,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.4767553630752303,
+            0.034237697289331834
+          ],
+          "defined_draws": 1995
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "defined_draws": 1995
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "sync",
+      "rows_sha256": "6383661e93c420fc3380c3f3ad65b146425d1e20fa107a7253676ad3852b2c6f",
+      "reference": {
+        "N": 3000,
+        "D": 166,
+        "K": 18,
+        "D_over_N": {
+          "num": 166,
+          "den": 3000,
+          "rate": 0.05533333333333333,
+          "wilson95": [
+            0.04770621606483646,
+            0.06409777340155344
+          ]
+        },
+        "inclusive": {
+          "num": 18,
+          "den": 166,
+          "rate": 0.10843373493975904,
+          "wilson95": [
+            0.06969768908106336,
+            0.1648826018404586
+          ]
+        },
+        "finite_only": {
+          "num": 18,
+          "den": 166,
+          "rate": 0.10843373493975904,
+          "wilson95": [
+            0.06969768908106336,
+            0.1648826018404586
+          ]
+        },
+        "all_joint_infeasible": 2813,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 7,
+          "den": 18,
+          "rate": 0.3888888888888889,
+          "wilson95": [
+            0.2030524657216362,
+            0.613809583977621
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 18,
+          "den": 3000,
+          "rate": 0.006,
+          "wilson95": [
+            0.003798702829958543,
+            0.00946479971066351
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 166,
+      "K": 18,
+      "D_over_N": {
+        "num": 166,
+        "den": 3000,
+        "rate": 0.05533333333333333,
+        "wilson95": [
+          0.04770621606483646,
+          0.06409777340155344
+        ]
+      },
+      "inclusive": {
+        "num": 18,
+        "den": 166,
+        "rate": 0.10843373493975904,
+        "wilson95": [
+          0.06969768908106336,
+          0.1648826018404586
+        ]
+      },
+      "finite_only": {
+        "num": 18,
+        "den": 166,
+        "rate": 0.10843373493975904,
+        "wilson95": [
+          0.06969768908106336,
+          0.1648826018404586
+        ]
+      },
+      "all_joint_infeasible": 2813,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 7,
+        "den": 18,
+        "rate": 0.3888888888888889,
+        "wilson95": [
+          0.2030524657216362,
+          0.613809583977621
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 18,
+        "den": 3000,
+        "rate": 0.006,
+        "wilson95": [
+          0.003798702829958543,
+          0.00946479971066351
+        ]
+      },
+      "A": {
+        "finite": 2561,
+        "infeasible": 439,
+        "no_query_component": 0,
+        "mean": 0.16261040225578854,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 166,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "tau": 0.2,
+      "lane": "fixed",
+      "rows_sha256": "694a9a9a8048b5aa3d6fc76d8d0c8fbd43d45675b10e053a1adcbe02dd84bad6",
+      "reference": {
+        "N": 3000,
+        "D": 166,
+        "K": 18,
+        "D_over_N": {
+          "num": 166,
+          "den": 3000,
+          "rate": 0.05533333333333333,
+          "wilson95": [
+            0.04770621606483646,
+            0.06409777340155344
+          ]
+        },
+        "inclusive": {
+          "num": 18,
+          "den": 166,
+          "rate": 0.10843373493975904,
+          "wilson95": [
+            0.06969768908106336,
+            0.1648826018404586
+          ]
+        },
+        "finite_only": {
+          "num": 18,
+          "den": 166,
+          "rate": 0.10843373493975904,
+          "wilson95": [
+            0.06969768908106336,
+            0.1648826018404586
+          ]
+        },
+        "all_joint_infeasible": 2813,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 7,
+          "den": 18,
+          "rate": 0.3888888888888889,
+          "wilson95": [
+            0.2030524657216362,
+            0.613809583977621
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 18,
+          "den": 3000,
+          "rate": 0.006,
+          "wilson95": [
+            0.003798702829958543,
+            0.00946479971066351
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 32,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 32,
+        "den": 3000,
+        "rate": 0.010666666666666666,
+        "wilson95": [
+          0.007565902880806795,
+          0.015018997071712215
+        ]
+      },
+      "finite_only": {
+        "num": 32,
+        "den": 3000,
+        "rate": 0.010666666666666666,
+        "wilson95": [
+          0.007565902880806795,
+          0.015018997071712215
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 9,
+        "den": 32,
+        "rate": 0.28125,
+        "wilson95": [
+          0.15564580497742764,
+          0.45374509425916565
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 32,
+        "den": 3000,
+        "rate": 0.010666666666666666,
+        "wilson95": [
+          0.007565902880806795,
+          0.015018997071712215
+        ]
+      },
+      "A": {
+        "finite": 2802,
+        "infeasible": 198,
+        "no_query_component": 0,
+        "mean": 0.11872450816376914,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 2834,
+        "old_D_exit": 0,
+        "common_D": 166,
+        "new_events_among_enters": 32,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 18,
+        "common_rate_diff": -0.10843373493975904,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.14849814814814813,
+            -0.05171092616303885
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.16,
+            -0.0625
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "sync",
+      "rows_sha256": "4cda1f431551483592a9322b032b045156260b61d73fd168c03b543458825069",
+      "reference": {
+        "N": 3000,
+        "D": 2188,
+        "K": 182,
+        "D_over_N": {
+          "num": 2188,
+          "den": 3000,
+          "rate": 0.7293333333333333,
+          "wilson95": [
+            0.7131485841027426,
+            0.7449315172819079
+          ]
+        },
+        "inclusive": {
+          "num": 182,
+          "den": 2188,
+          "rate": 0.08318098720292505,
+          "wilson95": [
+            0.07232740178380877,
+            0.0954956208807086
+          ]
+        },
+        "finite_only": {
+          "num": 182,
+          "den": 2188,
+          "rate": 0.08318098720292505,
+          "wilson95": [
+            0.07232740178380877,
+            0.0954956208807086
+          ]
+        },
+        "all_joint_infeasible": 749,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 58,
+          "den": 182,
+          "rate": 0.31868131868131866,
+          "wilson95": [
+            0.25533140413565536,
+            0.38952717360679034
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 182,
+          "den": 3000,
+          "rate": 0.06066666666666667,
+          "wilson95": [
+            0.052673250511886385,
+            0.06978376456810004
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 2188,
+      "K": 182,
+      "D_over_N": {
+        "num": 2188,
+        "den": 3000,
+        "rate": 0.7293333333333333,
+        "wilson95": [
+          0.7131485841027426,
+          0.7449315172819079
+        ]
+      },
+      "inclusive": {
+        "num": 182,
+        "den": 2188,
+        "rate": 0.08318098720292505,
+        "wilson95": [
+          0.07232740178380877,
+          0.0954956208807086
+        ]
+      },
+      "finite_only": {
+        "num": 182,
+        "den": 2188,
+        "rate": 0.08318098720292505,
+        "wilson95": [
+          0.07232740178380877,
+          0.0954956208807086
+        ]
+      },
+      "all_joint_infeasible": 749,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 58,
+        "den": 182,
+        "rate": 0.31868131868131866,
+        "wilson95": [
+          0.25533140413565536,
+          0.38952717360679034
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 182,
+        "den": 3000,
+        "rate": 0.06066666666666667,
+        "wilson95": [
+          0.052673250511886385,
+          0.06978376456810004
+        ]
+      },
+      "A": {
+        "finite": 2561,
+        "infeasible": 439,
+        "no_query_component": 0,
+        "mean": 0.16261040225578854,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "common_D": 2188,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 0,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        }
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "tau": 0.3,
+      "lane": "fixed",
+      "rows_sha256": "89a64531222922ece05a4f4860b06015e8e23da7ee17727c02981844e8a25e16",
+      "reference": {
+        "N": 3000,
+        "D": 2188,
+        "K": 182,
+        "D_over_N": {
+          "num": 2188,
+          "den": 3000,
+          "rate": 0.7293333333333333,
+          "wilson95": [
+            0.7131485841027426,
+            0.7449315172819079
+          ]
+        },
+        "inclusive": {
+          "num": 182,
+          "den": 2188,
+          "rate": 0.08318098720292505,
+          "wilson95": [
+            0.07232740178380877,
+            0.0954956208807086
+          ]
+        },
+        "finite_only": {
+          "num": 182,
+          "den": 2188,
+          "rate": 0.08318098720292505,
+          "wilson95": [
+            0.07232740178380877,
+            0.0954956208807086
+          ]
+        },
+        "all_joint_infeasible": 749,
+        "conditional_joint_infeasible": 0,
+        "uncertain": 0,
+        "antichain_share_of_K": {
+          "num": 58,
+          "den": 182,
+          "rate": 0.31868131868131866,
+          "wilson95": [
+            0.25533140413565536,
+            0.38952717360679034
+          ]
+        },
+        "statuses": {
+          "evaluated": 3000
+        },
+        "K_over_N": {
+          "num": 182,
+          "den": 3000,
+          "rate": 0.06066666666666667,
+          "wilson95": [
+            0.052673250511886385,
+            0.06978376456810004
+          ]
+        },
+        "A": {
+          "finite": 2561,
+          "infeasible": 439,
+          "no_query_component": 256,
+          "mean": 0.3252208045115771
+        }
+      },
+      "N": 3000,
+      "D": 3000,
+      "K": 1,
+      "D_over_N": {
+        "num": 3000,
+        "den": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "inclusive": {
+        "num": 1,
+        "den": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.0018858188843041794
+        ]
+      },
+      "finite_only": {
+        "num": 1,
+        "den": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.0018858188843041794
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 1,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      "statuses": {
+        "evaluated": 3000
+      },
+      "K_over_N": {
+        "num": 1,
+        "den": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.0018858188843041794
+        ]
+      },
+      "A": {
+        "finite": 2802,
+        "infeasible": 198,
+        "no_query_component": 0,
+        "mean": 0.11872450816376914,
+        "units": "physical scores"
+      },
+      "paired": {
+        "new_D_enter": 812,
+        "old_D_exit": 0,
+        "common_D": 2188,
+        "new_events_among_enters": 1,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 182,
+        "common_rate_diff": -0.08318098720292505,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.09453201872568183,
+            -0.07109288664363102
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.09478060276155072,
+            -0.07146128658765305
+          ],
+          "defined_draws": 2000
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "267ad80e8aa2859a",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "d9108c89459d208e",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.23207351565361023
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.11603675782680511
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "7044752744573b2d",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.11622836589813235
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.05811418294906612
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "1514e76904b19edf",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "546d5eead591a375",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "707d4314a6dd3a42",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "be6ee2581a6c1dfb",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "sync",
+      "id": "55f4d5d8e108fb5b",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "d8b720cb880cbcf3",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "3f2e94abf31dfc92",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "c137299ecafa1781",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "8eb0781dc8a0c733",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "40e21c7b1d1f15c3",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "c7f73a6f88a0c76b",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "972845af24d47604",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 0,
+      "lane": "fixed",
+      "id": "2722015316635d05",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "b32d3c8d149cc1ef",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "1e1ccf658a89347e",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.22204155921936042
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.11102077960968015
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "1655cdcc107c3f6e",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.16241247653961188
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.08120623826980589
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "c8d422cef78d2c31",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "6e38935a10c37c78",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "2722015316635d05",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "99eb96a4b9398182",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "sync",
+      "id": "4063712c09824ce7",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "9c256b63cdc6ad2f",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "e4a934834d2bba41",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "c7f73a6f88a0c76b",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "e797849fdd95fa85",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "462763091a23ce49",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "c137299ecafa1781",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "a10ea74b5eb3c47d",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 1,
+      "lane": "fixed",
+      "id": "199ee53077579039",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "65e2a1fdacf3ecfd",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "3e5f7dc48d210ad0",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.3215064018964767
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.1607532009482383
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "e1d2aa04889492be",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.009037590026855447
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.004518795013427668
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "e93c118bc8db4761",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "5aa831ae833d809c",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "4063712c09824ce7",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "964301aa6ffb97c0",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "sync",
+      "id": "b27d8e0422c57a62",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "f40567bb98ad86df",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "462763091a23ce49",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "b9ceec7c40d53dd6",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "a8b38dca0d1c1857",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "d97b6ab8ed084f0a",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "1519b2618048f525",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "a6a7dcf14dd9f0f1",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "vit",
+      "t": 2,
+      "lane": "fixed",
+      "id": "b4fb007b455e5c08",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "c4f2acac4915db05",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "ad27ffb6f9f8b244",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.16420555114746094
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.08210277557373047
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "66235d2030328e03",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.1180659830570221
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.05903299152851105
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "dd06af30e45e4b19",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "d78327b60af44835",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "125fd09ae6bccf6a",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "d7e5b540e4d75e30",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "sync",
+      "id": "8e823edbec198781",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "7efe316eff8c93b1",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "610db2c1b40b4c60",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "f78d56da46cbfb2e",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "20142f0c6e099e10",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "b6f6668ab9204fe8",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "bd24922f1aff6df7",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "9dc6f189c4846719",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 0,
+      "lane": "fixed",
+      "id": "ff8f37816b246ed0",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "30bb036c85129c7d",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "5062a3ff888a580a",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.2249255001544953
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.1124627500772476
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "ac7668dafcb1ac70",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.019774210453033514
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.009887105226516701
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "83f3f5f1b4864969",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "d9e9a8b9befb3f51",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "99eb96a4b9398182",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "39ac902464cb01bc",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "sync",
+      "id": "c6249d94f4b8fc0b",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "64da2fa4d9b03518",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "b6f6668ab9204fe8",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "d52f68ba4a1d8bdd",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "f50b6f56b5e4c7c5",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "e763944fedb789eb",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "83f3f5f1b4864969",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "09b816e73dbcbba5",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 1,
+      "lane": "fixed",
+      "id": "a1084636fff41d83",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "509704d36b6b5a55",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "cc5d543c9ee8fe76",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.05640638470649717
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.02820319235324853
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "ff8f37816b246ed0",
+      "L0": 2,
+      "expected": 2,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.14676864147186275
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.07338432073593126
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "a9509675df40c62d",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "89baccb76b4fefa0",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "ccd11c659fca9f82",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "99eb96a4b9398182",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "sync",
+      "id": "bd24922f1aff6df7",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "20f80bc3e72c50f6",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "34c25b0c6f2d0465",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "59cb532b71252ece",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "e4fdaa5a88aea356",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "c8524ad27fddebe7",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "c5eff494de198bdc",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "b8cfa251129116e8",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "rn50",
+      "t": 2,
+      "lane": "fixed",
+      "id": "b2f162197c3a7339",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "a75edc99062d2500",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "8ee0b8bc21c0feb4",
+      "L0": 2,
+      "expected": 2,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.20835466980934148
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.10417733490467063
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "ea2677076ae13edf",
+      "L0": 3,
+      "expected": 3,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.5336896121501923
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.2668448060750961
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "ee839b00acc539e9",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "f714cc54ceb1370f",
+      "L0": null,
+      "expected": null
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "df95828824c71f80",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "2c3e71560885e972",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "sync",
+      "id": "87a0a8e04ef0eb38",
+      "L0": null,
+      "expected": null
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "26d71e58792aa12c",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "37b88d730e1ec522",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "62bb93bbd270dd9a",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "125fd09ae6bccf6a",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "e0ff173672ca0123",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "6a252eea451c587a",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "4063712c09824ce7",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 0,
+      "lane": "fixed",
+      "id": "d8e0ce53ccd85916",
+      "L0": null,
+      "expected": null
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "ca4198a51b872900",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "9c39c599bf88abd9",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.48709612488746645
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.24354806244373317
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "877669a0f12d0b32",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.14081009626388552
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0704050481319427
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "a37ef652b5a253ba",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "8ee0b8bc21c0feb4",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "ea50311b6182d861",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "4012809f56542574",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "sync",
+      "id": "580352b9c03e95ed",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "af4596cc8f3c70c6",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "a6a33aa130b1e9a7",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "c3660228523f4c17",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "89af7225e6128c61",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "dc797187653cb70b",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "be82f74b497d6999",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "7dbd38a75c5962bd",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 1,
+      "lane": "fixed",
+      "id": "71bd69b6f3fad68f",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "1519b2618048f525",
+      "L0": 0,
+      "expected": 0,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.0
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "affa29687ab61599",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.41242848336696625
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.20621424168348312
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "f5cbea4be1324eb9",
+      "L0": 1,
+      "expected": 1,
+      "lp": {
+        "source": {
+          "status": 0,
+          "objective": 0.18767575323581698
+        },
+        "synchronized": {
+          "status": 0,
+          "objective": 0.09383787661790832
+        },
+        "source_thresholds": [
+          0.15,
+          0.3
+        ],
+        "synchronized_thresholds": [
+          0.075,
+          0.15
+        ]
+      }
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "e0ff173672ca0123",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "709ec67ac4a83a2b",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "27bde9187110c056",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "55af0de29fd443c3",
+      "L0": 3,
+      "expected": 3
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "sync",
+      "id": "6a252eea451c587a",
+      "L0": 4,
+      "expected": 4
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "ed523292cd775236",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "c8c26dcc1d9f6052",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "f2887889e87d716a",
+      "L0": 2,
+      "expected": 2
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "6a2aafa99d245b1b",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "8f0cacb384f8aa24",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "f98e23895593ab01",
+      "L0": 0,
+      "expected": 0
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "28fadd61faf8c848",
+      "L0": 1,
+      "expected": 1
+    },
+    {
+      "model": "siglip",
+      "t": 2,
+      "lane": "fixed",
+      "id": "b8a969f67bcf09a3",
+      "L0": 0,
+      "expected": 0
+    }
+  ],
+  "failures": [],
+  "seconds": 17.809506400008104
+}

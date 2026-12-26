@@ -1,0 +1,28 @@
+AST original 16: direct Kaldi max difference 0; NumPy zero mel bins [3]
+Selected non-musical pools: {'analysis': 3248, 'fit': 1186}
+AST fit: 16/100, 0 exclusions since candidate lock, 20.1s
+AST fit: 32/100, 0 exclusions since candidate lock, 20.7s
+AST fit: 48/100, 0 exclusions since candidate lock, 21.2s
+AST fit: 64/100, 0 exclusions since candidate lock, 21.8s
+AST fit: 80/100, 0 exclusions since candidate lock, 49.9s
+AST fit: 95/100, 1 exclusions since candidate lock, 85.4s
+AST fit: 100/100, 1 exclusions since candidate lock, 100.9s
+AST analysis: 16/300, 1 exclusions since candidate lock, 135.0s
+AST analysis: 32/300, 1 exclusions since candidate lock, 170.8s
+AST analysis: 48/300, 1 exclusions since candidate lock, 203.5s
+AST analysis: 64/300, 1 exclusions since candidate lock, 233.6s
+AST analysis: 80/300, 1 exclusions since candidate lock, 268.2s
+AST analysis: 96/300, 1 exclusions since candidate lock, 302.0s
+AST analysis: 112/300, 1 exclusions since candidate lock, 332.5s
+AST analysis: 128/300, 1 exclusions since candidate lock, 363.3s
+AST analysis: 144/300, 1 exclusions since candidate lock, 393.9s
+AST analysis: 160/300, 1 exclusions since candidate lock, 428.4s
+AST analysis: 176/300, 1 exclusions since candidate lock, 464.6s
+AST analysis: 192/300, 1 exclusions since candidate lock, 497.3s
+AST analysis: 208/300, 1 exclusions since candidate lock, 530.4s
+AST analysis: 223/300, 2 exclusions since candidate lock, 562.4s
+AST analysis: 239/300, 2 exclusions since candidate lock, 594.9s
+AST analysis: 255/300, 2 exclusions since candidate lock, 645.9s
+AST analysis: 271/300, 2 exclusions since candidate lock, 679.4s
+AST analysis: 287/300, 2 exclusions since candidate lock, 710.6s
+AST analysis: 300/300, 2 exclusions since candidate lock, 740.7s

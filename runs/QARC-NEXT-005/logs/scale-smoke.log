@@ -1,0 +1,9 @@
+affine vit tau=.15: 16 images, 0 unresolved mismatches
+affine vit tau=.20: 16 images, 0 unresolved mismatches
+affine vit tau=.30: 16 images, 0 unresolved mismatches
+affine rn50 tau=.15: 16 images, 0 unresolved mismatches
+affine rn50 tau=.20: 16 images, 0 unresolved mismatches
+affine rn50 tau=.30: 16 images, 0 unresolved mismatches
+affine siglip tau=.15: 16 images, 0 unresolved mismatches
+affine siglip tau=.20: 16 images, 0 unresolved mismatches
+affine siglip tau=.30: 16 images, 0 unresolved mismatches

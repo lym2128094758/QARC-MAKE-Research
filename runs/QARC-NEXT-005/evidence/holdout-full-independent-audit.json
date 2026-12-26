@@ -1,0 +1,24 @@
+{
+  "original_images": 3000,
+  "new_images": 4000,
+  "exact_conflicts": 0,
+  "near_hash_conflicts": 0,
+  "pair_comparisons": 19998000,
+  "labels": {
+    "test": {
+      "known_cells": 15461,
+      "positive_cells": 10186,
+      "negative_cells": 5275,
+      "conflicts": 0,
+      "annotation_sha256": "2b8d32a3483b7900705b81ddad13945a3f9209b4f38004a3026115a3dce2738d"
+    },
+    "validation": {
+      "known_cells": 5045,
+      "positive_cells": 3403,
+      "negative_cells": 1642,
+      "conflicts": 0,
+      "annotation_sha256": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77"
+    }
+  },
+  "models_run_on_holdout": 0
+}

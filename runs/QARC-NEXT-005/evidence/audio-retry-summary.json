@@ -1,0 +1,2764 @@
+{
+  "fit": 100,
+  "analysis": 300,
+  "fit_mean": -8.772291688754049,
+  "fit_std": 1.9472812976378158,
+  "cells": [
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 282,
+      "K": 0,
+      "D_over_N": {
+        "num": 282,
+        "den": 300,
+        "rate": 0.94,
+        "wilson95": [
+          0.9071605548470915,
+          0.9617136304753079
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 282,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013439124039399194
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 282,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013439124039399194
+        ]
+      },
+      "all_joint_infeasible": 18,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 282,
+      "K": 0,
+      "D_over_N": {
+        "num": 282,
+        "den": 300,
+        "rate": 0.94,
+        "wilson95": [
+          0.9071605548470915,
+          0.9617136304753079
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 282,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013439124039399194
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 282,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013439124039399194
+        ]
+      },
+      "all_joint_infeasible": 18,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 288,
+      "K": 0,
+      "D_over_N": {
+        "num": 288,
+        "den": 300,
+        "rate": 0.96,
+        "wilson95": [
+          0.9313957879613599,
+          0.9769726785120576
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 288,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013162827640106806
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 288,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013162827640106806
+        ]
+      },
+      "all_joint_infeasible": 12,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 288,
+      "K": 0,
+      "D_over_N": {
+        "num": 288,
+        "den": 300,
+        "rate": 0.96,
+        "wilson95": [
+          0.9313957879613599,
+          0.9769726785120576
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 288,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013162827640106806
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 288,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.013162827640106806
+        ]
+      },
+      "all_joint_infeasible": 12,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 296,
+      "K": 0,
+      "D_over_N": {
+        "num": 296,
+        "den": 300,
+        "rate": 0.9866666666666667,
+        "wilson95": [
+          0.9662244697474675,
+          0.9948030382606411
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 296,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012811633307158257
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 296,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012811633307158257
+        ]
+      },
+      "all_joint_infeasible": 4,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 296,
+      "K": 0,
+      "D_over_N": {
+        "num": 296,
+        "den": 300,
+        "rate": 0.9866666666666667,
+        "wilson95": [
+          0.9662244697474675,
+          0.9948030382606411
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 296,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012811633307158257
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 296,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012811633307158257
+        ]
+      },
+      "all_joint_infeasible": 4,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 18,
+        "mean": 0.09901037646145507
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 253,
+      "K": 5,
+      "D_over_N": {
+        "num": 253,
+        "den": 300,
+        "rate": 0.8433333333333334,
+        "wilson95": [
+          0.7978919765479306,
+          0.8800931832112144
+        ]
+      },
+      "inclusive": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "finite_only": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 5,
+        "den": 300,
+        "rate": 0.016666666666666666,
+        "wilson95": [
+          0.00713947735063333,
+          0.0384153948330945
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 253,
+      "K": 5,
+      "D_over_N": {
+        "num": 253,
+        "den": 300,
+        "rate": 0.8433333333333334,
+        "wilson95": [
+          0.7978919765479306,
+          0.8800931832112144
+        ]
+      },
+      "inclusive": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "finite_only": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 5,
+        "den": 300,
+        "rate": 0.016666666666666666,
+        "wilson95": [
+          0.00713947735063333,
+          0.0384153948330945
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 262,
+      "K": 6,
+      "D_over_N": {
+        "num": 262,
+        "den": 300,
+        "rate": 0.8733333333333333,
+        "wilson95": [
+          0.8309188299507383,
+          0.9063077515349339
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 262,
+      "K": 6,
+      "D_over_N": {
+        "num": 262,
+        "den": 300,
+        "rate": 0.8733333333333333,
+        "wilson95": [
+          0.8309188299507383,
+          0.9063077515349339
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 281,
+      "K": 6,
+      "D_over_N": {
+        "num": 281,
+        "den": 300,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9032086875144784,
+          0.9590831176160847
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 281,
+        "rate": 0.021352313167259787,
+        "wilson95": [
+          0.009821824876703137,
+          0.0457931789443039
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 281,
+        "rate": 0.021352313167259787,
+        "wilson95": [
+          0.009821824876703137,
+          0.0457931789443039
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 281,
+      "K": 6,
+      "D_over_N": {
+        "num": 281,
+        "den": 300,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9032086875144784,
+          0.9590831176160847
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 281,
+        "rate": 0.021352313167259787,
+        "wilson95": [
+          0.009821824876703137,
+          0.0457931789443039
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 281,
+        "rate": 0.021352313167259787,
+        "wilson95": [
+          0.009821824876703137,
+          0.0457931789443039
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 252,
+        "infeasible": 48,
+        "no_query_component": 1,
+        "mean": 0.0632247064912939
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 253,
+      "K": 5,
+      "D_over_N": {
+        "num": 253,
+        "den": 300,
+        "rate": 0.8433333333333334,
+        "wilson95": [
+          0.7978919765479306,
+          0.8800931832112144
+        ]
+      },
+      "inclusive": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "finite_only": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 5,
+        "den": 300,
+        "rate": 0.016666666666666666,
+        "wilson95": [
+          0.00713947735063333,
+          0.0384153948330945
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 253,
+      "K": 5,
+      "D_over_N": {
+        "num": 253,
+        "den": 300,
+        "rate": 0.8433333333333334,
+        "wilson95": [
+          0.7978919765479306,
+          0.8800931832112144
+        ]
+      },
+      "inclusive": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "finite_only": {
+        "num": 5,
+        "den": 253,
+        "rate": 0.019762845849802372,
+        "wilson95": [
+          0.008470327744301023,
+          0.045420733629700547
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 5,
+        "den": 300,
+        "rate": 0.016666666666666666,
+        "wilson95": [
+          0.00713947735063333,
+          0.0384153948330945
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 262,
+      "K": 6,
+      "D_over_N": {
+        "num": 262,
+        "den": 300,
+        "rate": 0.8733333333333333,
+        "wilson95": [
+          0.8309188299507383,
+          0.9063077515349339
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 262,
+      "K": 6,
+      "D_over_N": {
+        "num": 262,
+        "den": 300,
+        "rate": 0.8733333333333333,
+        "wilson95": [
+          0.8309188299507383,
+          0.9063077515349339
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 262,
+        "rate": 0.022900763358778626,
+        "wilson95": [
+          0.010536909381496963,
+          0.049052963811980134
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 6,
+        "rate": 0.0,
+        "wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 281,
+      "K": 9,
+      "D_over_N": {
+        "num": 281,
+        "den": 300,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9032086875144784,
+          0.9590831176160847
+        ]
+      },
+      "inclusive": {
+        "num": 9,
+        "den": 281,
+        "rate": 0.03202846975088968,
+        "wilson95": [
+          0.016940085783561033,
+          0.05973926739459827
+        ]
+      },
+      "finite_only": {
+        "num": 9,
+        "den": 281,
+        "rate": 0.03202846975088968,
+        "wilson95": [
+          0.016940085783561033,
+          0.05973926739459827
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 9,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2991450484195441
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 9,
+        "den": 300,
+        "rate": 0.03,
+        "wilson95": [
+          0.01586185380943231,
+          0.05602253914164096
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 281,
+      "K": 9,
+      "D_over_N": {
+        "num": 281,
+        "den": 300,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9032086875144784,
+          0.9590831176160847
+        ]
+      },
+      "inclusive": {
+        "num": 9,
+        "den": 281,
+        "rate": 0.03202846975088968,
+        "wilson95": [
+          0.016940085783561033,
+          0.05973926739459827
+        ]
+      },
+      "finite_only": {
+        "num": 9,
+        "den": 281,
+        "rate": 0.03202846975088968,
+        "wilson95": [
+          0.016940085783561033,
+          0.05973926739459827
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 9,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2991450484195441
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 9,
+        "den": 300,
+        "rate": 0.03,
+        "wilson95": [
+          0.01586185380943231,
+          0.05602253914164096
+        ]
+      },
+      "A": {
+        "finite": 231,
+        "infeasible": 69,
+        "no_query_component": 0,
+        "mean": 0.046431822224862966
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 146,
+      "K": 0,
+      "D_over_N": {
+        "num": 146,
+        "den": 300,
+        "rate": 0.4866666666666667,
+        "wilson95": [
+          0.43063449599449377,
+          0.5430359832381607
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 146,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.025636822084673896
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 146,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.025636822084673896
+        ]
+      },
+      "all_joint_infeasible": 154,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 146,
+      "K": 0,
+      "D_over_N": {
+        "num": 146,
+        "den": 300,
+        "rate": 0.4866666666666667,
+        "wilson95": [
+          0.43063449599449377,
+          0.5430359832381607
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 146,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.025636822084673896
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 146,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.025636822084673896
+        ]
+      },
+      "all_joint_infeasible": 154,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 246,
+      "K": 0,
+      "D_over_N": {
+        "num": 246,
+        "den": 300,
+        "rate": 0.82,
+        "wilson95": [
+          0.7725668011129554,
+          0.859341697303335
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 246,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.015375585936884312
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 246,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.015375585936884312
+        ]
+      },
+      "all_joint_infeasible": 54,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 246,
+      "K": 0,
+      "D_over_N": {
+        "num": 246,
+        "den": 300,
+        "rate": 0.82,
+        "wilson95": [
+          0.7725668011129554,
+          0.859341697303335
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 246,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.015375585936884312
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 246,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.015375585936884312
+        ]
+      },
+      "all_joint_infeasible": 54,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 299,
+      "K": 0,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 299,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012684719046240528
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 299,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012684719046240528
+        ]
+      },
+      "all_joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 299,
+      "K": 0,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 0,
+        "den": 299,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012684719046240528
+        ]
+      },
+      "finite_only": {
+        "num": 0,
+        "den": 299,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012684719046240528
+        ]
+      },
+      "all_joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 0,
+        "den": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 0,
+        "den": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "A": {
+        "finite": 300,
+        "infeasible": 0,
+        "no_query_component": 251,
+        "mean": 0.1674889885606799
+      },
+      "query_positive_rows": 147,
+      "query_positive_cells": 147
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 143,
+      "K": 3,
+      "D_over_N": {
+        "num": 143,
+        "den": 300,
+        "rate": 0.4766666666666667,
+        "wilson95": [
+          0.42080166187431245,
+          0.533121676782833
+        ]
+      },
+      "inclusive": {
+        "num": 3,
+        "den": 143,
+        "rate": 0.02097902097902098,
+        "wilson95": [
+          0.007160017221554262,
+          0.05986096513405814
+        ]
+      },
+      "finite_only": {
+        "num": 3,
+        "den": 143,
+        "rate": 0.02097902097902098,
+        "wilson95": [
+          0.007160017221554262,
+          0.05986096513405814
+        ]
+      },
+      "all_joint_infeasible": 142,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 3,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 3,
+        "den": 300,
+        "rate": 0.01,
+        "wilson95": [
+          0.003406618437715286,
+          0.02898349336233983
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 143,
+      "K": 3,
+      "D_over_N": {
+        "num": 143,
+        "den": 300,
+        "rate": 0.4766666666666667,
+        "wilson95": [
+          0.42080166187431245,
+          0.533121676782833
+        ]
+      },
+      "inclusive": {
+        "num": 3,
+        "den": 143,
+        "rate": 0.02097902097902098,
+        "wilson95": [
+          0.007160017221554262,
+          0.05986096513405814
+        ]
+      },
+      "finite_only": {
+        "num": 3,
+        "den": 143,
+        "rate": 0.02097902097902098,
+        "wilson95": [
+          0.007160017221554262,
+          0.05986096513405814
+        ]
+      },
+      "all_joint_infeasible": 142,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 3,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 3,
+        "den": 300,
+        "rate": 0.01,
+        "wilson95": [
+          0.003406618437715286,
+          0.02898349336233983
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 241,
+      "K": 2,
+      "D_over_N": {
+        "num": 241,
+        "den": 300,
+        "rate": 0.8033333333333333,
+        "wilson95": [
+          0.7546412316550143,
+          0.8443553658020945
+        ]
+      },
+      "inclusive": {
+        "num": 2,
+        "den": 241,
+        "rate": 0.008298755186721992,
+        "wilson95": [
+          0.0022787759771462236,
+          0.02974790307657032
+        ]
+      },
+      "finite_only": {
+        "num": 2,
+        "den": 241,
+        "rate": 0.008298755186721992,
+        "wilson95": [
+          0.0022787759771462236,
+          0.02974790307657032
+        ]
+      },
+      "all_joint_infeasible": 40,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 2,
+        "den": 300,
+        "rate": 0.006666666666666667,
+        "wilson95": [
+          0.0018301483579117855,
+          0.023977583250306973
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 241,
+      "K": 2,
+      "D_over_N": {
+        "num": 241,
+        "den": 300,
+        "rate": 0.8033333333333333,
+        "wilson95": [
+          0.7546412316550143,
+          0.8443553658020945
+        ]
+      },
+      "inclusive": {
+        "num": 2,
+        "den": 241,
+        "rate": 0.008298755186721992,
+        "wilson95": [
+          0.0022787759771462236,
+          0.02974790307657032
+        ]
+      },
+      "finite_only": {
+        "num": 2,
+        "den": 241,
+        "rate": 0.008298755186721992,
+        "wilson95": [
+          0.0022787759771462236,
+          0.02974790307657032
+        ]
+      },
+      "all_joint_infeasible": 40,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 1,
+        "den": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 2,
+        "den": 300,
+        "rate": 0.006666666666666667,
+        "wilson95": [
+          0.0018301483579117855,
+          0.023977583250306973
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 299,
+      "K": 6,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 299,
+        "rate": 0.020066889632107024,
+        "wilson95": [
+          0.009228499237647788,
+          0.0430809133585764
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 299,
+        "rate": 0.020066889632107024,
+        "wilson95": [
+          0.009228499237647788,
+          0.0430809133585764
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 2,
+        "den": 6,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.09677141110578041,
+          0.700006684861608
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 299,
+      "K": 6,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 299,
+        "rate": 0.020066889632107024,
+        "wilson95": [
+          0.009228499237647788,
+          0.0430809133585764
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 299,
+        "rate": 0.020066889632107024,
+        "wilson95": [
+          0.009228499237647788,
+          0.0430809133585764
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 2,
+        "den": 6,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.09677141110578041,
+          0.700006684861608
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "A": {
+        "finite": 297,
+        "infeasible": 3,
+        "no_query_component": 193,
+        "mean": 0.1920317829926848
+      },
+      "query_positive_rows": 219,
+      "query_positive_cells": 373
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 0,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 143,
+      "K": 10,
+      "D_over_N": {
+        "num": 143,
+        "den": 300,
+        "rate": 0.4766666666666667,
+        "wilson95": [
+          0.42080166187431245,
+          0.533121676782833
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 143,
+        "rate": 0.06993006993006994,
+        "wilson95": [
+          0.038425096602856826,
+          0.12393680726386087
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 143,
+        "rate": 0.06993006993006994,
+        "wilson95": [
+          0.038425096602856826,
+          0.12393680726386087
+        ]
+      },
+      "all_joint_infeasible": 132,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 2,
+        "den": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.05668215145437519,
+          0.5098375284633583
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 0,
+      "track": "own",
+      "N": 300,
+      "D": 143,
+      "K": 10,
+      "D_over_N": {
+        "num": 143,
+        "den": 300,
+        "rate": 0.4766666666666667,
+        "wilson95": [
+          0.42080166187431245,
+          0.533121676782833
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 143,
+        "rate": 0.06993006993006994,
+        "wilson95": [
+          0.038425096602856826,
+          0.12393680726386087
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 143,
+        "rate": 0.06993006993006994,
+        "wilson95": [
+          0.038425096602856826,
+          0.12393680726386087
+        ]
+      },
+      "all_joint_infeasible": 132,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 2,
+        "den": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.05668215145437519,
+          0.5098375284633583
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 241,
+      "K": 13,
+      "D_over_N": {
+        "num": 241,
+        "den": 300,
+        "rate": 0.8033333333333333,
+        "wilson95": [
+          0.7546412316550143,
+          0.8443553658020945
+        ]
+      },
+      "inclusive": {
+        "num": 13,
+        "den": 241,
+        "rate": 0.05394190871369295,
+        "wilson95": [
+          0.031791584658938735,
+          0.0900891579425341
+        ]
+      },
+      "finite_only": {
+        "num": 13,
+        "den": 241,
+        "rate": 0.05394190871369295,
+        "wilson95": [
+          0.031791584658938735,
+          0.0900891579425341
+        ]
+      },
+      "all_joint_infeasible": 34,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 4,
+        "den": 13,
+        "rate": 0.3076923076923077,
+        "wilson95": [
+          0.12680703655710515,
+          0.5763065681945096
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 13,
+        "den": 300,
+        "rate": 0.043333333333333335,
+        "wilson95": [
+          0.025496448084407246,
+          0.07271746563401146
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1,
+      "track": "own",
+      "N": 300,
+      "D": 241,
+      "K": 13,
+      "D_over_N": {
+        "num": 241,
+        "den": 300,
+        "rate": 0.8033333333333333,
+        "wilson95": [
+          0.7546412316550143,
+          0.8443553658020945
+        ]
+      },
+      "inclusive": {
+        "num": 13,
+        "den": 241,
+        "rate": 0.05394190871369295,
+        "wilson95": [
+          0.031791584658938735,
+          0.0900891579425341
+        ]
+      },
+      "finite_only": {
+        "num": 13,
+        "den": 241,
+        "rate": 0.05394190871369295,
+        "wilson95": [
+          0.031791584658938735,
+          0.0900891579425341
+        ]
+      },
+      "all_joint_infeasible": 34,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 4,
+        "den": 13,
+        "rate": 0.3076923076923077,
+        "wilson95": [
+          0.12680703655710515,
+          0.5763065681945096
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 13,
+        "den": 300,
+        "rate": 0.043333333333333335,
+        "wilson95": [
+          0.025496448084407246,
+          0.07271746563401146
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 2,
+      "track": "fixed_native",
+      "N": 300,
+      "D": 299,
+      "K": 10,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 299,
+        "rate": 0.033444816053511704,
+        "wilson95": [
+          0.018266167791008543,
+          0.0604597071718714
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 299,
+        "rate": 0.033444816053511704,
+        "wilson95": [
+          0.018266167791008543,
+          0.0604597071718714
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 5,
+        "den": 10,
+        "rate": 0.5,
+        "wilson95": [
+          0.236593090512564,
+          0.7634069094874361
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 2,
+      "track": "own",
+      "N": 300,
+      "D": 299,
+      "K": 10,
+      "D_over_N": {
+        "num": 299,
+        "den": 300,
+        "rate": 0.9966666666666667,
+        "wilson95": [
+          0.9813633063054688,
+          0.9994113422781488
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 299,
+        "rate": 0.033444816053511704,
+        "wilson95": [
+          0.018266167791008543,
+          0.0604597071718714
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 299,
+        "rate": 0.033444816053511704,
+        "wilson95": [
+          0.018266167791008543,
+          0.0604597071718714
+        ]
+      },
+      "all_joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "uncertain": 0,
+      "antichain_share_of_K": {
+        "num": 5,
+        "den": 10,
+        "rate": 0.5,
+        "wilson95": [
+          0.236593090512564,
+          0.7634069094874361
+        ]
+      },
+      "statuses": {
+        "evaluated": 300
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "A": {
+        "finite": 290,
+        "infeasible": 10,
+        "no_query_component": 143,
+        "mean": 0.2091105577803971
+      },
+      "query_positive_rows": 254,
+      "query_positive_cells": 483
+    }
+  ],
+  "unique_mapping_image_query_budget_count": 5400,
+  "checks": [
+    {
+      "id": "421478",
+      "mapping": "native",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "240469",
+      "mapping": "native",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "346275",
+      "mapping": "native",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "211001",
+      "mapping": "native",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "426259",
+      "mapping": "native",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "410139",
+      "mapping": "native",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "157257",
+      "mapping": "native",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "203944",
+      "mapping": "native",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "50056",
+      "mapping": "native",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "79017",
+      "mapping": "native",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "412856",
+      "mapping": "native",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "426259",
+      "mapping": "native",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "109192",
+      "mapping": "native",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "76683",
+      "mapping": "native",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "379340",
+      "mapping": "native",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "273111",
+      "mapping": "native",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "399663",
+      "mapping": "native",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "275617",
+      "mapping": "native",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "274679",
+      "mapping": "native",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "76683",
+      "mapping": "native",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "386948",
+      "mapping": "native",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "273114",
+      "mapping": "native",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "382666",
+      "mapping": "native",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "361403",
+      "mapping": "native",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "420482",
+      "mapping": "native",
+      "k": 8,
+      "t": 2
+    },
+    {
+      "id": "50056",
+      "mapping": "native",
+      "k": 8,
+      "t": 2
+    },
+    {
+      "id": "399797",
+      "mapping": "native",
+      "k": 8,
+      "t": 2
+    },
+    {
+      "id": "180443",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "382752",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "173081",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 0
+    },
+    {
+      "id": "420117",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "329612",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "96471",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1
+    },
+    {
+      "id": "419114",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "397807",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "17057",
+      "mapping": "standardized",
+      "k": 1,
+      "t": 2
+    },
+    {
+      "id": "404829",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "105297",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "382752",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0
+    },
+    {
+      "id": "245683",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "105297",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "382752",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1
+    },
+    {
+      "id": "200972",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "407028",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "17057",
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2
+    },
+    {
+      "id": "397608",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "215712",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "166171",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 0
+    },
+    {
+      "id": "154628",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "232824",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "82797",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1
+    },
+    {
+      "id": "397608",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 2
+    },
+    {
+      "id": "371880",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 2
+    },
+    {
+      "id": "17057",
+      "mapping": "standardized",
+      "k": 8,
+      "t": 2
+    }
+  ],
+  "download_exclusions": [
+    {
+      "id": "399327",
+      "role": "fit",
+      "reason": "duplicate source PCM or uploader cap"
+    },
+    {
+      "id": "183992",
+      "role": "analysis",
+      "reason": "duplicate source PCM or uploader cap"
+    }
+  ],
+  "errors": [],
+  "seconds": 741.4588806999964,
+  "device": "cuda",
+  "fit_logits_sha256": "8f55432a6e4a5a2ff05981422b0749fd2afc13c67eebe560baf2551fac131c23",
+  "analysis_logits_sha256": "fd084f417dab5b1d4f36ee9afc9cdec50ec575f197b2ef6d788d3dc458890003"
+}

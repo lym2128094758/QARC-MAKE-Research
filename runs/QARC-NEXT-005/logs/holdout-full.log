@@ -1,0 +1,4 @@
+holdout test: 2971/3000 accepted; 29 rejected; 184.5s
+holdout test: 3000/3000 accepted; 29 rejected; 186.8s
+holdout validation: 998/1000 accepted; 2 rejected; 226.3s
+holdout validation: 1000/1000 accepted; 2 rejected; 228.6s

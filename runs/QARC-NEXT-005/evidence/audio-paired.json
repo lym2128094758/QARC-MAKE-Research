@@ -1,0 +1,493 @@
+{
+  "scope": "per developmental recording; descriptive with small conditional support",
+  "draws": 2000,
+  "seed": 20261227,
+  "cells": [
+    {
+      "k": 1,
+      "t": 0,
+      "track": "fixed_native",
+      "new_D_enter": 2,
+      "old_D_exit": 138,
+      "common_D": 144,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 1,
+      "t": 0,
+      "track": "own",
+      "new_D_enter": 2,
+      "old_D_exit": 138,
+      "common_D": 144,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 1,
+      "t": 1,
+      "track": "fixed_native",
+      "new_D_enter": 8,
+      "old_D_exit": 50,
+      "common_D": 238,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 1,
+      "t": 1,
+      "track": "own",
+      "new_D_enter": 8,
+      "old_D_exit": 50,
+      "common_D": 238,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 1,
+      "t": 2,
+      "track": "fixed_native",
+      "new_D_enter": 4,
+      "old_D_exit": 1,
+      "common_D": 295,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 1,
+      "t": 2,
+      "track": "own",
+      "new_D_enter": 4,
+      "old_D_exit": 1,
+      "common_D": 295,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 0,
+      "common_old_only_K": 0,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 0,
+      "track": "fixed_native",
+      "new_D_enter": 14,
+      "old_D_exit": 124,
+      "common_D": 129,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 3,
+      "common_new_only_K": 2,
+      "common_old_only_K": 2,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.026314395060774952,
+          0.031552059797862415
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.031013808139534884,
+          0.03077519379844958
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 0,
+      "track": "own",
+      "new_D_enter": 14,
+      "old_D_exit": 124,
+      "common_D": 129,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 3,
+      "common_new_only_K": 2,
+      "common_old_only_K": 2,
+      "common_rate_diff": 0.0,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.026314395060774952,
+          0.031552059797862415
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.031013808139534884,
+          0.03077519379844958
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 1,
+      "track": "fixed_native",
+      "new_D_enter": 27,
+      "old_D_exit": 48,
+      "common_D": 214,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 3,
+      "common_new_only_K": 2,
+      "common_old_only_K": 3,
+      "common_rate_diff": -0.004672897196261682,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.036876892234711446,
+          0.0062685286613128905
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.02702702702702703,
+          0.015230368797265088
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 1,
+      "track": "own",
+      "new_D_enter": 27,
+      "old_D_exit": 48,
+      "common_D": 214,
+      "new_events_among_enters": 0,
+      "old_events_among_exits": 3,
+      "common_new_only_K": 2,
+      "common_old_only_K": 3,
+      "common_rate_diff": -0.004672897196261682,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.036876892234711446,
+          0.0062685286613128905
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.02702702702702703,
+          0.015230368797265088
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 2,
+      "track": "fixed_native",
+      "new_D_enter": 19,
+      "old_D_exit": 1,
+      "common_D": 280,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 4,
+      "common_old_only_K": 5,
+      "common_rate_diff": -0.0035714285714285713,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.022038373525787712,
+          0.019510856915183502
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.024734982332155476,
+          0.0176678445229682
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 4,
+      "t": 2,
+      "track": "own",
+      "new_D_enter": 19,
+      "old_D_exit": 1,
+      "common_D": 280,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 4,
+      "common_old_only_K": 5,
+      "common_rate_diff": -0.0035714285714285713,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.022038373525787712,
+          0.019510856915183502
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.024734982332155476,
+          0.0176678445229682
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 0,
+      "track": "fixed_native",
+      "new_D_enter": 14,
+      "old_D_exit": 124,
+      "common_D": 129,
+      "new_events_among_enters": 2,
+      "old_events_among_exits": 2,
+      "common_new_only_K": 8,
+      "common_old_only_K": 3,
+      "common_rate_diff": 0.03875968992248062,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.007538213470546602,
+          0.09559658165591813
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.007936507936507936,
+          0.08800588235294114
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 0,
+      "track": "own",
+      "new_D_enter": 14,
+      "old_D_exit": 124,
+      "common_D": 129,
+      "new_events_among_enters": 2,
+      "old_events_among_exits": 2,
+      "common_new_only_K": 8,
+      "common_old_only_K": 3,
+      "common_rate_diff": 0.03875968992248062,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          0.007538213470546602,
+          0.09559658165591813
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.007936507936507936,
+          0.08800588235294114
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 1,
+      "track": "fixed_native",
+      "new_D_enter": 27,
+      "old_D_exit": 48,
+      "common_D": 214,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 2,
+      "common_new_only_K": 12,
+      "common_old_only_K": 4,
+      "common_rate_diff": 0.037383177570093455,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.0021821998675754357,
+          0.068028196735417
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.07511737089201878
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 1,
+      "track": "own",
+      "new_D_enter": 27,
+      "old_D_exit": 48,
+      "common_D": 214,
+      "new_events_among_enters": 1,
+      "old_events_among_exits": 2,
+      "common_new_only_K": 12,
+      "common_old_only_K": 4,
+      "common_rate_diff": 0.037383177570093455,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.0021821998675754357,
+          0.068028196735417
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.07511737089201878
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 2,
+      "track": "fixed_native",
+      "new_D_enter": 19,
+      "old_D_exit": 1,
+      "common_D": 280,
+      "new_events_among_enters": 2,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 7,
+      "common_old_only_K": 8,
+      "common_rate_diff": -0.0035714285714285713,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.025946264574155418,
+          0.028938318585173338
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.02909090909090909,
+          0.02456140350877193
+        ],
+        "defined_draws": 2000
+      }
+    },
+    {
+      "k": 8,
+      "t": 2,
+      "track": "own",
+      "new_D_enter": 19,
+      "old_D_exit": 1,
+      "common_D": 280,
+      "new_events_among_enters": 2,
+      "old_events_among_exits": 0,
+      "common_new_only_K": 7,
+      "common_old_only_K": 8,
+      "common_rate_diff": -0.0035714285714285713,
+      "difference_new_minus_comparator": {
+        "ci95": [
+          -0.025946264574155418,
+          0.028938318585173338
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.02909090909090909,
+          0.02456140350877193
+        ],
+        "defined_draws": 2000
+      }
+    }
+  ]
+}

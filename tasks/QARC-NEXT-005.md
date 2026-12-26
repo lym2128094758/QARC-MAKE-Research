@@ -1,6 +1,8 @@
 # QARC-NEXT-005 · 分数尺度检验、独立留出集准备与音频探索
 
-待执行。依据 [NEXT-004 报告](../runs/QARC-NEXT-004/README.md) 和 [待定配置](../runs/QARC-NEXT-004/confirmation-draft.json)，基准提交 66a38950bc70a3567608a78ec4bf18d1fd8842ee。先读仓库协作说明和原作者实验计划，只写独立仓库与授权资产盘。所有新输出放 runs/QARC-NEXT-005/ 与 E:/QARC-Research-Assets/QARC-NEXT-005。先提交或保留带时间、代码版本和 SHA-256 的冻结协议，再实跑。旧 3000 图仅用于探索。正式 v2、正式 M6 尚待原作者决策。
+**状态**　已完成。见 [执行报告、证据及复现命令](../runs/QARC-NEXT-005/README.md)。正式 v2、正式 M6 尚待原作者决策。
+
+依据 [NEXT-004 报告](../runs/QARC-NEXT-004/README.md) 和 [待定配置](../runs/QARC-NEXT-004/confirmation-draft.json)，基准提交 66a38950bc70a3567608a78ec4bf18d1fd8842ee。先读仓库协作说明和原作者实验计划，只写独立仓库与授权资产盘。所有新输出放 runs/QARC-NEXT-005/ 与 E:/QARC-Research-Assets/QARC-NEXT-005。先提交或保留带时间、代码版本和 SHA-256 的冻结协议，再实跑。旧 3000 图仅用于探索。
 
 ## 1. 解释同排序下的分数尺度效应
 

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "1ac514e97fb32c4c",
+    "pos": 5,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/01g317",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/1ac514e97fb32c4c.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "d24fde569e2a16b0",
+    "pos": 1,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/01g317",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d24fde569e2a16b0.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "The read operation timed out",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "5a428cc41ea6ffb7",
+    "pos": 12,
+    "neg": 3,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/01g317",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/5a428cc41ea6ffb7.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "The read operation timed out",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "a1f38be2905908b0",
+    "pos": 9,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/01g317",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/a1f38be2905908b0.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "The read operation timed out",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "72c1aaa69e58e0ee",
+    "pos": 5,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/0271t",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/72c1aaa69e58e0ee.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "3b8db87b6ad39b6b",
+    "pos": 5,
+    "neg": 1,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/0271t",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3b8db87b6ad39b6b.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "d325513d339e0bd3",
+    "pos": 3,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/0271t",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d325513d339e0bd3.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "88075b5772073085",
+    "pos": 5,
+    "neg": 2,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/0271t",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/88075b5772073085.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "2924756d0c31e5b1",
+    "pos": 6,
+    "neg": 3,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02dgv",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/2924756d0c31e5b1.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "baf6012655ce01a9",
+    "pos": 1,
+    "neg": 4,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02dgv",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/baf6012655ce01a9.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "45abf2a45e4557e1",
+    "pos": 2,
+    "neg": 1,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02dgv",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/45abf2a45e4557e1.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "eb2574e3ffd52a4b",
+    "pos": 7,
+    "neg": 4,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/eb2574e3ffd52a4b.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "24c48055b699ca80",
+    "pos": 3,
+    "neg": 4,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/24c48055b699ca80.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "fbbab14b88bee6fc",
+    "pos": 1,
+    "neg": 8,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/fbbab14b88bee6fc.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "58fac116d0c0baa6",
+    "pos": 6,
+    "neg": 2,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/58fac116d0c0baa6.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "d04f746e181aeb4a",
+    "pos": 6,
+    "neg": 8,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d04f746e181aeb4a.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "25b72891d5d09d5f",
+    "pos": 5,
+    "neg": 6,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/25b72891d5d09d5f.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "77b8f8b3ee724d13",
+    "pos": 6,
+    "neg": 10,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/77b8f8b3ee724d13.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "837a4332cfad3955",
+    "pos": 5,
+    "neg": 2,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02p0tk3",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/837a4332cfad3955.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "3836458f0450bf64",
+    "pos": 6,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02pkr5",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3836458f0450bf64.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "21f8833e8906b2bd",
+    "pos": 1,
+    "neg": 10,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02rdsp",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/21f8833e8906b2bd.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "3a0dfb4122db1272",
+    "pos": 2,
+    "neg": 3,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02rdsp",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3a0dfb4122db1272.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "68ccecafc5d28f79",
+    "pos": 1,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/02rdsp",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/68ccecafc5d28f79.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "524acb2e86457ecf",
+    "pos": 2,
+    "neg": 1,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/05s2s",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/524acb2e86457ecf.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "08a3f4151684cb4e",
+    "pos": 5,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/07yv9",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/08a3f4151684cb4e.jpg",
+    "sha256": "5213bb59363e710e2c0983559864f9d64a169142a4abb24ffed11106c04f1f1a",
+    "phash": 4603470593907504352,
+    "dhash": 2525410065984731139,
+    "bytes": 26813,
+    "dimensions": [
+      1024,
+      576
+    ],
+    "attempts": 1,
+    "prior_failures": [],
+    "status": "near_duplicate",
+    "matches": [
+      [
+        6,
+        4,
+        "078c666aaad404b3",
+        "exploration"
+      ]
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "2c7b7ba5afe3cbff",
+    "pos": 4,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/07yv9",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/2c7b7ba5afe3cbff.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "78a4ef6aef4ae9de",
+    "pos": 3,
+    "neg": 1,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/07yv9",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/78a4ef6aef4ae9de.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "f792ed8c06a9eb11",
+    "pos": 3,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "/m/07yv9",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f792ed8c06a9eb11.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  },
+  {
+    "id": "9acb5ee4d9378bcf",
+    "pos": 0,
+    "neg": 0,
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "stratum": "no_positive_label",
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/9acb5ee4d9378bcf.jpg",
+    "errors": [
+      {
+        "attempt": 1,
+        "error": "CVDF format or size",
+        "http": null
+      },
+      {
+        "attempt": 2,
+        "error": "CVDF format or size",
+        "http": null
+      }
+    ],
+    "status": "unavailable"
+  }
+]
