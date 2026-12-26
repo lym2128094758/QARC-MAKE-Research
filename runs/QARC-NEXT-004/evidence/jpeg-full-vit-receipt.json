@@ -1,0 +1,20 @@
+{
+  "model": "ViT-B/32",
+  "rows": 306,
+  "encoder": "13.0.0",
+  "libjpeg_turbo": "3.2.0",
+  "clean_cos_max_abs": 0.00016263127326965332,
+  "clean_scores_max_abs": 0.0013918876647949219,
+  "clean_top4_set_differences": 0,
+  "device": "cuda",
+  "weights_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "code_sha256": "c39f5d6f649de00c49668f21a03acce21868ab414fc85d1e1c631f89e275132a",
+  "inference_seconds": {
+    "0": 1.3536344000021927,
+    "90": 1.1037183000007644,
+    "50": 1.0374588000122458,
+    "20": 1.0177416000078665
+  },
+  "elapsed_seconds": 7.122692400007509,
+  "peak_cuda_bytes": 531750912
+}

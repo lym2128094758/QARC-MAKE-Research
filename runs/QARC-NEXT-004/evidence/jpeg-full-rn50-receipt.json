@@ -1,0 +1,20 @@
+{
+  "model": "RN50",
+  "rows": 306,
+  "encoder": "13.0.0",
+  "libjpeg_turbo": "3.2.0",
+  "clean_cos_max_abs": 0.00019155442714691162,
+  "clean_scores_max_abs": 0.0016490817070007324,
+  "clean_top4_set_differences": 0,
+  "device": "cuda",
+  "weights_sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+  "code_sha256": "c39f5d6f649de00c49668f21a03acce21868ab414fc85d1e1c631f89e275132a",
+  "inference_seconds": {
+    "0": 1.5309619000036037,
+    "90": 1.1914091000071494,
+    "50": 1.1503547000029357,
+    "20": 1.1374688000069
+  },
+  "elapsed_seconds": 6.9717396999913035,
+  "peak_cuda_bytes": 431911424
+}

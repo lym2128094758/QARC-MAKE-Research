@@ -1,0 +1,2 @@
+usage: calibration.py [-h] --data DATA --prev PREV --out OUT [--smoke]
+calibration.py: error: unrecognized arguments: - - s m o k e

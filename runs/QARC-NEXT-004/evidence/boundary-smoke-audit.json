@@ -1,0 +1,5209 @@
+{
+  "audits": [
+    {
+      "id": "003775320f1d6937",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        296,
+        36,
+        280,
+        322
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24828443033600,
+          24702266572800,
+          26358808576000,
+          24499750502400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 119
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        479,
+        206,
+        195,
+        79
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25785960038400,
+          26217023078400,
+          26452539801600,
+          26862952448000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 91
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        333,
+        514,
+        73,
+        316
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23829204172800,
+          23142539264000,
+          25768126054400,
+          24862385766400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 92
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        161,
+        47,
+        378,
+        354
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 49
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        479,
+        206,
+        195,
+        79
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25785960038400,
+          26217023078400,
+          26452539801600,
+          26862952448000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 99
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        570,
+        504,
+        413,
+        47
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "40718519/167772160",
+        "upper": "40718519/167772160"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          47,
+          504
+        ],
+        "removed": [],
+        "disp": 6671322152960,
+        "displayed": [
+          19343843000320,
+          22470038323200,
+          18682909982720,
+          24741519360000
+        ],
+        "lower": 6671322152960,
+        "upper": 6671322152960,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            47,
+            1
+          ],
+          [
+            "signed_minus",
+            504,
+            1
+          ]
+        ],
+        "us": 2089
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        125,
+        373,
+        463,
+        41
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26130620416000,
+          26980905779200,
+          26899614924800,
+          26751082496000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 122
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        445,
+        46,
+        384,
+        207
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25582539571200,
+          23913673523200,
+          23975691878400,
+          26127954739200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 97
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        116,
+        111,
+        368,
+        318
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26259646054400,
+          27337592012800,
+          26229604352000,
+          26231473766400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 120
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "rn50",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        296,
+        36,
+        280,
+        322
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24828443033600,
+          24702266572800,
+          26358808576000,
+          24499750502400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 100
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "rn50",
+      "family": "random",
+      "t": 0,
+      "q": [
+        37,
+        28,
+        178,
+        205
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          20222163353600,
+          20645473484800,
+          17295604121600,
+          13289151692800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 113
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "rn50",
+      "family": "random",
+      "t": 0,
+      "q": [
+        70,
+        552,
+        106,
+        231
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          19479815782400,
+          13670572032000,
+          10701024460800,
+          17888144588800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 131
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "rn50",
+      "family": "random",
+      "t": 0,
+      "q": [
+        139,
+        143,
+        337,
+        385
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          15636691353600,
+          13509958860800,
+          7863848960000,
+          5794728345600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 109
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "random",
+      "t": 0,
+      "q": [
+        144,
+        519,
+        414,
+        19
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 53
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "rn50",
+      "family": "random",
+      "t": 1,
+      "q": [
+        393,
+        209,
+        388,
+        111
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          9173059993600,
+          14169029017600,
+          9986518220800,
+          14308242227200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 96
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "rn50",
+      "family": "random",
+      "t": 1,
+      "q": [
+        146,
+        155,
+        86,
+        511
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          17440938393600,
+          19283255296000,
+          18990445363200,
+          7965927833600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 101
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "random",
+      "t": 1,
+      "q": [
+        144,
+        519,
+        414,
+        19
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          14070516940800,
+          20673572044800,
+          15239857766400,
+          19773433446400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 109
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "rn50",
+      "family": "random",
+      "t": 1,
+      "q": [
+        95,
+        42,
+        185,
+        270
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 62
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "random",
+      "t": 2,
+      "q": [
+        433,
+        435,
+        269,
+        279
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          15858981273600,
+          9218136473600,
+          19149306265600,
+          18558689280000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 114
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "random",
+      "t": 2,
+      "q": [
+        144,
+        519,
+        414,
+        19
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          14070516940800,
+          20673572044800,
+          15239857766400,
+          19773433446400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 116
+      }
+    },
+    {
+      "id": "00846fb55a143fbe",
+      "model": "rn50",
+      "family": "random",
+      "t": 2,
+      "q": [
+        161,
+        311,
+        309,
+        549
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21278190796800,
+          16094861721600,
+          18019013427200,
+          13329495654400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 104
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        579,
+        472,
+        265,
+        375
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23031244390400,
+          22845030400000,
+          23167583846400,
+          24781686374400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 223
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        455,
+        563,
+        232,
+        390
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25477213388800,
+          20940339609600,
+          25632140492800,
+          25620540620800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 138
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        479,
+        195,
+        139,
+        37
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24267127193600,
+          24512731545600,
+          26217023078400,
+          26862952448000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 156
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        570,
+        102,
+        593,
+        88
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 77
+      }
+    },
+    {
+      "id": "00846fb55a143fbe",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        161,
+        109,
+        429,
+        230
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "2260301/83886080",
+        "upper": "2260301/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          161
+        ],
+        "removed": [],
+        "disp": 740655431680,
+        "displayed": [
+          16304935731200,
+          20537535365120,
+          14851130982400,
+          15651605708800
+        ],
+        "lower": 740655431680,
+        "upper": 740655431680,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            161,
+            1
+          ]
+        ],
+        "us": 2516
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        579,
+        472,
+        265,
+        375
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23031244390400,
+          22845030400000,
+          23167583846400,
+          24781686374400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 142
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        570,
+        102,
+        593,
+        88
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24274947276800,
+          25083509145600,
+          26615554048000,
+          24926224384000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 120
+      }
+    },
+    {
+      "id": "00846fb55a143fbe",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        161,
+        109,
+        429,
+        230
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          16304935731200,
+          21278190796800,
+          14851130982400,
+          15651605708800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 154
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        296,
+        322,
+        397,
+        500
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26358808576000,
+          24499750502400,
+          24026252902400,
+          21886114201600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 108
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        455,
+        563,
+        232,
+        390
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25477213388800,
+          20940339609600,
+          25632140492800,
+          25620540620800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 135
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        90,
+        560,
+        297,
+        10
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21641450291200,
+          23881283993600,
+          21954630451200,
+          23472432742400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 169
+      }
+    },
+    {
+      "id": "00846fb55a143fbe",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        361,
+        560,
+        237,
+        192
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "2818707/83886080",
+        "upper": "2818707/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          361
+        ],
+        "removed": [],
+        "disp": 923633909760,
+        "displayed": [
+          15762966118400,
+          15973516902400,
+          18511745187840,
+          16008311603200
+        ],
+        "lower": 923633909760,
+        "upper": 923633909760,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "path",
+            192,
+            361,
+            1
+          ],
+          [
+            "plus",
+            192,
+            1
+          ],
+          [
+            "signed_minus",
+            361,
+            1
+          ]
+        ],
+        "us": 2188
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        281,
+        393,
+        264,
+        1
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "9395417/83886080",
+        "upper": "9395417/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          281
+        ],
+        "removed": [],
+        "disp": 3078690242560,
+        "displayed": [
+          10594970009600,
+          13961199616000,
+          16709978685440,
+          14308242227200
+        ],
+        "lower": 3078690242560,
+        "upper": 3078690242560,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "path",
+            264,
+            281,
+            1
+          ],
+          [
+            "plus",
+            264,
+            1
+          ],
+          [
+            "signed_minus",
+            281,
+            1
+          ]
+        ],
+        "us": 2080
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        336,
+        432,
+        276,
+        31
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 68
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        336,
+        276,
+        432,
+        31
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          11711278284800,
+          17423150284800,
+          22490231603200,
+          16167380582400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 150
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        1,
+        393,
+        281,
+        264
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "24442891/335544320",
+        "upper": "24442891/335544320"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          264,
+          281
+        ],
+        "removed": [],
+        "disp": 2002361630720,
+        "displayed": [
+          21024591052800,
+          5831037091840,
+          8579816161280,
+          19156964147200
+        ],
+        "lower": 2002361630720,
+        "upper": 2002361630720,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "plus",
+            264,
+            1
+          ],
+          [
+            "plus",
+            281,
+            1
+          ]
+        ],
+        "us": 2230
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        90,
+        560,
+        297,
+        10
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21641450291200,
+          23881283993600,
+          21954630451200,
+          23472432742400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 148
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        336,
+        432,
+        276,
+        31
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 62
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        336,
+        432,
+        31,
+        276
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          12561668505600,
+          11414885990400,
+          21349521817600,
+          16622985216000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 127
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        90,
+        560,
+        297,
+        10
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21641450291200,
+          23881283993600,
+          21954630451200,
+          23472432742400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 115
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        336,
+        432,
+        276,
+        31
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          12414396006400,
+          16320864256000,
+          20188189491200,
+          19107930112000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 159
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        445,
+        46,
+        384,
+        207,
+        90,
+        108,
+        59,
+        60
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "257851/16777216",
+        "upper": "257851/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          108
+        ],
+        "removed": [],
+        "disp": 422463078400,
+        "displayed": [
+          25582539571200,
+          23781305548800,
+          23526005145600,
+          23881283993600,
+          23369239756800,
+          23913673523200,
+          23975691878400,
+          26127954739200
+        ],
+        "lower": 422463078400,
+        "upper": 422463078400,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            108,
+            1
+          ]
+        ],
+        "us": 2329
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        333,
+        455,
+        563,
+        232,
+        514,
+        73,
+        316,
+        250
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23829204172800,
+          25477213388800,
+          23118243430400,
+          23142539264000,
+          25768126054400,
+          25632140492800,
+          24862385766400,
+          25620540620800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 149
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        570,
+        403,
+        504,
+        413,
+        47,
+        399,
+        48,
+        1
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "11499147/33554432",
+        "upper": "11499147/33554432"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          47,
+          504
+        ],
+        "removed": [],
+        "disp": 9420101222400,
+        "displayed": [
+          21024591052800,
+          17969453465600,
+          21241410355200,
+          21493399552000,
+          23677942169600,
+          22470038323200,
+          17308520448000,
+          24741519360000
+        ],
+        "lower": 9420101222400,
+        "upper": 9420101222400,
+        "decision": [
+          "over",
+          "over"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            47,
+            1
+          ],
+          [
+            "signed_minus",
+            504,
+            1
+          ]
+        ],
+        "us": 2139
+      }
+    },
+    {
+      "id": "0035c28612c035fd",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        292,
+        192,
+        19,
+        410,
+        281,
+        311,
+        264,
+        522
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 60
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        570,
+        403,
+        207,
+        47,
+        102,
+        592,
+        413,
+        593
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25171012812800,
+          25083509145600,
+          25879293132800,
+          26429299097600,
+          25033611673600,
+          26615554048000,
+          25044631552000,
+          24926224384000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 169
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        242,
+        505,
+        39,
+        208,
+        265,
+        336,
+        249,
+        52
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "1438371/83886080",
+        "upper": "1438371/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          505
+        ],
+        "removed": [],
+        "disp": 471325409280,
+        "displayed": [
+          25276425830400,
+          23233183744000,
+          24893494067200,
+          26485566668800,
+          23476160102400,
+          23993104793600,
+          23741731635200,
+          25857554513920
+        ],
+        "lower": 471325409280,
+        "upper": 471325409280,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            505,
+            1
+          ]
+        ],
+        "us": 2459
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        570,
+        403,
+        504,
+        413,
+        47,
+        399,
+        48,
+        1
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "40718519/167772160",
+        "upper": "40718519/167772160"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          47,
+          504
+        ],
+        "removed": [],
+        "disp": 6671322152960,
+        "displayed": [
+          21024591052800,
+          19343843000320,
+          21241410355200,
+          21493399552000,
+          23677942169600,
+          22470038323200,
+          18682909982720,
+          24741519360000
+        ],
+        "lower": 6671322152960,
+        "upper": 6671322152960,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            47,
+            1
+          ],
+          [
+            "signed_minus",
+            504,
+            1
+          ]
+        ],
+        "us": 2515
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        296,
+        397,
+        37,
+        336,
+        149,
+        275,
+        579,
+        154
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26926563328000,
+          26142336614400,
+          25537865318400,
+          25962437017600,
+          27392576716800,
+          26638925824000,
+          27076832460800,
+          25733718016000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 163
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        570,
+        403,
+        504,
+        413,
+        47,
+        399,
+        48,
+        1
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "7616881/167772160",
+        "upper": "7616881/167772160"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          504
+        ],
+        "removed": [],
+        "disp": 1247949783040,
+        "displayed": [
+          21024591052800,
+          22018436300800,
+          21241410355200,
+          21493399552000,
+          23677942169600,
+          22470038323200,
+          21431689052160,
+          24741519360000
+        ],
+        "lower": 1247949783040,
+        "upper": 1247949783040,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            504,
+            1
+          ]
+        ],
+        "us": 2496
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "rn50",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        116,
+        105,
+        111,
+        368,
+        318,
+        43,
+        374,
+        363
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26095958425600,
+          26965701427200,
+          26259646054400,
+          27337592012800,
+          26229604352000,
+          25384438988800,
+          26231473766400,
+          25539344793600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 154
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "rn50",
+      "family": "top",
+      "t": 0,
+      "q": [
+        333,
+        455,
+        563,
+        232,
+        514,
+        73,
+        316,
+        250
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23829204172800,
+          25477213388800,
+          23118243430400,
+          23142539264000,
+          25768126054400,
+          25632140492800,
+          24862385766400,
+          25620540620800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 165
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "rn50",
+      "family": "top",
+      "t": 0,
+      "q": [
+        296,
+        397,
+        37,
+        336,
+        149,
+        275,
+        579,
+        154
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26926563328000,
+          26142336614400,
+          25537865318400,
+          25962437017600,
+          27392576716800,
+          26638925824000,
+          27076832460800,
+          25733718016000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 171
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "rn50",
+      "family": "top",
+      "t": 0,
+      "q": [
+        579,
+        173,
+        472,
+        265,
+        375,
+        396,
+        69,
+        479
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "4192917/33554432",
+        "upper": "4192917/33554432"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          173
+        ],
+        "removed": [],
+        "disp": 3434837606400,
+        "displayed": [
+          22282031923200,
+          19801349324800,
+          23031244390400,
+          22845030400000,
+          22337819443200,
+          23167583846400,
+          22010709606400,
+          24781686374400
+        ],
+        "lower": 3434837606400,
+        "upper": 3434837606400,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            173,
+            1
+          ]
+        ],
+        "us": 1827
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "top",
+      "t": 0,
+      "q": [
+        570,
+        403,
+        207,
+        47,
+        102,
+        592,
+        413,
+        593
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 37
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "rn50",
+      "family": "top",
+      "t": 1,
+      "q": [
+        76,
+        504,
+        416,
+        529,
+        327,
+        476,
+        192,
+        231
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          27159057203200,
+          24945429708800,
+          24701018112000,
+          25348939776000,
+          25507561472000,
+          25233408000000,
+          25536711884800,
+          25406868684800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 102
+      }
+    },
+    {
+      "id": "00846fb55a143fbe",
+      "model": "rn50",
+      "family": "top",
+      "t": 1,
+      "q": [
+        161,
+        474,
+        556,
+        184,
+        492,
+        411,
+        151,
+        225
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "7921027/83886080",
+        "upper": "7921027/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          161,
+          556
+        ],
+        "removed": [],
+        "disp": 2595562127360,
+        "displayed": [
+          19473453875200,
+          20537535365120,
+          19986109235200,
+          19469836288000,
+          19478573875200,
+          20840148172800,
+          19488461619200,
+          18860267601920
+        ],
+        "lower": 2595562127360,
+        "upper": 2595562127360,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            161,
+            1
+          ],
+          [
+            "signed_minus",
+            556,
+            1
+          ]
+        ],
+        "us": 2569
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "rn50",
+      "family": "top",
+      "t": 1,
+      "q": [
+        570,
+        403,
+        207,
+        47,
+        102,
+        592,
+        413,
+        593
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25171012812800,
+          25083509145600,
+          25879293132800,
+          26429299097600,
+          25033611673600,
+          26615554048000,
+          25044631552000,
+          24926224384000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 120
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "rn50",
+      "family": "top",
+      "t": 2,
+      "q": [
+        125,
+        373,
+        463,
+        262,
+        266,
+        41,
+        237,
+        221
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26130620416000,
+          26980905779200,
+          25879881318400,
+          25995372134400,
+          26746635878400,
+          26582982656000,
+          26899614924800,
+          26751082496000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 149
+      }
+    },
+    {
+      "id": "0035c28612c035fd",
+      "model": "rn50",
+      "family": "top",
+      "t": 2,
+      "q": [
+        292,
+        192,
+        19,
+        410,
+        281,
+        311,
+        264,
+        522
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25976582963200,
+          26328116428800,
+          25284435968000,
+          25742952038400,
+          26459217920000,
+          25637055692800,
+          25872444620800,
+          24977417830400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 144
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "rn50",
+      "family": "top",
+      "t": 2,
+      "q": [
+        242,
+        505,
+        39,
+        208,
+        265,
+        336,
+        249,
+        52
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25276425830400,
+          23233183744000,
+          24893494067200,
+          26485566668800,
+          23476160102400,
+          23993104793600,
+          23741731635200,
+          26328879923200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 180
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "vit",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        125,
+        569,
+        373,
+        32
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26301649715200,
+          27290692812800,
+          26346032332800,
+          26378677452800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 143
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "vit",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        296,
+        37,
+        397,
+        275
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26746999603200,
+          26167281254400,
+          27333777817600,
+          26223776563200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 127
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        79,
+        479,
+        206,
+        124
+      ],
+      "l0": 3,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "4489775/16777216",
+        "upper": "4489775/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          79,
+          124,
+          206
+        ],
+        "removed": [],
+        "disp": 7356047360000,
+        "displayed": [
+          23699272499200,
+          19644609331200,
+          23699272499200,
+          25377338163200
+        ],
+        "lower": 7356047360000,
+        "upper": 7356047360000,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            79,
+            1
+          ],
+          [
+            "signed_minus",
+            124,
+            1
+          ],
+          [
+            "signed_minus",
+            206,
+            1
+          ]
+        ],
+        "us": 2400
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "vit",
+      "family": "antichain",
+      "t": 0,
+      "q": [
+        570,
+        111,
+        584,
+        593
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 62
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "vit",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        116,
+        43,
+        318,
+        111
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26715657011200,
+          25770713088000,
+          27259217510400,
+          25920993689600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 161
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        76,
+        416,
+        523,
+        337
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          27363755622400,
+          24823395123200,
+          25183284428800,
+          25023638732800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 162
+      }
+    },
+    {
+      "id": "0035c28612c035fd",
+      "model": "vit",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        361,
+        292,
+        311,
+        19
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24461277593600,
+          25714779750400,
+          25188137369600,
+          26184574566400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 121
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "antichain",
+      "t": 1,
+      "q": [
+        437,
+        295,
+        297,
+        266
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 80
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "vit",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        116,
+        43,
+        318,
+        111
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26715657011200,
+          25770713088000,
+          27259217510400,
+          25920993689600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 145
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "vit",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        570,
+        111,
+        303,
+        48
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23679603507200,
+          24986273382400,
+          24769465548800,
+          25106064998400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 147
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "vit",
+      "family": "antichain",
+      "t": 2,
+      "q": [
+        445,
+        46,
+        50,
+        110
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24273746329600,
+          24211762380800,
+          24158668390400,
+          26249814016000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 149
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "random",
+      "t": 0,
+      "q": [
+        433,
+        269,
+        435,
+        279
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          11975217971200,
+          3430363340800,
+          16153626214400,
+          11444726988800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 150
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "vit",
+      "family": "random",
+      "t": 0,
+      "q": [
+        70,
+        552,
+        106,
+        231
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21626703052800,
+          11904679116800,
+          10576760832000,
+          19545271500800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 151
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "random",
+      "t": 0,
+      "q": [
+        154,
+        26,
+        405,
+        95
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          20259533619200,
+          9344830668800,
+          20496677273600,
+          11105686323200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 159
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "vit",
+      "family": "random",
+      "t": 0,
+      "q": [
+        393,
+        111,
+        209,
+        388
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 52
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "vit",
+      "family": "random",
+      "t": 1,
+      "q": [
+        207,
+        504,
+        332,
+        486
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          20985269452800,
+          16652894208000,
+          10326623027200,
+          18750252646400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 169
+      }
+    },
+    {
+      "id": "008637722500f239",
+      "model": "vit",
+      "family": "random",
+      "t": 1,
+      "q": [
+        414,
+        19,
+        144,
+        519
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          13589984051200,
+          13570070937600,
+          17413460787200,
+          12083374489600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 143
+      }
+    },
+    {
+      "id": "00141571d986d241",
+      "model": "vit",
+      "family": "random",
+      "t": 1,
+      "q": [
+        393,
+        111,
+        209,
+        388
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          5880213504000,
+          5667693363200,
+          5341988454400,
+          11865316556800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 145
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "random",
+      "t": 1,
+      "q": [
+        37,
+        28,
+        178,
+        205
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 59
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "vit",
+      "family": "random",
+      "t": 2,
+      "q": [
+        70,
+        552,
+        106,
+        231
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          21626703052800,
+          11904679116800,
+          10576760832000,
+          19545271500800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 137
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "random",
+      "t": 2,
+      "q": [
+        154,
+        26,
+        405,
+        95
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          20259533619200,
+          9344830668800,
+          20496677273600,
+          11105686323200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 148
+      }
+    },
+    {
+      "id": "0104cba3ff87376c",
+      "model": "vit",
+      "family": "random",
+      "t": 2,
+      "q": [
+        207,
+        504,
+        332,
+        486
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          20985269452800,
+          16652894208000,
+          10326623027200,
+          18750252646400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 139
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        296,
+        37,
+        397,
+        275
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26746999603200,
+          26167281254400,
+          27333777817600,
+          26223776563200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 135
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        514,
+        535,
+        169,
+        370
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "393035/16777216",
+        "upper": "393035/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          514
+        ],
+        "removed": [],
+        "disp": 643948544000,
+        "displayed": [
+          19203647078400,
+          18452325990400,
+          25296461824000,
+          20458453401600
+        ],
+        "lower": 643948544000,
+        "upper": 643948544000,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            514,
+            1
+          ]
+        ],
+        "us": 2421
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        296,
+        322,
+        500,
+        397
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26667648614400,
+          23983089254400,
+          21716272742400,
+          22537240576000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 155
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 0,
+      "q": [
+        445,
+        489,
+        421,
+        574
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 77
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        514,
+        535,
+        169,
+        370
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          19203647078400,
+          18452325990400,
+          25940410368000,
+          20458453401600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 118
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        296,
+        37,
+        397,
+        275
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26746999603200,
+          26167281254400,
+          27333777817600,
+          26223776563200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 168
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        79,
+        206,
+        195,
+        149
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "2464851/83886080",
+        "upper": "2464851/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          79
+        ],
+        "removed": [],
+        "disp": 807682375680,
+        "displayed": [
+          25073662033920,
+          16875752652800,
+          23105549107200,
+          24523790745600
+        ],
+        "lower": 807682375680,
+        "upper": 807682375680,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            79,
+            1
+          ]
+        ],
+        "us": 1718
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 1,
+      "q": [
+        437,
+        349,
+        295,
+        297
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 60
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        79,
+        206,
+        195,
+        149
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25881344409600,
+          16875752652800,
+          23105549107200,
+          24523790745600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 122
+      }
+    },
+    {
+      "id": "0035c28612c035fd",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        361,
+        431,
+        509,
+        588
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26184574566400,
+          23501453721600,
+          22895498035200,
+          21793521664000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 172
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 2,
+      "q": [
+        296,
+        322,
+        500,
+        397
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          26667648614400,
+          23983089254400,
+          21716272742400,
+          22537240576000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 121
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        336,
+        31,
+        432,
+        276
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          14471844659200,
+          11785899212800,
+          22267160166400,
+          13973658009600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 111
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        336,
+        276,
+        31,
+        432
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          22148523622400,
+          22435040460800,
+          26591087820800,
+          21807002419200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 171
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        266,
+        237,
+        560,
+        192
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          16471828070400,
+          18631247462400,
+          18663484620800,
+          18598792396800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 119
+      }
+    },
+    {
+      "id": "0081f359f925712e",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 0,
+      "q": [
+        336,
+        276,
+        432,
+        31
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 52
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        407,
+        393,
+        238,
+        264
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "1035317/5242880",
+        "upper": "1035317/5242880"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          238,
+          264
+        ],
+        "removed": [],
+        "disp": 5428042792960,
+        "displayed": [
+          15246719713280,
+          12497940643840,
+          21701392793600,
+          21773801881600
+        ],
+        "lower": 5428042792960,
+        "upper": 5428042792960,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            238,
+            1
+          ],
+          [
+            "path",
+            264,
+            238,
+            1
+          ],
+          [
+            "plus",
+            264,
+            1
+          ]
+        ],
+        "us": 2331
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        336,
+        31,
+        432,
+        276
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          14471844659200,
+          11785899212800,
+          22267160166400,
+          13973658009600
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 113
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        192,
+        110,
+        313,
+        142
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24472186060800,
+          23552581632000,
+          24555087462400,
+          24274740838400
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 136
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 1,
+      "q": [
+        560,
+        297,
+        90,
+        10
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 55
+      }
+    },
+    {
+      "id": "0052ea56ee869426",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        336,
+        276,
+        31,
+        432
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          22148523622400,
+          22435040460800,
+          26591087820800,
+          21807002419200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 111
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        266,
+        237,
+        560,
+        192
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          16471828070400,
+          18631247462400,
+          18663484620800,
+          18598792396800
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 181
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 2,
+      "q": [
+        560,
+        297,
+        90,
+        10
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          23978105241600,
+          24348092006400,
+          26020434739200,
+          26376713011200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 159
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        296,
+        280,
+        322,
+        377,
+        347,
+        545,
+        542,
+        500
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24518421708800,
+          26667648614400,
+          23983089254400,
+          23521782988800,
+          23660815974400,
+          22537240576000,
+          23020267110400,
+          23270686720000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 182
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        76,
+        416,
+        523,
+        337,
+        140,
+        327,
+        192,
+        110
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "217881/41943040",
+        "upper": "217881/41943040"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          76
+        ],
+        "removed": [],
+        "disp": 142790492160,
+        "displayed": [
+          27220965130240,
+          24472186060800,
+          24763020083200,
+          24555087462400,
+          24566402252800,
+          24823395123200,
+          25183284428800,
+          25023638732800
+        ],
+        "lower": 142790492160,
+        "upper": 142790492160,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            76,
+            1
+          ],
+          [
+            "path",
+            110,
+            76,
+            1
+          ],
+          [
+            "plus",
+            110,
+            1
+          ]
+        ],
+        "us": 2303
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        79,
+        479,
+        206,
+        124,
+        195,
+        423,
+        139,
+        571
+      ],
+      "l0": 3,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "4489775/16777216",
+        "upper": "4489775/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          79,
+          124,
+          206
+        ],
+        "removed": [],
+        "disp": 7356047360000,
+        "displayed": [
+          23699272499200,
+          19644609331200,
+          22449581260800,
+          23105549107200,
+          23699272499200,
+          23066189824000,
+          25377338163200,
+          22320760422400
+        ],
+        "lower": 7356047360000,
+        "upper": 7356047360000,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            79,
+            1
+          ],
+          [
+            "signed_minus",
+            124,
+            1
+          ],
+          [
+            "signed_minus",
+            206,
+            1
+          ]
+        ],
+        "us": 2271
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "vit",
+      "family": "threshold",
+      "t": 0,
+      "q": [
+        242,
+        505,
+        265,
+        52,
+        39,
+        336,
+        408,
+        173
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 71
+      }
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "model": "vit",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        378,
+        47,
+        66,
+        161,
+        507,
+        243,
+        335,
+        496
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "3910193/83886080",
+        "upper": "3910193/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          496
+        ],
+        "removed": [],
+        "disp": 1281292042240,
+        "displayed": [
+          24578316697600,
+          24373959065600,
+          24215802675200,
+          23861615001600,
+          23550880972800,
+          25167229747200,
+          22211764879360,
+          23863363174400
+        ],
+        "lower": 1281292042240,
+        "upper": 1281292042240,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            496,
+            1
+          ]
+        ],
+        "us": 2699
+      }
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "model": "vit",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        76,
+        416,
+        523,
+        337,
+        140,
+        327,
+        192,
+        110
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "217881/41943040",
+        "upper": "217881/41943040"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          76
+        ],
+        "removed": [],
+        "disp": 142790492160,
+        "displayed": [
+          27220965130240,
+          24472186060800,
+          24763020083200,
+          24555087462400,
+          24566402252800,
+          24823395123200,
+          25183284428800,
+          25023638732800
+        ],
+        "lower": 142790492160,
+        "upper": 142790492160,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            76,
+            1
+          ],
+          [
+            "path",
+            110,
+            76,
+            1
+          ],
+          [
+            "plus",
+            110,
+            1
+          ]
+        ],
+        "us": 2247
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        79,
+        479,
+        206,
+        124,
+        195,
+        423,
+        139,
+        571
+      ],
+      "l0": 2,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "11544037/83886080",
+        "upper": "11544037/83886080"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          79,
+          124
+        ],
+        "removed": [],
+        "disp": 3782750044160,
+        "displayed": [
+          25073662033920,
+          21018998865920,
+          22449581260800,
+          23105549107200,
+          24523790745600,
+          23066189824000,
+          25377338163200,
+          22320760422400
+        ],
+        "lower": 3782750044160,
+        "upper": 3782750044160,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            79,
+            1
+          ],
+          [
+            "signed_minus",
+            124,
+            1
+          ]
+        ],
+        "us": 2224
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "threshold",
+      "t": 1,
+      "q": [
+        437,
+        349,
+        295,
+        560,
+        297,
+        266,
+        175,
+        50
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 73
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        437,
+        349,
+        295,
+        560,
+        297,
+        266,
+        175,
+        50
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25508116889600,
+          25623671603200,
+          25907018137600,
+          26406787481600,
+          26020434739200,
+          26669940736000,
+          27280924672000,
+          26376713011200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 170
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "vit",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        242,
+        505,
+        265,
+        52,
+        39,
+        336,
+        408,
+        173
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25782506291200,
+          26153993830400,
+          24296048230400,
+          26923125964800,
+          26215840153600,
+          25024720076800,
+          24413654220800,
+          26915599155200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 182
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "threshold",
+      "t": 2,
+      "q": [
+        79,
+        479,
+        206,
+        124,
+        195,
+        423,
+        139,
+        571
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "345289/41943040",
+        "upper": "345289/41943040"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          124
+        ],
+        "removed": [],
+        "disp": 226288599040,
+        "displayed": [
+          25881344409600,
+          23767777935360,
+          22449581260800,
+          23105549107200,
+          24523790745600,
+          23066189824000,
+          25377338163200,
+          22320760422400
+        ],
+        "lower": 226288599040,
+        "upper": 226288599040,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            124,
+            1
+          ]
+        ],
+        "us": 2182
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "top",
+      "t": 0,
+      "q": [
+        514,
+        232,
+        333,
+        455,
+        316,
+        591,
+        563,
+        589
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "393035/16777216",
+        "upper": "393035/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          514
+        ],
+        "removed": [],
+        "disp": 643948544000,
+        "displayed": [
+          25909248000000,
+          23373332480000,
+          25612691046400,
+          25117956505600,
+          25296461824000,
+          23140224204800,
+          22032411852800,
+          23189926707200
+        ],
+        "lower": 643948544000,
+        "upper": 643948544000,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            514,
+            1
+          ]
+        ],
+        "us": 2930
+      }
+    },
+    {
+      "id": "0128080be1b488d7",
+      "model": "vit",
+      "family": "top",
+      "t": 0,
+      "q": [
+        125,
+        262,
+        266,
+        560,
+        569,
+        373,
+        32,
+        175
+      ],
+      "l0": 1,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "42121/4194304",
+        "upper": "42121/4194304"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          175
+        ],
+        "removed": [],
+        "disp": 276044185600,
+        "displayed": [
+          26301649715200,
+          27290692812800,
+          25557300019200,
+          26818827059200,
+          26729168896000,
+          26346032332800,
+          26456922521600,
+          26378677452800
+        ],
+        "lower": 276044185600,
+        "upper": 276044185600,
+        "decision": [
+          "within",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            175,
+            1
+          ]
+        ],
+        "us": 2664
+      }
+    },
+    {
+      "id": "00b585e025287555",
+      "model": "vit",
+      "family": "top",
+      "t": 0,
+      "q": [
+        79,
+        479,
+        206,
+        124,
+        195,
+        423,
+        139,
+        571
+      ],
+      "l0": 3,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "4489775/16777216",
+        "upper": "4489775/16777216"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [
+          79,
+          124,
+          206
+        ],
+        "removed": [],
+        "disp": 7356047360000,
+        "displayed": [
+          23699272499200,
+          19644609331200,
+          22449581260800,
+          23105549107200,
+          23699272499200,
+          23066189824000,
+          25377338163200,
+          22320760422400
+        ],
+        "lower": 7356047360000,
+        "upper": 7356047360000,
+        "decision": [
+          "over",
+          "within"
+        ],
+        "dual": [
+          [
+            "signed_minus",
+            79,
+            1
+          ],
+          [
+            "signed_minus",
+            124,
+            1
+          ],
+          [
+            "signed_minus",
+            206,
+            1
+          ]
+        ],
+        "us": 2582
+      }
+    },
+    {
+      "id": "0035c28612c035fd",
+      "model": "vit",
+      "family": "top",
+      "t": 0,
+      "q": [
+        361,
+        192,
+        292,
+        281,
+        311,
+        19,
+        250,
+        410
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 83
+      }
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "model": "vit",
+      "family": "top",
+      "t": 1,
+      "q": [
+        445,
+        560,
+        46,
+        50,
+        110,
+        416,
+        76,
+        207
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24273746329600,
+          24211762380800,
+          23820170035200,
+          24158668390400,
+          23261618176000,
+          24043511808000,
+          26249814016000,
+          24590168883200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 147
+      }
+    },
+    {
+      "id": "001a78754e43abc5",
+      "model": "vit",
+      "family": "top",
+      "t": 1,
+      "q": [
+        514,
+        232,
+        333,
+        455,
+        316,
+        591,
+        563,
+        589
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25909248000000,
+          23373332480000,
+          25612691046400,
+          25117956505600,
+          25940410368000,
+          23140224204800,
+          22032411852800,
+          23189926707200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 155
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "vit",
+      "family": "top",
+      "t": 1,
+      "q": [
+        242,
+        505,
+        265,
+        52,
+        39,
+        336,
+        408,
+        173
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25782506291200,
+          26153993830400,
+          24296048230400,
+          26923125964800,
+          26215840153600,
+          25024720076800,
+          24413654220800,
+          26915599155200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 170
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "top",
+      "t": 1,
+      "q": [
+        437,
+        349,
+        295,
+        560,
+        297,
+        266,
+        175,
+        50
+      ],
+      "l0": null,
+      "full_status": "infeasible",
+      "full_certificate": {},
+      "projection": {
+        "status": "infeasible",
+        "decision": [
+          "infeasible",
+          "infeasible"
+        ],
+        "us": 78
+      }
+    },
+    {
+      "id": "0133f1385b13e8bf",
+      "model": "vit",
+      "family": "top",
+      "t": 2,
+      "q": [
+        437,
+        349,
+        295,
+        560,
+        297,
+        266,
+        175,
+        50
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25508116889600,
+          25623671603200,
+          25907018137600,
+          26406787481600,
+          26020434739200,
+          26669940736000,
+          27280924672000,
+          26376713011200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 126
+      }
+    },
+    {
+      "id": "003775320f1d6937",
+      "model": "vit",
+      "family": "top",
+      "t": 2,
+      "q": [
+        296,
+        280,
+        322,
+        377,
+        347,
+        545,
+        542,
+        500
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          24518421708800,
+          26667648614400,
+          23983089254400,
+          23521782988800,
+          23660815974400,
+          22537240576000,
+          23020267110400,
+          23270686720000
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 120
+      }
+    },
+    {
+      "id": "00e9084d1bc8e0ea",
+      "model": "vit",
+      "family": "top",
+      "t": 2,
+      "q": [
+        242,
+        505,
+        265,
+        52,
+        39,
+        336,
+        408,
+        173
+      ],
+      "l0": 0,
+      "full_status": "optimal",
+      "full_certificate": {
+        "lower": "0",
+        "upper": "0"
+      },
+      "projection": {
+        "status": "optimal",
+        "edits": [],
+        "removed": [],
+        "disp": 0,
+        "displayed": [
+          25782506291200,
+          26153993830400,
+          24296048230400,
+          26923125964800,
+          26215840153600,
+          25024720076800,
+          24413654220800,
+          26915599155200
+        ],
+        "lower": 0,
+        "upper": 0,
+        "dual": [],
+        "decision": [
+          "within",
+          "within"
+        ],
+        "us": 101
+      }
+    }
+  ],
+  "failures": []
+}

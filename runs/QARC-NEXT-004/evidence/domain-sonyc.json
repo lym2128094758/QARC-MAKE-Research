@@ -1,0 +1,91 @@
+{
+  "doi": "10.5281/zenodo.3966543",
+  "version": "2.3.0",
+  "metadata_checks": {
+    "annotations.csv": {
+      "http": 200,
+      "bytes": 14488305,
+      "sha256": "65951d6e2c9609aa0d6b296fb6d56d852c6acf3a222092c41a352f99129b10c0",
+      "publisher_md5": "md5:70b507b15bb4cfcce4870925302f276b"
+    },
+    "dcase-ust-taxonomy.yaml": {
+      "http": 200,
+      "bytes": 1081,
+      "sha256": "fe3659c49e3bda46ede2525d9d83b564d0340eca545f78dfe99f497a2e76d31b",
+      "publisher_md5": "md5:6c1cca1c4c383a6ebb0cb71cb74fe3a9"
+    }
+  },
+  "taxonomy": {
+    "nodes": 31,
+    "edges": 23,
+    "is_DAG": true,
+    "roots": 8,
+    "multiparent": 0,
+    "weak_components": 8,
+    "isolated": 0,
+    "largest_component": 5,
+    "direction": "parent to child"
+  },
+  "uncertain_fine_codes": [
+    "1-X",
+    "2-X",
+    "4-X",
+    "5-X",
+    "6-X",
+    "7-X"
+  ],
+  "annotation_states": "presence -1 unknown, 0 explicit absent, 1 present; X is coarse-present subtype unknown",
+  "split_unique_clips": {
+    "test": 664,
+    "train": 13538,
+    "validate": 4308
+  },
+  "split_unique_sensors": {
+    "test": 48,
+    "train": 35,
+    "validate": 9
+  },
+  "split_overlap": [
+    {
+      "a": "test",
+      "b": "train",
+      "clip_overlap": 0,
+      "sensor_overlap": 28
+    },
+    {
+      "a": "test",
+      "b": "validate",
+      "clip_overlap": 0,
+      "sensor_overlap": 8
+    },
+    {
+      "a": "train",
+      "b": "validate",
+      "clip_overlap": 0,
+      "sensor_overlap": 0
+    }
+  ],
+  "annotation_rows": {
+    "test": {
+      "annotation_rows": 5242,
+      "verified_expert_rows": 664,
+      "positive_fine_multilabel_rows": 1052,
+      "unknown_fine_cells": 64350
+    },
+    "train": {
+      "annotation_rows": 41444,
+      "verified_expert_rows": 178,
+      "positive_fine_multilabel_rows": 8634,
+      "unknown_fine_cells": 16130
+    },
+    "validate": {
+      "annotation_rows": 15336,
+      "verified_expert_rows": 538,
+      "positive_fine_multilabel_rows": 3478,
+      "unknown_fine_cells": 46110
+    }
+  },
+  "audio_release_bytes": 13278964848,
+  "sample_smoke": "metadata only; no verified checkpoint-to-native-label map in this preflight; audio archives not downloaded",
+  "user_data_policy": "only metadata aggregates shipped"
+}

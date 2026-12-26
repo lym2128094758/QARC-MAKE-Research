@@ -1,0 +1,3 @@
+E:\QARC-Research-Assets\QARC-NEXT-003\packages\transformers\audio_utils.py:525: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+FSD50K 16 CC0 ambient clips verified and AST (16, 527) logits saved; 192 verified dataset MIDs

@@ -1,0 +1,773 @@
+{
+  "checks": [
+    {
+      "id": "95613fa4d9451c71",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "b210e18e68337dd4",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "f5bce22f6f7af4db",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "9f00a242cb26eecf",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 0,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "b210e18e68337dd4",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "08bc48ffae1a678a",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "b210e18e68337dd4",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 90,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "1ae506a72576e2f3",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "1f8168eba86892c1",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "9f00a242cb26eecf",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "f5bce22f6f7af4db",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "9659e2d1a4884bb6",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 50,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "9f00a242cb26eecf",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "1ae506a72576e2f3",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "9659e2d1a4884bb6",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "1b7b604aa0d293cd",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 20,
+      "track": "own",
+      "t": 2,
+      "l0": 2
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "vit",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 2
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "1ae506a72576e2f3",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "f5bce22f6f7af4db",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "1b7b604aa0d293cd",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "e6b5ea0ae5f4ab86",
+      "model": "rn50",
+      "q": 0,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "08bc48ffae1a678a",
+      "model": "rn50",
+      "q": 0,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "1b7b604aa0d293cd",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "b210e18e68337dd4",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "6efe7414cb680d8a",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "e6b5ea0ae5f4ab86",
+      "model": "rn50",
+      "q": 90,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "e6b5ea0ae5f4ab86",
+      "model": "rn50",
+      "q": 90,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "1f8168eba86892c1",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "31fc1e21076e496a",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "08bc48ffae1a678a",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "95613fa4d9451c71",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "9659e2d1a4884bb6",
+      "model": "rn50",
+      "q": 50,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "9b1b943fab3f6d40",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "e6b5ea0ae5f4ab86",
+      "model": "rn50",
+      "q": 50,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "9f00a242cb26eecf",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 0
+    },
+    {
+      "id": "9659e2d1a4884bb6",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 0,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "1ae506a72576e2f3",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 0
+    },
+    {
+      "id": "a929dc75c20da7d8",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 1,
+      "l0": 1
+    },
+    {
+      "id": "9f00a242cb26eecf",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "1e7e1db871e1c9d4",
+      "model": "rn50",
+      "q": 20,
+      "track": "own",
+      "t": 2,
+      "l0": 1
+    },
+    {
+      "id": "bb04fb6cc6765bf7",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 0
+    },
+    {
+      "id": "08bc48ffae1a678a",
+      "model": "rn50",
+      "q": 20,
+      "track": "fixed_clean",
+      "t": 2,
+      "l0": 1
+    }
+  ],
+  "failures": []
+}

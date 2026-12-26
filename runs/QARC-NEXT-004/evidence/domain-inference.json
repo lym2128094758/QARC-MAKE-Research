@@ -1,0 +1,16 @@
+{
+  "model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+  "actual_sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+  "publisher_sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+  "artifact_sha256": "0c45f4cf52fb2c16d3a58384921e289c4c029b8dda040103dcf91a52c3d94047",
+  "head_shape": [
+    16,
+    527
+  ],
+  "linked_mids": 192,
+  "device": "cuda",
+  "transformers": "4.57.1",
+  "local_audio_bytes": 12305582,
+  "seconds": 37.87395860000106
+}

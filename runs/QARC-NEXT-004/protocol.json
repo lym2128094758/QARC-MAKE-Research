@@ -1,0 +1,121 @@
+{
+  "task": "QARC-NEXT-004",
+  "scope": "exploratory, no formal v2 or formal M6",
+  "baseline": "b3fd61ffc270b4ad469c193ee186e6b1c47f90ab",
+  "task_revision": "cbc094f",
+  "calibration_ref": "NEXT-003 five-fold clean-only, seed 2027",
+  "input_sha256": {
+    "labels.npz": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+    "predictions/vit-full/scores.npz": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+    "predictions/rn50-full/scores.npz": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+    "siglip": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757"
+  },
+  "source_assets": {
+    "next2_verification": "887022982801411a424bf54254666681a1fb2fd95182aed21e472e18e8a7d6b8",
+    "next2_cohort_keys": "fd33cd1e2da5e2bccc7b260c6d15467e0fa86aaf15ecf11f1a2028840844e18d",
+    "next2_weights_hierarchy": "0b8b33f99b663a4b00ccc2fdf9c9e89ec0bf11028f784a281cd2053ac9e572b3",
+    "next3_protocol": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2",
+    "next3_input": "e2042f302de87fdf3bf376998e982d4c655f1bf7c5fd14742f8c0bf7fcd3475f",
+    "next3_cpu_solver": "48e6a526cf8fe6889233dc644710e48e1cbe380c5f574667ada2df1f5d9ee10f",
+    "next3_baseline": "08c6bfdfe8ce5dfefbc4f542a73e6467d6a82856e4e872c263ced3e7cab05f02",
+    "next3_audited_ceiling": "4250e21c48fd4b488ce0636d2f962d677a90767fb1e031cd0a747d17eff5eae2",
+    "next3_siglip": "30fb9feac60066ede679913a71884a6669001d6bfa44d68485ef8ee44adeabe9"
+  },
+  "epsilon": "0.10",
+  "tau": [
+    "0.15",
+    "0.20",
+    "0.30"
+  ],
+  "k": 4,
+  "delta_l0": 1,
+  "delta_l1": [
+    "0.15",
+    "0.30"
+  ],
+  "models": [
+    "vit",
+    "rn50",
+    "siglip"
+  ],
+  "tracks": [
+    "own",
+    "fixed_vit"
+  ],
+  "quantization": "reuse NEXT-003 exact lattice. Round newly mapped values to nearest multiple of 2^-40, ties to even. Rank mapped scores before rounding; tie MID ascending.",
+  "maps": {
+    "crossfit": "reuse per-image scores and results when query matches",
+    "native": "sigmoid of saved scaled/biased raw logits, float64",
+    "affine": "(cosine + 1)/2; bounded score with no probability interpretation",
+    "platt": "fit pooled positive-slope logistic to raw logits on known cells of other 4 folds. Fit mean/std with training cells, coefficient L2 1e-6; min 30 positive and 30 negative; no class weights; Brier and 10 equal-width bins on held-out known cells"
+  },
+  "equal_coverage": "for model-specific crossfit tau=.20 D target, find smallest lattice tau admitting at least that D on each map. For k=4, each pair has a singleton outside it, so D iff all-background maximum positive path gap <= 2*tau. Do not interpolate ties; report achieved counts.",
+  "metrics": "N all evaluated images; D all singleton L0<=1; K within D joint L0>1 or infeasible. Report K/N, D/N, K/D, finite-only, joint infeasible, exact L1 threshold status where scheduled.",
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261227,
+    "cluster": "ImageID",
+    "ci": "percentile paired full and common-D; Wilson 95% marginal"
+  },
+  "boundary": {
+    "families": [
+      "top-8",
+      "threshold",
+      "random",
+      "antichain",
+      "shared_ancestor",
+      "shared_descendant"
+    ],
+    "models": [
+      "vit",
+      "rn50"
+    ],
+    "top4": "reuse certified results",
+    "exact": "reuse eligible NEXT-003 raw rows (verify hashes)",
+    "LP_subset": "3 feasible and 1 infeasible per model/family/tau, fixed hash order; also audit each observed unexpected state"
+  },
+  "independent": "10 SHA-ordered cases per calibration cell; 4 boundary cases per baseline cell; JPEG 2 SHA-ordered cases per cell; all mismatches preserved; exact archived full graph enumeration",
+  "jpeg": {
+    "qualities": [
+      90,
+      50,
+      20
+    ],
+    "models": [
+      "vit",
+      "rn50"
+    ],
+    "library": "Pillow 13.0.0, libjpeg-turbo 3.2.0",
+    "rgb": "convert RGB without EXIF transpose, same pixel orientation as NEXT-002; no EXIF copied to re-encode",
+    "args": {
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false
+    },
+    "cohorts": {
+      "n": 300,
+      "strata": 91,
+      "smoke": 16,
+      "seed": "20261228-jpeg",
+      "smoke_seed": "20261228-smoke",
+      "allocation": "one each; remaining 209 Hamilton by remaining capacity; stable SHA-256 order within stratum; weight N_h/n_h",
+      "sample_file": "jpeg-sample.csv",
+      "sample_sha256": "57ed45c4aff8bfa6e41b645b7102efcaac69b7b65e6c9aef6bf9b7fbc23b35e4",
+      "fallback_count": 0
+    },
+    "clean_gate": "raw cosine max difference <= 0.0005 and original score ranks audited; exact clean rows from NEXT-002 for both comparisons; reprediction used as gate",
+    "calibrator": "same model and original image's clean fold parameters; no fitting on JPEG data"
+  },
+  "domain_preflight": {
+    "max_public_audio_clips": 16,
+    "record": "FSD50K eval only, ambient non-musical CC0 sound effects with approved metadata; ordered hash; do not fetch archive if no range access",
+    "model": "MIT AST f826b80d28226b62986cc218e5cec390b1096902"
+  },
+  "stop": {
+    "gpu_seconds_per_stage": 900,
+    "cpu_seconds_per_stage": 1800,
+    "public_asset_seconds_per_request": 250,
+    "retain_errors": true,
+    "on": "hash mismatch, smoke gate failure or wall limit; continue separate tracks"
+  }
+}

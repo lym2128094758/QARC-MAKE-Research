@@ -1,0 +1,42 @@
+{
+  "state": "awaiting_author_signoff",
+  "approval": null,
+  "exploratory_protocol": "protocol.json",
+  "decisions": {
+    "independent_evaluation": {
+      "recommendation": "Freeze a new image holdout with no ImageID or byte/perceptual duplicates with NEXT-002/003/004, and retain a separate fit split. Keep patient grouping for any clinical domain or sensor/original-recording grouping for audio.",
+      "alternatives_and_impact": ["Authorized MIMIC-CXR-JPG with clinician-reviewed subtype edges preserves the requested independent clinical study; access and graph are unresolved.", "FSD50K uses a native audio ontology and has a runnable AST pipeline; it changes the modality claim and requires a separate graph, split and training-overlap review.", "SONYC-UST can test compact coarse/fine taxonomy with an independently mapped tagger; the released test split shares sensors with training.", "Omit the independent-domain claim and report the Open Images diagnostic only."],
+      "locked_dataset_split_and_hashes": null
+    },
+    "models_and_graph": {
+      "recommendation": "Primary ViT-B/32; RN50 and SigLIP as same-image controls. Use only native parent-to-child subtype links with checked score coverage.",
+      "alternatives_and_impact": ["AST is an accessible supervised audio control; 8 FSD50K MID outputs are missing.", "ML-Decoder remains the supervised vision match candidate; need authorized weight and idx_to_class mapping.", "RAM's automatically supervised fixed tags provide a weaker image control; 493 exact name candidates need semantic validation."],
+      "locked_supervised_visual_model": null
+    },
+    "endpoints_and_support": {
+      "recommendation": "Report K/D as primary with simultaneous D/N and K/N, explicit denominator changes, joint infeasible and same-image common D. Preserve separate images, bundles, bundle-budget evaluations and events.",
+      "alternatives_and_impact": ["Promote K/N to primary if the target is the population-level likelihood of a hidden event; it includes the filter's impact.", "Use complete-case common D only as sensitivity since conditioning can select a different population."],
+      "locked_primary_endpoint": null
+    },
+    "calibration": {
+      "recommendation": "Predeclare the clean cross-fit sigmoid as reference, native sigmoid, affine cosine and pooled held-out Platt as controls. Fit on separate known labels and report explicit negatives, known-cell Brier/ECE and scale-induced D changes.",
+      "alternatives_and_impact": ["Promote a predeclared supervised calibrator only with independent labels and target calibration utility.", "Equal D target differs from same support; retain as an exploratory comparison and record overshoot when tau=0 already exceeds target."],
+      "locked_calibration": null
+    },
+    "m5_and_known_coverage": {
+      "recommendation": "Use strict retained-edit budget δ=0 when claiming unchanged displayed scores; report δ=1 separately. Before reporting comparative F1/AP, require a common mask with both classes and predeclared support (candidate minimum 20% of eligible bundles, at least 100 known positive and 100 known negative decisions).",
+      "alternatives_and_impact": ["δ=1 as primary corresponds to a different interface promise, with joint withdrawal and retained score edits.", "If support is sparse, publish counts and coverage plus withdrawal size, and label F1/AP not estimable. Unknowns are excluded under either definition."],
+      "locked_semantics_and_support_floor": null
+    },
+    "m6": {
+      "recommendation": "Use both fixed clean and own queries with the original image's clean fold parameters, one predeclared quality/codec/sampling primary contrast, separate secondary contrasts and paired image bootstrap.",
+      "alternatives_and_impact": ["Fixed is informative about score effects conditional on the query, own also includes query movement.", "A documented real recompression chain would support an external codec condition; this JPEG pilot only supports the local encoder."],
+      "locked_codec_quality_and_primary_contrast": null
+    },
+    "multiplicity": {
+      "recommendation": "Lock one primary model, query, budget, mapping and contrast; use Holm adjustment for a named confirmatory family, and group original images across budgets/conditions.",
+      "alternatives_and_impact": ["Declare secondary contrasts descriptive with unadjusted intervals and no formal discovery claims.", "A hierarchical gate preserves scarce independent support if additional claims are conditional on the primary endpoint."],
+      "locked_testing_family": null
+    }
+  }
+}

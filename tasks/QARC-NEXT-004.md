@@ -1,5 +1,7 @@
 # QARC-NEXT-004 · Phase 2 预检与机制边界扩展（探索性，不是正式 v2）
- 
+
+**状态**　已完成校准敏感性、真实基线边界、JPEG pilot，以及外部领域和监督模型预检。见 [执行报告与复现命令](../runs/QARC-NEXT-004/README.md)。确认性配置仍待作者签核。
+
 ## 目标与门禁
 以 NEXT-003 提交 b3fd61ffc270b4ad469c193ee186e6b1c47f90ab 为基线，阅读其 README、protocol.json、confirmation-draft.json、diagnostic.json、baselines-m5.json 以及上游原始 Experiment-Plan-v2 和第六阶段调研。只写独立仓库，原作者仓库只读。不得覆盖既有结果、协议、输入资产。先锁定本轮独立 protocol.json（含哈希、版本、预算、样本选择、统计量、停止规则）；无作者签核不得启动正式 v2、正式 M6 或宣称原作者 v1 冻结复现。本轮只做明确标注的独立 exploratory pilot，凡涉及原作者尚未锁定的参数均作候选而非最终口径。
 

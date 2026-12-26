@@ -1,0 +1,2238 @@
+{
+  "cells": [
+    {
+      "model": "rn50",
+      "family": "antichain",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 2221,
+      "infeasible": 779,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2221,
+            "den": 2221,
+            "rate": 1.0,
+            "wilson95": [
+              0.9982733786241423,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2221
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2221,
+            "infeasible": 779
+          },
+          "median_us": 40.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1721,
+            "den": 2221,
+            "rate": 0.774876181900045,
+            "wilson95": [
+              0.7570400538305444,
+              0.7917630957867801
+            ]
+          },
+          "excess": {
+            "2": 196,
+            "0": 1721,
+            "1": 226,
+            "3": 78
+          },
+          "mean_extra": 0.3836109860423233,
+          "status": {
+            "feasible": 2221,
+            "infeasible": 779
+          },
+          "median_us": 37.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "antichain",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2907,
+      "infeasible": 93,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2907,
+            "den": 2907,
+            "rate": 1.0,
+            "wilson95": [
+              0.998680292666214,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2907
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2907,
+            "infeasible": 93
+          },
+          "median_us": 44.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2389,
+            "den": 2907,
+            "rate": 0.8218094255245958,
+            "wilson95": [
+              0.8074765831802646,
+              0.8352928793510344
+            ]
+          },
+          "excess": {
+            "2": 193,
+            "0": 2389,
+            "3": 80,
+            "1": 245
+          },
+          "mean_extra": 0.2996216030271758,
+          "status": {
+            "feasible": 2907,
+            "infeasible": 93
+          },
+          "median_us": 40.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "antichain",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 41.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2790,
+            "den": 3000,
+            "rate": 0.93,
+            "wilson95": [
+              0.9203092281595248,
+              0.9385909619366951
+            ]
+          },
+          "excess": {
+            "0": 2790,
+            "3": 55,
+            "2": 71,
+            "1": 84
+          },
+          "mean_extra": 0.13033333333333333,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 39.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "random",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 2105,
+      "infeasible": 895,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2105,
+            "den": 2105,
+            "rate": 1.0,
+            "wilson95": [
+              0.9981784032153643,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2105
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2105,
+            "infeasible": 895
+          },
+          "median_us": 39.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2015,
+            "den": 2105,
+            "rate": 0.9572446555819477,
+            "wilson95": [
+              0.9477372470281838,
+              0.9650862333469116
+            ]
+          },
+          "excess": {
+            "0": 2015,
+            "3": 47,
+            "2": 22,
+            "1": 21
+          },
+          "mean_extra": 0.09786223277909739,
+          "status": {
+            "feasible": 2105,
+            "infeasible": 895
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "random",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2853,
+      "infeasible": 147,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2853,
+            "den": 2853,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986553475661613,
+              0.9999999999999998
+            ]
+          },
+          "excess": {
+            "0": 2853
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2853,
+            "infeasible": 147
+          },
+          "median_us": 41.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2789,
+            "den": 2853,
+            "rate": 0.9775674728356116,
+            "wilson95": [
+              0.9714572514139178,
+              0.9823933697279642
+            ]
+          },
+          "excess": {
+            "0": 2789,
+            "1": 13,
+            "3": 35,
+            "2": 16
+          },
+          "mean_extra": 0.052576235541535225,
+          "status": {
+            "feasible": 2853,
+            "infeasible": 147
+          },
+          "median_us": 37.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "random",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 40.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2982,
+            "den": 3000,
+            "rate": 0.994,
+            "wilson95": [
+              0.9905352002893365,
+              0.9962012971700415
+            ]
+          },
+          "excess": {
+            "0": 2982,
+            "3": 7,
+            "2": 7,
+            "1": 4
+          },
+          "mean_extra": 0.013,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 37.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 2148,
+      "infeasible": 852,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2148,
+            "den": 2148,
+            "rate": 1.0,
+            "wilson95": [
+              0.9982148039740811,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2148
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2148,
+            "infeasible": 852
+          },
+          "median_us": 38.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1822,
+            "den": 2148,
+            "rate": 0.8482309124767226,
+            "wilson95": [
+              0.8324367741383611,
+              0.8627817299329728
+            ]
+          },
+          "excess": {
+            "0": 1822,
+            "3": 126,
+            "2": 104,
+            "1": 96
+          },
+          "mean_extra": 0.31750465549348234,
+          "status": {
+            "feasible": 2148,
+            "infeasible": 852
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2872,
+      "infeasible": 128,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2872,
+            "den": 2872,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986642313647326,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2872
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2872,
+            "infeasible": 128
+          },
+          "median_us": 42.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2511,
+            "den": 2872,
+            "rate": 0.8743036211699164,
+            "wilson95": [
+              0.8616773575612536,
+              0.8859299187041277
+            ]
+          },
+          "excess": {
+            "0": 2511,
+            "3": 134,
+            "1": 117,
+            "2": 110
+          },
+          "mean_extra": 0.25731197771587744,
+          "status": {
+            "feasible": 2872,
+            "infeasible": 128
+          },
+          "median_us": 39.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_ancestor",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 42.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2766,
+            "den": 3000,
+            "rate": 0.922,
+            "wilson95": [
+              0.91185507034252,
+              0.931065581333305
+            ]
+          },
+          "excess": {
+            "0": 2766,
+            "2": 64,
+            "3": 68,
+            "1": 102
+          },
+          "mean_extra": 0.14466666666666667,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 38.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 2125,
+      "infeasible": 875,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2125,
+            "den": 2125,
+            "rate": 1.0,
+            "wilson95": [
+              0.9981955167188343,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2125
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2125,
+            "infeasible": 875
+          },
+          "median_us": 40.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1823,
+            "den": 2125,
+            "rate": 0.8578823529411764,
+            "wilson95": [
+              0.8423900101315652,
+              0.8720831103057746
+            ]
+          },
+          "excess": {
+            "1": 208,
+            "0": 1823,
+            "2": 82,
+            "3": 12
+          },
+          "mean_extra": 0.192,
+          "status": {
+            "feasible": 2125,
+            "infeasible": 875
+          },
+          "median_us": 37.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2861,
+      "infeasible": 139,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2861,
+            "den": 2861,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986591024753337,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2861
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2861,
+            "infeasible": 139
+          },
+          "median_us": 44.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2478,
+            "den": 2861,
+            "rate": 0.8661307235232436,
+            "wilson95": [
+              0.8531611658265119,
+              0.8781183936582222
+            ]
+          },
+          "excess": {
+            "1": 250,
+            "0": 2478,
+            "2": 121,
+            "3": 12
+          },
+          "mean_extra": 0.1845508563439357,
+          "status": {
+            "feasible": 2861,
+            "infeasible": 139
+          },
+          "median_us": 40.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "shared_descendant",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 44.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2654,
+            "den": 3000,
+            "rate": 0.8846666666666667,
+            "wilson95": [
+              0.872741236273029,
+              0.8956082361076204
+            ]
+          },
+          "excess": {
+            "1": 227,
+            "0": 2654,
+            "2": 117,
+            "3": 2
+          },
+          "mean_extra": 0.15566666666666668,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 39.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "threshold",
+      "t": 0,
+      "tau": "0.15",
+      "N": 2999,
+      "feasible": 2301,
+      "infeasible": 698,
+      "ties": {
+        "0": 2999
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2301,
+            "den": 2301,
+            "rate": 1.0,
+            "wilson95": [
+              0.9983333088677346,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2301
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2301,
+            "infeasible": 698
+          },
+          "median_us": 46.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1393,
+            "den": 2301,
+            "rate": 0.6053889613211647,
+            "wilson95": [
+              0.5852585622685837,
+              0.6251680586792003
+            ]
+          },
+          "excess": {
+            "6": 108,
+            "0": 1393,
+            "5": 146,
+            "4": 161,
+            "2": 154,
+            "3": 160,
+            "1": 131,
+            "7": 48
+          },
+          "mean_extra": 1.4241634072142546,
+          "status": {
+            "feasible": 2301,
+            "infeasible": 698
+          },
+          "median_us": 44.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "threshold",
+      "t": 1,
+      "tau": "0.20",
+      "N": 2999,
+      "feasible": 2929,
+      "infeasible": 70,
+      "ties": {
+        "0": 2999
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2929,
+            "den": 2929,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986901921312041,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2929
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2929,
+            "infeasible": 70
+          },
+          "median_us": 50.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2023,
+            "den": 2929,
+            "rate": 0.6906794127688631,
+            "wilson95": [
+              0.6736997008198025,
+              0.7071596179273998
+            ]
+          },
+          "excess": {
+            "6": 109,
+            "0": 2023,
+            "4": 160,
+            "5": 162,
+            "1": 127,
+            "2": 144,
+            "3": 158,
+            "7": 46
+          },
+          "mean_extra": 1.1317855923523388,
+          "status": {
+            "feasible": 2929,
+            "infeasible": 70
+          },
+          "median_us": 48.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "threshold",
+      "t": 2,
+      "tau": "0.30",
+      "N": 2999,
+      "feasible": 2999,
+      "infeasible": 0,
+      "ties": {
+        "0": 2999
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2999,
+            "den": 2999,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987207253951386,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2999
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2999
+          },
+          "median_us": 48.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2544,
+            "den": 2999,
+            "rate": 0.8482827609203067,
+            "wilson95": [
+              0.8349982074593627,
+              0.8606762157985381
+            ]
+          },
+          "excess": {
+            "0": 2544,
+            "6": 46,
+            "5": 68,
+            "7": 46,
+            "3": 73,
+            "2": 77,
+            "1": 74,
+            "4": 71
+          },
+          "mean_extra": 0.5565188396132044,
+          "status": {
+            "feasible": 2999
+          },
+          "median_us": 45.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "top",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 2302,
+      "infeasible": 698,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2302,
+            "den": 2302,
+            "rate": 1.0,
+            "wilson95": [
+              0.9983340316802791,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2302
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2302,
+            "infeasible": 698
+          },
+          "median_us": 57.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1391,
+            "den": 2302,
+            "rate": 0.604257167680278,
+            "wilson95": [
+              0.5841231701720956,
+              0.6240437869115422
+            ]
+          },
+          "excess": {
+            "6": 109,
+            "0": 1391,
+            "5": 147,
+            "4": 164,
+            "2": 152,
+            "3": 160,
+            "1": 131,
+            "7": 48
+          },
+          "mean_extra": 1.4317984361424847,
+          "status": {
+            "feasible": 2302,
+            "infeasible": 698
+          },
+          "median_us": 48.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "top",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2930,
+      "infeasible": 70,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2930,
+            "den": 2930,
+            "rate": 1.0,
+            "wilson95": [
+              0.998690638579278,
+              0.9999999999999998
+            ]
+          },
+          "excess": {
+            "0": 2930
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2930,
+            "infeasible": 70
+          },
+          "median_us": 56.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2022,
+            "den": 2930,
+            "rate": 0.6901023890784983,
+            "wilson95": [
+              0.6731177837300389,
+              0.7065891689584648
+            ]
+          },
+          "excess": {
+            "6": 109,
+            "0": 2022,
+            "4": 162,
+            "5": 164,
+            "1": 127,
+            "2": 142,
+            "3": 158,
+            "7": 46
+          },
+          "mean_extra": 1.1361774744027304,
+          "status": {
+            "feasible": 2930,
+            "infeasible": 70
+          },
+          "median_us": 50.0
+        }
+      }
+    },
+    {
+      "model": "rn50",
+      "family": "top",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 49.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2545,
+            "den": 3000,
+            "rate": 0.8483333333333334,
+            "wilson95": [
+              0.8350527560880747,
+              0.8607229792999482
+            ]
+          },
+          "excess": {
+            "0": 2545,
+            "6": 47,
+            "5": 68,
+            "7": 47,
+            "3": 72,
+            "2": 77,
+            "1": 74,
+            "4": 70
+          },
+          "mean_extra": 0.5583333333333333,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 46.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "antichain",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1904,
+      "infeasible": 1096,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1904,
+            "den": 1904,
+            "rate": 1.0,
+            "wilson95": [
+              0.997986489494222,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 1904
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "infeasible": 1096,
+            "feasible": 1904
+          },
+          "median_us": 38.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1430,
+            "den": 1904,
+            "rate": 0.7510504201680672,
+            "wilson95": [
+              0.7311354194022905,
+              0.769954435616867
+            ]
+          },
+          "excess": {
+            "3": 71,
+            "0": 1430,
+            "1": 185,
+            "2": 218
+          },
+          "mean_extra": 0.4380252100840336,
+          "status": {
+            "infeasible": 1096,
+            "feasible": 1904
+          },
+          "median_us": 35.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "antichain",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2858,
+      "infeasible": 142,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2858,
+            "den": 2858,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986576968445076,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2858
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2858,
+            "infeasible": 142
+          },
+          "median_us": 41.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2303,
+            "den": 2858,
+            "rate": 0.8058082575227432,
+            "wilson95": [
+              0.7908990165462404,
+              0.8198965237211491
+            ]
+          },
+          "excess": {
+            "2": 225,
+            "0": 2303,
+            "1": 234,
+            "3": 96
+          },
+          "mean_extra": 0.34009797060881736,
+          "status": {
+            "feasible": 2858,
+            "infeasible": 142
+          },
+          "median_us": 38.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "antichain",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 39.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2771,
+            "den": 3000,
+            "rate": 0.9236666666666666,
+            "wilson95": [
+              0.9136137742971296,
+              0.9326359478829441
+            ]
+          },
+          "excess": {
+            "0": 2771,
+            "1": 98,
+            "2": 79,
+            "3": 52
+          },
+          "mean_extra": 0.13733333333333334,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "random",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1759,
+      "infeasible": 1241,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1759,
+            "den": 1759,
+            "rate": 1.0,
+            "wilson95": [
+              0.9978208710706953,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 1759
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "infeasible": 1241,
+            "feasible": 1759
+          },
+          "median_us": 37.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1649,
+            "den": 1759,
+            "rate": 0.9374644684479818,
+            "wilson95": [
+              0.9251683445651416,
+              0.9478540093733462
+            ]
+          },
+          "excess": {
+            "0": 1649,
+            "1": 32,
+            "2": 25,
+            "3": 53
+          },
+          "mean_extra": 0.13700966458214894,
+          "status": {
+            "infeasible": 1241,
+            "feasible": 1759
+          },
+          "median_us": 35.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "random",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2793,
+      "infeasible": 207,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2793,
+            "den": 2793,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986265010451061,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2793
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2793,
+            "infeasible": 207
+          },
+          "median_us": 40.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2697,
+            "den": 2793,
+            "rate": 0.9656283566058003,
+            "wilson95": [
+              0.9582067989577691,
+              0.9717708341314973
+            ]
+          },
+          "excess": {
+            "0": 2697,
+            "1": 20,
+            "3": 46,
+            "2": 30
+          },
+          "mean_extra": 0.07805227354099535,
+          "status": {
+            "feasible": 2793,
+            "infeasible": 207
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "random",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 2999,
+      "infeasible": 1,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2999,
+            "den": 2999,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987207253951386,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2999
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 38.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2975,
+            "den": 2999,
+            "rate": 0.991997332444148,
+            "wilson95": [
+              0.9881195754486135,
+              0.9946162900535719
+            ]
+          },
+          "excess": {
+            "0": 2975,
+            "3": 13,
+            "2": 6,
+            "1": 5
+          },
+          "mean_extra": 0.018672890963654553,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1793,
+      "infeasible": 1207,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1793,
+            "den": 1793,
+            "rate": 1.0,
+            "wilson95": [
+              0.9978621047495112,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 1793
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "infeasible": 1207,
+            "feasible": 1793
+          },
+          "median_us": 37.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1492,
+            "den": 1793,
+            "rate": 0.8321249302844395,
+            "wilson95": [
+              0.8141188351583554,
+              0.8487109287884754
+            ]
+          },
+          "excess": {
+            "3": 115,
+            "0": 1492,
+            "1": 77,
+            "2": 109
+          },
+          "mean_extra": 0.3569436698271054,
+          "status": {
+            "infeasible": 1207,
+            "feasible": 1793
+          },
+          "median_us": 35.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2814,
+      "infeasible": 186,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2814,
+            "den": 2814,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986367370638722,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2814
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2814,
+            "infeasible": 186
+          },
+          "median_us": 40.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2459,
+            "den": 2814,
+            "rate": 0.8738450604122245,
+            "wilson95": [
+              0.8610657058335389,
+              0.8856051167614813
+            ]
+          },
+          "excess": {
+            "0": 2459,
+            "3": 143,
+            "1": 98,
+            "2": 114
+          },
+          "mean_extra": 0.26830135039090264,
+          "status": {
+            "feasible": 2814,
+            "infeasible": 186
+          },
+          "median_us": 37.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_ancestor",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 2999,
+      "infeasible": 1,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2999,
+            "den": 2999,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987207253951386,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2999
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 39.5
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2794,
+            "den": 2999,
+            "rate": 0.9316438812937646,
+            "wilson95": [
+              0.9220488104043868,
+              0.9401345700717766
+            ]
+          },
+          "excess": {
+            "0": 2794,
+            "2": 60,
+            "3": 73,
+            "1": 72
+          },
+          "mean_extra": 0.13704568189396465,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 36.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1776,
+      "infeasible": 1224,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1776,
+            "den": 1776,
+            "rate": 1.0,
+            "wilson95": [
+              0.9978416848300414,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 1776
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "infeasible": 1224,
+            "feasible": 1776
+          },
+          "median_us": 37.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1462,
+            "den": 1776,
+            "rate": 0.8231981981981982,
+            "wilson95": [
+              0.804763270187433,
+              0.8402379990608144
+            ]
+          },
+          "excess": {
+            "0": 1462,
+            "1": 220,
+            "2": 79,
+            "3": 15
+          },
+          "mean_extra": 0.23817567567567569,
+          "status": {
+            "infeasible": 1224,
+            "feasible": 1776
+          },
+          "median_us": 35.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2796,
+      "infeasible": 204,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2796,
+            "den": 2796,
+            "rate": 1.0,
+            "wilson95": [
+              0.998627972734459,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2796
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2796,
+            "infeasible": 204
+          },
+          "median_us": 42.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2345,
+            "den": 2796,
+            "rate": 0.8386981402002861,
+            "wilson95": [
+              0.8246015372005902,
+              0.8518653370336964
+            ]
+          },
+          "excess": {
+            "0": 2345,
+            "1": 321,
+            "2": 117,
+            "3": 13
+          },
+          "mean_extra": 0.21244635193133046,
+          "status": {
+            "feasible": 2796,
+            "infeasible": 204
+          },
+          "median_us": 38.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "shared_descendant",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 2999,
+      "infeasible": 1,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2999,
+            "den": 2999,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987207253951386,
+              0.9999999999999999
+            ]
+          },
+          "excess": {
+            "0": 2999
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 41.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2577,
+            "den": 2999,
+            "rate": 0.8592864288096032,
+            "wilson95": [
+              0.8463812203913011,
+              0.8712723852194103
+            ]
+          },
+          "excess": {
+            "0": 2577,
+            "1": 296,
+            "2": 120,
+            "3": 6
+          },
+          "mean_extra": 0.18472824274758254,
+          "status": {
+            "feasible": 2999,
+            "infeasible": 1
+          },
+          "median_us": 38.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "threshold",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1970,
+      "infeasible": 1030,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1969,
+            "den": 1970,
+            "rate": 0.999492385786802,
+            "wilson95": [
+              0.9971301753101416,
+              0.9999103880063349
+            ]
+          },
+          "excess": {
+            "0": 1969,
+            "1": 1
+          },
+          "mean_extra": 0.0005076142131979696,
+          "status": {
+            "infeasible": 1030,
+            "feasible": 1970
+          },
+          "median_us": 42.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1121,
+            "den": 1970,
+            "rate": 0.5690355329949238,
+            "wilson95": [
+              0.5470542381538207,
+              0.5907481161256921
+            ]
+          },
+          "excess": {
+            "7": 39,
+            "0": 1121,
+            "5": 140,
+            "4": 144,
+            "1": 116,
+            "6": 135,
+            "2": 131,
+            "3": 144
+          },
+          "mean_extra": 1.6086294416243654,
+          "status": {
+            "infeasible": 1030,
+            "feasible": 1970
+          },
+          "median_us": 40.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "threshold",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2877,
+      "infeasible": 123,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2877,
+            "den": 2877,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986665497301381,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2877
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2877,
+            "infeasible": 123
+          },
+          "median_us": 47.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1959,
+            "den": 2877,
+            "rate": 0.6809176225234619,
+            "wilson95": [
+              0.66365358851493,
+              0.6976991672268404
+            ]
+          },
+          "excess": {
+            "6": 134,
+            "0": 1959,
+            "5": 165,
+            "4": 159,
+            "1": 118,
+            "3": 142,
+            "7": 65,
+            "2": 135
+          },
+          "mean_extra": 1.2283628779979145,
+          "status": {
+            "feasible": 2877,
+            "infeasible": 123
+          },
+          "median_us": 45.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "threshold",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 44.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2542,
+            "den": 3000,
+            "rate": 0.8473333333333334,
+            "wilson95": [
+              0.8340194688219896,
+              0.859758824263484
+            ]
+          },
+          "excess": {
+            "0": 2542,
+            "4": 68,
+            "1": 72,
+            "5": 67,
+            "2": 72,
+            "3": 76,
+            "6": 61,
+            "7": 42
+          },
+          "mean_extra": 0.5703333333333334,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 43.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "top",
+      "t": 0,
+      "tau": "0.15",
+      "N": 3000,
+      "feasible": 1971,
+      "infeasible": 1029,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 1970,
+            "den": 1971,
+            "rate": 0.9994926433282597,
+            "wilson95": [
+              0.9971316284112978,
+              0.9999104334744281
+            ]
+          },
+          "excess": {
+            "0": 1970,
+            "1": 1
+          },
+          "mean_extra": 0.0005073566717402334,
+          "status": {
+            "infeasible": 1029,
+            "feasible": 1971
+          },
+          "median_us": 52.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1121,
+            "den": 1971,
+            "rate": 0.5687468290208016,
+            "wilson95": [
+              0.5467699282103015,
+              0.5904562773615786
+            ]
+          },
+          "excess": {
+            "7": 41,
+            "0": 1121,
+            "5": 140,
+            "4": 143,
+            "1": 116,
+            "6": 135,
+            "2": 131,
+            "3": 144
+          },
+          "mean_extra": 1.612886859462202,
+          "status": {
+            "infeasible": 1029,
+            "feasible": 1971
+          },
+          "median_us": 43.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "top",
+      "t": 1,
+      "tau": "0.20",
+      "N": 3000,
+      "feasible": 2877,
+      "infeasible": 123,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 2877,
+            "den": 2877,
+            "rate": 1.0,
+            "wilson95": [
+              0.9986665497301381,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 2877
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 2877,
+            "infeasible": 123
+          },
+          "median_us": 52.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 1959,
+            "den": 2877,
+            "rate": 0.6809176225234619,
+            "wilson95": [
+              0.66365358851493,
+              0.6976991672268404
+            ]
+          },
+          "excess": {
+            "6": 135,
+            "0": 1959,
+            "5": 165,
+            "4": 158,
+            "1": 117,
+            "3": 141,
+            "7": 67,
+            "2": 135
+          },
+          "mean_extra": 1.232533889468196,
+          "status": {
+            "feasible": 2877,
+            "infeasible": 123
+          },
+          "median_us": 47.0
+        }
+      }
+    },
+    {
+      "model": "vit",
+      "family": "top",
+      "t": 2,
+      "tau": "0.30",
+      "N": 3000,
+      "feasible": 3000,
+      "infeasible": 0,
+      "ties": {
+        "0": 3000
+      },
+      "initial_max_pair_ties": 0,
+      "methods": {
+        "greedy": {
+          "exact_edit_match": {
+            "num": 3000,
+            "den": 3000,
+            "rate": 1.0,
+            "wilson95": [
+              0.9987211512746742,
+              1.0
+            ]
+          },
+          "excess": {
+            "0": 3000
+          },
+          "mean_extra": 0.0,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 46.0
+        },
+        "confidence": {
+          "exact_edit_match": {
+            "num": 2542,
+            "den": 3000,
+            "rate": 0.8473333333333334,
+            "wilson95": [
+              0.8340194688219896,
+              0.859758824263484
+            ]
+          },
+          "excess": {
+            "0": 2542,
+            "4": 68,
+            "1": 71,
+            "5": 66,
+            "2": 72,
+            "3": 76,
+            "6": 62,
+            "7": 43
+          },
+          "mean_extra": 0.5726666666666667,
+          "status": {
+            "feasible": 3000
+          },
+          "median_us": 43.0
+        }
+      }
+    }
+  ],
+  "top4_ceiling": {
+    "feasible": 15816,
+    "equal_L0": 15816,
+    "rerun": false
+  },
+  "exact_verified_greedy_counterexamples": 2,
+  "errors": [],
+  "non_evaluated": [
+    {
+      "model": "rn50",
+      "family": "threshold",
+      "status": "empty",
+      "n": 1
+    }
+  ],
+  "hashes": {
+    "batch-vit-0000-0064.jsonl.gz": "87f94aa4df21e8d7f450a40783c2ff479fba2cccd8750a6341c115fed39b275d",
+    "batch-vit-0064-0128.jsonl.gz": "317605e9617572308ce7b9f394a6e2e6fb11f2b308e0ca1e21f95d3e6a1e193e",
+    "batch-vit-0128-0192.jsonl.gz": "f7c115525a102f62d57c7366ca8b0a2da55fad5c3f72894ab93d4615e75e799c",
+    "batch-vit-0192-0256.jsonl.gz": "19c705d4b7fc254ff3b477d7bc56d287a8464047289857d28eae38f3497b476e",
+    "batch-vit-0256-0320.jsonl.gz": "61520b27d68e95d680969482d5698bba0379ec302f3ec1bfebda4876a3ac003d",
+    "batch-vit-0320-0384.jsonl.gz": "4acb623bbc0c9018417916868ca0229cb0ffbac026cdf9531f68a55496af8247",
+    "batch-vit-0384-0448.jsonl.gz": "ff36ce3be54f0e826748d16fbb3ef31fba5a8574a1d0bbb42bd42ab20e28c9b5",
+    "batch-vit-0448-0512.jsonl.gz": "a330ccbdff24879afdca3ed2da280158f98ea2638f32753256200af754b2ddf9",
+    "batch-vit-0512-0576.jsonl.gz": "d22d76204294bb3da0d26489f7c896cbbeaba6c7bf28c21a1319576fd137dcae",
+    "batch-vit-0576-0640.jsonl.gz": "8bc73e99e1fd45e6aeb8e56a1d9094a7793acf0bfef88af2206406a2c750e86c",
+    "batch-vit-0640-0704.jsonl.gz": "e0ec28a5c89a991595473ed6a43b5560bd9af091a1445611bc25967ab1eb62ec",
+    "batch-vit-0704-0768.jsonl.gz": "45d0eafd871324e1e0072c678f960e8b2b3cd8360d96714a6f5f66b8e4d95ea4",
+    "batch-vit-0768-0832.jsonl.gz": "1978c8facf4d8bbe7bff17b359aeaaaf0008e56dfc40c4174c424942eadd6ad5",
+    "batch-vit-0832-0896.jsonl.gz": "7dcefe705e25b6999e0c179a07bfcf36de55c9baf394e615ca72b7895b3611fa",
+    "batch-vit-0896-0960.jsonl.gz": "15a759a98c20ab27adb44396be896c47c4456e3df2df9551c22e52e716f09252",
+    "batch-vit-0960-1024.jsonl.gz": "71a6a9a0ac3b11a02618798f1e28ccb8c248b340f5c23ca37b6abcd64ff4ea5a",
+    "batch-vit-1024-1088.jsonl.gz": "119ea4543033b454d6e47726bba0f6443ae47acce822a6ffafe078bdb53fe228",
+    "batch-vit-1088-1152.jsonl.gz": "e7e57c13261a4e5ca1bf6118f8d6865987dd2276f3585c36a9f8c69cf046095e",
+    "batch-vit-1152-1216.jsonl.gz": "771322ba67ab5867af6ad6344cdafe2d32f6d536d3a8cfee80192a2c4525d89d",
+    "batch-vit-1216-1280.jsonl.gz": "e39926525c5986e28e59de93a2de2565581ca908c672d0e28286e10d041ec745",
+    "batch-vit-1280-1344.jsonl.gz": "5483d63f464cb459b6b35c98ba070a508a9b9026940352b740a2f457c9f11b2d",
+    "batch-vit-1344-1408.jsonl.gz": "c3920658c1ab4ccc40660b1f0b3f80e71a5a1ff2f74b4621811ae60328f4ed62",
+    "batch-vit-1408-1472.jsonl.gz": "6274a467af8f45fddfc905c76c10492aef23e52a64e6d94b2e2c6de90357b022",
+    "batch-vit-1472-1536.jsonl.gz": "3c1d60e22497f31a625d9086b234ddcca15810230b40494fbb198a264fb41afc",
+    "batch-vit-1536-1600.jsonl.gz": "853f128c10fabfbc51af4e39f5f1eb65f1b745022092b657289462a044528b3c",
+    "batch-vit-1600-1664.jsonl.gz": "8a707fa88a60e596367e4a543310b2592f7ec249016b79fcb6c28acb1489878c",
+    "batch-vit-1664-1728.jsonl.gz": "f069d97e780d3d23b33db692a1d9ebd7b215045cc1256e8c78aded81c38b5436",
+    "batch-vit-1728-1792.jsonl.gz": "9aea0d2d54d2425dc3079d9570a6155adb3e62cea86534a951806d72e2eb8e48",
+    "batch-vit-1792-1856.jsonl.gz": "2c5d54009cb6cfc113bf4bc5d661ea4105f7814551c908549cb3b6536f56ede7",
+    "batch-vit-1856-1920.jsonl.gz": "b5844e6bbc53b9d02c2252f082aedae6842bb88c19fe0c0ef36d1f6b907feee3",
+    "batch-vit-1920-1984.jsonl.gz": "e09db389c695034e24743d9d53686d7b857b3dc3dc73455062ffc018809f8f4b",
+    "batch-vit-1984-2048.jsonl.gz": "da9269044fe34cb0a60a63b196f5bcc335c3d5b0b9e6a11e77660348e152c5ef",
+    "batch-vit-2048-2112.jsonl.gz": "77da0b11a5fea190868e3b0047dba29a75298b7c7e6e53169bc403bc27fa264d",
+    "batch-vit-2112-2176.jsonl.gz": "78c017843e8c3729bf49249d2a9472d74a47acd70819bbfc702c9c56d46a92d9",
+    "batch-vit-2176-2240.jsonl.gz": "8407109d3606838f6277b36c4d44c6cf403bbf5e11bacb19a69c8ae4bd35db26",
+    "batch-vit-2240-2304.jsonl.gz": "5251f0f1b1fe772f49acf3e6942f6578815e7083c579d5342ad34eeb71fdcc0c",
+    "batch-vit-2304-2368.jsonl.gz": "437c25d6d9b86bead8f07a6e445440641ca44455af2b6269328130fec304ec29",
+    "batch-vit-2368-2432.jsonl.gz": "fb022376307761bf4210341397653a11d6e84454e7d6d7e409cee215b5eeb9ce",
+    "batch-vit-2432-2496.jsonl.gz": "f9a1297ccd7d7752f6e525452d095de61c865277f869e49367371e7d331b09a0",
+    "batch-vit-2496-2560.jsonl.gz": "e1be5e2a4b422e6ae04eb5b847f35efcdeb32f89ff31f3c44c7bae7847210b11",
+    "batch-vit-2560-2624.jsonl.gz": "483d6b7bfa315d9fd13cc88c0cd3536aa1a68376814a0a30ba7d7e34d814e3ab",
+    "batch-vit-2624-2688.jsonl.gz": "14b93310c39f301f067b67e4ae3d1dc5f779d1071c520588220b4d741cb80b40",
+    "batch-vit-2688-2752.jsonl.gz": "d185350a9d91d4513da68d00a3b815214e4484c026d7ceb7660693441cf0610f",
+    "batch-vit-2752-2816.jsonl.gz": "4d594d16dcfd5668abe077862bc06be7351d6987ef297da6abc43826e5f04ef3",
+    "batch-vit-2816-2880.jsonl.gz": "2172d4d13469c7985d7d0750c592299d394a05d1d516b3264636a80e996d3207",
+    "batch-vit-2880-2944.jsonl.gz": "b046d629cca6811874640a27abb809cc37762bbd6ae45c6605ddd117d7c8772c",
+    "batch-vit-2944-3000.jsonl.gz": "d8ea3cb0a23fdd483887b8d8d42c1ca22991c30a45d7b48b1ba39192203ea98a",
+    "batch-rn50-0000-0064.jsonl.gz": "51e81f432c983c537800175ee0129c5f35f67e97abb9cebf25441fb0d4dc39f1",
+    "batch-rn50-0064-0128.jsonl.gz": "a5275e2575a47712560f4c044df2ab3a4ee1315994f38aafef85393b753158cd",
+    "batch-rn50-0128-0192.jsonl.gz": "9313bfd387136c09fc1405746cae3645d7a591a8ca8e5ba7526192dd21c90b59",
+    "batch-rn50-0192-0256.jsonl.gz": "ea35f4c8503a938f5797da670f51b6e592531f6ad7d7c35304c17b8b9927b160",
+    "batch-rn50-0256-0320.jsonl.gz": "7e10cddac97d5c122c072637556c0d1a6d70bd592b59bc42a0789218158a563d",
+    "batch-rn50-0320-0384.jsonl.gz": "a0078765baf221adbebbaeed202855314159cab90357d5cb27f81a871e08dbd6",
+    "batch-rn50-0384-0448.jsonl.gz": "193732482cd9cb2478b5452637384493530a10eae29445a25489a6da31b6539d",
+    "batch-rn50-0448-0512.jsonl.gz": "a627243249164f19eece93ae16b9459490e57c428a61ffea23f5a705b2e04347",
+    "batch-rn50-0512-0576.jsonl.gz": "65b9c0f71816b88b97b1f63b758502dce00e5c7b096ebc0821c74964bd2d7022",
+    "batch-rn50-0576-0640.jsonl.gz": "e7e51fa84d31d1e8e0fd971143fba55f16ef63f99e80594a6fa9b4b08844101d",
+    "batch-rn50-0640-0704.jsonl.gz": "cce81db65906578403fe010c16e0b110a4e30e069fd55be6c0c9ac5eb0f7aada",
+    "batch-rn50-0704-0768.jsonl.gz": "4692d71a163c4ed0ec3507674f54af46a9ad435a82d37dc5394ccca22033eeb5",
+    "batch-rn50-0768-0832.jsonl.gz": "23f43d82f0a9a2d0c0a93b3b9365f47236a4daf2c83f9779e249cadd6187fa26",
+    "batch-rn50-0832-0896.jsonl.gz": "ce0e60772bf6c58445634d0ae732bf12fd1e83d0fafdf7f4e441778ea7138778",
+    "batch-rn50-0896-0960.jsonl.gz": "b688c7c34d32fbd21d4c47199d7a088316f424c0b1d2535a746791869f9f38e9",
+    "batch-rn50-0960-1024.jsonl.gz": "e814a5f28e92b46619ba3355eee77041cae649dd8b19beba32b343fa3e7160c4",
+    "batch-rn50-1024-1088.jsonl.gz": "5c58cd44b8ee007ac487dd7687ffb12874eab2e624ffcb4842c5c063bc28a409",
+    "batch-rn50-1088-1152.jsonl.gz": "83aaed88182a6c96ebe65b5e3305a6363cc2504ca5b36c91943959201f0d2255",
+    "batch-rn50-1152-1216.jsonl.gz": "a408cc589232412f80796b7ebc93aa9e16d818523b5990c3efee462bb3141ae2",
+    "batch-rn50-1216-1280.jsonl.gz": "73c26b7017652c71f4eb3503020563aec0cbd9d3649df810b57aeca83c809317",
+    "batch-rn50-1280-1344.jsonl.gz": "9988077dbad2b9693e5b336d077741a36b8d7aab0d317205884779db681af160",
+    "batch-rn50-1344-1408.jsonl.gz": "35fc124ee197edbedede8ebca6ac0b771f4c3c2b1fa8eadde4a36ad1b2f95bcb",
+    "batch-rn50-1408-1472.jsonl.gz": "7c5ae6d226a188ab77d0529e736ffa3ef103fb9dcabbd7f45d13bee04c46a1f3",
+    "batch-rn50-1472-1536.jsonl.gz": "c7f6263218a16d047f62887169a4fa0d0a7cc4f47eb6f227f4efbdbdf52a3368",
+    "batch-rn50-1536-1600.jsonl.gz": "18f62a2af1635be4033aeb31587227193f06848bcfb3e1e1b4e8ea21e69d405b",
+    "batch-rn50-1600-1664.jsonl.gz": "53076cc53f58278db1da196a8214e02695a4463b23b70f7cef3171eff1cda7c1",
+    "batch-rn50-1664-1728.jsonl.gz": "3b4106a8177680373c12b6941f2cd589ac17ed3fd0cee4c54e45ba5450a9f2ab",
+    "batch-rn50-1728-1792.jsonl.gz": "4802b624ebbbef801a75cd139867d8976aa203a103547c8de576092bb2ba2c65",
+    "batch-rn50-1792-1856.jsonl.gz": "a76d1477971323c3d0a72c8f1fe95405fdd459f3e984aa5f46be621bc7529ae8",
+    "batch-rn50-1856-1920.jsonl.gz": "5c76b5511ffea829e70f591d834450eb05d25adcecf155e529af5ebd872e671f",
+    "batch-rn50-1920-1984.jsonl.gz": "506c9e9f57fe72b7539f088c05e655f849792fba9490a09bf34a4c2b8e81a826",
+    "batch-rn50-1984-2048.jsonl.gz": "95b137e344cfe47177fdde51bea0e028698a14eb592887536219e5b9d4eee868",
+    "batch-rn50-2048-2112.jsonl.gz": "4eaea3b0cc6d296fe3bbe61c4f443b197645ac4af9ecafa9c0b48a31ce034420",
+    "batch-rn50-2112-2176.jsonl.gz": "1111d272e6bdb2979e2035acb35e93e4616eb4aa3968354c4fc06e0c47b9ba99",
+    "batch-rn50-2176-2240.jsonl.gz": "aba9ca8659d590d32cdbc531694b3d44b61ba9d4a45288c510910dc494dc0fe6",
+    "batch-rn50-2240-2304.jsonl.gz": "850a3bf65aacc1845ee2284273bcfafa9fc49866d961561b28d4f5d6eaf5243a",
+    "batch-rn50-2304-2368.jsonl.gz": "6ca370840b3b59d82625d57980182af8c02b01c35cdc4385a47dd8f0c070d2da",
+    "batch-rn50-2368-2432.jsonl.gz": "7320319046a1c8d0d15c326807987386d4d32f4c62b49a45c57974bf0f3bf74d",
+    "batch-rn50-2432-2496.jsonl.gz": "7de0a24edef354c2d44a4adeb539f559b429cc86596ce9e906bc4cc46382480d",
+    "batch-rn50-2496-2560.jsonl.gz": "1b159914e11a62fb758f72e422d408bfd68aea53ef095f92f431dc04b3f29ba5",
+    "batch-rn50-2560-2624.jsonl.gz": "76724cbe9603c8487a6ce6cdb5d02c7ed5a393d1932895496e3dfd2a11c96260",
+    "batch-rn50-2624-2688.jsonl.gz": "4c1740b8bc063fdbded2a025c5fac03596d673fa4c2b3a8d4feba60d99c0ef49",
+    "batch-rn50-2688-2752.jsonl.gz": "05f081bc55e2623fbbfd26c2dd4b48b97e31ab3fc6275457b48bb49b9a02c268",
+    "batch-rn50-2752-2816.jsonl.gz": "377a7e8f5974df32c082b89fd9129184a1860023bc77a2134591a0b495f82a75",
+    "batch-rn50-2816-2880.jsonl.gz": "b99e8b6a9c265ca867015da18990df2a44ab30c533621aac07734f94a34288e6",
+    "batch-rn50-2880-2944.jsonl.gz": "572176f38e76c8c59c3531095aa6708ec613e74e37c7f50b0b653c1584dfe290",
+    "batch-rn50-2944-3000.jsonl.gz": "8acdf8c9108bb5ceb65865c1d1857b1ff732d46f76361f1abf54e3be778363c6"
+  },
+  "preflight_graph_seconds": 0.23550619999878109,
+  "wall_seconds": 30.745160399994347,
+  "reference_audits": 135
+}

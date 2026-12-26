@@ -1,0 +1,6485 @@
+{
+  "tests": [
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "ce45e8700a03132c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "705fcc955f83eabb",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "d6a80ebce6a5d179",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "1e63c9eb0d718864",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "2c1947f1b7d89a5e",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "159cb8e38cdfc035",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "3bb3f988055f6484",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "4125df3dbe46a6af",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "55f4d5d8e108fb5b",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "66160590aa38ef00",
+      "l0": null
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d0223ccab78979d2",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d372e7c2c2f10df0",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "27bde9187110c056",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f7c3b388c20e0457",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "3a758d3fd037a2e0",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "b9cf34215e297484",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "707d4314a6dd3a42",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4063712c09824ce7",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "58c970f287de7333",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "596b7a4f9bfecc1e",
+      "l0": null
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "1229d5e203956ac6",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "4a68a5af07264df5",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "a3812eb250221255",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "fd3612ef1bb85338",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "a07bb080f2d7ce04",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "4e5e3f3e5e464a1a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "0ba679b400f1ea31",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "a49c67ad7db555a7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "11ee960315654ebc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "c7b1e6f7c38fa1a0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "08615fa70771c83a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "511160e6a67c821e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "11993300d5f815eb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "0461f52d0d33782e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "b27d8e0422c57a62",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "6ecd43ea230dd1ec",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "e49b152c285ed7d3",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "3724da0347d8584b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "2bb6b61254497659",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "bd818b628481ab4b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "e46a40bfa5d83b76",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "b616196f8af3acf4",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "6cf7c5d9027746fb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "e93c118bc8db4761",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "eb643f27a94fa744",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "19ebf7a808dc6193",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "a804c40b9c9cf4a8",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "be5c80422fde28e6",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "334d8a29d36acb17",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "c312e3926778ebb4",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "48dd24adfd959988",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "d5a1e51d937f330f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "c8bf82370915cd04",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "45e226a449ad170c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "11aeb618075ac6d7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "99c9c657582f958f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "d5a0e9363eafc21b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "be6ee2581a6c1dfb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "cb70faa92c7ec909",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "aca8be199b768fef",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "5415533b238cce4c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "d10fb3c7f7e2802e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "772fe17a0c20af30",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "6ff29c52e476cc6a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "63e3c93d6afbdbde",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "4bd22ced20a97685",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "11cb313a94a5dd6c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "b98c07e8a6a093cf",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "b04ba73f74d364c9",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "a3668e976b7217e2",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "0bdcd1cc8c08d4e0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "715c94970e653dff",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "11ee960315654ebc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "44afab29f5fa0abf",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "36daf4b907485637",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "63a3a4967e155ad0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7daaf067307dbd5b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "ead4a626a061ead9",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "829d7ecdbb9bb1e3",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "02400d99c2eaf5cc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "ccb9754b4687ec28",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "bd80ce077e9440fe",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "292c1ae06208c267",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "f31f2db8be588c90",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "dca3bdb491010875",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0e72dd8b4f71d1db",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "b54614c7c6a96327",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "6986a2f2f3414523",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "fad0f797e6985f7f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "3a758d3fd037a2e0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "cb70faa92c7ec909",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "90422ba26e20d54a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "2e81daf2dc30c9bd",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "932c99dc90486746",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8d564c372d0f2b4e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f64f563451625a54",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8b09d1793750669a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "38533cb15416a011",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1fd6bf0cc594bdc1",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4d5ece82dead5c1a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "aca54893647e460e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "30ace30967aca271",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "a49968fcb4c33993",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "1fdd5de5adf9e25b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "633935f7e4c534b1",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "1b6a3a83cb871eca",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "0fa7c2036d593e34",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "307a6e3875470b54",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "5443f5f7e549f74c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "5c8d2a7a21b54efb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "097c86aea267dfe2",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "e58c4911526ca219",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "04742ad1e66905b9",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "2df9d138b884546b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "87fabd5d6244290b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "1b25a4529e193b65",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "b78703b1e2859e4c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "6c93f2de6b0556f0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "19c5c4dae0da0f77",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "daca2e85e4bfc247",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "892e78a7b9ae690d",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "267ad80e8aa2859a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "a75edc99062d2500",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "27e59184c6c621dc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "72303a77b6c54fc7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "4e421abd34ae56dc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "3b3f2825503c4bd7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "7b2ea8168adc7b05",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "8f9001d9470b412d",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "b0caf2f4a9628298",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "0276aef954d36f18",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "a9509675df40c62d",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "8425f28489e7b87f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "b89bf51767ff8c05",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "2fd4bb6e7c3c0d04",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "4ce5c8e15571f531",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "4c8d29126f5f6154",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "193c5098a9e9061b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "064684556b2bf7d8",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "8d496344124e0395",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "37625d59d0e0782a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "27d91abf4fad5c4c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "e6727de93a0301eb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "93ad2f5f7762bc42",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "1ce55d6b7edfdf57",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "8cea86211d19dc78",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "9d775d5791828442",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "ae1dc6594dfd3e10",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "7eabbe69aa5b2e0e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "d858e7364b279fb7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "670662dad9ab9069",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "76f92071123f06a5",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "a7a5caf3f16da950",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "0ee91c4938b6e7ee",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "315cc3040cda45f2",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "211c66cb9d9f25de",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "59ff219a2d17ba9e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "de65441a9370966a",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "b1d4b3703ce10733",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "6f9ac6d119149173",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "98cad664b7d00a9c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "3b2444d13b3b30e1",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "38e48bde6db9d376",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2dc9ad95b73a80eb",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "a013282071756b84",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0b5547d4aa16e365",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "d8d0f1f76ae94f4b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "313630cd968843af",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "988fb6132b97bd38",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "695855948e2340ba",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f5df1a1770858026",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "89053c0b77928e33",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f4be863d4d54cd0f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "5443f5f7e549f74c",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8fd0b4ad21398c24",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "b32d3c8d149cc1ef",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "60858a88a86f156b",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "cf98919686aa9981",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "6884cc806a34f5f9",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "75e47548b37e547f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "554d4ef3b68d6881",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "3e5f7dc48d210ad0",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "6067eade1d598ed8",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "a6a19c69c354a604",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "a6882798fe1580d6",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "a9509675df40c62d",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "a057f34fdbf441d5",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "9d3e594774e38bf2",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "7f02da7bf6337ff7",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "debf35c1676d8f55",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "0ba679b400f1ea31",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "4c53eb1fb55d1cf1",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "e0814775a5c768ba",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "296b84193ba78ff4",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "c137299ecafa1781",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "5a63bb568d149c2e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "38697f1f903d6a5e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "b809013feee5805a",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "963e2655a1808382",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "78c0ae32619d0b2a",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "99dfc138ae9b0c4f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "5aa831ae833d809c",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "bfba6d139d8801a0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "f9593d0a16b1d193",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "11ee960315654ebc",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "deb9e992404b42f0",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "083b651122889187",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "6d8503ab68ba6fa3",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "38107cee172b7942",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "c962466c5cdd8c8e",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "f59901b3f57aeda5",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "21753832eec27da5",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "8e823edbec198781",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "4063712c09824ce7",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "b8cfa251129116e8",
+      "l0": null
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "542668e4fe44ad3e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "3e5f7dc48d210ad0",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "de235e38309683cf",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "96e6d6c72792edba",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "36daf4b907485637",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "2943c7ae3a670886",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "2722015316635d05",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "1bd3980bf462ea49",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "1e1ccf658a89347e",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7dbd38a75c5962bd",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "943435e18fe3e5e3",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "1b7b604aa0d293cd",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "e93c118bc8db4761",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "91bf149d4ee91c93",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "a3541c9cdb669dc1",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "c137299ecafa1781",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "bb5b419391e4f74e",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "bda98befc7e77a86",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1c542b393bbcbdfc",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "ba46d5ea915c9db8",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "78c0ae32619d0b2a",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1b8c4e46421a0a9f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1ed152648d4962cc",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "44ce62f3b350506f",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "a2a92bd27e544d3e",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "971db95a917f8511",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "ebab0933ca464239",
+      "l0": 0
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "e3144a7ce77d0b67",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1ed152648d4962cc",
+      "l0": 1
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "fad0f797e6985f7f",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "ed2fcee42f94162d",
+      "l0": 2
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c7133cc36acc887d",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "21753832eec27da5",
+      "l0": 3
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8e823edbec198781",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4063712c09824ce7",
+      "l0": 4
+    },
+    {
+      "model": "vit",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8cfb0b9b024ac03d",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "99987cbbda7b84b6",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "5062a3ff888a580a",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "8e20069666895a06",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "159cb8e38cdfc035",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "76b8e5c99b52d348",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "f50b6f56b5e4c7c5",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "44ce62f3b350506f",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "f5df1a1770858026",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "087d9274f12a6a47",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "0ffb93401242bb67",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "069e6d919b598861",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "c685a2cf30d1054e",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "ee5c32d54c9c82c2",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "4805e1ddefbf71fc",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "09d8aa2d19ff724d",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "7534c4f46e7fa433",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "37625d59d0e0782a",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "8e823edbec198781",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "b8a8bbebe077fe68",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "223127897b18910e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "6b9363942053103d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "3f2e94abf31dfc92",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "cfab9433ca513219",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "1efc2db85591a04f",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "5cf1ca3cee59dd03",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "99eb96a4b9398182",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "37625d59d0e0782a",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8e823edbec198781",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "86f1c629085ba3ac",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "356b7f5855ebf929",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "766aa6a06862f458",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "cae06c543974920a",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "ff8f37816b246ed0",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2722015316635d05",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "d266ad0171d1f240",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "01b9021aa05e6e46",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "219f6b4afc238049",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "a9509675df40c62d",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "659dbf4f8c0fd29d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "918b6e2b82411e43",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f6c50f44b258d8c8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "610db2c1b40b4c60",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "900976e399b017a6",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1efc2db85591a04f",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4a1e7c5486b2dae4",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "93ad2f5f7762bc42",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "96a160a7b07a2b46",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8e823edbec198781",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "28325bbc329ed0e8",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d75fe83e099d28d7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "fb23f846e0ad24ee",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "0ee91c4938b6e7ee",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "3ab0cbcacf2303cb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "69288d1a46386c18",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "7cd1d537b6286dee",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "5690f12c52ef3f19",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "20f447ddbba9c5a2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "9834931a1d9eb3dd",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "167891b5726e0119",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "c7c8a1ed903d13cb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "bd5c4b6253c459bc",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "2d3b8f26fece9723",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "721121d6fcd200c8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "0b37c87f551023c7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "a6a7dcf14dd9f0f1",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "00141571d986d241",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "e4fce96694d2c0ab",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "577b8c6478882cc4",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "ce7aa02b052cb75a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "7b72da1a0257eb11",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "e592d55bb58ab625",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "d95905d1f1b3ee5c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "a96678abacc78bf7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "6e99df18006a75f7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "f3c9af100984744f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "2e1810f35ee1f0b0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "2fdb9ab2787cf48a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "e4c4f8d02aa7f8e0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "bf671231fd9e7070",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "53c93a2c1825ae4b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "0b0907d637d8cb33",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "2a24ca18c703759f",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "be442a657d854e80",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "877669a0f12d0b32",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "32bcc21a0007db68",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "670662dad9ab9069",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "746b596e2148b044",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "1f033af8fc7682e6",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "3c2575973a5edaef",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "b47b76c1f18cc85f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "62dc09d9d9ce2d50",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "41a362d2cf8dd3f8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "8ca98fa83d573d96",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "42d23040a9ad20a2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "bef61b0ee8b6df45",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "6c2aa294019ac91a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "e089f8826d53867a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "81ef6e1bdfd9acae",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "d359a66357443ec2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "40ab29a060cb9eb4",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "f64a2bec04040d0d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "d1cac022e90206b2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "3f2eca4fd5d44936",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8aea1f1d12a7dc4f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8c5957cc9ba43e9f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8ce8848c508797f6",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "caaf9099b05551bb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7611206103831b5b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "6c2aa294019ac91a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7975f9b82b40512f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "052ad2ea2d01ae65",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2a5afcdc389ddca3",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "f27127a00a43d1fe",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "8d24ea42ad79b98a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "3bcbbb76e75e05ee",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "d5c20f2b43c06ff6",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2afab7192939c56d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "7f02da7bf6337ff7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "a21aa7c1d7b93d12",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "54845fac5c0d25e3",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f7c3b388c20e0457",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "2a24ca18c703759f",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "6868820b96ab0b29",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "877669a0f12d0b32",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "2943c7ae3a670886",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1e2de0b85c8c9bb0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "e705fb67fc35e7ad",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "721121d6fcd200c8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "3dc8229f09d0c6cc",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "9c1cc45179a1aaba",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "d180db7a31d8dad0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "b5b2a8ba29ba606f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "957e3ed066e0bcb1",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "24689d4b56dcaf86",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "7a6c2d0a1ee92e3d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "8a5922d71e28c6da",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "76edc913ab9ff2f4",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "48dd24adfd959988",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "08d00efffce1ffae",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "fcef7a74bbeb81a8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "28fadd61faf8c848",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "3e73afaaaca25592",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "11f411d10708dbb0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "e108d68162990dfb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "68e947afa9c84bbe",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "c21e33f1a8aa4a50",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "0932995ad7c9a0d3",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "fc81a030ca408faf",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "5b38e334a4fc5a1e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "d6a80ebce6a5d179",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "a32e3afe08e4a238",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "6459868e3854cb92",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "da18b0ddaea31637",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "84b9e4faee20a307",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "0c394fd7611de9ff",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "ba21236516bfb8d9",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "0a3873442ad329c2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "073d46c17c65b1f5",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "7a6c2d0a1ee92e3d",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "5cf7d26c6086634c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "d8ef516f368a1770",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "d77edb5d2f4adb2c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "9c4a75d3274eb221",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "7e628887a3054d76",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "6a3a24996f7e6d5e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "98a9b6078571c8cb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "8d24ea42ad79b98a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "c561a905631aa65c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "8f3421b3edc8b36b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "acd3d2701054e44a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "96710408b7411dc9",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "4088dc3641794695",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "84cce9c3ad013790",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "ac5cc082416b1f29",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "c21e33f1a8aa4a50",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "83fdfa4645c8e97a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "e3d731f3c96e5999",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "1926e9afd5ade263",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "cb70faa92c7ec909",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "cc834697b3e1edc9",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "9a1bb8ec92d7f98e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "179f6966eec24e2a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "6b9b1361a58767a7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7172c0116d6f4736",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "5061a7db87b5338e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "1edb6ecd48443893",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "fd818e9975fe4d99",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "892dc116693f3c04",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8cee6c85c0fb28ba",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "e64baec758b75507",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "46c61007c9099648",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "052ad2ea2d01ae65",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "ba8ba47d0c3b5764",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "40ab29a060cb9eb4",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "d5c23e340a05d0b8",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0e4332e5c234255c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "38697f1f903d6a5e",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "676baecefb4200bf",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0fccd41874b7fc44",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "918b6e2b82411e43",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "413efa730729c8f7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "0a5e36b36115bcc1",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c835a46bfeac607b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "dc36a38a91a1e6c7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "74ce6c851d10466c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d9010127980df868",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "bca56c3602740ed2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "e99d9810c5a70e3f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c7c8a1ed903d13cb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "faa0453ecfeb8ade",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "0128080be1b488d7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "2722015316635d05",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "20ce9e4565f6d86f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "17e30416263c72c2",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "bd24922f1aff6df7",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "159cb8e38cdfc035",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "6162888334a2f5c0",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "f7c3b388c20e0457",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "dd3589c9c28c7e2a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "9c5e87b8b0402568",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "049f8c318731eb54",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "034530143f388715",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "6eb70509fcd7d06b",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "bfba6d139d8801a0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "6040d01e31722b8e",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "340fdde60095c72c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "0b5547d4aa16e365",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "8f3421b3edc8b36b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "e93c118bc8db4761",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "b5650d0732ff8600",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "3c3b318ee1e2831c",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "135deaa5afb21894",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "049f8c318731eb54",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "fcc5fd729f29b5e0",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "17e30416263c72c2",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "23e12b741c9cd993",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "76002bbc538b8186",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "d1bd5b0b6fae3598",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "1c542b393bbcbdfc",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "b5455b8cf724ef09",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "3951fdd16f77ca99",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "ddfaf0ea1400751a",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "de52f9f1247c48a0",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "7efe316eff8c93b1",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "d5a1e51d937f330f",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "70ff07ac98ac5cb0",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "b6253c76b9ecd451",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "9452068064cf1dd6",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "e6c7267bca043f90",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "3e1089f0b7602cfb",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "020c23f7e78ed8fa",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "06f1422ed59ff8c9",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "e93c118bc8db4761",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "f7c3b388c20e0457",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "71bd69b6f3fad68f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "a48a1c4c57daf28e",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "bd24922f1aff6df7",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "9268b2e1b1192f3c",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "37625d59d0e0782a",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "527f51da44124116",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "199ee53077579039",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "f1b18d8562712ec2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "e4fdaa5a88aea356",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "9179c65d79619957",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "a5aa6ec1ec058355",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "55af0de29fd443c3",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "c751656c6c488ce4",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "7174493b58fdb9fa",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "203aba7aee49f4a2",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1c542b393bbcbdfc",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "8f1e810825712bfa",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "55f51b35b599d70e",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "cf3443e160ff3ca7",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "30ddf9a6f598338a",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2efd7b446d41cc93",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0b7e19effcd30556",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2b1b9454bc90504b",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "22378bbff2b7245b",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c3b487d85a07921f",
+      "l0": 0
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "63713b1b12202213",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f454fb7682c6da90",
+      "l0": 1
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "83f3f5f1b4864969",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "33425d3e9058ce29",
+      "l0": 2
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d5a1e51d937f330f",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "99eb96a4b9398182",
+      "l0": 3
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "b6253c76b9ecd451",
+      "l0": 4
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "9984cd28f61bfa1b",
+      "l0": null
+    },
+    {
+      "model": "rn50",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "0dd9ec72a87abc4a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "e5e3da03e556a186",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "08e585eb51cb8be0",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "8aef4191021de036",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "c5a83ac5a9f8b234",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "14c403efcccbe1b3",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "96a160a7b07a2b46",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "ea2677076ae13edf",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "08615fa70771c83a",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "76002bbc538b8186",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "own",
+      "t": 3,
+      "id": "9096234981cd480a",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1c50d59e1591f53e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "26f52b686f684be2",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f1278dbae97e2d31",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "08615fa70771c83a",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "ecfdb2bec0cb65dc",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4e421abd34ae56dc",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "57134fb076e9b5f2",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "580352b9c03e95ed",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4b3c6afd44adbe59",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "crossfit",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "6cf289736ff3b6b4",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "daf5488a6ddca138",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "16a5bb4322ddc426",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "bac682026bdd3528",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "cdd5cda3cc1f9b1f",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "7f03833194717444",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "8eb32c27fcb2dd3e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "b47b76c1f18cc85f",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "d8c4672016d49986",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 0,
+      "id": "0efd6a0bd4c36142",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "8cb48b1c2e0dbf0f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "fe8ec5d6450cd586",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "4c8bb70a5e3dc4cb",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "e0ce7226fab905fc",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "cdd5cda3cc1f9b1f",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "53397678dd980397",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "0aebb420d22f3e6e",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "cf3537cf45b56934",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 1,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "67f7a5369c6846af",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "9c841744e79442c8",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "2b0b21dd601b6ff3",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "4d5ece82dead5c1a",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "38697f1f903d6a5e",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "f9b044e2e91268c1",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "e5e3da03e556a186",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "bf8a6e3a166eb22f",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "c7133cc36acc887d",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 2,
+      "id": "c7d173305d7c1fb6",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "c8c0679eaeb7000a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "ad6262759600009f",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "ff995b9f7dc412f1",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "95613fa4d9451c71",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "9d94d83310780c6f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "b56d899293e5b95a",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "0052ea56ee869426",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "efab48b15a243f31",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "own",
+      "t": 3,
+      "id": "a05ea08eb0d6af22",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "9c5e87b8b0402568",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "873628ec277af241",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "df644b074f1646e7",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "efab48b15a243f31",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "cf700b7b9b21abaa",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "ad6262759600009f",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "c347df590190da01",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "1519b2618048f525",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "83067e4e0f3c7806",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "dd06af30e45e4b19",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "8fe10f0e8b9b3080",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "d5a0e9363eafc21b",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "2914a357e04fdc8f",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "682561efcba82e62",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "ad6262759600009f",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "313630cd968843af",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "146e76ab38100926",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "06047edced02a386",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "049f8c318731eb54",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "6708c917862153ec",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "c2a1b1ae6bd91d92",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "e0ce7226fab905fc",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "cf700b7b9b21abaa",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "93e1c2ce718aa843",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "203aba7aee49f4a2",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "5d484fa7f6b6f622",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "0efd6a0bd4c36142",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "f52581b5e721972e",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "e5edf93b7c9f5edb",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "1c1a752a8b9553f7",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "ea540fa430f4b598",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "efab48b15a243f31",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "95613fa4d9451c71",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "76f92071123f06a5",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c4a79ad7987f24b9",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "94b18d3615572ada",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "9e0d20b6184e1da5",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "native",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "72aca4c6b3b6443d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "724126b1628fbe06",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "b8f6d8c98cbfe0dc",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "72c31238087c0f9b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "e4fce96694d2c0ab",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "ef0e599e17f54f95",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "a03a6c26b95bb3d1",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "413a9f51ae5ead22",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "ecb9d4f10c69569d",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "04e6ccb2b6a9a665",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 0,
+      "id": "41a81b8d4990a49f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "4d608499740f066d",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "9f331ba8943b3c3c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "9fc7d8659639deee",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "87cdb89e1878afec",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "4063712c09824ce7",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "3f4859d97dba06df",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "d0089e3624e503f7",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "c561a905631aa65c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "0ed7018aa2e07c2c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 1,
+      "id": "c7f73a6f88a0c76b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "0677e40c987f9c2c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "a4edd70d0112d8a1",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "69a8542a21dea176",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "1c3e59d9e6191378",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "5aa831ae833d809c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "180f652927f88c09",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "f714cc54ceb1370f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "f344bdc4450df479",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "9746c3a87d36afb4",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 2,
+      "id": "d9771d6601a26947",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "bbbe9fd021044d50",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "60209fd716889247",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "ebedb90406b7980f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "f4b3b4e9c755dbfd",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "1229a5e2b35f57d3",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "9acc0b5fe015c6db",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "5e7574466ac2014b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "4a3bae84f39e6957",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "1e518253cfdcb294",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "own",
+      "t": 3,
+      "id": "e4fce96694d2c0ab",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "441cfb4d765af90c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "71df8870b82cfb8c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "964301aa6ffb97c0",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "3317400486b77360",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "2ef729613d3bdc92",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "87370755c7d5e247",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "59ff219a2d17ba9e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "58aa6afce657af9a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "f6e6936ebe991d27",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "f9cfc3497038048a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "fe2d99ed9cc07f67",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "71d27237813b4e32",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "9096234981cd480a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "ec9f41520dcf16bb",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "142203708a79cda1",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "fc7bc58a5a31cffb",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "1a26752c2e4b1e7e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "77735092d5908abf",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "4ad6955cadc6eafa",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "d77edb5d2f4adb2c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "c780e1cf34f39512",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "6162888334a2f5c0",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "42498a88ba8df18e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "81ef6e1bdfd9acae",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "bcd0f1d51a4fe8fb",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "9c256b63cdc6ad2f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "5ce4d7ca15f2bb3a",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1de5697a450d34bf",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "d5a0e9363eafc21b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "20f80bc3e72c50f6",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c835a46bfeac607b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "ddb0e30b74002e0e",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "9f35701b97d884e0",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "d86f3e4943927082",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "aa87762e60104aac",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "96bb224824aaf1db",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "91bf149d4ee91c93",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "c055a1733fd55df3",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4f7cd70faff70256",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "affine",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "b6bdf32a0a596be9",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "87fabd5d6244290b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "521e7a3213d5eadd",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "f48d4e91f427e567",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "fcc5fd729f29b5e0",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "83bf8172abed42d7",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "ed2fcee42f94162d",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "bc7d791072a0e05e",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "bf84acdc97cc3b11",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "08615fa70771c83a",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 0,
+      "id": "4652efb9a2a119cb",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "345bb40c1e41764c",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "6de5a17838a2ece2",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "a61761fcc8bb9e7f",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "afc5ee04ae2f561a",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "25a4fe18be8aa2af",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "0afaaa3cfae6579e",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "cb32cbcc6fb40d2a",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "bca56c3602740ed2",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "7daaf067307dbd5b",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 1,
+      "id": "90343fdab05e832c",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "56cf28a24726bdc0",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "67d08e779e785435",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "dd372c93febdfb3b",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "6044738dde72d40c",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "9f331ba8943b3c3c",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "c7d173305d7c1fb6",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "083b651122889187",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "521e7a3213d5eadd",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "5d470c35779ded14",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 2,
+      "id": "3fbf3bd1c6910a78",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "b8cfa251129116e8",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "66235d2030328e03",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "3d7c04a0167401f3",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "4012809f56542574",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "b0971e0d96c46602",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "069e6d919b598861",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "9d3e594774e38bf2",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "8fe10f0e8b9b3080",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "80a715df812817a8",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "own",
+      "t": 3,
+      "id": "384c40047ff7c36f",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "b1400e477c3d6837",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "9452068064cf1dd6",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "99eb96a4b9398182",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "38c708e65dc2c9dd",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "877669a0f12d0b32",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "b976627ae8163b64",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "dc3f8242a4060f36",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "4420025f6d6ab706",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "580352b9c03e95ed",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 0,
+      "id": "20d12b52e2c7cf42",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "bf6e9bdfdf3eab50",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "50c532b8fc3c8d01",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "0128080be1b488d7",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "1a00488e3f3dcd42",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "b5b2a8ba29ba606f",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "e0ce7226fab905fc",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "27bde9187110c056",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "376c88a2570886f3",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "67dc054ae3326e92",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 1,
+      "id": "9e1dc34e6ab3e099",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "4b3c6afd44adbe59",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "66ff5aadbcad6081",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "1a00488e3f3dcd42",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "e0ce7226fab905fc",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "67d08e779e785435",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "2cef13c890006439",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "57ad92399ccc98f4",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "59b096e56149366b",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "b8a8bbebe077fe68",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 2,
+      "id": "dad47757b330db76",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "cc8953787beb76cd",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "7dea7f59d8f8bd9a",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "be960cde496e78df",
+      "l0": 1
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "3486c144e4aa51e6",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "9d3e594774e38bf2",
+      "l0": 2
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "8ca98fa83d573d96",
+      "l0": 3
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "f59901b3f57aeda5",
+      "l0": 4
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "4c53eb1fb55d1cf1",
+      "l0": null
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "a6a68919adc93d5b",
+      "l0": 0
+    },
+    {
+      "model": "siglip",
+      "mapping": "platt",
+      "track": "fixed_vit",
+      "t": 3,
+      "id": "59b83c5f8f1dcfa4",
+      "l0": 1
+    }
+  ],
+  "failures": []
+}

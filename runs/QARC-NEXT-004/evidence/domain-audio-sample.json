@@ -1,0 +1,506 @@
+{
+  "rows": [
+    {
+      "id": "352419",
+      "title": "skylight_rain.aif",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/06mb1",
+        "/m/0838f"
+      ],
+      "sha256": "f31c25a32aa25094d983ee598b9c1f5f76b3d4ff9dfb8eb7b1a96e0382ac54ef",
+      "bytes": 1175772,
+      "rate": 44100,
+      "duration_s": 13.329863945578232,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 783676236,
+          "end": 783676265,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 783676322,
+          "end": 784485403,
+          "status": 206,
+          "bytes": 809082
+        }
+      ]
+    },
+    {
+      "id": "52159",
+      "title": "splashwater_1-2.aif",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/0130jx",
+        "/m/07swgks",
+        "/m/07rrlb6",
+        "/m/04k94",
+        "/t/dd00071",
+        "/m/0838f"
+      ],
+      "sha256": "d5856ca74c1bdf47dabf7b663d9c2ad7fc16b4b994d567ae10cdb2be404836fe",
+      "bytes": 309088,
+      "rate": 44100,
+      "duration_s": 3.503514739229025,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1613500056,
+          "end": 1613500085,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1613500141,
+          "end": 1613711385,
+          "status": 206,
+          "bytes": 211245
+        }
+      ]
+    },
+    {
+      "id": "405070",
+      "title": "Juicy Water Sounds",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/034srq",
+        "/m/03m9d0z",
+        "/m/07rrlb6",
+        "/m/04k94",
+        "/m/05kq4",
+        "/m/0838f"
+      ],
+      "sha256": "874624776afbb17c48de8238c7b88a1f828a6d1d037908139a97f7c86e779ae9",
+      "bytes": 1722318,
+      "rate": 44100,
+      "duration_s": 19.526530612244898,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 602540491,
+          "end": 602540520,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 602540577,
+          "end": 603871057,
+          "status": 206,
+          "bytes": 1330481
+        }
+      ]
+    },
+    {
+      "id": "125394",
+      "title": "Slider door.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07qn4z3",
+        "/m/02y_763",
+        "/m/07rjzl8",
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "482c78b199888ac3a3217dee2c48b248d594bfdcb52a04c5d704ea9b690c318f",
+      "bytes": 1357276,
+      "rate": 44100,
+      "duration_s": 15.387732426303854,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2413745603,
+          "end": 2413745632,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2413745689,
+          "end": 2414658386,
+          "status": 206,
+          "bytes": 912698
+        }
+      ]
+    },
+    {
+      "id": "243786",
+      "title": "Nice, simple knock on door",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07r4wb8",
+        "/m/083vt",
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "9eea6406acc70c9103d1eb48ef3bdec95722df6bad2f8cb386a54db4bffe8317",
+      "bytes": 161940,
+      "rate": 44100,
+      "duration_s": 1.835170068027211,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2510665366,
+          "end": 2510665395,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2510665452,
+          "end": 2510761409,
+          "status": 206,
+          "bytes": 95958
+        }
+      ]
+    },
+    {
+      "id": "113176",
+      "title": "wind_howling_04.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "sha256": "0e186d5208299c584ba71ece60e806efe2f59bf0cfb18eaf6740d540c8271224",
+      "bytes": 673412,
+      "rate": 44100,
+      "duration_s": 7.6341723356009075,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 692420000,
+          "end": 692420029,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 692420086,
+          "end": 692991865,
+          "status": 206,
+          "bytes": 571780
+        }
+      ]
+    },
+    {
+      "id": "213724",
+      "title": "Metal doors opening keys",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07q6cd_",
+        "/m/03v3yw",
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "8c3dd141a91cd5c2b772cf494dbcacbb7dfbc6d0c7b41dd92547af1acd7181ab",
+      "bytes": 629152,
+      "rate": 44100,
+      "duration_s": 7.132358276643991,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 383389158,
+          "end": 383389187,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 383389244,
+          "end": 383792818,
+          "status": 206,
+          "bytes": 403575
+        }
+      ]
+    },
+    {
+      "id": "71212",
+      "title": "18 Close Door.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "00468834a7eddb59bc5bd84067a4ff5c19cf6af4d8519761501b1afe720cc8ca",
+      "bytes": 208566,
+      "rate": 44100,
+      "duration_s": 2.363809523809524,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2508016184,
+          "end": 2508016213,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2508016269,
+          "end": 2508173984,
+          "status": 206,
+          "bytes": 157716
+        }
+      ]
+    },
+    {
+      "id": "29530",
+      "title": "wind1.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/03m9d0z"
+      ],
+      "sha256": "e612a3b4d5c5d96e78f529f6f18745b38b1f2a2b5780755bde9d45316e7c870f",
+      "bytes": 1167228,
+      "rate": 44100,
+      "duration_s": 13.232993197278912,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1915323453,
+          "end": 1915323482,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1915323538,
+          "end": 1916246058,
+          "status": 206,
+          "bytes": 922521
+        }
+      ]
+    },
+    {
+      "id": "368097",
+      "title": "Keyboard Click",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/01m2v",
+        "/m/0316dw",
+        "/t/dd00071"
+      ],
+      "sha256": "8788fb12b10e51d626da9b92ab152e1bbcfe04cfbfecb1b4c4177e71e2ff0563",
+      "bytes": 344118,
+      "rate": 44100,
+      "duration_s": 3.9006802721088434,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2697410971,
+          "end": 2697411000,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2697411057,
+          "end": 2697663943,
+          "status": 206,
+          "bytes": 252887
+        }
+      ]
+    },
+    {
+      "id": "331428",
+      "title": "Mechanical-Keyboard: Typing",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/01m2v",
+        "/m/0316dw",
+        "/t/dd00071"
+      ],
+      "sha256": "d1558b65f5fc69cbbe6d23cb773cd1b8ae5d0b0f37cf869beb4eb7a54dce9b35",
+      "bytes": 1385038,
+      "rate": 44100,
+      "duration_s": 15.70249433106576,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 1328064117,
+          "end": 1328064146,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 1328064203,
+          "end": 1329033465,
+          "status": 206,
+          "bytes": 969263
+        }
+      ]
+    },
+    {
+      "id": "208718",
+      "title": "Wardrobe_Sliding_Door_close_Slow_metal_004.aif",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/02y_763",
+        "/m/07rjzl8",
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "0ff692aa49cc135027d0bff98c76e49029c9f84f0ef29610576f4480e2172e9c",
+      "bytes": 559212,
+      "rate": 44100,
+      "duration_s": 6.339387755102041,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2617771629,
+          "end": 2617771658,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2617771715,
+          "end": 2618163246,
+          "status": 206,
+          "bytes": 391532
+        }
+      ]
+    },
+    {
+      "id": "426587",
+      "title": "Door close far distance.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07qn4z3",
+        "/m/07rjzl8",
+        "/m/02dgv",
+        "/t/dd00071"
+      ],
+      "sha256": "9d6f67d2602cca33fd20849aaf439db5ceedcefe53996428b7ebf48a7b7f2d91",
+      "bytes": 346294,
+      "rate": 44100,
+      "duration_s": 3.9253514739229023,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2038847821,
+          "end": 2038847850,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.z01",
+          "start": 2038847907,
+          "end": 2039001646,
+          "status": 206,
+          "bytes": 153740
+        }
+      ]
+    },
+    {
+      "id": "391283",
+      "title": "Water",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07rrlb6",
+        "/m/04k94"
+      ],
+      "sha256": "a36ab0e7a321c478602540fe20f9904b56df6b56a6eeb353163ba64aa2176ac7",
+      "bytes": 286080,
+      "rate": 44100,
+      "duration_s": 3.2426530612244897,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1318638428,
+          "end": 1318638457,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 1318638514,
+          "end": 1318802857,
+          "status": 206,
+          "bytes": 164344
+        }
+      ]
+    },
+    {
+      "id": "236293",
+      "title": "Stepping in puddles w ambient rain.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/06mb1",
+        "/m/07rrlb6",
+        "/m/0838f",
+        "/m/04k94"
+      ],
+      "sha256": "d77dd0c62db52508b9e8aa2d6d7fd76954f4b46b7f94fe393d1dd07819c6e288",
+      "bytes": 1919694,
+      "rate": 44100,
+      "duration_s": 21.7643537414966,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2398437629,
+          "end": 2398437658,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 2398437715,
+          "end": 2399833249,
+          "status": 206,
+          "bytes": 1395535
+        }
+      ]
+    },
+    {
+      "id": "151282",
+      "title": "Water 10.aif",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "mids": [
+        "/m/07rrlb6",
+        "/m/04k94"
+      ],
+      "sha256": "3fa39988f559564de008f0e92be15b553acd5e6b00a67345e0eaa5cdcc03db22",
+      "bytes": 60394,
+      "rate": 44100,
+      "duration_s": 0.6838548752834467,
+      "ranges": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 582640392,
+          "end": 582640421,
+          "status": 206,
+          "bytes": 30
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 582640478,
+          "end": 582679690,
+          "status": 206,
+          "bytes": 39213
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "central_requests": [
+    {
+      "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+      "start": 3037610210,
+      "end": 3037675766,
+      "status": 206,
+      "bytes": 65557
+    },
+    {
+      "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+      "start": 3036675385,
+      "end": 3037675668,
+      "status": 206,
+      "bytes": 1000284
+    }
+  ]
+}

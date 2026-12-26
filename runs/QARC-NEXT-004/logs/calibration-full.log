@@ -1,0 +1,12 @@
+calibration vit/crossfit: 3000 images x 2 query modes x 4 budgets; 1.51s
+calibration vit/native: 3000 images x 2 query modes x 4 budgets; 4.22s
+calibration vit/affine: 3000 images x 2 query modes x 4 budgets; 4.11s
+calibration vit/platt: 3000 images x 2 query modes x 4 budgets; 5.28s
+calibration rn50/crossfit: 3000 images x 2 query modes x 4 budgets; 2.81s
+calibration rn50/native: 3000 images x 2 query modes x 4 budgets; 4.33s
+calibration rn50/affine: 3000 images x 2 query modes x 4 budgets; 4.22s
+calibration rn50/platt: 3000 images x 2 query modes x 4 budgets; 4.69s
+calibration siglip/crossfit: 3000 images x 2 query modes x 4 budgets; 1.70s
+calibration siglip/native: 3000 images x 2 query modes x 4 budgets; 5.19s
+calibration siglip/affine: 3000 images x 2 query modes x 4 budgets; 4.67s
+calibration siglip/platt: 3000 images x 2 query modes x 4 budgets; 6.00s

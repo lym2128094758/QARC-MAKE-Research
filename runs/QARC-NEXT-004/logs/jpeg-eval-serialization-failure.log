@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-004\jpeg_analysis.py", line 143, in <module>
+    run(a.data,a.prev,a.pixels,a.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-004\jpeg_analysis.py", line 94, in run
+    save_rows(rows_path,all_rows)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-003\diagnose.py", line 47, in save_rows
+    zipped.write((json.dumps(row, separators=(",", ":"), allow_nan=False) + "\n").encode())
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

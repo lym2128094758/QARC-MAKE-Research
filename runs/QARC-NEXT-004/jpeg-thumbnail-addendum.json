@@ -1,0 +1,5 @@
+{
+  "count": 6,
+  "scope": "Sensitivity only. Primary sample remains the frozen 300 images. Score all six fallback IDs as an additional track and compare 306 vs 300 unweighted; never add them to the design-weighted primary estimator.",
+  "sha256": "21b0e2ec55ce79b5530ab3dc92d3c06278a54d64a94f2b18be6e0ece16cf4e2c"
+}

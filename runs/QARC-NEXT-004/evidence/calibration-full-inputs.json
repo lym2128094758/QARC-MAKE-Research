@@ -1,0 +1,76 @@
+{
+  "inputs": {
+    "labels.npz": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+    "predictions/vit-full/scores.npz": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+    "predictions/rn50-full/scores.npz": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+    "siglip-full/scores.npz": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+    "hierarchy": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612"
+  },
+  "images": 3000,
+  "labels": 601,
+  "label_counts": {
+    "-1": 1787819,
+    "1": 10213,
+    "0": 4968
+  },
+  "fold_counts": [
+    600,
+    600,
+    600,
+    600,
+    600
+  ],
+  "topology": {
+    "vocabulary": 601,
+    "raw_subcategory_nodes": 602,
+    "edges": 557,
+    "roots": 90,
+    "multiple_parents": 45,
+    "max_indegree": 3,
+    "weak_components": 77,
+    "isolated": 63,
+    "largest_component": 423,
+    "is_dag": true,
+    "ignored_part_links": 39,
+    "vocabulary_nodes_absent_from_subcategory_tree": 0
+  },
+  "strict_reachable_pairs": 920,
+  "thumbnail_ids": [
+    "4082e55b75462ecc",
+    "4f9fde4c5bc5921f",
+    "8c5957cc9ba43e9f",
+    "982dc7ae6449ef6d",
+    "ac9dbbe1e4b0607c",
+    "bd5c4b6253c459bc"
+  ],
+  "score_scale": 27487790694400,
+  "preflight_and_graph_seconds": 0.25018719999934547,
+  "protocol_sha256": "18c75773fe2669804d27abd88016d3bc07b01c8baf1c36f9541fb13253f75f25",
+  "image_key_receipt": "fd33cd1e2da5e2bccc7b260c6d15467e0fa86aaf15ecf11f1a2028840844e18d",
+  "weights": {
+    "vit": {
+      "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "bytes": 353976522,
+      "exp_logit_scale": 100.0,
+      "logit_bias": 0.0,
+      "reconstruction_error": 0.0,
+      "fold_sha256": "5ffe52d6c1b701ef29806ef8a335fbb81694d2e0a77d52d7fa24756bb68d10ff"
+    },
+    "rn50": {
+      "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+      "bytes": 255827503,
+      "exp_logit_scale": 100.0,
+      "logit_bias": 0.0,
+      "reconstruction_error": 0.0,
+      "fold_sha256": "5ffe52d6c1b701ef29806ef8a335fbb81694d2e0a77d52d7fa24756bb68d10ff"
+    },
+    "siglip": {
+      "sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+      "bytes": 812672320,
+      "exp_logit_scale": 117.33076477050781,
+      "logit_bias": -12.9324369430542,
+      "reconstruction_error": 0.0,
+      "fold_sha256": "5ffe52d6c1b701ef29806ef8a335fbb81694d2e0a77d52d7fa24756bb68d10ff"
+    }
+  }
+}
