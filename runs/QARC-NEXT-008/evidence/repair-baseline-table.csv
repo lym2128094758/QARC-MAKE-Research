@@ -1,0 +1,5 @@
+dataset,method,reused,joint_feasible,joint_infeasible,suboptimal,max_gap,mean_gap,ci_low,ci_high
+old,greedy,False,2824,176,0,0,0.0,0.0,0.0
+old,confidence_order,False,2824,176,452,3,0.2921388101983003,0.2652266288951841,0.31976805949008497
+coco,greedy,True,3905,93,0,0,0.0,0.0,0.0
+coco,confidence_order,True,3905,93,476,3,0.20665813060179258,0.19001280409731114,0.22586427656850191

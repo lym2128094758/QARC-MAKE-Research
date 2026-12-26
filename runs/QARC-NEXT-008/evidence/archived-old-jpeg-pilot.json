@@ -1,0 +1,521 @@
+{
+  "scope": "historical Open Images 300-image JPEG pilot, old clean five-fold calibration applied out of fold; ViT",
+  "source_sha256": "5565f4c5657db24eb2452616c8a51f8ef9b65c54b24256d803d93f99ee69ccc6",
+  "subset": "primary old pilot, excludes supplemental six thumbnails; no analytical rerun",
+  "cells": [
+    {
+      "quality": 0,
+      "track": "own",
+      "tau": "0.20",
+      "N": 300,
+      "D": 276,
+      "K": 10,
+      "D_over_N": {
+        "num": 276,
+        "den": 300,
+        "rate": 0.92,
+        "wilson95": [
+          0.8837267595665261,
+          0.9456531446048553
+        ]
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 276,
+        "rate": 0.036231884057971016,
+        "wilson95": [
+          0.019797413999800718,
+          0.06539889294187486
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 276,
+        "rate": 0.036231884057971016,
+        "wilson95": [
+          0.019797413999800718,
+          0.06539889294187486
+        ]
+      },
+      "all_joint_infeasible": 17,
+      "pair": null,
+      "overlap": 4.0
+    },
+    {
+      "quality": 0,
+      "track": "fixed_clean",
+      "tau": "0.20",
+      "N": 300,
+      "D": 276,
+      "K": 10,
+      "D_over_N": {
+        "num": 276,
+        "den": 300,
+        "rate": 0.92,
+        "wilson95": [
+          0.8837267595665261,
+          0.9456531446048553
+        ]
+      },
+      "K_over_N": {
+        "num": 10,
+        "den": 300,
+        "rate": 0.03333333333333333,
+        "wilson95": [
+          0.01820494733885481,
+          0.06026182580405482
+        ]
+      },
+      "inclusive": {
+        "num": 10,
+        "den": 276,
+        "rate": 0.036231884057971016,
+        "wilson95": [
+          0.019797413999800718,
+          0.06539889294187486
+        ]
+      },
+      "finite_only": {
+        "num": 10,
+        "den": 276,
+        "rate": 0.036231884057971016,
+        "wilson95": [
+          0.019797413999800718,
+          0.06539889294187486
+        ]
+      },
+      "all_joint_infeasible": 17,
+      "pair": null,
+      "overlap": 4.0
+    },
+    {
+      "quality": 90,
+      "track": "own",
+      "tau": "0.20",
+      "N": 300,
+      "D": 276,
+      "K": 7,
+      "D_over_N": {
+        "num": 276,
+        "den": 300,
+        "rate": 0.92,
+        "wilson95": [
+          0.8837267595665261,
+          0.9456531446048553
+        ]
+      },
+      "K_over_N": {
+        "num": 7,
+        "den": 300,
+        "rate": 0.023333333333333334,
+        "wilson95": [
+          0.011347660299125234,
+          0.04737197226827532
+        ]
+      },
+      "inclusive": {
+        "num": 7,
+        "den": 276,
+        "rate": 0.025362318840579712,
+        "wilson95": [
+          0.012338688297004501,
+          0.0514169070886166
+        ]
+      },
+      "finite_only": {
+        "num": 7,
+        "den": 276,
+        "rate": 0.025362318840579712,
+        "wilson95": [
+          0.012338688297004501,
+          0.0514169070886166
+        ]
+      },
+      "all_joint_infeasible": 18,
+      "pair": {
+        "new_D_enter": 3,
+        "old_D_exit": 3,
+        "common_D": 273,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 1,
+        "common_old_only_K": 4,
+        "common_rate_diff": -0.01098901098901099,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.02598132409782651,
+            0.0036502492479426217
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.026515151515151516,
+            0.003676470588235294
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.8
+    },
+    {
+      "quality": 90,
+      "track": "fixed_clean",
+      "tau": "0.20",
+      "N": 300,
+      "D": 276,
+      "K": 6,
+      "D_over_N": {
+        "num": 276,
+        "den": 300,
+        "rate": 0.92,
+        "wilson95": [
+          0.8837267595665261,
+          0.9456531446048553
+        ]
+      },
+      "K_over_N": {
+        "num": 6,
+        "den": 300,
+        "rate": 0.02,
+        "wilson95": [
+          0.009197631557703617,
+          0.042939620817860576
+        ]
+      },
+      "inclusive": {
+        "num": 6,
+        "den": 276,
+        "rate": 0.021739130434782608,
+        "wilson95": [
+          0.010000423669200825,
+          0.046608267864402114
+        ]
+      },
+      "finite_only": {
+        "num": 6,
+        "den": 276,
+        "rate": 0.021739130434782608,
+        "wilson95": [
+          0.010000423669200825,
+          0.046608267864402114
+        ]
+      },
+      "all_joint_infeasible": 18,
+      "pair": {
+        "new_D_enter": 3,
+        "old_D_exit": 3,
+        "common_D": 273,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 0,
+        "common_new_only_K": 0,
+        "common_old_only_K": 4,
+        "common_rate_diff": -0.014652014652014652,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.02930669330669331,
+            -0.003377746705929505
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.02962962962962963,
+            -0.0035971223021582736
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.8
+    },
+    {
+      "quality": 50,
+      "track": "own",
+      "tau": "0.20",
+      "N": 300,
+      "D": 272,
+      "K": 8,
+      "D_over_N": {
+        "num": 272,
+        "den": 300,
+        "rate": 0.9066666666666666,
+        "wilson95": [
+          0.8684146029829267,
+          0.934635780421109
+        ]
+      },
+      "K_over_N": {
+        "num": 8,
+        "den": 300,
+        "rate": 0.02666666666666667,
+        "wilson95": [
+          0.01357306980864708,
+          0.05172894295058982
+        ]
+      },
+      "inclusive": {
+        "num": 8,
+        "den": 272,
+        "rate": 0.029411764705882353,
+        "wilson95": [
+          0.014977235985473389,
+          0.05695342630699844
+        ]
+      },
+      "finite_only": {
+        "num": 8,
+        "den": 272,
+        "rate": 0.029411764705882353,
+        "wilson95": [
+          0.014977235985473389,
+          0.05695342630699844
+        ]
+      },
+      "all_joint_infeasible": 22,
+      "pair": {
+        "new_D_enter": 5,
+        "old_D_exit": 9,
+        "common_D": 267,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 1,
+        "common_new_only_K": 5,
+        "common_old_only_K": 6,
+        "common_rate_diff": -0.003745318352059925,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.03240999357651479,
+            0.01613216881823155
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.02930672268907563,
+            0.019083969465648856
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.4633333333333334
+    },
+    {
+      "quality": 50,
+      "track": "fixed_clean",
+      "tau": "0.20",
+      "N": 300,
+      "D": 272,
+      "K": 9,
+      "D_over_N": {
+        "num": 272,
+        "den": 300,
+        "rate": 0.9066666666666666,
+        "wilson95": [
+          0.8684146029829267,
+          0.934635780421109
+        ]
+      },
+      "K_over_N": {
+        "num": 9,
+        "den": 300,
+        "rate": 0.03,
+        "wilson95": [
+          0.01586185380943231,
+          0.05602253914164096
+        ]
+      },
+      "inclusive": {
+        "num": 9,
+        "den": 272,
+        "rate": 0.03308823529411765,
+        "wilson95": [
+          0.017503695641867777,
+          0.061677508351444116
+        ]
+      },
+      "finite_only": {
+        "num": 9,
+        "den": 272,
+        "rate": 0.03308823529411765,
+        "wilson95": [
+          0.017503695641867777,
+          0.061677508351444116
+        ]
+      },
+      "all_joint_infeasible": 22,
+      "pair": {
+        "new_D_enter": 5,
+        "old_D_exit": 9,
+        "common_D": 267,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 1,
+        "common_new_only_K": 5,
+        "common_old_only_K": 5,
+        "common_rate_diff": 0.0,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.02851521770822439,
+            0.019454500040979678
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.023076923076923078,
+            0.022813688212927757
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.4633333333333334
+    },
+    {
+      "quality": 20,
+      "track": "own",
+      "tau": "0.20",
+      "N": 300,
+      "D": 277,
+      "K": 12,
+      "D_over_N": {
+        "num": 277,
+        "den": 300,
+        "rate": 0.9233333333333333,
+        "wilson95": [
+          0.8875898961498251,
+          0.9483723882133924
+        ]
+      },
+      "K_over_N": {
+        "num": 12,
+        "den": 300,
+        "rate": 0.04,
+        "wilson95": [
+          0.023027321487942308,
+          0.06860421203864003
+        ]
+      },
+      "inclusive": {
+        "num": 12,
+        "den": 277,
+        "rate": 0.04332129963898917,
+        "wilson95": [
+          0.024952582553721712,
+          0.07418327487133805
+        ]
+      },
+      "finite_only": {
+        "num": 12,
+        "den": 277,
+        "rate": 0.04332129963898917,
+        "wilson95": [
+          0.024952582553721712,
+          0.07418327487133805
+        ]
+      },
+      "all_joint_infeasible": 16,
+      "pair": {
+        "new_D_enter": 6,
+        "old_D_exit": 5,
+        "common_D": 271,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 1,
+        "common_new_only_K": 7,
+        "common_old_only_K": 4,
+        "common_rate_diff": 0.01107011070110701,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.017921734880360408,
+            0.03235997251147447
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.014545454545454545,
+            0.03690378570452369
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.29
+    },
+    {
+      "quality": 20,
+      "track": "fixed_clean",
+      "tau": "0.20",
+      "N": 300,
+      "D": 277,
+      "K": 13,
+      "D_over_N": {
+        "num": 277,
+        "den": 300,
+        "rate": 0.9233333333333333,
+        "wilson95": [
+          0.8875898961498251,
+          0.9483723882133924
+        ]
+      },
+      "K_over_N": {
+        "num": 13,
+        "den": 300,
+        "rate": 0.043333333333333335,
+        "wilson95": [
+          0.025496448084407246,
+          0.07271746563401146
+        ]
+      },
+      "inclusive": {
+        "num": 13,
+        "den": 277,
+        "rate": 0.04693140794223827,
+        "wilson95": [
+          0.027629156001439736,
+          0.0786281570961492
+        ]
+      },
+      "finite_only": {
+        "num": 13,
+        "den": 277,
+        "rate": 0.04693140794223827,
+        "wilson95": [
+          0.027629156001439736,
+          0.0786281570961492
+        ]
+      },
+      "all_joint_infeasible": 16,
+      "pair": {
+        "new_D_enter": 6,
+        "old_D_exit": 5,
+        "common_D": 271,
+        "new_events_among_enters": 0,
+        "old_events_among_exits": 1,
+        "common_new_only_K": 7,
+        "common_old_only_K": 3,
+        "common_rate_diff": 0.014760147601476014,
+        "difference_new_minus_comparator": {
+          "ci95": [
+            -0.0133714013601186,
+            0.03416227747205796
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.0074356377961493645,
+            0.038026441819290026
+          ],
+          "defined_draws": 2000
+        }
+      },
+      "overlap": 3.29
+    }
+  ]
+}

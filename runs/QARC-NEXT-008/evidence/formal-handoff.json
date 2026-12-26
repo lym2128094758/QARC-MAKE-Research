@@ -1,0 +1,19 @@
+{
+  "records": 3000,
+  "inside_D": {
+    "0": 2218,
+    "1": 415,
+    "2": 98,
+    "3": 19,
+    "4": 1
+  },
+  "outside_D": {
+    "total": 249,
+    "joint_infeasible": 190
+  },
+  "source_sha256": [
+    "790589273ae79b3b8f3af41b6d636cfab364ff654743f0561d9aacc0fbcb0e29",
+    "f1d834244638c11261942f9d1e281b1342b7d0825db040d9e4830be5a332565c"
+  ],
+  "purpose": "static audit of published results at the frozen formal commit, no image, label, score or solver access"
+}

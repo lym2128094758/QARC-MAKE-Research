@@ -1,0 +1,17 @@
+{
+  "capture_utc": "2026-12-26T16:28:06.8865943+00:00",
+  "cpu": "AMD Ryzen 9 7845HX with Radeon Graphics",
+  "physical_cores": 12,
+  "threads": 24,
+  "memory_total_GiB": 15.21,
+  "free_ram_start_GiB": 2.87,
+  "E_free_start_GiB": 49.41,
+  "E_free_after_GiB": 49.36,
+  "local_outputs_bytes": 48764130.0,
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "gpu_and_driver": "NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB, 596.21",
+  "original_casm_sha": "488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e",
+  "formal_assets_used": "two published compressed per-image result records only for static handoff; no formal test images, labels, raw scores or new solver runs"
+}
