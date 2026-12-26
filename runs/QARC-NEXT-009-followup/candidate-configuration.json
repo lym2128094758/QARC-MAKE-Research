@@ -1,0 +1,44 @@
+{
+  "status": "candidate, not approved",
+  "formal_run_permitted": false,
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "primary_estimand": {
+    "metric": "H^E_{tau,1}: corrected L0 fraction among singleton-eligible top-4 bundles",
+    "k": 4,
+    "epsilon": "0.10",
+    "tau": ["0.15","0.20","0.30"],
+    "delta_l0": 1,
+    "delta_l1": ["0.15","0.30"],
+    "l0_infeasible": "report jointly infeasible separately; keep inclusive and finite-only counts",
+    "l1_threshold": "upper <= delta certifies within, lower > delta certifies over, otherwise unresolved",
+    "ties": "descending score then ascending publisher ID; compare all minimum edit subsets when verifying",
+    "units": "image or recording cluster; sorted MID set identifies query bundle; budget repeated within unit",
+    "uncertainty": "Wilson 95% descriptive within a cell; paired checks resample the same photo or recording clusters"
+  },
+  "visual_followup": {
+    "scope": "original old Open Images validation and independent fit queues only",
+    "models": ["ViT-B/32","SigLIP","official Open Images V2 ResNet-101"],
+    "axis_comparison": "545 exact shared MIDs, 491 raw retained edges; separate available 601-node results and account for seven lost reachability pairs",
+    "calibration": "clean-only fivefold with preserved keys/moments; independent calibration tracks separate; confirm logit-based engineering branch or existing cosine-based CLIP branch before any formal comparison",
+    "remaining_forward_ceiling": 3900,
+    "frozen_next007_access": false
+  },
+  "audio_candidate": {
+    "data": "FSD50K Zenodo 4060432",
+    "model": "AST MIT/ast-finetuned-audioset-10-10-0.4593",
+    "metadata_maximum_uploader_clusters": 220,
+    "first_batch_upper_bound": 100,
+    "source_gate": "need content dedup and reviewed clip permissions for shortlisted source, plus independent decision on whether collection independence suffices given unresolved training media reuse",
+    "hierarchy_gate": "require independent review of the proposed official 36-node 27-edge graph; no extrapolation to multi-parent audio graphs",
+    "fit_analysis_gate": "legacy FSD50K dev used only as prior development; lock a distinct clean fitting protocol and grouping before any scoring of eval"
+  },
+  "clinical_candidate": {
+    "data": "BIMCV PadChest research access",
+    "model": "CheXzero MIMIC-CXR zero shot, classifier score independent per frozen prompt pair; additional supervised visual remains Open Images ResNet-101",
+    "candidate_axis": "32 finding names and 23 direct Appendix A.1.1 edges",
+    "gate": "authorized restricted data, independent manually annotated patient split, CUI binding and score feasibility",
+    "formal_media_observed": 0
+  },
+  "blockers": ["second domain primary acceptance", "training and content dedup criteria with signed scope",
+      "final input, scoring and calibration axis choices", "pre-run formal receipt committed and read back"]
+}

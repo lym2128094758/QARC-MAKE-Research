@@ -1,0 +1,26 @@
+{
+  "status": "engineering preflight and external metadata review only",
+  "base": "41560323bd183c2c24573f135bd69fea3ef9d8c9",
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "vision": {
+    "input": "100 cached NEXT-009 Open Images V4 old validation observations; three archived raw score matrices",
+    "models": ["CLIP ViT-B/32", "SigLIP base-patch16-224", "Open Images V2 ResNet-101"],
+    "model_axis": "ordered intersection of 601 official MID axis and published 5,000 classifier MID order; induce direct publisher edges; keep isolated nodes",
+    "folds": "existing NEXT-002 fivefold ImageID map; fit each model on other four clean folds, pool common-axis native logits",
+    "scores": "raw logits and model-specific moments followed by sigmoid; extract the classifier's pre-sigmoid tensor from the official V2 MetaGraph",
+    "independent_check": "scalar mean and variance reconstruction with binary64 math.fsum, plus direct-edge exact subset enumeration and feasible witness checks on fixed 100 top-4 queries",
+    "fixed_queries": "ViT clean raw cosine, descending score then ascending MID",
+    "epsilon": "0.10",
+    "tau": ["0.15","0.20","0.30"],
+    "classification": "engineering parity only; no effect tests, confirmatory data, or full cohort expansion"
+  },
+  "audio": {
+    "input": "NEXT-009 screened FSD50K metadata, official AudioSet balanced and unbalanced training CSV, and AST author eval ID text",
+    "candidate_scope": "metadata and ZIP central directory only; no eval media request or model scores",
+    "semantics": "manual review of 136 aligned publisher direct edges, retain conservative environmental source subtypes only for candidate graph",
+    "duplicate_screen": "exact normalized source references; compare ZIP CRC32 and uncompressed sizes across dev/eval; flag same informative normalized title across uploaders as heuristic",
+    "cluster_order_seed": "next-009-followup-fsd-cluster-20261227",
+    "constraint": "candidate queue validation requires content-based dedup and a signed policy for AudioSet coverage before inference"
+  },
+  "frozen": "NEXT-007 tree and experiment narrative remain frozen. No official test pixels, labels, or scores are opened."
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009-followup\vision.py", line 235, in <module>
+    compare(args.assets,args.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009-followup\vision.py", line 177, in compare
+    graph=Graph(common,edges)
+          ^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-003\diagnose.py", line 142, in __init__
+    raise ValueError("component check failed")
+ValueError: component check failed

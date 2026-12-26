@@ -1,0 +1,137 @@
+index,parent,parent_name,child,child_name,disposition,rationale,direct_child_positives,direct_both_positives,propagated_both_positives
+0,/m/01280g,Wild animals,/m/015p6,Bird,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,5,0,32
+1,/m/01280g,Wild animals,/m/03vt0,Insect,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,8,0,65
+2,/m/01280g,Wild animals,/m/09ld4,Frog,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,2,0,12
+3,/m/012f08,Motor vehicle (road),/m/01bjv,Bus,candidate strict relation,Road vehicle subtype: bus,24,0,24
+4,/m/012f08,Motor vehicle (road),/m/04_sv,Motorcycle,candidate strict relation,Road vehicle subtype: motorcycle,32,0,32
+5,/m/012f08,Motor vehicle (road),/m/07r04,Truck,candidate strict relation,Road vehicle subtype: truck,11,0,19
+6,/m/012f08,Motor vehicle (road),/m/0btp2,"Traffic noise, roadway noise",reject for subtype constraint,Roadway aggregate may arise from traffic dynamics and non-motor sources,35,0,35
+7,/m/012f08,Motor vehicle (road),/m/0k4j,Car,candidate strict relation,Road vehicle subtype: car,55,0,113
+8,/m/014zdl,Explosion,/m/032s66,"Gunshot, gunfire",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,1,0,1
+9,/m/014zdl,Explosion,/m/07qqyl4,Boom,reject for subtype constraint,Boom describes sound rather than cause,1,0,1
+10,/m/014zdl,Explosion,/m/0g6b5,Fireworks,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,2,0,3
+11,/m/015lz1,Singing,/t/dd00003,Male singing,out of scope,on music ontology branch or dedicated singing label,0,0,0
+12,/m/015lz1,Singing,/t/dd00004,Female singing,out of scope,on music ontology branch or dedicated singing label,0,0,0
+13,/m/015p6,Bird,/m/020bb7,"Bird vocalization, bird call, bird song",candidate strict relation,Explicit bird source in vocalization label,0,0,0
+14,/m/015p6,Bird,/m/04s8yn,Crow,candidate strict relation,Crow is a bird,1,0,9
+15,/m/0199g,Bicycle,/m/0gy1t2s,Bicycle bell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+16,/m/01j3sz,Laughter,/m/07r660_,Giggle,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+17,/m/01j3sz,Laughter,/m/07rgt08,"Chuckle, chortle",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+18,/m/01kcd,Brass instrument,/m/07gql,Trumpet,out of scope,on music ontology branch or dedicated singing label,0,0,0
+19,/m/01qbl,Cymbal,/m/03qtq,Hi-hat,out of scope,on music ontology branch or dedicated singing label,0,0,0
+20,/m/01x3z,Clock,/m/07qjznl,Tick-tock,reject for subtype constraint,Tick-tock may come from other sources,2,0,2
+21,/m/01x3z,Clock,/m/07qjznt,Tick,reject for subtype constraint,Tick is generic metallic tap,3,0,0
+22,/m/01yrx,Cat,/m/02yds9,Purr,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+23,/m/01yrx,Cat,/m/07qrkrw,Meow,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,4,0,4
+24,/m/01yrx,Cat,/m/07rjwbb,Hiss,reject for subtype constraint,Hiss can originate from unrelated sources,19,0,0
+25,/m/01yrx,Cat,/m/0ghcn6,Growling,reject for subtype constraint,Growling can originate from several species,8,0,0
+26,/m/020bb7,"Bird vocalization, bird call, bird song",/m/07pggtn,"Chirp, tweet",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+27,/m/025rv6n,Fowl,/m/09b5t,"Chicken, rooster",candidate strict relation,Chicken is a fowl,0,0,1
+28,/m/026t6,Drum,/m/01p970,Tabla,out of scope,on music ontology branch or dedicated singing label,0,0,0
+29,/m/026t6,Drum,/m/06rvn,Snare drum,out of scope,on music ontology branch or dedicated singing label,0,0,0
+30,/m/026t6,Drum,/m/0bm02,Bass drum,out of scope,on music ontology branch or dedicated singing label,0,0,0
+31,/m/02_41,Fire,/m/07pzfmf,Crackle,reject for subtype constraint,Crackle is not specific to fire,9,0,7
+32,/m/02dgv,Door,/m/02y_763,Sliding door,candidate strict relation,Sliding door is a door,29,0,29
+33,/m/02dgv,Door,/m/03wwcy,Doorbell,reject for subtype constraint,Doorbell is a separate signaling device,3,0,6
+34,/m/02dgv,Door,/m/07q6cd_,Squeak,reject for subtype constraint,Squeak is source-agnostic,89,0,44
+35,/m/02dgv,Door,/m/07qcpgn,Tap,reject for subtype constraint,Tap is source-agnostic,36,0,1
+36,/m/02dgv,Door,/m/07r4wb8,Knock,reject for subtype constraint,Knock is source-agnostic,54,0,54
+37,/m/02dgv,Door,/m/07rjzl8,Slam,reject for subtype constraint,Slam is not restricted to doors,89,0,89
+38,/m/02mk9,Engine,/m/07pb8fc,Idling,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,44,0,44
+39,/m/02mk9,Engine,/m/07q2z82,"Accelerating, revving, vroom",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,41,0,41
+40,/m/02mk9,Engine,/t/dd00130,Engine starting,candidate strict relation,Explicit engine source in starting label,29,0,29
+41,/m/0316dw,Typing,/m/01m2v,Computer keyboard,reject for subtype constraint,Keyboard can produce sound without typing,44,0,44
+42,/m/0316dw,Typing,/m/0c2wf,Typewriter,reject for subtype constraint,Typewriter class names a device rather than only the act of typing,15,0,15
+43,/m/0342h,Guitar,/m/018vs,Bass guitar,out of scope,on music ontology branch or dedicated singing label,0,0,0
+44,/m/0342h,Guitar,/m/02sgy,Electric guitar,out of scope,on music ontology branch or dedicated singing label,0,0,0
+45,/m/0342h,Guitar,/m/042v_gx,Acoustic guitar,out of scope,on music ontology branch or dedicated singing label,0,0,0
+46,/m/0342h,Guitar,/m/07s0s5r,Strum,out of scope,on music ontology branch or dedicated singing label,0,0,0
+47,/m/0395lw,Bell,/m/0239kh,Cowbell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+48,/m/0395lw,Bell,/m/03w41f,Church bell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+49,/m/0395lw,Bell,/m/0f8s22,Chime,out of scope,on music ontology branch or dedicated singing label,0,0,0
+50,/m/0395lw,Bell,/m/0gy1t2s,Bicycle bell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+51,/m/039jq,Glass,/m/07q7njn,"Chink, clink",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,13,0,13
+52,/m/039jq,Glass,/m/07rn7sz,Shatter,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,3,0,3
+53,/m/03vt0,Insect,/m/09xqv,Cricket,candidate strict relation,Cricket is an insect,37,0,37
+54,/m/04k94,Liquid,/m/07p7b8y,Fill (with liquid),defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,34,0,34
+55,/m/04k94,Liquid,/m/07prgkl,Pour,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,6,0,87
+56,/m/04k94,Liquid,/m/07r5v4s,Drip,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,46,0,46
+57,/m/04k94,Liquid,/m/07rrlb6,"Splash, splatter",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,42,0,55
+58,/m/04k94,Liquid,/m/0dv3j,Boiling,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,15,0,15
+59,/m/04rlf,Music,/m/04szw,Musical instrument,out of scope,on music ontology branch or dedicated singing label,0,0,0
+60,/m/04szw,Musical instrument,/m/01hgjl,Scratching (performance technique),out of scope,on music ontology branch or dedicated singing label,0,0,0
+61,/m/04szw,Musical instrument,/m/01kcd,Brass instrument,out of scope,on music ontology branch or dedicated singing label,0,0,0
+62,/m/04szw,Musical instrument,/m/0395lw,Bell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+63,/m/04szw,Musical instrument,/m/03m5k,Harp,out of scope,on music ontology branch or dedicated singing label,0,0,0
+64,/m/04szw,Musical instrument,/m/03qjg,Harmonica,out of scope,on music ontology branch or dedicated singing label,0,0,0
+65,/m/04szw,Musical instrument,/m/05148p4,Keyboard (musical),out of scope,on music ontology branch or dedicated singing label,0,0,0
+66,/m/04szw,Musical instrument,/m/085jw,"Wind instrument, woodwind instrument",out of scope,on music ontology branch or dedicated singing label,0,0,0
+67,/m/04szw,Musical instrument,/m/0fx80y,Plucked string instrument,out of scope,on music ontology branch or dedicated singing label,0,0,0
+68,/m/04szw,Musical instrument,/m/0l14_3,Bowed string instrument,out of scope,on music ontology branch or dedicated singing label,0,0,0
+69,/m/04szw,Musical instrument,/m/0l14md,Percussion,out of scope,on music ontology branch or dedicated singing label,0,0,0
+70,/m/04szw,Musical instrument,/m/0mkg,Accordion,out of scope,on music ontology branch or dedicated singing label,0,0,0
+71,/m/05148p4,Keyboard (musical),/m/013y1f,Organ,out of scope,on music ontology branch or dedicated singing label,0,0,0
+72,/m/05148p4,Keyboard (musical),/m/05r5c,Piano,out of scope,on music ontology branch or dedicated singing label,0,0,0
+73,/m/05kq4,Ocean,/m/034srq,"Waves, surf",reject for subtype constraint,"Waves include rivers, lakes and other water bodies",32,0,32
+74,/m/068hy,"Domestic animals, pets",/m/01yrx,Cat,candidate strict relation,Domestic cat as described by ontology,0,0,4
+75,/m/068hy,"Domestic animals, pets",/m/0bt9lr,Dog,candidate strict relation,Domestic dog as described by ontology,8,0,53
+76,/m/06d_3,Rail transport,/m/0195fx,"Subway, metro, underground",candidate strict relation,Subway system vehicles run on rails,11,0,11
+77,/m/06d_3,Rail transport,/m/07jdr,Train,candidate strict relation,Train is a rail vehicle,25,0,39
+78,/m/06mb1,Rain,/m/07r10fb,Raindrop,candidate strict relation,A raindrop is a specific rain event,34,0,34
+79,/m/07cx4,Telephone,/m/01hnzm,Ringtone,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+80,/m/07k1x,Tools,/m/01b82r,Sawing,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,13,0,13
+81,/m/07k1x,Tools,/m/03l9g,Hammer,candidate strict relation,Hammer is a tool,13,0,13
+82,/m/07k1x,Tools,/m/0_ksk,Power tool,candidate strict relation,Powered tool is a tool,0,0,14
+83,/m/07p6fty,Shout,/m/07sr1lc,Yell,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+84,/m/07pp_mv,Alarm,/m/03kmc9,Siren,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,5,0,19
+85,/m/07pp_mv,Alarm,/m/03wwcy,Doorbell,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,3,0,6
+86,/m/07pp_mv,Alarm,/m/07cx4,Telephone,reject for subtype constraint,Telephone is not a subtype of danger alarm,0,0,0
+87,/m/07pp_mv,Alarm,/m/0912c9,"Vehicle horn, car horn, honking",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,16,0,19
+88,/m/07pp_mv,Alarm,/m/0gy1t2s,Bicycle bell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+89,/m/07prgkl,Pour,/m/07pqc89,"Trickle, dribble",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,81,0,81
+90,/m/07yv9,Vehicle,/m/012f08,Motor vehicle (road),candidate strict relation,Road vehicle subtype of vehicle,4,0,211
+91,/m/07yv9,Vehicle,/m/019jd,"Boat, Water vehicle",candidate strict relation,Water vehicle subtype of vehicle,3,0,12
+92,/m/07yv9,Vehicle,/m/06d_3,Rail transport,candidate strict relation,Rail vehicle subtype of vehicle,1,0,51
+93,/m/07yv9,Vehicle,/m/0k5j,Aircraft,candidate strict relation,Aircraft subtype of vehicle,3,0,13
+94,/m/0838f,Water,/m/05kq4,Ocean,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,4,0,36
+95,/m/0838f,Water,/m/06mb1,Rain,candidate strict relation,Rain explicitly originates in liquid water,25,0,81
+96,/m/0838f,Water,/m/07swgks,Gurgling,candidate strict relation,Publisher description explicitly limits gurgling to flowing water,47,0,47
+97,/m/0838f,Water,/m/0j6m2,Stream,candidate strict relation,Publisher description specifies flowing water as source,37,0,37
+98,/m/083vt,Wood,/m/07qs1cx,Crack,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,9,0,6
+99,/m/09x0r,Speech,/m/01h8n0,Conversation,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+100,/m/09x0r,Speech,/m/02zsn,"Female speech, woman speaking",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+101,/m/09x0r,Speech,/m/05zppz,"Male speech, man speaking",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+102,/m/09x0r,Speech,/m/0brhx,Speech synthesizer,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+103,/m/09x0r,Speech,/m/0ytgt,"Child speech, kid speaking",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,0
+104,/m/0_ksk,Power tool,/m/01d380,Drill,candidate strict relation,Publisher definition specifies drill as powered tool,14,0,14
+105,/m/0bt9lr,Dog,/m/05tny_,Bark,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,36,0,36
+106,/m/0bt9lr,Dog,/m/0ghcn6,Growling,reject for subtype constraint,Growling occurs with other animals,8,0,8
+107,/m/0ch8v,"Livestock, farm animals, working animals",/m/025rv6n,Fowl,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,6
+108,/m/0f8s22,Chime,/m/026fgl,Wind chime,out of scope,on music ontology branch or dedicated singing label,0,0,0
+109,/m/0fx80y,Plucked string instrument,/m/0342h,Guitar,out of scope,on music ontology branch or dedicated singing label,0,0,0
+110,/m/0j45pbj,Mallet percussion,/m/0dwsp,"Marimba, xylophone",out of scope,on music ontology branch or dedicated singing label,0,0,0
+111,/m/0j45pbj,Mallet percussion,/m/0dwtp,Glockenspiel,out of scope,on music ontology branch or dedicated singing label,0,0,0
+112,/m/0jb2l,Thunderstorm,/m/0ngt1,Thunder,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,45,0,45
+113,/m/0jbk,Animal,/m/01280g,Wild animals,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,2,0,105
+114,/m/0jbk,Animal,/m/068hy,"Domestic animals, pets",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,56
+115,/m/0jbk,Animal,/m/0ch8v,"Livestock, farm animals, working animals",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,0,0,9
+116,/m/0k4j,Car,/m/0912c9,"Vehicle horn, car horn, honking",reject for subtype constraint,Horn is an accessory and is not specific to cars,16,0,19
+117,/m/0k4j,Car,/m/0ltv,"Race car, auto racing",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,15,0,15
+118,/m/0k4j,Car,/t/dd00134,Car passing by,candidate strict relation,Explicit car source,31,0,31
+119,/m/0k5j,Aircraft,/m/0cmf2,"Fixed-wing aircraft, airplane",candidate strict relation,Fixed-wing aircraft subtype of aircraft,9,0,9
+120,/m/0k65p,Hands,/m/025_jnm,Finger snapping,reject for subtype constraint,Finger snapping is an action rather than a subtype of body part,1,0,1
+121,/m/0k65p,Hands,/m/0l15bq,Clapping,reject for subtype constraint,Clapping is an action rather than a subtype of body part,1,0,1
+122,/m/0l14md,Percussion,/m/01qbl,Cymbal,out of scope,on music ontology branch or dedicated singing label,0,0,0
+123,/m/0l14md,Percussion,/m/0239kh,Cowbell,out of scope,on music ontology branch or dedicated singing label,0,0,0
+124,/m/0l14md,Percussion,/m/026t6,Drum,out of scope,on music ontology branch or dedicated singing label,0,0,0
+125,/m/0l14md,Percussion,/m/02hnl,Drum kit,out of scope,on music ontology branch or dedicated singing label,0,0,0
+126,/m/0l14md,Percussion,/m/05r5wn,Rattle (instrument),out of scope,on music ontology branch or dedicated singing label,0,0,0
+127,/m/0l14md,Percussion,/m/07brj,Tambourine,out of scope,on music ontology branch or dedicated singing label,0,0,0
+128,/m/0l14md,Percussion,/m/0j45pbj,Mallet percussion,out of scope,on music ontology branch or dedicated singing label,0,0,0
+129,/m/0l14md,Percussion,/m/0mbct,Gong,out of scope,on music ontology branch or dedicated singing label,0,0,0
+130,/m/0lyf6,Breathing,/m/07s0dtb,Gasp,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,2,0,2
+131,/t/dd00077,Mechanisms,/m/01m4t,Printer,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,15,0,15
+132,/t/dd00077,Mechanisms,/m/01x3z,Clock,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,1,0,3
+133,/t/dd00077,Mechanisms,/m/02bm9n,"Ratchet, pawl",defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,5,0,5
+134,/t/dd00077,Mechanisms,/m/02x984l,Mechanical fan,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,22,0,22
+135,/t/dd00077,Mechanisms,/m/0dv5r,Camera,defer,publisher parent-child link alone does not establish unconditional inclusion in this candidate scope,4,0,4

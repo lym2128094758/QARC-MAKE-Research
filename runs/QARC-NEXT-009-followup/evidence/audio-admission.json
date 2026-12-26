@@ -1,0 +1,153 @@
+{
+  "scope": "directory metadata and annotated descriptions only",
+  "raw_eval_audio_bytes": 0,
+  "official_ontology_sha256": "9c685f4403eecc3ca9be37fd7285cf212feaaea6ff7229d3e7ca89e0d1f2d15d",
+  "edge_review_counts": {
+    "defer": 46,
+    "candidate strict relation": 27,
+    "reject for subtype constraint": 20,
+    "out of scope": 43
+  },
+  "candidate_graph": {
+    "nodes": 36,
+    "edges": 27,
+    "roots": 9,
+    "cyclic": false,
+    "multiparent": 0,
+    "max_indegree": 1,
+    "max_depth": 3,
+    "max_outdegree": 4
+  },
+  "candidate_mids": [
+    "/m/012f08",
+    "/m/015p6",
+    "/m/0195fx",
+    "/m/019jd",
+    "/m/01bjv",
+    "/m/01d380",
+    "/m/01yrx",
+    "/m/020bb7",
+    "/m/025rv6n",
+    "/m/02dgv",
+    "/m/02mk9",
+    "/m/02y_763",
+    "/m/03l9g",
+    "/m/03vt0",
+    "/m/04_sv",
+    "/m/04s8yn",
+    "/m/068hy",
+    "/m/06d_3",
+    "/m/06mb1",
+    "/m/07jdr",
+    "/m/07k1x",
+    "/m/07r04",
+    "/m/07r10fb",
+    "/m/07swgks",
+    "/m/07yv9",
+    "/m/0838f",
+    "/m/09b5t",
+    "/m/09xqv",
+    "/m/0_ksk",
+    "/m/0bt9lr",
+    "/m/0cmf2",
+    "/m/0j6m2",
+    "/m/0k4j",
+    "/m/0k5j",
+    "/t/dd00130",
+    "/t/dd00134"
+  ],
+  "exact_visual_oid_mid_overlap": 18,
+  "archive_directory_receipts": {
+    "dev": {
+      "users_media_bytes": 0,
+      "central_directory_sha256": "a52c8e77acf8c01e5108a3872461a65f2a583b2ddc3e0bb6554e51dc7ae12c5f",
+      "zip_members": 40966,
+      "http": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2306597770,
+          "end": 2306663326,
+          "status": 206,
+          "bytes": 65557
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.dev_audio.zip",
+          "start": 2302700512,
+          "end": 2306663228,
+          "status": 206,
+          "bytes": 3962717
+        }
+      ]
+    },
+    "eval": {
+      "users_media_bytes": 0,
+      "central_directory_sha256": "6cb5e5d62d9a0930e0624a61977b441d7e88b80caa608b9a3cbf2ccab4e9db75",
+      "zip_members": 10231,
+      "http": [
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 3037610210,
+          "end": 3037675766,
+          "status": 206,
+          "bytes": 65557
+        },
+        {
+          "url": "https://zenodo.org/records/4060432/files/FSD50K.eval_audio.zip",
+          "start": 3036675385,
+          "end": 3037675668,
+          "status": 206,
+          "bytes": 1000284
+        }
+      ]
+    }
+  },
+  "audioset_source": {
+    "ast_author_commit": "31088be8a3f6ef96416145c4b8d43c81f99eba7a",
+    "ast_readme_sha256": "d32291a6d8175e94f7113c3a2b1069dd07ae2b6f015d0972f0d0849aff115d91",
+    "publisher_train": {
+      "balanced_train": {
+        "rows": 22160,
+        "sha256": "3b83e5ff9ed72cfda37d4e36ce08250e107c1ea70f109f6ab6668ac200db5e94",
+        "watched_matches": 0
+      },
+      "unbalanced_train": {
+        "rows": 2041789,
+        "sha256": "bb2dfd5e4f1ced39db9480633c510f813d7899f4b7472aa83a411b4a43a12698",
+        "watched_matches": 0
+      }
+    },
+    "author_eval_rows": 19185,
+    "author_eval_sha256": "d1ebb13f7b857bb3add2f5e73309d7a6b7453b761215d45e66c4bab440b574ff",
+    "metadata_candidates_with_explicit_youtube_refs": 1,
+    "distinct_youtube_refs": 1,
+    "watched_matches_in_author_eval": 0,
+    "url_coverage_note": "No metadata crosswalk for the rest; a zero exact reference hit does not bound media reuse."
+  },
+  "metadata_pool": 1494,
+  "flag_counts": {
+    "cross_split_same_member_crc_and_size": 0,
+    "eval_repeated_member_crc_and_size": 0,
+    "direct_freesound_link_to_dev": 4,
+    "exact_url_in_audioset_train": 0,
+    "informative_exact_title_seen_in_dev": 140,
+    "no_direct_positive_on_reviewed_axis": 1017
+  },
+  "title_flag_role": "conservative hold pending content review, not a duplicate assertion",
+  "eligible_after_metadata_exclusions": 444,
+  "maximum_one_per_uploader": 220,
+  "reserve_seed": "next-009-followup-fsd-cluster-20261227",
+  "local_reserve_manifest_sha256": "906012a4a646fcacb35c220725b21f27637385c62a3bd2e0d541e04489193bec",
+  "eligible_known_direct_positive_cells": 570,
+  "eligible_mids_with_direct_positive": 29,
+  "eligible_edges_with_direct_child_positive": 23,
+  "reserved_mids_with_direct_positive": 27,
+  "reserved_edges_with_direct_child_positive": 22,
+  "original_ground_truth_missing_negatives": true,
+  "ready_for_formal": false,
+  "remaining": [
+    "recording content near duplicates and material authorization",
+    "signed AST training-origin limitation policy",
+    "independent acceptance of audio as primary second domain"
+  ],
+  "wall_seconds": 46.383431800000835
+}

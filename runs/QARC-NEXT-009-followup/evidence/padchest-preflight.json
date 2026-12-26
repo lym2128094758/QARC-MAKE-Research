@@ -1,0 +1,38 @@
+{
+  "scope": "publisher PDF label hierarchy and model source inspection",
+  "input_sha256": {
+    "padchest-source.html": "3ce0087020ba964ba938385668ccc229456a6d703ca2fc50e99f1fdd1d6b479a",
+    "padchest-agreement.html": "f4d8a6917bc27bdb5fc130e9e707a5238b438c46e74e28ac7d7eb038c58bf4db",
+    "chexzero-readme.md": "0387b8787e26b190ff6ffd38862ae78018be15d6e393c50a97d86d33bf1efc28",
+    "chexzero-zero-shot.ipynb": "fdc1a5a7819d0f9f8271e351d10264d5dd6fa5812f0f50ad8c4930bcf8f93ac4",
+    "padchest-1901.07441v1.pdf": "8399d2bf4c4d125022353ef7b9c80c5e2cbead25afb1569405dffeed1bd8edfc"
+  },
+  "source": "https://arxiv.org/abs/1901.07441v1",
+  "candidate_graph": {
+    "nodes": 32,
+    "edges": 23,
+    "roots": 10,
+    "cyclic": false,
+    "multiparent": 1,
+    "max_indegree": 2,
+    "max_depth": 2,
+    "max_outdegree": 6
+  },
+  "candidate_edges_with_known_child_study_counts": 23,
+  "count_scope": "all published study reports, mixed manual/automatic; no split-level counts available",
+  "access": "BIMCV research use terms and request form verified; no submission and no patient data accessed",
+  "model_candidate": {
+    "name": "CheXzero",
+    "ref": "5c341db0fe0db2f663a2c136c7120a8b303f1d11",
+    "declared_train": "MIMIC-CXR",
+    "head": "text-conditioned per-label positive/negative comparisons",
+    "verification": "source reviewed; no weights or forward test",
+    "leakage": "PadChest evaluated in prior study; re-use requires independent locked split and no prompt tuning"
+  },
+  "still_needed": [
+    "institutional dataset access",
+    "human annotation split and patient-level dedup",
+    "signed official taxonomy axis, prompts and a paired score-coverage test"
+  ],
+  "ready_for_formal": false
+}

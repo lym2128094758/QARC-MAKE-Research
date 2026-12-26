@@ -1,0 +1,24 @@
+parent,child,pdf_page,published_direct_child_study_count,parent_cui,parent_key_policy,child_cui,child_key_policy
+calcified adenopathy,calcified mediastinal adenopathy,27,8,,manual term + dataset edition,,manual term + dataset edition
+granuloma,calcified granuloma,27,2165,C0235557,CUI mapped on this page set,C0333404,CUI mapped on this page set
+adenopathy,calcified adenopathy,27,434,C0149711 or C0478664,"ambiguity, need released annotation keys",,manual term + dataset edition
+nodule,multiple nodules,27,249,C0034079,CUI mapped on this page set,C2073563,CUI mapped on this page set
+pneumothorax,hydropneumothorax,27,29,C2073565,CUI mapped on this page set,C0020303,CUI mapped on this page set
+interstitial pattern,reticular interstitial pattern,28,427,C2073538,CUI mapped on this page set,,manual term + dataset edition
+interstitial pattern,reticulonodular interstitial pattern,28,175,C2073538,CUI mapped on this page set,C2073672,CUI mapped on this page set
+atelectasis,total atelectasis,28,24,C0004144,CUI mapped on this page set,C0264497,CUI mapped on this page set
+atelectasis,lobar atelectasis,28,601,C0004144,CUI mapped on this page set,,manual term + dataset edition
+atelectasis,segmental atelectasis,28,104,C0004144,CUI mapped on this page set,,manual term + dataset edition
+atelectasis,laminar atelectasis,28,3525,C0004144,CUI mapped on this page set,,manual term + dataset edition
+atelectasis,round atelectasis,28,3,C0004144,CUI mapped on this page set,C2062952,CUI mapped on this page set
+atelectasis,atelectasis basal,28,36,C0004144,CUI mapped on this page set,C0746053,CUI mapped on this page set
+pleural thickening,apical pleural thickening,28,2438,C0264545,CUI mapped on this page set,,manual term + dataset edition
+pleural thickening,calcified pleural thickening,28,450,C0264545,CUI mapped on this page set,,manual term + dataset edition
+pleural plaques,calcified pleural plaques,28,160,C0340030,CUI mapped on this page set,,manual term + dataset edition
+pleural effusion,loculated pleural effusion,28,185,C2073625,CUI mapped on this page set,C0747639,CUI mapped on this page set
+pleural effusion,hydropneumothorax,28,29,C2073625,CUI mapped on this page set,C0020303,CUI mapped on this page set
+fracture,clavicle fracture,29,271,C0016658,CUI mapped on this page set,C0159658,CUI mapped on this page set
+fracture,humeral fracture,29,285,C0016658,CUI mapped on this page set,C0020162,CUI mapped on this page set
+fracture,vertebral fracture,29,190,C0016658,CUI mapped on this page set,C0080179,CUI mapped on this page set
+fracture,rib fracture,29,533,C0016658,CUI mapped on this page set,C0035522,CUI mapped on this page set
+rib fracture,callus rib fracture,29,2074,C0035522,CUI mapped on this page set,C0006767,CUI mapped on this page set

@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "d8496199868a778c274c9e5246f1833a38e2dc9f22805c555f855cf351dafba1",
+  "old_probs_sha256": "80d5f23f02940ebd0781503ab7d5014b22e5f63971189125a1269ee0bc1a9186",
+  "logits_sha256": "a9e9157d1835a35c6f191c4deca9f5242a07d91bc271ee44d4013127a1ad5502",
+  "tensor": "SpatialSqueeze:0",
+  "provider": "CPU",
+  "tf": "2.20.0",
+  "shape": [
+    100,
+    5000
+  ],
+  "source_probability_max_abs_error": 0.0,
+  "wall_seconds": 11.306397099979222,
+  "restore_and_forward_seconds": 9.049015399999917
+}
