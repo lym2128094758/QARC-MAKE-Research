@@ -1,1 +1,9 @@
-approved.json -text
+# Checksums link raw bytes across checkouts.
+*.json -text
+*.py -text
+*.log -text
+*.csv -text
+*.tex -text
+*.gz binary
+*.pdf binary
+*.png binary

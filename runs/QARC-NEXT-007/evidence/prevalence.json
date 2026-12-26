@@ -1,0 +1,80 @@
+{
+  "formal_scope": "fixed_accessible_deduplicated_cohort",
+  "configuration_sha256": "3139c7d2f810f6cb40d6479097898c96b26530b444cee34f511c9fd35da22cc6",
+  "input_score_sha256": "085ce76f4a067bd3aa955963034c8acecccbd455c7854d1c9e913ee21bd16336",
+  "fit_parameters_sha256": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62",
+  "per_image_sha256": "790589273ae79b3b8f3af41b6d636cfab364ff654743f0561d9aacc0fbcb0e29",
+  "total_allocated": 3000,
+  "unresolved": 0,
+  "problems": {},
+  "topology": {
+    "vocabulary": 601,
+    "raw_subcategory_nodes": 602,
+    "edges": 557,
+    "roots": 90,
+    "multiple_parents": 45,
+    "max_indegree": 3,
+    "weak_components": 77,
+    "isolated": 63,
+    "largest_component": 423,
+    "is_dag": true,
+    "ignored_part_links": 39,
+    "vocabulary_nodes_absent_from_subcategory_tree": 0
+  },
+  "primary_K_D": 0.04289349327517267,
+  "partial_identification_K_D": [
+    0.04289349327517267,
+    0.04289349327517267
+  ],
+  "ratio_summary": {
+    "N": 3000,
+    "D": 2751,
+    "K": 118,
+    "D_N": {
+      "numerator": 2751,
+      "denominator": 3000,
+      "rate": 0.917,
+      "wilson95": [
+        0.9065864952458019,
+        0.9263469449172762
+      ]
+    },
+    "K_N": {
+      "numerator": 118,
+      "denominator": 3000,
+      "rate": 0.03933333333333333,
+      "wilson95": [
+        0.032946072721804866,
+        0.046898839903795446
+      ]
+    },
+    "K_D": {
+      "numerator": 118,
+      "denominator": 2751,
+      "rate": 0.04289349327517267,
+      "wilson95": [
+        0.03593793706991986,
+        0.05112386391058616
+      ]
+    },
+    "finite_only": {
+      "numerator": 118,
+      "denominator": 2751,
+      "rate": 0.04289349327517267,
+      "wilson95": [
+        0.03593793706991986,
+        0.05112386391058616
+      ]
+    },
+    "joint_infeasible": 190,
+    "conditional_joint_infeasible": 0,
+    "statuses": {
+      "evaluated": 3000
+    },
+    "unique_image_query_bundles": 3000,
+    "numerical_boundary_rows": 0
+  },
+  "wilson_scope": "reference calculation only, no survey inference",
+  "max_quantization_error": 4.547473508864641e-13,
+  "seconds": 0.6545643999997992
+}

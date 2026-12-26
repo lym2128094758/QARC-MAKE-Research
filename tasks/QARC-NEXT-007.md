@@ -1,6 +1,6 @@
-# QARC-NEXT-007 · 独立留出集主实验（已批准，待本机执行）
+# QARC-NEXT-007 · 独立留出集主实验（已完成）
 
-基准提交 c60783e80d195a5866278a510e2ebd3414ba8580。见 [作者决策单](../runs/QARC-NEXT-006/作者决策单.md)、[候选配置](../runs/QARC-NEXT-006/confirmation-candidate.json)和 [演练报告](../runs/QARC-NEXT-006/README.md)。项目实验负责人已明确同意本轮主配置及正式打分。使用 [批准配置](../runs/QARC-NEXT-007/approved.json) 与 [执行说明](../runs/QARC-NEXT-007/RUN.md)。原作者 CASM 只读。不得将本轮称为完整 v2 验收。
+基准提交 c60783e80d195a5866278a510e2ebd3414ba8580。见 [作者决策单](../runs/QARC-NEXT-006/作者决策单.md)、[候选配置](../runs/QARC-NEXT-006/confirmation-candidate.json)和 [演练报告](../runs/QARC-NEXT-006/README.md)。项目实验负责人已明确同意本轮主配置及正式打分。使用 [批准配置](../runs/QARC-NEXT-007/approved.json) 与 [执行说明](../runs/QARC-NEXT-007/RUN.md)。原作者 CASM 只读。冻结 3,000 图已全部完成，主终点 K/D 为 118/2,751（4.29%），全量独立审计通过。见 [正式报告](../runs/QARC-NEXT-007/README.md) 和 [论文统计表](../runs/QARC-NEXT-007/evidence/table-main.csv)。不得将本轮称为完整 v2 验收。
 
 ## 已批准的单项决议
 

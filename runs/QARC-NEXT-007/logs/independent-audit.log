@@ -1,0 +1,1 @@
+{'status': 'PASS', 'counts': {'N': 3000, 'D': 2751, 'K': 118, 'unresolved': 0, 'joint_infeasible': 190, 'conditional_joint_infeasible': 0}, 'all_images_checked': 3000, 'joint_subsets_checked': 48000, 'singleton_subsets_checked': 24000, 'score_checkpoint_shards_checked': 188, 'elapsed_seconds': 5.180752100000973}

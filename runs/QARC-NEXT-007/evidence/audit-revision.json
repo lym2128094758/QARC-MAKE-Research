@@ -1,0 +1,6 @@
+{
+  "initial_audit_sha256": "c6e1e03b00a1c155cf20ba609bd0a0969b78ff302d4929f72a81e00c9e088812",
+  "corrected_audit_sha256": "e15a1e88af8020c4df852a3f69ab9d224a6065ca63a0dfa6390cd7f7176fc389",
+  "scope": "Audit mapping replay only. Approved configuration, score matrices, evaluator and original prevalence receipt unchanged.",
+  "diagnosis": "Tanh formula differs from NumPy logistic and approved SciPy expit by one integer lattice unit in 64 cells. This changed only the secondary A radius check in one image by 25 twice-lattice units."
+}

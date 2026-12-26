@@ -1,0 +1,5 @@
+metric,definition,scope,numerator,denominator,rate,Wilson95_reference_low,Wilson95_reference_high,allocated_n,unresolved
+K/D,Primary conditional prevalence,fixed_accessible_deduplicated_cohort,118,2751,0.04289349327517267,0.03593793706991986,0.05112386391058616,3000,0
+D/N,Singleton-eligible share,fixed_accessible_deduplicated_cohort,2751,3000,0.917,0.9065864952458019,0.9263469449172762,3000,0
+K/N,Hidden-event share of evaluated images,fixed_accessible_deduplicated_cohort,118,3000,0.03933333333333333,0.032946072721804866,0.046898839903795446,3000,0
+K/D finite-only,"Conditional prevalence, finite joint only",fixed_accessible_deduplicated_cohort,118,2751,0.04289349327517267,0.03593793706991986,0.05112386391058616,3000,0

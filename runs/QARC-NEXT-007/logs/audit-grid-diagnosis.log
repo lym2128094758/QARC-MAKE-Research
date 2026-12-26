@@ -1,0 +1,7 @@
+tanh grid differences 64 distinct images 64 max units 25
+numpy_logistic grid differences 0 distinct images 0 max units 0
+scipy_expit grid differences 0 distinct images 0 max units 0
+7f4818069081d445
+tanh (9456577870510, '/m/01x3z', '/m/046dlr') [('/m/01x3z', 25)]
+numpy_logistic (9456577870535, '/m/01x3z', '/m/046dlr') []
+scipy_expit (9456577870535, '/m/01x3z', '/m/046dlr') []

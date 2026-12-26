@@ -6,9 +6,9 @@
 
 - [QARC-NEXT-007B 执行报告](runs/QARC-NEXT-007B/README.md) · [任务与验收](tasks/QARC-NEXT-007B.md) — COCO-Stuff 官方 val，1,000 图拟合与 3,998 图独立分析。ViT-B/32 和 RN50 均在预设主映射观察到隐藏事件，原生 sigmoid 各格为零。
 
-- [QARC-NEXT-007 正式主实验](tasks/QARC-NEXT-007.md) · [运行说明](runs/QARC-NEXT-007/RUN.md) — 已批准，待本地执行。
+- [QARC-NEXT-007 正式结果](runs/QARC-NEXT-007/README.md) · [任务书](tasks/QARC-NEXT-007.md) · [运行说明](runs/QARC-NEXT-007/RUN.md) — 3,000 张 Open Images 官方 test 已完成，主终点 118/2,751（4.29%），全量独立核验通过。
 
-- [QARC-NEXT-006 执行报告](runs/QARC-NEXT-006/README.md) · [作者决策单](runs/QARC-NEXT-006/作者决策单.md) · [任务与验收](tasks/QARC-NEXT-006.md) — 已完成 1,000 张图的三模型独立拟合、旧 3,000 图演练与音频聚类复核。官方 test 3,000 张仍未打分，NEXT-007 配置待签核。
+- [QARC-NEXT-006 执行报告](runs/QARC-NEXT-006/README.md) · [作者决策单](runs/QARC-NEXT-006/作者决策单.md) · [任务与验收](tasks/QARC-NEXT-006.md) — 已完成 1,000 张图的三模型独立拟合、旧 3,000 图演练与音频聚类复核。NEXT-006 只做演练，官方 test 正式结果另见 NEXT-007。
 
 - [QARC-NEXT-005 执行报告](runs/QARC-NEXT-005/README.md) · [任务与验收](tasks/QARC-NEXT-005.md) — 尺度检验、真实反例、独立留出候选和音频探索。
 
@@ -29,7 +29,7 @@
 | 原作者 v1（3,000 图） | 历史冻结报告存在，逐图结果需取得并复核 |
 | 独立机制审计 | 合成案例 1,375、撤回预算对照 3,540；有新反例和修补候选；实图影响未知 |
 | Phase 0 | 历史汇总与三张预览重建通过，参考文献和主张映射已核对，逐图重算待冻结输入 |
-| Phase 1–3 | 三套模型独立拟合与确认性流程演练已完成，COCO-Stuff 第二视觉数据验证已交付。Open Images 官方 test 单项主实验已批准，待执行。其余正式扩展另行确定 |
+| Phase 1–3 | 三套模型独立拟合与确认性流程演练已完成，COCO-Stuff 第二视觉数据验证已交付。Open Images 官方 test 单项主实验已完成，独立审计通过。其余正式扩展另行确定 |
 
 历史归档保留原文件，链接中的上游相对路径可能需要跳转至原作者仓库。以前在上游研究分支/PR 中上传的记录仍保留，未删除、未合并。审核前不要将旧结果或合成结果当作 v2 确认性实证。
 

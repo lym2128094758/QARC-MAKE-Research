@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-007\audit.py", line 389, in <module>
+    run(args.assets,args.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-007\audit.py", line 342, in run
+    raise ArithmeticError(f"{len(failures)} audit discrepancies. Primary release halted.")
+ArithmeticError: 1 audit discrepancies. Primary release halted.

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "7f4818069081d445",
+    "reason": "independent L0, singleton, boundary or A check differs",
+    "official": {
+      "id": "7f4818069081d445",
+      "i": 1517,
+      "q": [
+        533,
+        21,
+        560,
+        456
+      ],
+      "t": 1,
+      "tau_grid": 5497558138880,
+      "l0": 0,
+      "edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 9456577870535,
+      "a_no_query_component": true,
+      "status": "evaluated",
+      "k": 4,
+      "antichain": false
+    },
+    "audit": {
+      "id": "7f4818069081d445",
+      "query": [
+        "/m/0h23m",
+        "/m/015p6",
+        "/m/0jbk",
+        "/m/0ccs93"
+      ],
+      "finite_optimum": 0,
+      "singletons": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "feasible_subset_bitmask": 65535,
+      "stable_sha_sample": false,
+      "independent_boundary": false,
+      "published_status": "evaluated",
+      "main_event": false,
+      "selected_release": [],
+      "independent_recovered_query_grid": [
+        27098673689825,
+        26818419914525,
+        25675069952250,
+        25463091293350
+      ],
+      "eligible": true
+    }
+  }
+]

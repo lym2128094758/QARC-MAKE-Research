@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-12-26T14:00:16.7503657+00:00",
+  "approved_main": "53eba7f8d914ffd8ac0fc81c353af9ffdb110d01",
+  "verified_remote_main": "53eba7f8d914ffd8ac0fc81c353af9ffdb110d01",
+  "authorization_sha256": "3139c7d2f810f6cb40d6479097898c96b26530b444cee34f511c9fd35da22cc6",
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "parameters_sha256": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62",
+  "source_files_sha256": {
+    "confirmation_gate.py": "d894c7635697580791d4afe47175769da83690b946c114007197ac24ea5366c2",
+    "next007_score.py": "8c57401197f15ffc2d793dc229b02e4f706961f38da7305d94309873fd06dab9",
+    "next007_evaluate.py": "5576025744a342c10049d0e9a339e816d069e27dfeeae1a2bceca398cd2c9797",
+    "infer.py": "699d6f33e08af109fa9eafa2fd64926dc801a3652f88913760e26ed673c911c6",
+    "guard.py": "c1a4fa00e181a8631ce53bb5b1384b1dec27e57da72bcb6e7e1283aa02f365d0",
+    "statistics006.py": "dbcd1f960d9caa51fa75c70568678b4a4c77099d621f665fd8e9456cee1c48ac",
+    "calibrate.py": "79455087ff52bb49a610f4d4f05fd1c2b7bfd8d70e23987cbb7ae113bbcdef48"
+  },
+  "official_test_access": "3,000 locked JPEGs and ID/byte hashes only; no labels, refit, thresholds or added score maps",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pillow": "13.0.0",
+  "cpu": "AMD Ryzen 9 7845HX with Radeon Graphics",
+  "cores": 12,
+  "logical_processors": 24,
+  "ram_total_gib": 15.21,
+  "ram_free_gib": 2.75,
+  "E_free_gib": 49.45,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 596.21, 8188 MiB, 6162 MiB",
+  "original_casm_sha": "488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e"
+}

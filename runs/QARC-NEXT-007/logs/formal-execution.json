@@ -1,0 +1,10 @@
+{
+  "state": "completed",
+  "authority": "frozen approved main and approval digest verified prior to first test image",
+  "gate_command_wall_seconds": 0.1866837,
+  "inference_command_wall_seconds": 31.7427682,
+  "evaluation_command_wall_seconds": 1.9061837,
+  "raw_test_image_predictions": 3000,
+  "input_scope": "signed test JPEG identities; no test annotations or parameter refit",
+  "formal_comparisons": 0
+}
