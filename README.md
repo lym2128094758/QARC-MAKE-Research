@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-004 任务与验收](tasks/QARC-NEXT-004.md) — 待执行：校准敏感性、真实基线边界、JPEG 探索性 pilot 及第二领域/监督模型预检。
+
 - [QARC-NEXT-003 执行报告](runs/QARC-NEXT-003/README.md) · [任务与验收](tasks/QARC-NEXT-003.md) — 已完成真实查询束、修复基线、M5 和 SigLIP 同图探索性分析。
 
 - [QARC-NEXT-002 执行报告](runs/QARC-NEXT-002/README.md) · [任务与验收](tasks/QARC-NEXT-002.md) — 已重建 3,000 张图及两套 CLIP 干净分数。
