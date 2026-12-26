@@ -1,0 +1,122 @@
+{
+  "task": "QARC-NEXT-008",
+  "scope": "exploratory old reconstructed Open Images validation and COCO-Stuff only",
+  "formal_next007_policy": "only the two published per-image records are read for static handoff counts; no access to test assets, scores, labels or solver",
+  "configured": {
+    "model": "ViT-B/32",
+    "map": "independent_fit_pooled_cosine_population_std_then_sigmoid",
+    "query": "own top-4, ascending stable ID breaks ties",
+    "epsilon": ".10",
+    "tau": ".20",
+    "delta_l0": 1
+  },
+  "axes": {
+    "old": [
+      3000,
+      601
+    ],
+    "coco": [
+      3998,
+      174
+    ],
+    "coco_id_sha256": "e74f0ba7d8caf34cbae811d15acf68cd6518bac7fa083c158fee1cc01ece7855",
+    "old_clip_precision": "archived NEXT-002 CLIP CUDA mixed precision; no rescoring",
+    "coco_clip_precision": "NEXT-007B FP32, TF32 off, original pinned engine"
+  },
+  "m5": {
+    "expected_events": {
+      "old": 134,
+      "coco": 91
+    },
+    "budgets": [
+      1,
+      0
+    ],
+    "withdrawn": "background clipped tau box",
+    "strategy": [
+      "exact",
+      "lowest",
+      "violation",
+      "random"
+    ],
+    "tie": [
+      "removed count",
+      "retained edit count",
+      "displayed L1 on score lattice",
+      "stable removed IDs",
+      "stable edited IDs"
+    ],
+    "random_repeats": 50,
+    "random_seed": 20261226,
+    "random_order": "hash seed + dataset + image ID and shared 50 permutations across budgets",
+    "known": "Open Images explicit known positives and negatives; COCO direct mask positives and separately ancestor-implied; no F1 on misaligned or sparse known labels"
+  },
+  "m6": {
+    "pillow": "13.0.0",
+    "libjpeg_turbo": "3.2.0",
+    "options": {
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false
+    },
+    "qualities": [
+      90,
+      50,
+      20
+    ],
+    "track": [
+      "fixed_clean",
+      "own"
+    ],
+    "priority": "Q20 fixed_clean versus archived clean",
+    "clean_smoke": "first 16 by NEXT-007B frozen manifest order; 1e-4 cosine, same top-4",
+    "full_audit": "independent direct propagation for every anomaly or event transition and >=30 stable hash selected images per changed condition/track",
+    "local_only": "verified original and reencoded JPEG media stay local or transient; hashes retained",
+    "failed_media": "record each image and quality, exclude only from paired resolved support and report allocated denominators"
+  },
+  "intervals": {
+    "bootstrap_seed": 20261227,
+    "draws": 2000,
+    "cluster": "original ImageID; random 50 averaged within ImageID",
+    "method": "paired percentile; Wilson reference separately; exploratory no confirmatory inference"
+  },
+  "primary_freeze": "4088495437b2a3519041ccbfa065a00de329d30e",
+  "source_head": "7a6dbb8aeb4fa658cd1b0208cfe734091fb563f3",
+  "frozen_utc": "2026-12-26T16:25:36.959261+00:00",
+  "code_sha256": {
+    "protocol.py": "f9e297dbec931e15dfda4eb29a5d42aa6b07cab8109d5a4888694db026ccc5c4",
+    "m6_score.py": "ad771078714f3b4ef7ef13ae3998d22315f5833acf18750b2f5b5886ce538a2a",
+    "analysis.py": "1c67066ecf0021c361c917d9091572ab4f715644ce101485945fa8f0a0e9cf90",
+    "withdrawal.py": "754802187b0e7e9fb8b27432bc451a85779d1cbc6ec09369cc9aa3f4c0c3557d"
+  },
+  "prior_executor_sha256": {
+    "QARC-NEXT-003/diagnose.py": "48e6a526cf8fe6889233dc644710e48e1cbe380c5f574667ada2df1f5d9ee10f",
+    "QARC-NEXT-003/repair.py": "08c6bfdfe8ce5dfefbc4f542a73e6467d6a82856e4e872c263ced3e7cab05f02",
+    "QARC-NEXT-006/infer.py": "699d6f33e08af109fa9eafa2fd64926dc801a3652f88913760e26ed673c911c6",
+    "QARC-NEXT-006/statistics006.py": "dbcd1f960d9caa51fa75c70568678b4a4c77099d621f665fd8e9456cee1c48ac",
+    "QARC-NEXT-006/reference006.py": "3e98e8415d18ff4477568092a01aa587fb5ba9204d147988af3a0a76f94984b8",
+    "QARC-NEXT-007B/solve.py": "1df6fd65541f275cae8caaf931eec8c1062b3b00377f9021f6efa108a61520c3"
+  },
+  "inputs_sha256": {
+    "old_raw": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+    "old_labels": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+    "old_hierarchy": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612",
+    "old_params": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62",
+    "old_events_base": "f313d3cdd7c48e1f3dd5c83f9c27c4beca8de0d4114aa0e0d317ce70f5750da8",
+    "old_event_summary": "8aba08bb399beb2f746a2acdc3cf85177f6327391e0d3c911298cbc25c3b4364",
+    "old_mid": "ece37fe44c140dc840612e14069a6f3154379953b59c328e792181699f248a6a",
+    "old_manifest": "fd33cd1e2da5e2bccc7b260c6d15467e0fa86aaf15ecf11f1a2028840844e18d",
+    "coco_raw": "a015f825d3a7a1034e08e9927fb76150816fe64dbeb74e6f5abc8d6e57185296",
+    "coco_params": "789734cbade37fd388dc0b3014f696fd2ea83f9e0e55f00b09dd9ae8f58ec149",
+    "coco_graph": "c28f5f33c4b1625857be706ac3aba63f5e97f6501f4844c8a02bb2a11d3ea94f",
+    "coco_manifest": "656c6f655a4e504b679436e590bce24e64e89237308a0f06cb9716f30fc458e3",
+    "coco_events_base": "a7cb636d79a3da1cba33e0afcca9c92927f0838ad005381d2bdd2dbfbfd15cd5",
+    "coco_event_summary": "fb98343c6f709cb19267bbe0e41d8ceb6e745891fc57de266648917990233d55",
+    "coco_annotation": "49e9d97034f8743787ce1d30d4633e76fd8576cf88a8732b8365fed6281ffdbd",
+    "coco_inference": "311d9101927bf90aef9d64cdd7b095d437eb2a80005852e721039c0c648ed911",
+    "jpeg_recipe": "18c75773fe2669804d27abd88016d3bc07b01c8baf1c36f9541fb13253f75f25",
+    "old_jpeg_published_cells": "c76d9d206df001e411ddac50cacb21675a5017cff08a684d8c49cbb265c95d68",
+    "old_jpeg_published_stats": "5565f4c5657db24eb2452616c8a51f8ef9b65c54b24256d803d93f99ee69ccc6",
+    "clip_recipe": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818"
+  }
+}

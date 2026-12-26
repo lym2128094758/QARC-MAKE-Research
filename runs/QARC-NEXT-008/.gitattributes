@@ -1,0 +1,8 @@
+*.json -text
+*.py -text
+*.csv -text
+*.log -text
+*.gz binary
+*.pdf binary
+*.png binary
+*.svg -text
