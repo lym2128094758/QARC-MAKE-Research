@@ -4,7 +4,8 @@
 
 ## 当前任务入口
 
-- [NEXT_TASK.md](tasks/NEXT_TASK.md) — 先查真实实验资产，然后回到原作者 Phase 0–3 计划。
+- [QARC-NEXT-002 公开数据重建与分数准备](tasks/QARC-NEXT-002.md) — 新 cohort 资产准备与干净基线分数生成。
+- [NEXT_TASK.md](tasks/NEXT_TASK.md) — NEXT-001 的历史任务与完成记录。
 - [QARC-NEXT-001 执行归档](runs/QARC-NEXT-001/README.md) · [最小材料移交清单](runs/QARC-NEXT-001/06_需要原作者提供的材料.md)
 - [Phase 0 历史表格校订](phase0/Phase0.md) · [三张历史预览图](phase0/Figures.pdf) · [绘图脚本](phase0/build.py)
 - [独立机制审计](archive/mechanism-20261225/README.md) · [九项发现](archive/mechanism-20261225/KEY_FINDINGS.md) · [Codex 审计](archive/mechanism-20261225/codex-audit/README.md) · [八阶段调研](archive/mechanism-20261225/literature/README.md)
