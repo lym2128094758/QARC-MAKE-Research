@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-007 主实验建议与执行步骤](tasks/QARC-NEXT-007.md) — 待作者审定，尚未授权 test 打分。
+
 - [QARC-NEXT-006 执行报告](runs/QARC-NEXT-006/README.md) · [作者决策单](runs/QARC-NEXT-006/作者决策单.md) · [任务与验收](tasks/QARC-NEXT-006.md) — 已完成 1,000 张图的三模型独立拟合、旧 3,000 图演练与音频聚类复核。官方 test 3,000 张仍未打分，NEXT-007 配置待签核。
 
 - [QARC-NEXT-005 执行报告](runs/QARC-NEXT-005/README.md) · [任务与验收](tasks/QARC-NEXT-005.md) — 尺度检验、真实反例、独立留出候选和音频探索。
