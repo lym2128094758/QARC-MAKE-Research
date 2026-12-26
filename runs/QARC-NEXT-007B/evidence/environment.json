@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-26T11:58:04.7277209+00:00",
+  "cpu": "AMD Ryzen 9 7845HX with Radeon Graphics        ",
+  "cpu_physical_cores": 12,
+  "cpu_logical_processors": 24,
+  "ram_total_gib": 15.21,
+  "ram_start_free_gib": 3.56,
+  "ram_latest_free_gib": 4.02,
+  "gpu_query": "NVIDIA GeForce RTX 4070 Laptop GPU, 596.21, 8188 MiB, 6238 MiB",
+  "gpu_free_at_start_mib": 6112,
+  "disk_E_start_free_gib": 54.18,
+  "disk_E_latest_free_gib": 49.46,
+  "scratch_logical_bytes": 5006244866.0,
+  "gpu_memory_scope": "PyTorch max allocated/reserved; whole-system peak and energy not measured",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2"
+}

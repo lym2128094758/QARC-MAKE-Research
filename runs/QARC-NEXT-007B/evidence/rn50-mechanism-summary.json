@@ -1,0 +1,1987 @@
+{
+  "model": "rn50",
+  "cohort": "COCO-Stuff official val, deduplicated fixed sample",
+  "rows_sha256": "3fcb8f8249697abce568c071afba48ebcc27b49ee6a31925325d35c08648db78",
+  "protocol_sha256": "af9d84ee2159f69e4a5a16fa4827960c6a30a108a9f6f25c5fc67a92b5022de6",
+  "analysis_scores_sha256": "cb0ccb9e78de91853357f3db8b39cf142ef0a460772a0c7f57aceb6a783299f9",
+  "topology": {
+    "nodes": 174,
+    "direct_edges": 101,
+    "reachable_pairs": 101,
+    "roots": 73,
+    "weak_components": 73,
+    "multi_parent": 0,
+    "isolated": 56,
+    "max_depth": 1,
+    "acyclic": true
+  },
+  "N_assigned": 3998,
+  "cells": [
+    {
+      "mapping": "native",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3998,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {},
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3998,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3998,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        }
+      },
+      "full_joint_subsets_checked": 127936
+    },
+    {
+      "mapping": "native",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3998,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "native",
+      "k": 8,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 0,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3998,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "standardized",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3932,
+        "K": 0,
+        "D_N": {
+          "numerator": 3932,
+          "denominator": 3998,
+          "rate": 0.9834917458729364,
+          "wilson95": [
+            0.9790526529695641,
+            0.9870026092844469
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3932,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009760197052868972
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3932,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009760197052868972
+          ]
+        },
+        "joint_infeasible": 66,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3925,
+        "K": 0,
+        "D_N": {
+          "numerator": 3925,
+          "denominator": 3998,
+          "rate": 0.9817408704352176,
+          "wilson95": [
+            0.9771045694094489,
+            0.9854523033795968
+          ]
+        },
+        "K_N": {
+          "numerator": 0,
+          "denominator": 3998,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0009599227906010469
+          ]
+        },
+        "K_D": {
+          "numerator": 0,
+          "denominator": 3925,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.000977758675415526
+          ]
+        },
+        "finite_only": {
+          "numerator": 0,
+          "denominator": 3925,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.000977758675415526
+          ]
+        },
+        "joint_infeasible": 73,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3925,
+        "new_D_enter": 7,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3925,
+          "01": 0,
+          "10": 0,
+          "11": 0
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0005002501250625312,
+            0.0032516258129064533
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 0.015625
+      },
+      "baseline": {},
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "corrected": {
+        "N": 3998,
+        "D": 3501,
+        "K": 96,
+        "D_N": {
+          "numerator": 3501,
+          "denominator": 3998,
+          "rate": 0.875687843921961,
+          "wilson95": [
+            0.8650985299748869,
+            0.8855558952219701
+          ]
+        },
+        "K_N": {
+          "numerator": 96,
+          "denominator": 3998,
+          "rate": 0.0240120060030015,
+          "wilson95": [
+            0.019703944350331425,
+            0.02923389110265196
+          ]
+        },
+        "K_D": {
+          "numerator": 96,
+          "denominator": 3501,
+          "rate": 0.027420736932305057,
+          "wilson95": [
+            0.022507452214839588,
+            0.03336995654150133
+          ]
+        },
+        "finite_only": {
+          "numerator": 96,
+          "denominator": 3501,
+          "rate": 0.027420736932305057,
+          "wilson95": [
+            0.022507452214839588,
+            0.03336995654150133
+          ]
+        },
+        "joint_infeasible": 375,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3501,
+        "K": 110,
+        "D_N": {
+          "numerator": 3501,
+          "denominator": 3998,
+          "rate": 0.875687843921961,
+          "wilson95": [
+            0.8650985299748869,
+            0.8855558952219701
+          ]
+        },
+        "K_N": {
+          "numerator": 110,
+          "denominator": 3998,
+          "rate": 0.02751375687843922,
+          "wilson95": [
+            0.022879073502613086,
+            0.03305554088030106
+          ]
+        },
+        "K_D": {
+          "numerator": 110,
+          "denominator": 3501,
+          "rate": 0.03141959440159954,
+          "wilson95": [
+            0.026134988850263382,
+            0.037731369000916594
+          ]
+        },
+        "finite_only": {
+          "numerator": 110,
+          "denominator": 3501,
+          "rate": 0.03141959440159954,
+          "wilson95": [
+            0.026134988850263382,
+            0.037731369000916594
+          ]
+        },
+        "joint_infeasible": 497,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3501,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3391,
+          "01": 0,
+          "10": 14,
+          "11": 96
+        },
+        "common_rate_diff": -0.003998857469294488,
+        "separate_D_rate_diff": -0.003998857469294483,
+        "difference_K_D": {
+          "ci95": [
+            -0.006086579824300622,
+            -0.002005156115726152
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.006086579824300622,
+            -0.002005156115726153
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            -0.00525887943971986,
+            -0.0017508754377188595
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 0.0001220703125,
+        "mcnemar_exact_K_N": 0.0001220703125,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3623,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3623
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3623,
+          "suboptimal": 562,
+          "max_gap": 3,
+          "gap_histogram": {
+            "0": 3061,
+            "2": 208,
+            "1": 218,
+            "3": 136
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3925,
+        "K": 94,
+        "D_N": {
+          "numerator": 3925,
+          "denominator": 3998,
+          "rate": 0.9817408704352176,
+          "wilson95": [
+            0.9771045694094489,
+            0.9854523033795968
+          ]
+        },
+        "K_N": {
+          "numerator": 94,
+          "denominator": 3998,
+          "rate": 0.02351175587793897,
+          "wilson95": [
+            0.019252366081136448,
+            0.028685929524713976
+          ]
+        },
+        "K_D": {
+          "numerator": 94,
+          "denominator": 3925,
+          "rate": 0.02394904458598726,
+          "wilson95": [
+            0.01961115019129557,
+            0.02921786488387075
+          ]
+        },
+        "finite_only": {
+          "numerator": 94,
+          "denominator": 3925,
+          "rate": 0.02394904458598726,
+          "wilson95": [
+            0.01961115019129557,
+            0.02921786488387075
+          ]
+        },
+        "joint_infeasible": 38,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3925,
+        "K": 98,
+        "D_N": {
+          "numerator": 3925,
+          "denominator": 3998,
+          "rate": 0.9817408704352176,
+          "wilson95": [
+            0.9771045694094489,
+            0.9854523033795968
+          ]
+        },
+        "K_N": {
+          "numerator": 98,
+          "denominator": 3998,
+          "rate": 0.02451225612806403,
+          "wilson95": [
+            0.020156055027521748,
+            0.029781320272594607
+          ]
+        },
+        "K_D": {
+          "numerator": 98,
+          "denominator": 3925,
+          "rate": 0.024968152866242037,
+          "wilson95": [
+            0.020531699667352667,
+            0.0303335390843988
+          ]
+        },
+        "finite_only": {
+          "numerator": 98,
+          "denominator": 3925,
+          "rate": 0.024968152866242037,
+          "wilson95": [
+            0.020531699667352667,
+            0.0303335390843988
+          ]
+        },
+        "joint_infeasible": 73,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3925,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3827,
+          "01": 0,
+          "10": 4,
+          "11": 94
+        },
+        "common_rate_diff": -0.001019108280254777,
+        "separate_D_rate_diff": -0.0010191082802547755,
+        "difference_K_D": {
+          "ci95": [
+            -0.0020408163265306124,
+            -0.000254000508001017
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.0020408163265306124,
+            -0.000254000508001016
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            -0.002001000500250125,
+            -0.0002501250625312656
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 0.125,
+        "mcnemar_exact_K_N": 0.125,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3960,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3960
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3960,
+          "suboptimal": 468,
+          "max_gap": 3,
+          "gap_histogram": {
+            "0": 3492,
+            "2": 173,
+            "1": 181,
+            "3": 114
+          }
+        }
+      },
+      "full_joint_subsets_checked": 127936
+    },
+    {
+      "mapping": "standardized",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "corrected": {
+        "N": 3998,
+        "D": 3998,
+        "K": 25,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "K_D": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "finite_only": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3998,
+        "K": 25,
+        "D_N": {
+          "numerator": 3998,
+          "denominator": 3998,
+          "rate": 1.0,
+          "wilson95": [
+            0.999040077209399,
+            1.0
+          ]
+        },
+        "K_N": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "K_D": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "finite_only": {
+          "numerator": 25,
+          "denominator": 3998,
+          "rate": 0.00625312656328164,
+          "wilson95": [
+            0.004239190504764454,
+            0.009214980374998662
+          ]
+        },
+        "joint_infeasible": 0,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3998,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3973,
+          "01": 0,
+          "10": 0,
+          "11": 25
+        },
+        "common_rate_diff": 0.0,
+        "separate_D_rate_diff": 0.0,
+        "difference_K_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 1.0,
+        "mcnemar_exact_K_N": 1.0,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3998
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3998,
+          "suboptimal": 264,
+          "max_gap": 3,
+          "gap_histogram": {
+            "0": 3734,
+            "2": 102,
+            "1": 130,
+            "3": 32
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    },
+    {
+      "mapping": "standardized",
+      "k": 8,
+      "t": 1,
+      "tau": 0.2,
+      "corrected": {
+        "N": 3998,
+        "D": 3925,
+        "K": 303,
+        "D_N": {
+          "numerator": 3925,
+          "denominator": 3998,
+          "rate": 0.9817408704352176,
+          "wilson95": [
+            0.9771045694094489,
+            0.9854523033795968
+          ]
+        },
+        "K_N": {
+          "numerator": 303,
+          "denominator": 3998,
+          "rate": 0.07578789394697348,
+          "wilson95": [
+            0.06798518775486853,
+            0.08440502187637677
+          ]
+        },
+        "K_D": {
+          "numerator": 303,
+          "denominator": 3925,
+          "rate": 0.07719745222929936,
+          "wilson95": [
+            0.06925474693571507,
+            0.08596695524102482
+          ]
+        },
+        "finite_only": {
+          "numerator": 303,
+          "denominator": 3925,
+          "rate": 0.07719745222929936,
+          "wilson95": [
+            0.06925474693571507,
+            0.08596695524102482
+          ]
+        },
+        "joint_infeasible": 18,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "old_tau_capped": {
+        "N": 3998,
+        "D": 3925,
+        "K": 318,
+        "D_N": {
+          "numerator": 3925,
+          "denominator": 3998,
+          "rate": 0.9817408704352176,
+          "wilson95": [
+            0.9771045694094489,
+            0.9854523033795968
+          ]
+        },
+        "K_N": {
+          "numerator": 318,
+          "denominator": 3998,
+          "rate": 0.07953976988494248,
+          "wilson95": [
+            0.07155041106284382,
+            0.08833634742189872
+          ]
+        },
+        "K_D": {
+          "numerator": 318,
+          "denominator": 3925,
+          "rate": 0.08101910828025477,
+          "wilson95": [
+            0.07288670648103067,
+            0.08997083448290351
+          ]
+        },
+        "finite_only": {
+          "numerator": 318,
+          "denominator": 3925,
+          "rate": 0.08101910828025477,
+          "wilson95": [
+            0.07288670648103067,
+            0.08997083448290351
+          ]
+        },
+        "joint_infeasible": 73,
+        "conditional_joint_infeasible": 0,
+        "statuses": {
+          "evaluated": 3998
+        },
+        "unique_image_query_bundles": 3998,
+        "numerical_boundary_rows": 0
+      },
+      "paired_corrected_minus_old": {
+        "paired_images": 3998,
+        "excluded_missing_pair": 0,
+        "common_D": 3925,
+        "new_D_enter": 0,
+        "old_D_exit": 0,
+        "events_among_enters": 0,
+        "events_among_exits": 0,
+        "common_transitions": {
+          "00": 3607,
+          "01": 0,
+          "10": 15,
+          "11": 303
+        },
+        "common_rate_diff": -0.003821656050955414,
+        "separate_D_rate_diff": -0.003821656050955413,
+        "difference_K_D": {
+          "ci95": [
+            -0.00588265444568397,
+            -0.0020366469186512788
+          ],
+          "defined_draws": 2000
+        },
+        "difference_common_D": {
+          "ci95": [
+            -0.005882654445683963,
+            -0.002036646918651274
+          ],
+          "defined_draws": 2000
+        },
+        "difference_D_N": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 2000
+        },
+        "difference_K_N": {
+          "ci95": [
+            -0.00575287643821911,
+            -0.002001000500250125
+          ],
+          "defined_draws": 2000
+        },
+        "mcnemar_exact_common_D": 6.103515625e-05,
+        "mcnemar_exact_K_N": 6.103515625e-05,
+        "mcnemar_exact_D_N": 1.0
+      },
+      "baseline": {
+        "greedy": {
+          "evaluated": 3998,
+          "finite": 3980,
+          "suboptimal": 0,
+          "max_gap": 0,
+          "gap_histogram": {
+            "0": 3980
+          }
+        },
+        "confidence_order": {
+          "evaluated": 3998,
+          "finite": 3980,
+          "suboptimal": 1142,
+          "max_gap": 7,
+          "gap_histogram": {
+            "0": 2838,
+            "2": 191,
+            "3": 183,
+            "6": 158,
+            "5": 190,
+            "4": 207,
+            "7": 61,
+            "1": 152
+          }
+        }
+      },
+      "full_joint_subsets_checked": 0
+    }
+  ],
+  "own_mapping_sensitivity": [
+    {
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "own_query_changed": 0,
+      "paired_images": 3998,
+      "excluded_missing_pair": 0,
+      "common_D": 3925,
+      "new_D_enter": 73,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3831,
+        "01": 0,
+        "10": 94,
+        "11": 0
+      },
+      "common_rate_diff": -0.02394904458598726,
+      "separate_D_rate_diff": -0.02394904458598726,
+      "difference_K_D": {
+        "ci95": [
+          -0.028695498322628087,
+          -0.019151829592663074
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.028695498322628087,
+          -0.019151829592663074
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.014250875437718859,
+          0.022511255627813906
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.028264132066033017,
+          -0.018759379689844924
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0097419586828951e-28,
+      "mcnemar_exact_K_N": 1.0097419586828951e-28,
+      "mcnemar_exact_D_N": 2.117582368135751e-22
+    },
+    {
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "own_query_changed": 0,
+      "paired_images": 3998,
+      "excluded_missing_pair": 0,
+      "common_D": 3932,
+      "new_D_enter": 66,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3932,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.01250625312656328,
+          0.02051025512756378
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 2.710505431213761e-20
+    },
+    {
+      "k": 8,
+      "t": 1,
+      "tau": 0.2,
+      "own_query_changed": 0,
+      "paired_images": 3998,
+      "excluded_missing_pair": 0,
+      "common_D": 3925,
+      "new_D_enter": 73,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3622,
+        "01": 0,
+        "10": 303,
+        "11": 0
+      },
+      "common_rate_diff": -0.07719745222929936,
+      "separate_D_rate_diff": -0.07719745222929936,
+      "difference_K_D": {
+        "ci95": [
+          -0.08591764107778342,
+          -0.06904414632484401
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.08591764107778342,
+          -0.06904414632484401
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.014250875437718859,
+          0.022511255627813906
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.08429214607303652,
+          -0.067783891945973
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.2272733663244316e-91,
+      "mcnemar_exact_K_N": 1.2272733663244316e-91,
+      "mcnemar_exact_D_N": 2.117582368135751e-22
+    },
+    {
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "own_query_changed": 0,
+      "paired_images": 3998,
+      "excluded_missing_pair": 0,
+      "common_D": 3501,
+      "new_D_enter": 497,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3405,
+        "01": 0,
+        "10": 96,
+        "11": 0
+      },
+      "common_rate_diff": -0.027420736932305057,
+      "separate_D_rate_diff": -0.027420736932305057,
+      "difference_K_D": {
+        "ci95": [
+          -0.032801033787915476,
+          -0.02216451267859947
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.032801033787915476,
+          -0.02216451267859947
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.11455727863931967,
+          0.1348174087043522
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.028764382191095547,
+          -0.019259629814907454
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 2.524354896707238e-29,
+      "mcnemar_exact_K_N": 2.524354896707238e-29,
+      "mcnemar_exact_D_N": 4.887898181599368e-150
+    },
+    {
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "own_query_changed": 0,
+      "paired_images": 3998,
+      "excluded_missing_pair": 0,
+      "common_D": 3998,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3973,
+        "01": 0,
+        "10": 25,
+        "11": 0
+      },
+      "common_rate_diff": -0.00625312656328164,
+      "separate_D_rate_diff": -0.00625312656328164,
+      "difference_K_D": {
+        "ci95": [
+          -0.008754377188594297,
+          -0.00400200100050025
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.008754377188594297,
+          -0.00400200100050025
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.008754377188594297,
+          -0.00400200100050025
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 5.960464477539063e-08,
+      "mcnemar_exact_K_N": 5.960464477539063e-08,
+      "mcnemar_exact_D_N": 1.0
+    }
+  ],
+  "anomalies": [],
+  "seconds": 28.09943220000423,
+  "baselines_verified": true,
+  "greedy_or_confidence_gap_examples": 2436,
+  "hidden_cases": 98,
+  "quantization_error": {
+    "standardized": 4.547473508864641e-13,
+    "native": 4.547473508864641e-13
+  },
+  "reference_method": "all 16 release subsets per top-4 at tau=.20 in both action domains for both mappings; all singletons; reverse edge propagation and fresh bound/edge witness checks",
+  "overlap_claim": "second visual data only; pretraining overlap unknown",
+  "outcome_units": {
+    "images": 3998,
+    "configured_model_map_query_budget_evaluations": 39980,
+    "unique_image_bundles": 11994
+  }
+}

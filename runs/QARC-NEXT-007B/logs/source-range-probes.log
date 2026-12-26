@@ -1,0 +1,4 @@
+(('https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip', 'bytes=0-8388607'), 206, 'bytes 0-8388607/815585330', 8388608, 6.76600000000326)
+(('https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip', 'bytes=-65536'), 206, 'bytes 252842005-252907540/252907541', 65536, 1.2190000000118744)
+(('https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip', 'bytes=-65536'), 206, 'bytes 658943028-659008563/659008564', 65536, 1.9070000000065193)
+(('https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip', 'bytes=0-8388607'), 206, 'bytes 0-8388607/659008564', 8388608, 4.672000000005937)

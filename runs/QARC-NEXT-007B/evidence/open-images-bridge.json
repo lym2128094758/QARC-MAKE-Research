@@ -1,0 +1,40 @@
+{
+  "scope": "public reconstruction, not original historical frozen inputs",
+  "models": {
+    "vit": {
+      "shape": [
+        3000,
+        601
+      ],
+      "sha256": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+      "finite": true,
+      "dtype": "float32"
+    },
+    "rn50": {
+      "shape": [
+        3000,
+        601
+      ],
+      "sha256": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+      "finite": true,
+      "dtype": "float32"
+    },
+    "siglip": {
+      "shape": [
+        3000,
+        601
+      ],
+      "sha256": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+      "finite": true,
+      "dtype": "float32"
+    }
+  },
+  "old_manifest_sha256": "fd33cd1e2da5e2bccc7b260c6d15467e0fa86aaf15ecf11f1a2028840844e18d",
+  "mid_order_sha256": "ece37fe44c140dc840612e14069a6f3154379953b59c328e792181699f248a6a",
+  "source_labels": "Open Images public V4 601-MID axis",
+  "historical_frozen_missing": [
+    "frozen selected_3000.csv and ordered download receipt",
+    "historical frozen ViT and RN50 clean score NPZ",
+    "human annotation and calibration sidecars; raw M4/M5/M6 and L1 receipts"
+  ]
+}

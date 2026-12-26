@@ -1,0 +1,16 @@
+{
+  "model": "rn50",
+  "role": "fit",
+  "inputs": {
+    "scores_sha256": "b7dca77bc640505c54bc5d0aeee75861836a8c6c8b86dd88eaadebe33d5f7ee5",
+    "protocol_sha256": "af9d84ee2159f69e4a5a16fa4827960c6a30a108a9f6f25c5fc67a92b5022de6"
+  },
+  "input": "pooled raw cosine by image and node, float64 canonical reductions, population ddof=0",
+  "n_images": 1000,
+  "n_nodes": 174,
+  "n_cells": 174000,
+  "center": 0.13424131679449272,
+  "scale": 0.02579122331683795,
+  "independent_max_moment_delta": 0.0,
+  "formula": "sigmoid((cos-center)/scale)"
+}

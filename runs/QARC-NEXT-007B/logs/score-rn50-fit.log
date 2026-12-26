@@ -1,0 +1,3 @@
+rn50 16 official fit images: {'cosine': 2.8312206268310547e-07, 'logits': 2.86102294921875e-05}
+rn50 fit 512 1000
+rn50 fit 1000 1000

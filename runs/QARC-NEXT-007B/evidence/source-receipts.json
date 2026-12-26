@@ -1,0 +1,1109 @@
+{
+  "jpg": {
+    "kind": "jpg",
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+    "origin_size": 815585330,
+    "archive_sha256": null,
+    "partial_zip": true,
+    "ranges": [
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          815454258,
+          815585330
+        ],
+        "sha256": "691b4a63054d3884ea6fdbcae3de159617a4d412c16fc844b63ef483a35fd2d3",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          815115230,
+          815454258
+        ],
+        "sha256": "7ac96d4a244bc43c65ae7a7ba5f8229a21e6f68b7b3d6b90236c8f0764f05dc4",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          66,
+          8388674
+        ],
+        "sha256": "d6182190a86a7c9fff125e6a092ecdacaa6f446cbcf9af8cc04688584e3ede37",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          8388674,
+          16777282
+        ],
+        "sha256": "9b6c236c19e1b04cebe46fb3966169c0c0243dfcb4509cabc4eecb51dbc69478",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          16777282,
+          25165890
+        ],
+        "sha256": "7f8bcf1692b4029f765054e1c5a4e1b69b4e4c1a1405cb3220f51d8a2eb19eda",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          25165890,
+          33554498
+        ],
+        "sha256": "2b9f26f11d208c25dcfff2f01e9dd3ce537e9ee9ba57efde5465877488ce28bf",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          33554498,
+          41943106
+        ],
+        "sha256": "958c1f5990dcfbb569175222b9321a48484ff2923795eca5b5c564a79d861fdf",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          41943106,
+          50331714
+        ],
+        "sha256": "a8763eaef12bd58b3205302e6dcdc9e0d2188228c7c5072df03d6414e8b167ef",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          50331714,
+          58720322
+        ],
+        "sha256": "15f2c0f3ce075de20b758b2f65a06a62df2f4960ac9bf4a89a374be5c5376dc1",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          58720322,
+          67108930
+        ],
+        "sha256": "74f002d4a8f2b55919dce4689b0a81b3828e61b6a7de0aef0df44c670d9424b4",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          67108930,
+          75497538
+        ],
+        "sha256": "1d9144ceb7e0676f83f8a5d66b1f77f162f447464461f62d2ba44a2893b0d083",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          75497538,
+          83886146
+        ],
+        "sha256": "8ae007e90ba1b013ab3f58dbd4c4ae34c692250dc43cc851aa30cb75474d3e5f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          83886146,
+          92274754
+        ],
+        "sha256": "971b5a7a7a0454d720b34c7de17a7c3b58ba4b5114d21ecfe528ab1ae71774f8",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          92274754,
+          100663362
+        ],
+        "sha256": "9129486f904188f7adfa6f3174e55b84bd48a2daf89f870c4091fe0c84d28074",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          100663362,
+          109051970
+        ],
+        "sha256": "42c76e1333c18886b4855c6dd7a46789cbdd5228eb2c0459b567a8f40f3a28b9",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          109051970,
+          117440578
+        ],
+        "sha256": "a896398a016c9a55d560ae5d57db687632ecde707af7940589e1391cf5fff15f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          117440578,
+          125829186
+        ],
+        "sha256": "a5a79e34c0d8dd2d207b75cac0ebe310ef31ecbb7106fe97fe2941d91505b86f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          125829186,
+          134217794
+        ],
+        "sha256": "1e72203f47e75b9887f80f1315420bc03b0a878f6b1535377df6b7c6a34aef9e",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          134217794,
+          142606402
+        ],
+        "sha256": "3b50acdd76b3c1835fb4f58270cad7206d5ca94d9346a998afd1f85bc1fd7996",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          142606402,
+          150995010
+        ],
+        "sha256": "8ec556e46bbcbc0942e198daef0486c266d33c96bf735351f63075b5f2c08952",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          150995010,
+          159383618
+        ],
+        "sha256": "a1e2f8c609ee966de7045f05c2416a4bd5ea8c480c2c08878584c283354a0e17",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          159383618,
+          167772226
+        ],
+        "sha256": "389c18a0e2868fa88e6c5f3f51f97977492a4fa709ea03ba797e0dc79e5399f1",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          167772226,
+          176160834
+        ],
+        "sha256": "7c675fc982bad4882f88f6e77508d3858d993a0a3742e6b46839c6a5b5daa3b0",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 2
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          176160834,
+          184549442
+        ],
+        "sha256": "5d018670fa1e7041b75b9c5993169276f0e8251f20b919b676dd4f12fd5dae28",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          184549442,
+          192938050
+        ],
+        "sha256": "6614ae1d8d7799ffe5ef726daaf87f649ae3559b7e603882cfed03fcf232d8ff",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          192938050,
+          201326658
+        ],
+        "sha256": "d37201c8958bd4340b96ae430ad7e291bbd37897627c2dc42693a5ed1b843d80",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          201326658,
+          209715266
+        ],
+        "sha256": "1f74dbb326c95b8473aa79c4a6bd54bba2cc87a45829496185f511e1eabeabfe",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          209715266,
+          218103874
+        ],
+        "sha256": "281b3d721550b93bdd3024159f0ea41ad406e383928f93ca53c31228e0a44d99",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          218103874,
+          226492482
+        ],
+        "sha256": "2a2d28459993b6310772285d3f265d1b11bc3416ce77e7ccaf4e48ce9f229e7d",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          226492482,
+          234881090
+        ],
+        "sha256": "0f2d1b712e26607083bfc047af0f0a869e06e2798723dbcf6a5cfe7d1b4b66dd",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          234881090,
+          243269698
+        ],
+        "sha256": "c5e3a92be117ccbfa5f1eecab1ec298ae6d6a48e7710501085a92fb63f38c3a4",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          243269698,
+          251658306
+        ],
+        "sha256": "4e037e5301a1bfaa5de9cca0b10f55f5ca5dfc3057775bbfd6ce6ede039dbb62",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          251658306,
+          260046914
+        ],
+        "sha256": "d1e04caa04d913b5a333299fa456d642278fbb50ee89abf4c05fb5c1287aeba7",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          260046914,
+          268435522
+        ],
+        "sha256": "3c112e0c4ea8c7a4ac1bab07842bbad9d38a72393f4997ae5b4119877602995a",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          268435522,
+          276824130
+        ],
+        "sha256": "99ed9a985c27e8bd956460c7842ef5ad320ec4aadd57f809c128b783e8668dcd",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          276824130,
+          285212738
+        ],
+        "sha256": "6aed767755ec166cf2df0626e840a05ad8700949c703526d9f946ddd50de3638",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          285212738,
+          293601346
+        ],
+        "sha256": "8345b883c73b366ea939e99b2d6911a035c2f2fab7f2989fc3d30aaa08c5ccc0",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          293601346,
+          301989954
+        ],
+        "sha256": "e828c1f33e2c958ba2aa7ccb6a89d1c03fb073ad1c5140b0b781fc0c01a063cb",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          301989954,
+          310378562
+        ],
+        "sha256": "c842cfa528296c0feeb8c08b149c4b02d1e61c2d56783709ef430e735c4a925a",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          310378562,
+          318767170
+        ],
+        "sha256": "01db3685d2032999cdcde90146e9cecca4abe7586e02b7a0a3615df9944c1435",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          318767170,
+          327155778
+        ],
+        "sha256": "1348e07a0d4c959a0063499c4b5e21308ae60c8a8a03abca9d6ef9f53170ed21",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          327155778,
+          335544386
+        ],
+        "sha256": "6386222c079b7e1c6450807e2df006dc40d9599c60961ce3e5a7244f5b7233dc",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          335544386,
+          343932994
+        ],
+        "sha256": "b835d69f72394c566b9627bb811bfc518e7855da7de658c58813a74299d18a07",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          343932994,
+          352321602
+        ],
+        "sha256": "6d22a7e1611404df761b58e36ed73e580d46b9cf977f7bbf06b5920725f8d1c9",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          352321602,
+          360710210
+        ],
+        "sha256": "629a5fc7b999a82b39409dc220ad068ee147e7cffc8dd2f9aad0ea73f8869458",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          360710210,
+          369098818
+        ],
+        "sha256": "6417f1e9705a2fc44eb15ddd45f0c467529f9f38570d0a5ce59cf4fae83821ef",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          369098818,
+          377487426
+        ],
+        "sha256": "5f62b688f66121fc548ca00590ad36c6aee4e5e07ef2c62704606703a608cd39",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          377487426,
+          385876034
+        ],
+        "sha256": "27d569a84cdd518aba0e4b279e5e1b329277ecee1c249dd4dc542a07d263563c",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          385876034,
+          394264642
+        ],
+        "sha256": "6cacfbc2ab741c73a351908ebeb8e4c4819b83c7f9cb89ee1eaa0cd12f04b5f1",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          394264642,
+          402653250
+        ],
+        "sha256": "d1da4ece1a69cb25487f5982f1c72d3826ddcb47ca3f0b5669f734cc44bf9781",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          402653250,
+          411041858
+        ],
+        "sha256": "8a5fda790d0240b0e757dc7712a447c6a204e2db42143efc88cc240d45f172a0",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          411041858,
+          419430466
+        ],
+        "sha256": "add5ca7015fc733fd1c5eaaea0fdd3362f91e4fbcd31254344264f6b9ed826d7",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          419430466,
+          427819074
+        ],
+        "sha256": "906be16f7032ad900bd159e3db464f6d8ddafd19d4084b7422985c28faf5e6e3",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          427819074,
+          436207682
+        ],
+        "sha256": "f8ff45bb48f56d06dfe47029c581fa5772561b5c9b450d87df508b930d7857cf",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          436207682,
+          444596290
+        ],
+        "sha256": "788bc55b62a242acee74db2c9c46ab742b6398cfc34149a792a15544ea57d450",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          444596290,
+          452984898
+        ],
+        "sha256": "6baa0528d150969e727caae5a5b2e9226831409df460a2a19b1cdf23e7051d84",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          452984898,
+          461373506
+        ],
+        "sha256": "beac1bc9da345579532cc144ef2e466c05204f286d109dbb89a683dbd328e1a9",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 2
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          461373506,
+          469762114
+        ],
+        "sha256": "83c4794a36c2fb67fe8fb26d73f8b1cf11a9140d7bf23a8a31063703a5e1113c",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          469762114,
+          478150722
+        ],
+        "sha256": "c6c33f20336b83f8b0ff135647b4c71136a3f7a16514ba2b956e6412992576b8",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          478150722,
+          486539330
+        ],
+        "sha256": "84b0846fdb2b5c60bc9be89fd6ed5bd8346e0bf585bd234e651bee4c8c53b786",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          486539330,
+          494927938
+        ],
+        "sha256": "550c289a55a7dbf283177cd97faec91c3d3c0a7d779ccc1e925d104ed1c0dbfd",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          494927938,
+          503316546
+        ],
+        "sha256": "b7cefe51611373dcbd8bcda91bb7a8a987fecc6d28923ae34cb8d1a6a0700fb4",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          503316546,
+          511705154
+        ],
+        "sha256": "6f29220b0f7c819fc2c4c026ab3cea07a838601e5a844de875383ea06b896cdf",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          511705154,
+          520093762
+        ],
+        "sha256": "1e5c5211b4842f1312618e6f20f45c9fef59b4c5151d7152e4971c9f48233080",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          520093762,
+          528482370
+        ],
+        "sha256": "6e6406a305ce13587cdd5a4e9c2e81cba6bb66fb41306f889a7efcc7a9700474",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          528482370,
+          536870978
+        ],
+        "sha256": "c56fd20c6ed68131f53d7dfd7d9af5c8572ab6e58d222eb62117178d97662fc8",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          536870978,
+          545259586
+        ],
+        "sha256": "5883150032420a5521cacb12e4b8e39987ee7168e2c569768754f5fdeb6ac27e",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          545259586,
+          553648194
+        ],
+        "sha256": "673beed047df8c11719c90a16583246c81a87dc9fd6dc8460899d80d3f601428",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          553648194,
+          562036802
+        ],
+        "sha256": "f322fa7833c7793ebb61526c3a1422a9345b5cc9c3b330d9404732ee7c4e10df",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          562036802,
+          570425410
+        ],
+        "sha256": "6214603ebb1a869d9567198e09cc6f35670aac089b40cb9895f94f1ae168ebb9",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          570425410,
+          578814018
+        ],
+        "sha256": "fec9383e1035a71ed8f39cbbfa19e40bd18b16b8f6a8d744cc3b278433764bb0",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          578814018,
+          587202626
+        ],
+        "sha256": "4123bf5a5d8f1a83eed51d0bccf2c4940e3d6ecae65b608d6f41f24812e9d4fa",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          587202626,
+          595591234
+        ],
+        "sha256": "0c0ede2e211fe2e95fd0f98316332eeccef9298e12efb6f9529fb8d5cfd3054f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          595591234,
+          603979842
+        ],
+        "sha256": "d301e5b6f2bdd27355bb9ed16d1aa9631139803262a5257cd88929c04a27de64",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          603979842,
+          612368450
+        ],
+        "sha256": "b0bd83cb5bbf561339e053e24c66f6358188d07fdb0aa4e4fb29bdb676b88fa3",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          612368450,
+          620757058
+        ],
+        "sha256": "de00d469f9202ff05b5b80d4bddde0116e341fdb77a771c1b5d5187e7b25b44f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          620757058,
+          629145666
+        ],
+        "sha256": "b96f935c5524cdc5ba955bc4ac79c78c49814afb6598f34b5493ad926ada02ec",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          629145666,
+          637534274
+        ],
+        "sha256": "dcc9547925303b610729af12e6a75824a3e05bc923ddad1eeadde83f284113c6",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          637534274,
+          645922882
+        ],
+        "sha256": "6153fa1af3e137cb3a1157610ddfce1ca4be7c5c37a474805b76f6a8285dd47c",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          645922882,
+          654311490
+        ],
+        "sha256": "945978c90c3557877c6dd15e7783471addbff8e7e3b136be3cf19c245b61fdc1",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          654311490,
+          662700098
+        ],
+        "sha256": "cf23363707b79475e5f22f8a80ae03064a6f3d8b1d131b334d265c3b86e63307",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          662700098,
+          671088706
+        ],
+        "sha256": "d2e78c460d7ccb548c0bec24ed9cc8cbb890d061687c92ae6e79496b72e5e849",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          671088706,
+          679477314
+        ],
+        "sha256": "3ab798cc174179683fba4e2d7f50d9a44022a5ce66b9707beb3e489d4dc2a488",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          679477314,
+          687865922
+        ],
+        "sha256": "a3ac95cf1649d9afe720784c5c6d3c7077c16cbc8baed494db414a21b067c063",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          687865922,
+          696254530
+        ],
+        "sha256": "9df90c57cf00440e6df80ed9296efccaae83c28e761f7c48c970786e548de826",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          696254530,
+          704643138
+        ],
+        "sha256": "5b46ebc7dab2eab08ac2d1bec1a88f76137a9185560885b516a53fbaec02f4fb",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          704643138,
+          713031746
+        ],
+        "sha256": "baa3e726665913b57adb62156436be913a10a4385f55ba9eacef886783a338dc",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          713031746,
+          721420354
+        ],
+        "sha256": "8acb68dcb51c4816803fda7165c4960a1502e6975eff3670c1dda450ce5fd8a0",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          721420354,
+          729808962
+        ],
+        "sha256": "77c66af148750e0c74e705fb3af47470dde8bdda36a9e1a982790d5858b12ef8",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          729808962,
+          738197570
+        ],
+        "sha256": "92d96c81413ae21f81ecbe01a43b04df8be35bd1f1ea862b71b1c8c6d4eff02f",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          738197570,
+          746586178
+        ],
+        "sha256": "2729088e6b8ff73161443e1abdc003b3cb2781f1aca2e5df5a7785b2636e8c5e",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          746586178,
+          754974786
+        ],
+        "sha256": "d700e0ef7ab2c68d9372642a71f05d089606701342e97d429844764400039174",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          754974786,
+          763363394
+        ],
+        "sha256": "eb9be45b79dbd6e2fd43d00391118869a894cd5535ca8570099bb9aba75a24db",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          763363394,
+          771752002
+        ],
+        "sha256": "7f5492df0358d7127211db096288da94b2a0609a8d25f3ac4929bcbe8255f003",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          771752002,
+          780140610
+        ],
+        "sha256": "3ab116f5d76497753fee03821765fc3f1c51dbadba61d5f6c6baa341bcfb1c27",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          780140610,
+          788529218
+        ],
+        "sha256": "868baafdefad128e9b505c0b39c96d690dc3469e5a6853f6256cbd041a389bbf",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          788529218,
+          796917826
+        ],
+        "sha256": "ac214ffdc0bbb0c4bb0e4832c3a5d512033db91d266371e4a77b88272b4b3f1a",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          796917826,
+          805306434
+        ],
+        "sha256": "a48a35aac996817e1754121cac8829326c784a0be13a50f2717baa85e6aa64ce",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          805306434,
+          813695042
+        ],
+        "sha256": "aa96d156e775237b4efea9e3af37073a98710a58cc77d9476fb57f381d7b8e04",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      },
+      {
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+        "interval": [
+          813695042,
+          815115230
+        ],
+        "sha256": "401dbaf8dfbf3263e3a4ac722bd796a74c3b0fc1408fb45826a57f2997fc55e9",
+        "etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+        "attempts": 1
+      }
+    ],
+    "selected": 5000,
+    "elapsed_seconds": 92.58144129998982,
+    "member_inventory_sha256": "d9ae50ea3fbe72ff55373d273a4f15cd646d1b8e7ab32bc2dfb2b801bb742403",
+    "member_entries": 5000,
+    "captured_ranges": 100,
+    "http_bytes_selected": 815585264,
+    "parallel_full_archive_sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05"
+  },
+  "png": {
+    "kind": "png",
+    "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+    "origin_size": 659008564,
+    "archive_sha256": null,
+    "partial_zip": true,
+    "ranges": [
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          658877492,
+          659008564
+        ],
+        "sha256": "da9baa2ceea523312d04af92b9caa8e37e1a0eb6c7706200fe5bf2a8ce60ebca",
+        "etag": null,
+        "attempts": 1
+      },
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          647182756,
+          658877492
+        ],
+        "sha256": "5f4f2d3199e6d9d2fdb35d200f640cb538d005d592005a8f254a7dbac6ba6d1f",
+        "etag": null,
+        "attempts": 1
+      },
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          621066280,
+          629454888
+        ],
+        "sha256": "b0cfc28a9203d14449b6e497e3399a205adc7719e9caf716dbaf5ca2c3e334d6",
+        "etag": null,
+        "attempts": 1
+      },
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          629454888,
+          637843496
+        ],
+        "sha256": "d342839f1bb86ff3d745b4b39cac1ebcd72d9fc8d301604000223deb2fdef4fa",
+        "etag": null,
+        "attempts": 1
+      },
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          637843496,
+          646232104
+        ],
+        "sha256": "9422302afc8be78c2405e450fe53e66e3d770418313099cf8446ffac8fb76bc8",
+        "etag": null,
+        "attempts": 1
+      },
+      {
+        "url": "https://calvin-vision.net/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+        "interval": [
+          646232104,
+          647182756
+        ],
+        "sha256": "42e7c993cafcc697961bc6dc8934d79b2c026e950502410af5cc41a505bb1403",
+        "etag": null,
+        "attempts": 1
+      }
+    ],
+    "selected": 5000,
+    "elapsed_seconds": 42.02328999999736,
+    "member_inventory_sha256": "5d4ddffcd89e00b85b519f7aa9d9d632f8a92ec805d279d39f65da3c0542a9d5",
+    "member_entries": 5000,
+    "captured_ranges": 6,
+    "http_bytes_selected": 37942284,
+    "parallel_full_archive_sha256": "da7f213d6a581bd6912a957573d7b4e5061de0d41f733bb27249b0fa981239d7"
+  },
+  "meta": {
+    "kind": "meta",
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
+    "origin_size": 252907541,
+    "archive_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "partial_zip": false,
+    "ranges": [],
+    "selected": 1,
+    "elapsed_seconds": 0.207889500001329,
+    "member_inventory_sha256": "9e3a1a78ecab0679e641fac123f8c2bf600827a1c6c028275a8bf55faf49f4a6",
+    "member_entries": 1,
+    "captured_ranges": 0,
+    "http_bytes_selected": 0,
+    "parallel_full_archive_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+  }
+}

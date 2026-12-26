@@ -1,0 +1,18 @@
+{
+  "analysis_images": 3998,
+  "models": {
+    "vit": {
+      "per_image_rows": 39980,
+      "result_cells": 10,
+      "verified_full_subsets": 255872
+    },
+    "rn50": {
+      "per_image_rows": 39980,
+      "result_cells": 10,
+      "verified_full_subsets": 255872
+    }
+  },
+  "official_test_pixels_labels_or_scores_read": false,
+  "official_test_identity_dedup_only": true,
+  "phase_scope": "second independent visual data, not another semantic domain or formal Open Images evaluation"
+}
