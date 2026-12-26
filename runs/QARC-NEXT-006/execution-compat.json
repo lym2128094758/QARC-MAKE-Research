@@ -1,0 +1,5 @@
+{
+  "from_inference_sha256": "729cf9a4ba4431f9c3947c3b70835c4bb85ef06e296a41206184e7d441074ebe",
+  "to_inference_sha256": "699d6f33e08af109fa9eafa2fd64926dc801a3652f88913760e26ed673c911c6",
+  "note": "Resume compatibility recognizes original SigLIP receipts before execution_version was introduced; model weights, computation and thresholds unchanged."
+}

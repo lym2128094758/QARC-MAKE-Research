@@ -1,0 +1,3 @@
+vit {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}
+rn50 {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}
+siglip {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}

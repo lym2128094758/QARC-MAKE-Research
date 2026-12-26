@@ -1,0 +1,342 @@
+{
+  "model": "rn50",
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "score_sha256": "835a2649a783efc37d391e2c4f01e667ace8e7058b7d14fe237f35d7645960d2",
+  "labels_sha256": "cf94a8db4d4b84d92ed2c6eb6284718168aebd419b3020c1c05237a2bfab3424",
+  "outcome": "fit-only",
+  "parameters": {
+    "standardized": {
+      "input": "cos",
+      "axis": "all image and MID cells",
+      "ddof": 0,
+      "observed": 601000,
+      "center": 0.13201114471715403,
+      "scale": 0.02775855653063765
+    },
+    "platt": {
+      "input": "native logits",
+      "positive": 3403,
+      "negative": 1642,
+      "unknown": 595955,
+      "ddof": 0,
+      "center": 17.349376394632905,
+      "scale": 3.679458616104834,
+      "slope": 0.47209681149560645,
+      "intercept": 0.7669540480660185,
+      "iterations": 7,
+      "evaluations": 8,
+      "optimization_status": 0,
+      "convergence": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "mean_penalized_loss": 0.6083228703061095,
+      "projected_gradient_max": 2.0945609039735832e-11,
+      "options": {
+        "maxiter": 200,
+        "ftol": 1e-14,
+        "gtol": 1e-09
+      }
+    }
+  },
+  "reconstruction": {
+    "standardized": {
+      "center_abs": 0.0,
+      "scale_abs": 0.0
+    },
+    "platt": {
+      "center_abs": 0.0,
+      "scale_abs": 0.0
+    },
+    "mapping_max_abs": {
+      "independent_standardized": 2.220446049250313e-16,
+      "independent_platt": 2.220446049250313e-16,
+      "native": 2.220446049250313e-16,
+      "affine": 0.0
+    }
+  },
+  "fit_only_metrics": {
+    "independent_standardized": {
+      "n": 5045,
+      "positive": 3403,
+      "negative": 1642,
+      "unknown": 595955,
+      "label_cell_coverage": 0.008394342762063228,
+      "brier": 0.22894579677483773,
+      "ece": 0.13260784250852267,
+      "bins": [
+        {
+          "index": 0,
+          "n": 5,
+          "mean_prediction": 0.07732899386011048,
+          "observed_positive_fraction": 0.4
+        },
+        {
+          "index": 1,
+          "n": 39,
+          "mean_prediction": 0.15893060168203638,
+          "observed_positive_fraction": 0.3333333333333333
+        },
+        {
+          "index": 2,
+          "n": 103,
+          "mean_prediction": 0.2586631227447347,
+          "observed_positive_fraction": 0.49514563106796117
+        },
+        {
+          "index": 3,
+          "n": 215,
+          "mean_prediction": 0.3582205567281344,
+          "observed_positive_fraction": 0.5441860465116279
+        },
+        {
+          "index": 4,
+          "n": 297,
+          "mean_prediction": 0.4517485483484419,
+          "observed_positive_fraction": 0.5723905723905723
+        },
+        {
+          "index": 5,
+          "n": 456,
+          "mean_prediction": 0.5547036583342883,
+          "observed_positive_fraction": 0.6096491228070176
+        },
+        {
+          "index": 6,
+          "n": 596,
+          "mean_prediction": 0.6519827172735944,
+          "observed_positive_fraction": 0.5922818791946308
+        },
+        {
+          "index": 7,
+          "n": 709,
+          "mean_prediction": 0.7541269000578283,
+          "observed_positive_fraction": 0.6191819464033851
+        },
+        {
+          "index": 8,
+          "n": 1079,
+          "mean_prediction": 0.8526866534991796,
+          "observed_positive_fraction": 0.6756255792400371
+        },
+        {
+          "index": 9,
+          "n": 1546,
+          "mean_prediction": 0.9469979570038155,
+          "observed_positive_fraction": 0.8091849935316947
+        }
+      ]
+    },
+    "independent_platt": {
+      "n": 5045,
+      "positive": 3403,
+      "negative": 1642,
+      "unknown": 595955,
+      "label_cell_coverage": 0.008394342762063228,
+      "brier": 0.21000245005839363,
+      "ece": 0.01958778319309573,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 3,
+          "n": 15,
+          "mean_prediction": 0.37151563527985726,
+          "observed_positive_fraction": 0.4666666666666667
+        },
+        {
+          "index": 4,
+          "n": 195,
+          "mean_prediction": 0.4665938916986215,
+          "observed_positive_fraction": 0.49743589743589745
+        },
+        {
+          "index": 5,
+          "n": 996,
+          "mean_prediction": 0.558621641840455,
+          "observed_positive_fraction": 0.5853413654618473
+        },
+        {
+          "index": 6,
+          "n": 1682,
+          "mean_prediction": 0.6515669681536905,
+          "observed_positive_fraction": 0.6224732461355529
+        },
+        {
+          "index": 7,
+          "n": 1661,
+          "mean_prediction": 0.7471528077691428,
+          "observed_positive_fraction": 0.7561709813365443
+        },
+        {
+          "index": 8,
+          "n": 492,
+          "mean_prediction": 0.8322653307376259,
+          "observed_positive_fraction": 0.8313008130081301
+        },
+        {
+          "index": 9,
+          "n": 4,
+          "mean_prediction": 0.9058261400457334,
+          "observed_positive_fraction": 1.0
+        }
+      ]
+    },
+    "native": {
+      "n": 5045,
+      "positive": 3403,
+      "negative": 1642,
+      "unknown": 595955,
+      "label_cell_coverage": 0.008394342762063228,
+      "brier": 0.325463171840296,
+      "ece": 0.32546497620733983,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 3,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 4,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 5,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 6,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 7,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 8,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 9,
+          "n": 5045,
+          "mean_prediction": 0.9999942130755262,
+          "observed_positive_fraction": 0.6745292368681863
+        }
+      ]
+    },
+    "affine": {
+      "n": 5045,
+      "positive": 3403,
+      "negative": 1642,
+      "unknown": 595955,
+      "label_cell_coverage": 0.008394342762063228,
+      "brier": 0.22397050370483446,
+      "ece": 0.08778235490357263,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 3,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 4,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 5,
+          "n": 3807,
+          "mean_prediction": 0.5788957902049537,
+          "observed_positive_fraction": 0.6272655634357762
+        },
+        {
+          "index": 6,
+          "n": 1238,
+          "mean_prediction": 0.6108899403887054,
+          "observed_positive_fraction": 0.8198707592891761
+        },
+        {
+          "index": 7,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 8,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 9,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        }
+      ]
+    }
+  },
+  "seconds": 0.15408490000118036
+}

@@ -1,0 +1,64 @@
+{
+  "inference": {
+    "vit/smoke": {
+      "seconds": 4.725025699997786,
+      "peak_cuda_allocated_bytes": 949239808,
+      "peak_cuda_reserved_bytes": 1098907648,
+      "score_npz_sha256": "46f1f98716e915868b53e9b2b2a9fa034dd03a651ab92caa4ce7a859ff77dd45"
+    },
+    "vit/full": {
+      "seconds": 11.087911199996597,
+      "peak_cuda_allocated_bytes": 949239808,
+      "peak_cuda_reserved_bytes": 1096810496,
+      "score_npz_sha256": "5a28246f88db646805a5b414202e931106e569fc0af28f1e45dadfdd00274b8f"
+    },
+    "rn50/smoke": {
+      "seconds": 4.063517100003082,
+      "peak_cuda_allocated_bytes": 757391360,
+      "peak_cuda_reserved_bytes": 880803840,
+      "score_npz_sha256": "cc91ed64b12c4c8bface933365eb2a59dc68e02ad6978ac97ccbde84f566cac2"
+    },
+    "rn50/full": {
+      "seconds": 11.986647099998663,
+      "peak_cuda_allocated_bytes": 757391360,
+      "peak_cuda_reserved_bytes": 878706688,
+      "score_npz_sha256": "835a2649a783efc37d391e2c4f01e667ace8e7058b7d14fe237f35d7645960d2"
+    },
+    "siglip/smoke": {
+      "seconds": 6.103692200005753,
+      "peak_cuda_allocated_bytes": 949794304,
+      "peak_cuda_reserved_bytes": 1098907648,
+      "score_npz_sha256": "1de4b01d957bb56f497fb1a21904ace8c8b77b1220d948b5896a9bf0ab5cad6e"
+    },
+    "siglip/full": {
+      "seconds": 16.138587199995527,
+      "peak_cuda_allocated_bytes": 949794304,
+      "peak_cuda_reserved_bytes": 1094713344,
+      "score_npz_sha256": "11f5d1c761f820db39ad1618ca0d38d984321c13eff31e1e7eab6a0fe8451507"
+    }
+  },
+  "rehearsal": {
+    "vit": {
+      "wall_seconds": 9.82217889999447,
+      "eval_units": 216000,
+      "independent_enumerations": 360
+    },
+    "rn50": {
+      "wall_seconds": 10.213220999998157,
+      "eval_units": 216000,
+      "independent_enumerations": 360
+    },
+    "siglip": {
+      "wall_seconds": 9.790615699996124,
+      "eval_units": 216000,
+      "independent_enumerations": 360
+    }
+  },
+  "independent_summary": 5.1905318000062834,
+  "calibration_seconds": {
+    "vit": 0.15938900000764988,
+    "rn50": 0.15408490000118036,
+    "siglip": 0.15704330000153277
+  },
+  "audio_review_seconds": 0.16909350000787526
+}

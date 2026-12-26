@@ -1,0 +1,6 @@
+siglip independent_standardized: 3000 images, 12 aggregate cells, 2.82s
+siglip independent_platt: 3000 images, 24 aggregate cells, 2.98s
+siglip native: 3000 images, 36 aggregate cells, 0.56s
+siglip affine: 3000 images, 48 aggregate cells, 0.49s
+siglip old_crossfit: 3000 images, 60 aggregate cells, 0.54s
+siglip old_crossfit_platt: 3000 images, 72 aggregate cells, 0.31s

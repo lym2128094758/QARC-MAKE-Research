@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-26T11:14:43.6500624+00:00",
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "scope": "Frozen before full old-image rehearsal. Initial 16-image probe passed.",
+  "execution_limits": "Three independent model workers at most. Stop the failing lane, retain checkpoints, no timeout case is coded as infeasible.",
+  "analysis_code_sha256": {
+    "calibrate.py": "79455087ff52bb49a610f4d4f05fd1c2b7bfd8d70e23987cbb7ae113bbcdef48",
+    "rehearse.py": "5de2b3ce8e01c3f5e6f41dfe9e1fca2a8321b65b6caf4511e50710f92bd657ef",
+    "reference006.py": "3e98e8415d18ff4477568092a01aa587fb5ba9204d147988af3a0a76f94984b8",
+    "statistics006.py": "dbcd1f960d9caa51fa75c70568678b4a4c77099d621f665fd8e9456cee1c48ac"
+  },
+  "fit_parameter_sha256": {
+    "vit": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62",
+    "rn50": "6c1ad72a9dbcfa98058e1f8dbdcc5285e487575a3e4cf87cd8cc4b9fe7933c64",
+    "siglip": "e0c17a66dbe40ce01eaec951ab3fdb4094773acbc482b3d332d13a0198fe6a6d"
+  }
+}

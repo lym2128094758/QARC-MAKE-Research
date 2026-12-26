@@ -1,0 +1,7 @@
+Batch check rn50: cos=0.000288069, logits=0.0288067, forward=None
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\infer.py", line 260, in <module>
+    score(parser.parse_args())
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\infer.py", line 221, in score
+    raise ArithmeticError(f"Batch/forward instability: {diff} / {delta} / {forward}")
+ArithmeticError: Batch/forward instability: 0.0002880692481994629 / 0.028806686401367188 / None

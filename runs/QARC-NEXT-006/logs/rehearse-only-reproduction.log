@@ -1,0 +1,34 @@
+test_duplicates_and_cohort_overlap_by_both_keys (__main__.Gates.test_duplicates_and_cohort_overlap_by_both_keys) ... ok
+test_formal_pending_even_with_explicit_execute (__main__.Gates.test_formal_pending_even_with_explicit_execute) ... ok
+test_wrong_columns_duplicate_query_and_swapped_ids (__main__.Gates.test_wrong_columns_duplicate_query_and_swapped_ids) ... ok
+test_wrong_split_wrong_digest_test_id_and_missing (__main__.Gates.test_wrong_split_wrong_digest_test_id_and_missing) ... ok
+test_known_labels_only (__main__.Statistics.test_known_labels_only) ... ok
+test_transition_infeasible_and_singleton_oracle (__main__.Statistics.test_transition_infeasible_and_singleton_oracle) ... ok
+test_zero_support_pair_and_replicate_cluster (__main__.Statistics.test_zero_support_pair_and_replicate_cluster) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK
+vit independent_standardized: 3000 images, 12 aggregate cells, 2.61s
+vit independent_platt: 3000 images, 24 aggregate cells, 2.60s
+vit native: 3000 images, 36 aggregate cells, 0.51s
+vit affine: 3000 images, 48 aggregate cells, 0.43s
+vit old_crossfit: 3000 images, 60 aggregate cells, 0.48s
+vit old_crossfit_platt: 3000 images, 72 aggregate cells, 0.51s
+rn50 independent_standardized: 3000 images, 12 aggregate cells, 2.78s
+rn50 independent_platt: 3000 images, 24 aggregate cells, 2.79s
+rn50 native: 3000 images, 36 aggregate cells, 0.40s
+rn50 affine: 3000 images, 48 aggregate cells, 0.40s
+rn50 old_crossfit: 3000 images, 60 aggregate cells, 0.43s
+rn50 old_crossfit_platt: 3000 images, 72 aggregate cells, 0.45s
+siglip independent_standardized: 3000 images, 12 aggregate cells, 2.40s
+siglip independent_platt: 3000 images, 24 aggregate cells, 2.77s
+siglip native: 3000 images, 36 aggregate cells, 0.46s
+siglip affine: 3000 images, 48 aggregate cells, 0.39s
+siglip old_crossfit: 3000 images, 60 aggregate cells, 0.48s
+siglip old_crossfit_platt: 3000 images, 72 aggregate cells, 0.30s
+vit {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}
+rn50 {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}
+siglip {'cells': 72, 'interval_fields': 240, 'all_undefined_intervals': 0, 'max_abs_interval_error': 0.0}
+Completed old-score rehearsal: E:\QARC-Research-Assets\QARC-NEXT-006-replay-20261226-112550

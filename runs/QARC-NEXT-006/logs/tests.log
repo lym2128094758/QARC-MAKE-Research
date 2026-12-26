@@ -1,0 +1,12 @@
+test_duplicates_and_cohort_overlap_by_both_keys (__main__.Gates.test_duplicates_and_cohort_overlap_by_both_keys) ... ok
+test_formal_pending_even_with_explicit_execute (__main__.Gates.test_formal_pending_even_with_explicit_execute) ... ok
+test_wrong_columns_duplicate_query_and_swapped_ids (__main__.Gates.test_wrong_columns_duplicate_query_and_swapped_ids) ... ok
+test_wrong_split_wrong_digest_test_id_and_missing (__main__.Gates.test_wrong_split_wrong_digest_test_id_and_missing) ... ok
+test_known_labels_only (__main__.Statistics.test_known_labels_only) ... ok
+test_transition_infeasible_and_singleton_oracle (__main__.Statistics.test_transition_infeasible_and_singleton_oracle) ... ok
+test_zero_support_pair_and_replicate_cluster (__main__.Statistics.test_zero_support_pair_and_replicate_cluster) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK

@@ -1,0 +1,6 @@
+vit independent_standardized: 3000 images, 12 aggregate cells, 2.97s
+vit independent_platt: 3000 images, 24 aggregate cells, 2.69s
+vit native: 3000 images, 36 aggregate cells, 0.56s
+vit affine: 3000 images, 48 aggregate cells, 0.47s
+vit old_crossfit: 3000 images, 60 aggregate cells, 0.54s
+vit old_crossfit_platt: 3000 images, 72 aggregate cells, 0.56s

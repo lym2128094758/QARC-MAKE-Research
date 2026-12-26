@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "validation_fit": {
+      "n": 1000,
+      "canonical_id_sha256": "05e459033e1b16f99ebb7594281b38f2e0ec21039cfa4f9d1f1cab14b55fc196"
+    },
+    "old_exploration": {
+      "n": 3000,
+      "canonical_id_sha256": "5edd88026c24ab0290b7647e8acd23705294ffa3eedb6d21a9fdf2967f33dbeb"
+    },
+    "official_test": {
+      "n": 3000,
+      "canonical_id_sha256": "ac1451f01fb48cc3f85df3c7ac228d778d824d0c1da106ab6395e77593a07a7d"
+    }
+  },
+  "pairwise_id_and_sha256_intersection": 0,
+  "official_test_access": "published ID and SHA-256 only",
+  "fit_ids_sha256": "7f636e470d7badf9e330e8885d14b848604e81fca9a64368ea955e0a37141082",
+  "validation_labels_sha256": "cf94a8db4d4b84d92ed2c6eb6284718168aebd419b3020c1c05237a2bfab3424",
+  "known_positive": 3403,
+  "known_negative": 1642,
+  "unknown": 595955,
+  "shape": [
+    1000,
+    601
+  ]
+}

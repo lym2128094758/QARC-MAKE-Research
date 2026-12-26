@@ -1,0 +1,1 @@
+{'status': 'pending', 'official_execution_enabled': False, 'undecided': ['primary_purpose', 'estimand', 'joint_infeasible_policy', 'numerical_or_missing_policy', 'comparison', 'primary_effect', 'minimum_meaningful_difference_pp', 'multiplicity', 'm5_primary', 'm6', 'second_domain', 'supervised_visual']}

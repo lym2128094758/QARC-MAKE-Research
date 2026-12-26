@@ -1,0 +1,6 @@
+rn50 independent_standardized: 3000 images, 12 aggregate cells, 3.23s
+rn50 independent_platt: 3000 images, 24 aggregate cells, 2.93s
+rn50 native: 3000 images, 36 aggregate cells, 0.45s
+rn50 affine: 3000 images, 48 aggregate cells, 0.48s
+rn50 old_crossfit: 3000 images, 60 aggregate cells, 0.52s
+rn50 old_crossfit_platt: 3000 images, 72 aggregate cells, 0.56s

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\export.py", line 142, in <module>
+    export(p.parse_args().out,RUN)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\export.py", line 79, in export
+    plot(figures,new_cells,read(local/"audio-cluster-review.json"))
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\export.py", line 91, in plot
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'

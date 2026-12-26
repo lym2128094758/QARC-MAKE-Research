@@ -1,0 +1,2 @@
+Batch check rn50: cos=2.38419e-07, logits=2.38419e-05, forward=None
+rn50 smoke 16 / 16

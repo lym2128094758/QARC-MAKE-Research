@@ -1,0 +1,44 @@
+{
+  "model": "siglip",
+  "mode": "smoke",
+  "shape": [
+    16,
+    601
+  ],
+  "dtype": "float32",
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "engine": {
+    "transformers": "4.57.1",
+    "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "weights_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8"
+  },
+  "scale": 117.33076477050781,
+  "bias": -12.9324369430542,
+  "score_ranges": {
+    "cos": [
+      -0.16204944252967834,
+      0.10965213924646378
+    ],
+    "logits": [
+      -31.945823669433594,
+      -0.06686782836914062
+    ]
+  },
+  "batch_sha256": [
+    "22e931a20661a54dfe7558cc5f9ba3049a3f0e5070b8031707f3d0454d9c762e"
+  ],
+  "batch_equivalence": {
+    "cos_max_abs": 2.0582228899002075e-07,
+    "logits_max_abs": 2.384185791015625e-05,
+    "forward_max_abs": 7.62939453125e-06
+  },
+  "scores_sha256": "1de4b01d957bb56f497fb1a21904ace8c8b77b1220d948b5896a9bf0ab5cad6e",
+  "elapsed_seconds": 6.103692200005753,
+  "peak_cuda_allocated_bytes": 949794304,
+  "peak_cuda_reserved_bytes": 1098907648,
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "python": "3.12.14",
+  "numpy": "2.5.5"
+}

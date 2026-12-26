@@ -1,0 +1,9 @@
+# Frozen raw checksums are byte-level across Git checkouts.
+*.py -text
+*.json -text
+*.ps1 -text
+*.log -text
+*.csv -text
+*.gz binary
+*.png binary
+*.pdf binary

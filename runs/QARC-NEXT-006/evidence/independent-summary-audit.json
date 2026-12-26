@@ -1,0 +1,27 @@
+{
+  "scope": "OLD_3000_EXPLORATORY",
+  "models": {
+    "vit": {
+      "cells": 72,
+      "interval_fields": 240,
+      "all_undefined_intervals": 0,
+      "max_abs_interval_error": 0.0
+    },
+    "rn50": {
+      "cells": 72,
+      "interval_fields": 240,
+      "all_undefined_intervals": 0,
+      "max_abs_interval_error": 0.0
+    },
+    "siglip": {
+      "cells": 72,
+      "interval_fields": 240,
+      "all_undefined_intervals": 0,
+      "max_abs_interval_error": 0.0
+    }
+  },
+  "elapsed_seconds": 5.1905318000062834,
+  "bootstrap_comparison": "categorical count table with independently reconstructed cluster draws",
+  "source_sha256": "39681606e8d5011f7aaae1b28f65d5c830e6ad7fcfe4f55004ef5b932c0841da",
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818"
+}

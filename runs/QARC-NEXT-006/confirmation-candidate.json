@@ -1,0 +1,68 @@
+{
+  "schema": "qarc-confirmation-candidate/1",
+  "task": "QARC-NEXT-007",
+  "status": "pending",
+  "approval_source": null,
+  "approval_utc": null,
+  "allow_formal_test_predictions": false,
+  "data": {
+    "evaluation_split": "official_test",
+    "fixed_accessible_deduplicated_cohort": true,
+    "n": 3000,
+    "fit_split": "validation_fit",
+    "fit_n": 1000,
+    "allow_refit_on_evaluation": false
+  },
+  "proposal": {
+    "model": "vit",
+    "map": "independent_standardized",
+    "query": "own",
+    "k": 4,
+    "epsilon": "0.10",
+    "tau": "0.20",
+    "delta_l0": 1,
+    "primary": "K/D",
+    "also_report": [
+      "D/N",
+      "K/N",
+      "common D when comparing",
+      "finite-only",
+      "unresolved bounds"
+    ],
+    "tie": "ascending lexicographic MID",
+    "budget_units": "score units of the signed mapping",
+    "precision": "float32 CLIP inference, TF32 off, exact integer lattice after rounding"
+  },
+  "decisions": {
+    "primary_purpose": null,
+    "estimand": null,
+    "joint_infeasible_policy": null,
+    "numerical_or_missing_policy": null,
+    "comparison": null,
+    "primary_effect": null,
+    "minimum_meaningful_difference_pp": null,
+    "multiplicity": null,
+    "m5_primary": null,
+    "m6": null,
+    "second_domain": null,
+    "supervised_visual": null
+  },
+  "suggestions": {
+    "primary_purpose": "prevalence_only",
+    "estimand": "fixed_accessible_deduplicated_cohort",
+    "joint_infeasible_policy": "inclusive_and_finite_only",
+    "numerical_or_missing_policy": "unresolved_report_with_bounds",
+    "primary_effect": "proportion",
+    "minimum_meaningful_difference_pp_if_comparing": 1,
+    "multiplicity": "one primary descriptive estimate; Holm within any author-declared confirmatory comparison family",
+    "m5": "budget-aware minimal withdrawal main, strict zero edits sensitivity with reported retained edits",
+    "m6": "defer formal run",
+    "second_domain": "seek authorized independent domain dataset; FSD50K development only",
+    "supervised_visual": "defer any generalization claim until aligned supervised checkpoint audited"
+  },
+  "lock": {
+    "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+    "parameters_sha256": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62"
+  },
+  "formal_results": null
+}

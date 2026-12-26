@@ -1,0 +1,7536 @@
+{
+  "model": "vit",
+  "scope": "OLD_3000_EXPLORATORY",
+  "confirmation_eligible": false,
+  "smoke": false,
+  "protocol_sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818",
+  "params_sha256": "a8d04ef19ab8e26a9b8f97875127982099ac45d0158315c52e12dd5dd23aac62",
+  "implementation_sha256": "5de2b3ce8e01c3f5e6f41dfe9e1fca2a8321b65b6caf4511e50710f92bd657ef",
+  "N": 3000,
+  "official_test_score_evaluations": 0,
+  "graph": {
+    "vocabulary": 601,
+    "raw_subcategory_nodes": 602,
+    "edges": 557,
+    "roots": 90,
+    "multiple_parents": 45,
+    "max_indegree": 3,
+    "weak_components": 77,
+    "isolated": 63,
+    "largest_component": 423,
+    "is_dag": true,
+    "ignored_part_links": 39,
+    "vocabulary_nodes_absent_from_subcategory_tree": 0
+  },
+  "unknown_old_label_cells": 1787819,
+  "known_only_metrics_on_old_exploration": {
+    "independent_standardized": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.2198210372204395,
+      "ece": 0.11723369169384545,
+      "bins": [
+        {
+          "index": 0,
+          "n": 33,
+          "mean_prediction": 0.07759031927778932,
+          "observed_positive_fraction": 0.36363636363636365
+        },
+        {
+          "index": 1,
+          "n": 188,
+          "mean_prediction": 0.15668951680855678,
+          "observed_positive_fraction": 0.3617021276595745
+        },
+        {
+          "index": 2,
+          "n": 366,
+          "mean_prediction": 0.2542577367348248,
+          "observed_positive_fraction": 0.3989071038251366
+        },
+        {
+          "index": 3,
+          "n": 659,
+          "mean_prediction": 0.35389043233411266,
+          "observed_positive_fraction": 0.4795144157814871
+        },
+        {
+          "index": 4,
+          "n": 931,
+          "mean_prediction": 0.4529837184338343,
+          "observed_positive_fraction": 0.5166487647690655
+        },
+        {
+          "index": 5,
+          "n": 1316,
+          "mean_prediction": 0.5516902330095625,
+          "observed_positive_fraction": 0.5866261398176292
+        },
+        {
+          "index": 6,
+          "n": 1699,
+          "mean_prediction": 0.6516178410827679,
+          "observed_positive_fraction": 0.5797527957622131
+        },
+        {
+          "index": 7,
+          "n": 2008,
+          "mean_prediction": 0.7526815419659977,
+          "observed_positive_fraction": 0.6254980079681275
+        },
+        {
+          "index": 8,
+          "n": 3013,
+          "mean_prediction": 0.8550830321300518,
+          "observed_positive_fraction": 0.7006306007301693
+        },
+        {
+          "index": 9,
+          "n": 4968,
+          "mean_prediction": 0.9488564159180478,
+          "observed_positive_fraction": 0.8184380032206119
+        }
+      ]
+    },
+    "independent_platt": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.2045713908407364,
+      "ece": 0.012948312263548714,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 28,
+          "mean_prediction": 0.2755980302176438,
+          "observed_positive_fraction": 0.35714285714285715
+        },
+        {
+          "index": 3,
+          "n": 270,
+          "mean_prediction": 0.36457589212373936,
+          "observed_positive_fraction": 0.4074074074074074
+        },
+        {
+          "index": 4,
+          "n": 1138,
+          "mean_prediction": 0.46130915416857077,
+          "observed_positive_fraction": 0.47363796133567665
+        },
+        {
+          "index": 5,
+          "n": 2903,
+          "mean_prediction": 0.5553945032313057,
+          "observed_positive_fraction": 0.5583878746124699
+        },
+        {
+          "index": 6,
+          "n": 3876,
+          "mean_prediction": 0.6507447000168385,
+          "observed_positive_fraction": 0.6228070175438597
+        },
+        {
+          "index": 7,
+          "n": 4345,
+          "mean_prediction": 0.7508489472040236,
+          "observed_positive_fraction": 0.7604142692750288
+        },
+        {
+          "index": 8,
+          "n": 2465,
+          "mean_prediction": 0.8365530971429147,
+          "observed_positive_fraction": 0.8389452332657201
+        },
+        {
+          "index": 9,
+          "n": 156,
+          "mean_prediction": 0.9150241839086402,
+          "observed_positive_fraction": 0.9423076923076923
+        }
+      ]
+    },
+    "native": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.32725110504851757,
+      "ece": 0.32725110780883004,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 3,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 4,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 5,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 6,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 7,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 8,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 9,
+          "n": 15181,
+          "mean_prediction": 0.9999999385841413,
+          "observed_positive_fraction": 0.6727488307753112
+        }
+      ]
+    },
+    "affine": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.21949344728982031,
+      "ece": 0.09734020064138357,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 2,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 3,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 4,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 5,
+          "n": 4347,
+          "mean_prediction": 0.5894442443597281,
+          "observed_positive_fraction": 0.5256498734759605
+        },
+        {
+          "index": 6,
+          "n": 10834,
+          "mean_prediction": 0.6209703289915907,
+          "observed_positive_fraction": 0.7317703525936865
+        },
+        {
+          "index": 7,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 8,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 9,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        }
+      ]
+    },
+    "old_crossfit": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.21939347684383392,
+      "ece": 0.11528905442279126,
+      "bins": [
+        {
+          "index": 0,
+          "n": 32,
+          "mean_prediction": 0.07946887612342834,
+          "observed_positive_fraction": 0.34375
+        },
+        {
+          "index": 1,
+          "n": 179,
+          "mean_prediction": 0.15735650062561035,
+          "observed_positive_fraction": 0.3687150837988827
+        },
+        {
+          "index": 2,
+          "n": 356,
+          "mean_prediction": 0.2532793879508972,
+          "observed_positive_fraction": 0.3960674157303371
+        },
+        {
+          "index": 3,
+          "n": 663,
+          "mean_prediction": 0.3535129427909851,
+          "observed_positive_fraction": 0.48114630467571645
+        },
+        {
+          "index": 4,
+          "n": 948,
+          "mean_prediction": 0.453277051448822,
+          "observed_positive_fraction": 0.5126582278481012
+        },
+        {
+          "index": 5,
+          "n": 1326,
+          "mean_prediction": 0.5519571900367737,
+          "observed_positive_fraction": 0.5867269984917044
+        },
+        {
+          "index": 6,
+          "n": 1718,
+          "mean_prediction": 0.6513885259628296,
+          "observed_positive_fraction": 0.5832363213038417
+        },
+        {
+          "index": 7,
+          "n": 2041,
+          "mean_prediction": 0.7524777054786682,
+          "observed_positive_fraction": 0.6251837334639883
+        },
+        {
+          "index": 8,
+          "n": 3061,
+          "mean_prediction": 0.8551750779151917,
+          "observed_positive_fraction": 0.700751388435152
+        },
+        {
+          "index": 9,
+          "n": 4857,
+          "mean_prediction": 0.9482145309448242,
+          "observed_positive_fraction": 0.8212888614371011
+        }
+      ]
+    },
+    "old_crossfit_platt": {
+      "n": 15181,
+      "positive": 10213,
+      "negative": 4968,
+      "unknown": 1787819,
+      "label_cell_coverage": 0.00841985579589573,
+      "brier": 0.20494111904196538,
+      "ece": 0.013748469071048985,
+      "bins": [
+        {
+          "index": 0,
+          "n": 0,
+          "mean_prediction": null,
+          "observed_positive_fraction": null
+        },
+        {
+          "index": 1,
+          "n": 1,
+          "mean_prediction": 0.19262831570635677,
+          "observed_positive_fraction": 1.0
+        },
+        {
+          "index": 2,
+          "n": 31,
+          "mean_prediction": 0.2760722495481079,
+          "observed_positive_fraction": 0.3225806451612903
+        },
+        {
+          "index": 3,
+          "n": 284,
+          "mean_prediction": 0.36343685095318257,
+          "observed_positive_fraction": 0.3908450704225352
+        },
+        {
+          "index": 4,
+          "n": 1183,
+          "mean_prediction": 0.46090475055766295,
+          "observed_positive_fraction": 0.4826711749788673
+        },
+        {
+          "index": 5,
+          "n": 2889,
+          "mean_prediction": 0.5549966583984963,
+          "observed_positive_fraction": 0.5635167878158532
+        },
+        {
+          "index": 6,
+          "n": 3869,
+          "mean_prediction": 0.6504288350098936,
+          "observed_positive_fraction": 0.6236753683122254
+        },
+        {
+          "index": 7,
+          "n": 4331,
+          "mean_prediction": 0.7509088070443695,
+          "observed_positive_fraction": 0.7594089124913415
+        },
+        {
+          "index": 8,
+          "n": 2441,
+          "mean_prediction": 0.8368814131712319,
+          "observed_positive_fraction": 0.8385907414993855
+        },
+        {
+          "index": 9,
+          "n": 152,
+          "mean_prediction": 0.915641322895853,
+          "observed_positive_fraction": 0.9407894736842105
+        }
+      ]
+    }
+  },
+  "cells": [
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 1673,
+      "K": 105,
+      "D_N": {
+        "numerator": 1673,
+        "denominator": 3000,
+        "rate": 0.5576666666666666,
+        "wilson95": [
+          0.5398315887048524,
+          0.5753542507421601
+        ]
+      },
+      "K_N": {
+        "numerator": 105,
+        "denominator": 3000,
+        "rate": 0.035,
+        "wilson95": [
+          0.028995669146405372,
+          0.042193660168147774
+        ]
+      },
+      "K_D": {
+        "numerator": 105,
+        "denominator": 1673,
+        "rate": 0.06276150627615062,
+        "wilson95": [
+          0.05211159680611341,
+          0.07541474606656742
+        ]
+      },
+      "finite_only": {
+        "numerator": 105,
+        "denominator": 1673,
+        "rate": 0.06276150627615062,
+        "wilson95": [
+          0.05211159680611341,
+          0.07541474606656742
+        ]
+      },
+      "joint_infeasible": 1214,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 1703,
+      "K": 0,
+      "D_N": {
+        "numerator": 1703,
+        "denominator": 3000,
+        "rate": 0.5676666666666667,
+        "wilson95": [
+          0.5498639209872311,
+          0.5852963414852748
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 1703,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0022506242749389858
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 1703,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0022506242749389858
+        ]
+      },
+      "joint_infeasible": 1297,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2770,
+      "K": 134,
+      "D_N": {
+        "numerator": 2770,
+        "denominator": 3000,
+        "rate": 0.9233333333333333,
+        "wilson95": [
+          0.9132619292829565,
+          0.9323219787962675
+        ]
+      },
+      "K_N": {
+        "numerator": 134,
+        "denominator": 3000,
+        "rate": 0.04466666666666667,
+        "wilson95": [
+          0.03783887191533797,
+          0.052659066323858875
+        ]
+      },
+      "K_D": {
+        "numerator": 134,
+        "denominator": 2770,
+        "rate": 0.04837545126353791,
+        "wilson95": [
+          0.04099185188674328,
+          0.05700994917375
+        ]
+      },
+      "finite_only": {
+        "numerator": 134,
+        "denominator": 2770,
+        "rate": 0.04837545126353791,
+        "wilson95": [
+          0.04099185188674328,
+          0.05700994917375
+        ]
+      },
+      "joint_infeasible": 176,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2788,
+      "K": 0,
+      "D_N": {
+        "numerator": 2788,
+        "denominator": 3000,
+        "rate": 0.9293333333333333,
+        "wilson95": [
+          0.9196034776726723,
+          0.9379650842218479
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2788,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013759587990060157
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2788,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013759587990060157
+        ]
+      },
+      "joint_infeasible": 212,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2999,
+      "K": 45,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 45,
+        "denominator": 3000,
+        "rate": 0.015,
+        "wilson95": [
+          0.011229377297908944,
+          0.020011105965657236
+        ]
+      },
+      "K_D": {
+        "numerator": 45,
+        "denominator": 2999,
+        "rate": 0.015005001667222408,
+        "wilson95": [
+          0.011233127796990159,
+          0.020017759107158452
+        ]
+      },
+      "finite_only": {
+        "numerator": 45,
+        "denominator": 2999,
+        "rate": 0.015005001667222408,
+        "wilson95": [
+          0.011233127796990159,
+          0.020017759107158452
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2999,
+      "K": 0,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 1673,
+      "K": 105,
+      "D_N": {
+        "numerator": 1673,
+        "denominator": 3000,
+        "rate": 0.5576666666666666,
+        "wilson95": [
+          0.5398315887048524,
+          0.5753542507421601
+        ]
+      },
+      "K_N": {
+        "numerator": 105,
+        "denominator": 3000,
+        "rate": 0.035,
+        "wilson95": [
+          0.028995669146405372,
+          0.042193660168147774
+        ]
+      },
+      "K_D": {
+        "numerator": 105,
+        "denominator": 1673,
+        "rate": 0.06276150627615062,
+        "wilson95": [
+          0.05211159680611341,
+          0.07541474606656742
+        ]
+      },
+      "finite_only": {
+        "numerator": 105,
+        "denominator": 1673,
+        "rate": 0.06276150627615062,
+        "wilson95": [
+          0.05211159680611341,
+          0.07541474606656742
+        ]
+      },
+      "joint_infeasible": 1214,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 1703,
+      "K": 0,
+      "D_N": {
+        "numerator": 1703,
+        "denominator": 3000,
+        "rate": 0.5676666666666667,
+        "wilson95": [
+          0.5498639209872311,
+          0.5852963414852748
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 1703,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0022506242749389858
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 1703,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0022506242749389858
+        ]
+      },
+      "joint_infeasible": 1297,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2770,
+      "K": 134,
+      "D_N": {
+        "numerator": 2770,
+        "denominator": 3000,
+        "rate": 0.9233333333333333,
+        "wilson95": [
+          0.9132619292829565,
+          0.9323219787962675
+        ]
+      },
+      "K_N": {
+        "numerator": 134,
+        "denominator": 3000,
+        "rate": 0.04466666666666667,
+        "wilson95": [
+          0.03783887191533797,
+          0.052659066323858875
+        ]
+      },
+      "K_D": {
+        "numerator": 134,
+        "denominator": 2770,
+        "rate": 0.04837545126353791,
+        "wilson95": [
+          0.04099185188674328,
+          0.05700994917375
+        ]
+      },
+      "finite_only": {
+        "numerator": 134,
+        "denominator": 2770,
+        "rate": 0.04837545126353791,
+        "wilson95": [
+          0.04099185188674328,
+          0.05700994917375
+        ]
+      },
+      "joint_infeasible": 176,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2788,
+      "K": 0,
+      "D_N": {
+        "numerator": 2788,
+        "denominator": 3000,
+        "rate": 0.9293333333333333,
+        "wilson95": [
+          0.9196034776726723,
+          0.9379650842218479
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2788,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013759587990060157
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2788,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013759587990060157
+        ]
+      },
+      "joint_infeasible": 212,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2999,
+      "K": 45,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 45,
+        "denominator": 3000,
+        "rate": 0.015,
+        "wilson95": [
+          0.011229377297908944,
+          0.020011105965657236
+        ]
+      },
+      "K_D": {
+        "numerator": 45,
+        "denominator": 2999,
+        "rate": 0.015005001667222408,
+        "wilson95": [
+          0.011233127796990159,
+          0.020017759107158452
+        ]
+      },
+      "finite_only": {
+        "numerator": 45,
+        "denominator": 2999,
+        "rate": 0.015005001667222408,
+        "wilson95": [
+          0.011233127796990159,
+          0.020017759107158452
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_standardized",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2999,
+      "K": 0,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2998,
+      "K": 9,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 9,
+        "denominator": 3000,
+        "rate": 0.003,
+        "wilson95": [
+          0.0015791325142942543,
+          0.005692043118679753
+        ]
+      },
+      "K_D": {
+        "numerator": 9,
+        "denominator": 2998,
+        "rate": 0.003002001334222815,
+        "wilson95": [
+          0.0015801864892099966,
+          0.0056958336205511564
+        ]
+      },
+      "finite_only": {
+        "numerator": 9,
+        "denominator": 2998,
+        "rate": 0.003002001334222815,
+        "wilson95": [
+          0.0015801864892099966,
+          0.0056958336205511564
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2998,
+      "K": 0,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "joint_infeasible": 2,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 2,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "K_D": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "finite_only": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 1,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "K_D": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "finite_only": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2998,
+      "K": 9,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 9,
+        "denominator": 3000,
+        "rate": 0.003,
+        "wilson95": [
+          0.0015791325142942543,
+          0.005692043118679753
+        ]
+      },
+      "K_D": {
+        "numerator": 9,
+        "denominator": 2998,
+        "rate": 0.003002001334222815,
+        "wilson95": [
+          0.0015801864892099966,
+          0.0056958336205511564
+        ]
+      },
+      "finite_only": {
+        "numerator": 9,
+        "denominator": 2998,
+        "rate": 0.003002001334222815,
+        "wilson95": [
+          0.0015801864892099966,
+          0.0056958336205511564
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 2998,
+      "K": 0,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "joint_infeasible": 2,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 2,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "K_D": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "finite_only": {
+        "numerator": 2,
+        "denominator": 3000,
+        "rate": 0.0006666666666666666,
+        "wilson95": [
+          0.00018284308780954373,
+          0.0024276338392159843
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 1,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "K_D": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "finite_only": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "independent_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "new solvers",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "native",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "affine",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 1745,
+      "K": 112,
+      "D_N": {
+        "numerator": 1745,
+        "denominator": 3000,
+        "rate": 0.5816666666666667,
+        "wilson95": [
+          0.5639215392049617,
+          0.599202915503235
+        ]
+      },
+      "K_N": {
+        "numerator": 112,
+        "denominator": 3000,
+        "rate": 0.037333333333333336,
+        "wilson95": [
+          0.03111977038239726,
+          0.04473025763810436
+        ]
+      },
+      "K_D": {
+        "numerator": 112,
+        "denominator": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "finite_only": {
+        "numerator": 112,
+        "denominator": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "joint_infeasible": 1143,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 1774,
+      "K": 0,
+      "D_N": {
+        "numerator": 1774,
+        "denominator": 3000,
+        "rate": 0.5913333333333334,
+        "wilson95": [
+          0.5736364876740473,
+          0.6087965759587931
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 1774,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.002160743187551888
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 1774,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.002160743187551888
+        ]
+      },
+      "joint_infeasible": 1226,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2791,
+      "K": 134,
+      "D_N": {
+        "numerator": 2791,
+        "denominator": 3000,
+        "rate": 0.9303333333333333,
+        "wilson95": [
+          0.920662192315892,
+          0.9389038118811774
+        ]
+      },
+      "K_N": {
+        "numerator": 134,
+        "denominator": 3000,
+        "rate": 0.04466666666666667,
+        "wilson95": [
+          0.03783887191533797,
+          0.052659066323858875
+        ]
+      },
+      "K_D": {
+        "numerator": 134,
+        "denominator": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.04068233687546981,
+          0.05658309403573465
+        ]
+      },
+      "finite_only": {
+        "numerator": 134,
+        "denominator": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.04068233687546981,
+          0.05658309403573465
+        ]
+      },
+      "joint_infeasible": 158,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2810,
+      "K": 0,
+      "D_N": {
+        "numerator": 2810,
+        "denominator": 3000,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9273803501144884,
+          0.9448361219987269
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2810,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013652008746449114
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2810,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013652008746449114
+        ]
+      },
+      "joint_infeasible": 190,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2999,
+      "K": 43,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 43,
+        "denominator": 3000,
+        "rate": 0.014333333333333333,
+        "wilson95": [
+          0.01065870981448653,
+          0.01925014524738009
+        ]
+      },
+      "K_D": {
+        "numerator": 43,
+        "denominator": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138259,
+          0.01925654570326425
+        ]
+      },
+      "finite_only": {
+        "numerator": 43,
+        "denominator": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138259,
+          0.01925654570326425
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2999,
+      "K": 0,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 1745,
+      "K": 112,
+      "D_N": {
+        "numerator": 1745,
+        "denominator": 3000,
+        "rate": 0.5816666666666667,
+        "wilson95": [
+          0.5639215392049617,
+          0.599202915503235
+        ]
+      },
+      "K_N": {
+        "numerator": 112,
+        "denominator": 3000,
+        "rate": 0.037333333333333336,
+        "wilson95": [
+          0.03111977038239726,
+          0.04473025763810436
+        ]
+      },
+      "K_D": {
+        "numerator": 112,
+        "denominator": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "finite_only": {
+        "numerator": 112,
+        "denominator": 1745,
+        "rate": 0.06418338108882521,
+        "wilson95": [
+          0.053614577202344915,
+          0.07666679145547253
+        ]
+      },
+      "joint_infeasible": 1143,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 1774,
+      "K": 0,
+      "D_N": {
+        "numerator": 1774,
+        "denominator": 3000,
+        "rate": 0.5913333333333334,
+        "wilson95": [
+          0.5736364876740473,
+          0.6087965759587931
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 1774,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.002160743187551888
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 1774,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.002160743187551888
+        ]
+      },
+      "joint_infeasible": 1226,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2791,
+      "K": 134,
+      "D_N": {
+        "numerator": 2791,
+        "denominator": 3000,
+        "rate": 0.9303333333333333,
+        "wilson95": [
+          0.920662192315892,
+          0.9389038118811774
+        ]
+      },
+      "K_N": {
+        "numerator": 134,
+        "denominator": 3000,
+        "rate": 0.04466666666666667,
+        "wilson95": [
+          0.03783887191533797,
+          0.052659066323858875
+        ]
+      },
+      "K_D": {
+        "numerator": 134,
+        "denominator": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.04068233687546981,
+          0.05658309403573465
+        ]
+      },
+      "finite_only": {
+        "numerator": 134,
+        "denominator": 2791,
+        "rate": 0.04801146542457901,
+        "wilson95": [
+          0.04068233687546981,
+          0.05658309403573465
+        ]
+      },
+      "joint_infeasible": 158,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2810,
+      "K": 0,
+      "D_N": {
+        "numerator": 2810,
+        "denominator": 3000,
+        "rate": 0.9366666666666666,
+        "wilson95": [
+          0.9273803501144884,
+          0.9448361219987269
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2810,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013652008746449114
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2810,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0013652008746449114
+        ]
+      },
+      "joint_infeasible": 190,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2999,
+      "K": 43,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 43,
+        "denominator": 3000,
+        "rate": 0.014333333333333333,
+        "wilson95": [
+          0.01065870981448653,
+          0.01925014524738009
+        ]
+      },
+      "K_D": {
+        "numerator": 43,
+        "denominator": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138259,
+          0.01925654570326425
+        ]
+      },
+      "finite_only": {
+        "numerator": 43,
+        "denominator": 2999,
+        "rate": 0.014338112704234745,
+        "wilson95": [
+          0.010662269543138259,
+          0.01925654570326425
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2999,
+      "K": 0,
+      "D_N": {
+        "numerator": 2999,
+        "denominator": 3000,
+        "rate": 0.9996666666666667,
+        "wilson95": [
+          0.9981141811156957,
+          0.9999411560581284
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2999,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012792746048613506
+        ]
+      },
+      "joint_infeasible": 1,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2998,
+      "K": 13,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 13,
+        "denominator": 3000,
+        "rate": 0.004333333333333333,
+        "wilson95": [
+          0.0025342196904608117,
+          0.0074002123459123255
+        ]
+      },
+      "K_D": {
+        "numerator": 13,
+        "denominator": 2998,
+        "rate": 0.004336224149432955,
+        "wilson95": [
+          0.002535911424068329,
+          0.007405139504190108
+        ]
+      },
+      "finite_only": {
+        "numerator": 13,
+        "denominator": 2998,
+        "rate": 0.004336224149432955,
+        "wilson95": [
+          0.002535911424068329,
+          0.007405139504190108
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2998,
+      "K": 0,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "joint_infeasible": 2,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 3,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "K_D": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "finite_only": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 1,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "K_D": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "finite_only": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2998,
+      "K": 13,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 13,
+        "denominator": 3000,
+        "rate": 0.004333333333333333,
+        "wilson95": [
+          0.0025342196904608117,
+          0.0074002123459123255
+        ]
+      },
+      "K_D": {
+        "numerator": 13,
+        "denominator": 2998,
+        "rate": 0.004336224149432955,
+        "wilson95": [
+          0.002535911424068329,
+          0.007405139504190108
+        ]
+      },
+      "finite_only": {
+        "numerator": 13,
+        "denominator": 2998,
+        "rate": 0.004336224149432955,
+        "wilson95": [
+          0.002535911424068329,
+          0.007405139504190108
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "tau": 0.15,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 2998,
+      "K": 0,
+      "D_N": {
+        "numerator": 2998,
+        "denominator": 3000,
+        "rate": 0.9993333333333333,
+        "wilson95": [
+          0.9975723661607839,
+          0.9998171569121904
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 2998,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012797007681422602
+        ]
+      },
+      "joint_infeasible": 2,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 3,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "K_D": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "finite_only": {
+        "numerator": 3,
+        "denominator": 3000,
+        "rate": 0.001,
+        "wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "tau": 0.2,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 1,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "K_D": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "finite_only": {
+        "numerator": 1,
+        "denominator": 3000,
+        "rate": 0.0003333333333333333,
+        "wilson95": [
+          5.8843941871566355e-05,
+          0.001885818884304179
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    },
+    {
+      "map": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "tau": 0.3,
+      "evidence": "verified cached outcomes",
+      "N": 3000,
+      "D": 3000,
+      "K": 0,
+      "D_N": {
+        "numerator": 3000,
+        "denominator": 3000,
+        "rate": 1.0,
+        "wilson95": [
+          0.9987211512746741,
+          1.0
+        ]
+      },
+      "K_N": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "K_D": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "finite_only": {
+        "numerator": 0,
+        "denominator": 3000,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "joint_infeasible": 0,
+      "conditional_joint_infeasible": 0,
+      "statuses": {
+        "evaluated": 3000
+      },
+      "unique_image_query_bundles": 3000,
+      "numerical_boundary_rows": 0
+    }
+  ],
+  "contrasts": [
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1673,
+      "new_D_enter": 0,
+      "old_D_exit": 72,
+      "events_among_enters": 0,
+      "events_among_exits": 6,
+      "common_transitions": {
+        "00": 1567,
+        "01": 0,
+        "10": 1,
+        "11": 105
+      },
+      "common_rate_diff": -0.0005977286312014345,
+      "separate_D_rate_diff": -0.001421874812674584,
+      "difference_K_D": {
+        "ci95": [
+          -0.004706792909219325,
+          0.0012107135204921368
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.0018171080887616322,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.029666666666666668,
+          -0.018666666666666668
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.004333333333333333,
+          -0.0006666666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 0.015625,
+      "mcnemar_exact_D_N": 4.235164736271502e-22
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1703,
+      "new_D_enter": 0,
+      "old_D_exit": 71,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1703,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.029333333333333333,
+          -0.018333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 8.470329472543003e-22
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2770,
+      "new_D_enter": 0,
+      "old_D_exit": 21,
+      "events_among_enters": 0,
+      "events_among_exits": 6,
+      "common_transitions": {
+        "00": 2635,
+        "01": 7,
+        "10": 1,
+        "11": 127
+      },
+      "common_rate_diff": 0.0021660649819494585,
+      "separate_D_rate_diff": 0.0003639858389588996,
+      "difference_K_D": {
+        "ci95": [
+          -0.0023336035010406474,
+          0.002901551378252748
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.00035917930354471383,
+          0.004343144631539719
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.010333333333333333,
+          -0.004
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.0026666666666666666,
+          0.0023333333333333335
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.0703125,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 9.5367431640625e-07
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2788,
+      "new_D_enter": 0,
+      "old_D_exit": 22,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2788,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.010666666666666666,
+          -0.004333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 4.76837158203125e-07
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2954,
+        "01": 2,
+        "10": 0,
+        "11": 43
+      },
+      "common_rate_diff": 0.0006668889629876625,
+      "separate_D_rate_diff": 0.0006668889629876627,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0016677785190126748
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.001667778519012675
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0016666666666666668
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.5,
+      "mcnemar_exact_K_N": 0.5,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1673,
+      "new_D_enter": 0,
+      "old_D_exit": 72,
+      "events_among_enters": 0,
+      "events_among_exits": 6,
+      "common_transitions": {
+        "00": 1567,
+        "01": 0,
+        "10": 1,
+        "11": 105
+      },
+      "common_rate_diff": -0.0005977286312014345,
+      "separate_D_rate_diff": -0.001421874812674584,
+      "difference_K_D": {
+        "ci95": [
+          -0.004706792909219325,
+          0.0012107135204921368
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.0018171080887616322,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.029666666666666668,
+          -0.018666666666666668
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.004333333333333333,
+          -0.0006666666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 0.015625,
+      "mcnemar_exact_D_N": 4.235164736271502e-22
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1703,
+      "new_D_enter": 0,
+      "old_D_exit": 71,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1703,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.029333333333333333,
+          -0.018333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 8.470329472543003e-22
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2770,
+      "new_D_enter": 0,
+      "old_D_exit": 21,
+      "events_among_enters": 0,
+      "events_among_exits": 6,
+      "common_transitions": {
+        "00": 2635,
+        "01": 7,
+        "10": 1,
+        "11": 127
+      },
+      "common_rate_diff": 0.0021660649819494585,
+      "separate_D_rate_diff": 0.0003639858389588996,
+      "difference_K_D": {
+        "ci95": [
+          -0.0023336035010406474,
+          0.002901551378252748
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.00035917930354471383,
+          0.004343144631539719
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.010333333333333333,
+          -0.004
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.0026666666666666666,
+          0.0023333333333333335
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.0703125,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 9.5367431640625e-07
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2788,
+      "new_D_enter": 0,
+      "old_D_exit": 22,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2788,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          -0.010666666666666666,
+          -0.004333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 4.76837158203125e-07
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2954,
+        "01": 2,
+        "10": 0,
+        "11": 43
+      },
+      "common_rate_diff": 0.0006668889629876625,
+      "separate_D_rate_diff": 0.0006668889629876627,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0016677785190126748
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.001667778519012675
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0016666666666666668
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.5,
+      "mcnemar_exact_K_N": 0.5,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_standardized",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2998,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2985,
+        "01": 0,
+        "10": 4,
+        "11": 9
+      },
+      "common_rate_diff": -0.00133422281521014,
+      "separate_D_rate_diff": -0.0013342228152101402,
+      "difference_K_D": {
+        "ci95": [
+          -0.00267022696929239,
+          -0.00033333333333333305
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.0026702269692923898,
+          -0.0003333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.0026666666666666666,
+          -0.0003333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.125,
+      "mcnemar_exact_K_N": 0.125,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2998,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2998,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2997,
+        "01": 0,
+        "10": 1,
+        "11": 2
+      },
+      "common_rate_diff": -0.0003333333333333333,
+      "separate_D_rate_diff": -0.0003333333333333334,
+      "difference_K_D": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3000,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 1
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3000,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2998,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2985,
+        "01": 0,
+        "10": 4,
+        "11": 9
+      },
+      "common_rate_diff": -0.00133422281521014,
+      "separate_D_rate_diff": -0.0013342228152101402,
+      "difference_K_D": {
+        "ci95": [
+          -0.00267022696929239,
+          -0.00033333333333333305
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.0026702269692923898,
+          -0.0003333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.0026666666666666666,
+          -0.0003333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 0.125,
+      "mcnemar_exact_K_N": 0.125,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2998,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2998,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2997,
+        "01": 0,
+        "10": 1,
+        "11": 2
+      },
+      "common_rate_diff": -0.0003333333333333333,
+      "separate_D_rate_diff": -0.0003333333333333334,
+      "difference_K_D": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.001,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3000,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 1
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit_platt",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 3000,
+      "new_D_enter": 0,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 3000,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1253,
+      "old_D_exit": 0,
+      "events_among_enters": 9,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.061181379754602395,
+      "difference_K_D": {
+        "ci95": [
+          -0.0730297932180542,
+          -0.049527716947956
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.4,
+          0.43533333333333335
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.04133333333333333,
+          -0.027333333333333334
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 9.226254127350188e-24,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1224,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.39065833333333333,
+          0.4256666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 2,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04734479875791234,
+      "difference_K_D": {
+        "ci95": [
+          -0.055536147935825474,
+          -0.039638109205909565
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.051666666666666666,
+          -0.03666666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 2.1390782942600103e-37,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2955,
+        "01": 1,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014004668222740914,
+      "separate_D_rate_diff": -0.014004779370901412,
+      "difference_K_D": {
+        "ci95": [
+          -0.018672890963654553,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018672890963654553,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018666666666666668,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 5.115907697472721e-12,
+      "mcnemar_exact_K_N": 5.115907697472721e-12,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1253,
+      "old_D_exit": 0,
+      "events_among_enters": 9,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.061181379754602395,
+      "difference_K_D": {
+        "ci95": [
+          -0.0730297932180542,
+          -0.049527716947956
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.4,
+          0.43533333333333335
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.04133333333333333,
+          -0.027333333333333334
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 9.226254127350188e-24,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1224,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.39065833333333333,
+          0.4256666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 2,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04734479875791234,
+      "difference_K_D": {
+        "ci95": [
+          -0.055536147935825474,
+          -0.039638109205909565
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.051666666666666666,
+          -0.03666666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 2.1390782942600103e-37,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2955,
+        "01": 1,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014004668222740914,
+      "separate_D_rate_diff": -0.014004779370901412,
+      "difference_K_D": {
+        "ci95": [
+          -0.018672890963654553,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018672890963654553,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018666666666666668,
+          -0.01
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 5.115907697472721e-12,
+      "mcnemar_exact_K_N": 5.115907697472721e-12,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "independent_platt",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1255,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.06418338108882521,
+      "difference_K_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.401,
+          0.436
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.044333333333333336,
+          -0.030666666666666665
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 3.851859888774472e-34,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1226,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.3913333333333333,
+          0.4266666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04801146542457901,
+      "difference_K_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.052333333333333336,
+          -0.03766666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 9.183549615799121e-41,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2956,
+        "01": 0,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014338112704234745,
+      "separate_D_rate_diff": -0.014338112704234745,
+      "difference_K_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018675,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 2.2737367544323206e-13,
+      "mcnemar_exact_K_N": 2.2737367544323206e-13,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1255,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.06418338108882521,
+      "difference_K_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.401,
+          0.436
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.044333333333333336,
+          -0.030666666666666665
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 3.851859888774472e-34,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1226,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.3913333333333333,
+          0.4266666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04801146542457901,
+      "difference_K_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.052333333333333336,
+          -0.03766666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 9.183549615799121e-41,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2956,
+        "01": 0,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014338112704234745,
+      "separate_D_rate_diff": -0.014338112704234745,
+      "difference_K_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018675,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 2.2737367544323206e-13,
+      "mcnemar_exact_K_N": 2.2737367544323206e-13,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "native",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1255,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.06418338108882521,
+      "difference_K_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.401,
+          0.436
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.044333333333333336,
+          -0.030666666666666665
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 3.851859888774472e-34,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1226,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.3913333333333333,
+          0.4266666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04801146542457901,
+      "difference_K_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.052333333333333336,
+          -0.03766666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 9.183549615799121e-41,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2956,
+        "01": 0,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014338112704234745,
+      "separate_D_rate_diff": -0.014338112704234745,
+      "difference_K_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018675,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 2.2737367544323206e-13,
+      "mcnemar_exact_K_N": 2.2737367544323206e-13,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "own",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1745,
+      "new_D_enter": 1255,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1633,
+        "01": 0,
+        "10": 112,
+        "11": 0
+      },
+      "common_rate_diff": -0.06418338108882521,
+      "separate_D_rate_diff": -0.06418338108882521,
+      "difference_K_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.07582035416837614,
+          -0.05323950945626478
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.401,
+          0.436
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.044333333333333336,
+          -0.030666666666666665
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 3.851859888774472e-34,
+      "mcnemar_exact_K_N": 3.851859888774472e-34,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 0,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 1774,
+      "new_D_enter": 1226,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 1774,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.3913333333333333,
+          0.4266666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 0.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2791,
+      "new_D_enter": 209,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2657,
+        "01": 0,
+        "10": 134,
+        "11": 0
+      },
+      "common_rate_diff": -0.04801146542457901,
+      "separate_D_rate_diff": -0.04801146542457901,
+      "difference_K_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.05621296548942608,
+          -0.040460156083820205
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.06066666666666667,
+          0.07866666666666666
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.052333333333333336,
+          -0.03766666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 9.183549615799121e-41,
+      "mcnemar_exact_K_N": 9.183549615799121e-41,
+      "mcnemar_exact_D_N": 2.4308653429145085e-63
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 1,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2810,
+      "new_D_enter": 190,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2810,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.054325,
+          0.07166666666666667
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.2744735289059618e-57
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 4,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2956,
+        "01": 0,
+        "10": 43,
+        "11": 0
+      },
+      "common_rate_diff": -0.014338112704234745,
+      "separate_D_rate_diff": -0.014338112704234745,
+      "difference_K_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          -0.018693218218218215,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          -0.018675,
+          -0.010333333333333333
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 2.2737367544323206e-13,
+      "mcnemar_exact_K_N": 2.2737367544323206e-13,
+      "mcnemar_exact_D_N": 1.0
+    },
+    {
+      "map": "affine",
+      "comparator": "old_crossfit",
+      "track": "fixed_vit",
+      "k": 1,
+      "t": 2,
+      "paired_images": 3000,
+      "excluded_missing_pair": 0,
+      "common_D": 2999,
+      "new_D_enter": 1,
+      "old_D_exit": 0,
+      "events_among_enters": 0,
+      "events_among_exits": 0,
+      "common_transitions": {
+        "00": 2999,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "common_rate_diff": 0.0,
+      "separate_D_rate_diff": 0.0,
+      "difference_K_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_common_D": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "difference_D_N": {
+        "ci95": [
+          0.0,
+          0.001
+        ],
+        "defined_draws": 2000
+      },
+      "difference_K_N": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 2000
+      },
+      "mcnemar_exact_common_D": 1.0,
+      "mcnemar_exact_K_N": 1.0,
+      "mcnemar_exact_D_N": 1.0
+    }
+  ],
+  "independent_enumerations": 360,
+  "problems": [],
+  "eval_units": 216000,
+  "unique_cross_configuration_bundles": 6000,
+  "wall_seconds": 9.82217889999447,
+  "bootstrap": {
+    "clusters": "ImageID",
+    "draws": 2000,
+    "seed": 20261227
+  }
+}

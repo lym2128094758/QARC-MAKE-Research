@@ -1,0 +1,165 @@
+{
+  "task": "QARC-NEXT-006",
+  "created_utc": "2026-12-26T11:09:31.523772+00:00",
+  "base_commit": "5a6a4f2986a546592467d41e093ea272844bea7e",
+  "scope": "New official validation fitting only; cached OLD_3000_EXPLORATORY inference only",
+  "test_access": "ID + SHA-256 identity projection only. No test pixels, labels, predictions, metrics or tuning.",
+  "test_identity_only_sha256": "ac1451f01fb48cc3f85df3c7ac228d778d824d0c1da106ab6395e77593a07a7d",
+  "input_sha256": {
+    "fit_manifest": "18dbdac38233aff7b7280ba0cf9f5f8c748f492efed5b321666c678f2b326d1f",
+    "old_manifest": "fd33cd1e2da5e2bccc7b260c6d15467e0fa86aaf15ecf11f1a2028840844e18d",
+    "validation_labels": "87e402fa8f508552841e5ad943b04603b5710e40f37b889adabcbb46c7efdf77",
+    "axis": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52",
+    "mid_order": "ece37fe44c140dc840612e14069a6f3154379953b59c328e792181699f248a6a",
+    "old_labels": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+    "hierarchy": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612",
+    "old_vit": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+    "old_rn50": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+    "old_siglip": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+    "audio_media": "65e1e07a11526a92f5c95f3e234f4e8cd5d550694592713128dd6b0e65af5e38",
+    "audio_outcomes": "0e74aa701f31b243dd110592eeccae8cae184750d66a43ae5b2c83ea065d1b59",
+    "fit_audio_media": "429f2e6ba2702fbe4dd7a5a42409ff7f4773d8da65f5165df1e6450140649583",
+    "upstream_plan": "36574860d025ec86a1622ca92b2cc1dff268d357fdd213f0905de5a8ee3107a3"
+  },
+  "inherited_protocol_sha256": {
+    "QARC-NEXT-003": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2",
+    "QARC-NEXT-004": "18c75773fe2669804d27abd88016d3bc07b01c8baf1c36f9541fb13253f75f25",
+    "QARC-NEXT-005": "516ec6c93c60fb5799ba42a740336983d1de02970545bc1bfc9a143ce5614807"
+  },
+  "frozen_prior_artifacts": {
+    "fit_manifest_source": "NEXT-005 published validation manifest",
+    "reconstruction_reference": "NEXT-002/003 archived score metadata",
+    "prior_outcome_and_mapping_inventory": {
+      "labels.npz": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+      "predictions/vit-full/scores.npz": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+      "predictions/rn50-full/scores.npz": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+      "siglip": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757"
+    }
+  },
+  "inference": {
+    "model_order": [
+      "vit",
+      "rn50",
+      "siglip"
+    ],
+    "device": "cuda",
+    "smoke_first_sorted_ids": 16,
+    "fit_n": 1000,
+    "batch": 16,
+    "decode_workers": 3,
+    "batch_absolute_tolerance": {
+      "cos": 0.0001,
+      "logits": 0.01
+    },
+    "siglip_forward_absolute_tolerance": 0.0001,
+    "torch_tf32": false,
+    "precision": "OpenAI CLIP pinned model defaults, SigLIP float32; float32 cosine and logits",
+    "clip_source": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+    "clip_weights": {
+      "ViT-B/32": {
+        "file": "ViT-B-32.pt",
+        "url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+        "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+        "bytes": 353976522
+      },
+      "RN50": {
+        "file": "RN50.pt",
+        "url": "https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt",
+        "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+        "bytes": 255827503
+      }
+    },
+    "siglip_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "siglip_files": {
+      "config.json": {
+        "sha256": "cd85b3d28829722820bcb89a2cfbb4160e55fd359249a3044da724166a8d9688",
+        "bytes": 432
+      },
+      "model.safetensors": {
+        "sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+        "bytes": 812672320
+      },
+      "preprocessor_config.json": {
+        "sha256": "d11ccb80f15d358a11bdb070e92e2d889005874b7db15823d5f10d9b2533b14a",
+        "bytes": 368
+      },
+      "special_tokens_map.json": {
+        "sha256": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+        "bytes": 409
+      },
+      "spiece.model": {
+        "sha256": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+        "bytes": 798330
+      },
+      "tokenizer.json": {
+        "sha256": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+        "bytes": 2399357
+      },
+      "tokenizer_config.json": {
+        "sha256": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb",
+        "bytes": 711
+      }
+    },
+    "clip_prompt": "a photo of a {lowercase class name}",
+    "siglip_prompt": "This is a photo of {lowercase class name}.",
+    "implementation_sha256": {
+      "guard.py": "c1a4fa00e181a8631ce53bb5b1384b1dec27e57da72bcb6e7e1283aa02f365d0",
+      "infer.py": "731838ac1036d7f33f50f1d6a8c68554ede40fb8124bef4f38dc5cfa5a2a4c64",
+      "freeze.py": "b6ebd02cf2086d13e7805c4ce33a79d5e01a42902dbdbad40db8e6e6502bc675"
+    }
+  },
+  "calibration": {
+    "standardized": "sigma((cos-mean)/std), pooled all fitting images and all 601 MID cells, population variance ddof=0 and float64 accumulator; same estimand as historical float32 fold reductions",
+    "platt": "raw native logits standardized using only explicitly positive and negative label cells, pooled images/MIDs; unknown excluded; population variance",
+    "optimizer": "L-BFGS-B analytic gradient, init [1,0], slope>=0, intercept free, maxiter 200, ftol=1e-14, gtol=1e-9; mean logistic loss + 5e-7*slope^2",
+    "native": "sigmoid(logits)",
+    "affine": "(cos+1)/2",
+    "fit_only": true
+  },
+  "rehearsal": {
+    "epsilon": ".10",
+    "tau": [
+      ".15",
+      ".20",
+      ".30"
+    ],
+    "delta_l0": 1,
+    "k": [
+      1,
+      4
+    ],
+    "query": [
+      "own",
+      "fixed_vit_old_crossfit"
+    ],
+    "maps": [
+      "old_crossfit",
+      "independent_standardized",
+      "old_crossfit_platt",
+      "independent_platt",
+      "native",
+      "affine"
+    ],
+    "mid_tie_break": "ascending lexicographic MID",
+    "bootstrap": {
+      "clusters": "ImageID",
+      "draws": 2000,
+      "seed": 20261227
+    },
+    "audit": "at least 30 deterministic sampled states per primary candidate cell (3 models x 2 query modes x 3 budgets, k=4); investigate every anomaly",
+    "selection": "No result-dependent inclusion, cutoffs, budgets or author approval"
+  },
+  "audio": {
+    "cluster": "uploader group",
+    "contrasts": "all previous matched k/tau/query cells",
+    "bootstrap_draws": 2000,
+    "seed": 20261227,
+    "no_new_media_access": true
+  },
+  "stop": [
+    "Stop affected model/lane at missing, wrong or overlapping input; preserve completed checkpoints.",
+    "Fail on nonfinite/misaligned score axes, unsupported optimizer convergence, invalid solver witness, or independent mismatch.",
+    "Resume verified same-protocol batches. No replacement outside the locked fit cohort. No unattended formal execution."
+  ],
+  "approval": "pending"
+}

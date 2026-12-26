@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\next007_evaluate.py", line 112, in <module>
+    main(parser.parse_args())
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\next007_evaluate.py", line 23, in main
+    config, status = check_config(args.config, execute=args.execute)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\confirmation_gate.py", line 35, in check_config
+    raise ValueError("Formal evaluation is disabled until an author decision is recorded")
+ValueError: Formal evaluation is disabled until an author decision is recorded
