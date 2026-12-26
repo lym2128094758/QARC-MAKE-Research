@@ -1,0 +1,20 @@
+{
+  "batches": [
+    {
+      "file": "batch-vit-0000-0016.jsonl.gz",
+      "bytes": 3318,
+      "sha256": "c3f892d29bcc2cfe47fc4ecfd4eb1e4328203f9a5b2f21c6976e561d078534b5",
+      "rows": 48
+    },
+    {
+      "file": "batch-rn50-0000-0016.jsonl.gz",
+      "bytes": 4214,
+      "sha256": "67d291994425127172f3ca717ea92278414f85d5cb52e7573af6b137e3a8f23a",
+      "rows": 48
+    }
+  ],
+  "seconds": 1.0208410000050208,
+  "source_sha256": "08c6bfdfe8ce5dfefbc4f542a73e6467d6a82856e4e872c263ced3e7cab05f02",
+  "protocol_sha256": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2",
+  "peak_working_set_bytes": 172711936
+}

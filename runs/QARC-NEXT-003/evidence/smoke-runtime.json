@@ -1,0 +1,21 @@
+{
+  "wall_seconds": 0.5035719999868888,
+  "peak_working_set_bytes": 154218496,
+  "batches": [
+    {
+      "file": "batch-vit-0000-0016.jsonl.gz",
+      "sha256": "fc062b4706ab170100398ae013d401bae829e9f875bc875bc30a4e502f912dfc",
+      "bytes": 5384
+    },
+    {
+      "file": "batch-rn50-0000-0016.jsonl.gz",
+      "sha256": "53203e5b24ef8b1cb43e7b45b01812a9afeeab1e5289adca7c99f580ea56c2fe",
+      "bytes": 5277
+    }
+  ],
+  "models": [
+    "vit",
+    "rn50"
+  ],
+  "images_per_model": 16
+}

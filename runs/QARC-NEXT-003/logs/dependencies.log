@@ -1,0 +1,114 @@
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting transformers==4.57.1
+  Downloading transformers-4.57.1-py3-none-any.whl.metadata (43 kB)
+Collecting sentencepiece==0.2.1
+  Downloading sentencepiece-0.2.1-cp312-cp312-win_amd64.whl.metadata (10 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl.metadata (80 kB)
+Collecting psutil
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting filelock (from transformers==4.57.1)
+  Downloading filelock-4.7.0-py3-none-any.whl.metadata (2.3 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting huggingface-hub<1.0,>=0.34.0 (from transformers==4.57.1)
+  Using cached huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting numpy>=1.17 (from transformers==4.57.1)
+  Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting packaging>=20.0 (from transformers==4.57.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyyaml>=5.1 (from transformers==4.57.1)
+  Downloading pyyaml-6.0.5-cp312-cp312-win_amd64.whl.metadata (2.4 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting regex!=2019.12.17 (from transformers==4.57.1)
+  Downloading regex-2026.12.25-cp312-cp312-win_amd64.whl.metadata (43 kB)
+Collecting requests (from transformers==4.57.1)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==4.57.1)
+  Using cached tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting safetensors>=0.4.3 (from transformers==4.57.1)
+  Using cached safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.27 (from transformers==4.57.1)
+  Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting cycler>=0.10 (from matplotlib)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.69.1-cp312-cp312-win_amd64.whl.metadata (150 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl.metadata (5.2 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pillow>=9 (from matplotlib)
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pyparsing>=3 (from matplotlib)
+  Using cached pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting python-dateutil>=2.7 (from matplotlib)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.1)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting typing-extensions>=3.7.4.3 (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.1)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting colorama (from tqdm>=4.27->transformers==4.57.1)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting charset_normalizer<4,>=2 (from requests->transformers==4.57.1)
+  Downloading charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl.metadata (44 kB)
+Collecting idna<4,>=2.5 (from requests->transformers==4.57.1)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->transformers==4.57.1)
+  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests->transformers==4.57.1)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading transformers-4.57.1-py3-none-any.whl (12.0 MB)
+   ---------------------------------------- 12.0/12.0 MB 7.1 MB/s eta 0:00:00
+Downloading sentencepiece-0.2.1-cp312-cp312-win_amd64.whl (1.1 MB)
+   ---------------------------------------- 1.1/1.1 MB 2.4 MB/s eta 0:00:00
+Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl (9.3 MB)
+   ---------------------------------------- 9.3/9.3 MB 6.4 MB/s eta 0:00:00
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl (234 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp312-cp312-win_amd64.whl (3.0 MB)
+   ---------------------------------------- 3.0/3.0 MB 6.0 MB/s eta 0:00:00
+Using cached huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl (70 kB)
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+   ---------------------------------------- 12.6/12.6 MB 4.1 MB/s eta 0:00:00
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 2.0 MB/s eta 0:00:00
+Using cached pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pyyaml-6.0.5-cp312-cp312-win_amd64.whl (154 kB)
+Downloading regex-2026.12.25-cp312-cp312-win_amd64.whl (286 kB)
+Using cached safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Using cached tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+Downloading filelock-4.7.0-py3-none-any.whl (250 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl (214 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: urllib3, tzdata, typing-extensions, sentencepiece, safetensors, regex, pyyaml, pyparsing, psutil, pillow, packaging, numpy, kiwisolver, idna, fsspec, fonttools, filelock, cycler, colorama, charset_normalizer, certifi, tqdm, requests, python-dateutil, contourpy, matplotlib, huggingface-hub, tokenizers, transformers
+Successfully installed certifi-2026.11.20 charset_normalizer-3.5.3 colorama-0.4.6 contourpy-1.4.0 cycler-0.12.1 filelock-4.7.0 fonttools-4.69.1 fsspec-2026.9.0 huggingface-hub-0.36.2 idna-3.22 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.5.5 packaging-26.4 pillow-13.0.0 psutil-7.2.2 pyparsing-3.3.4 python-dateutil-4.0.0 pyyaml-6.0.5 regex-2026.12.25 requests-2.34.2 safetensors-0.8.0 sentencepiece-0.2.1 tokenizers-0.22.2 tqdm-4.70.2 transformers-4.57.1 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: E:\QARC-Research-Assets\public-rebuild-v1\.venv\Scripts\python.exe -m pip install --upgrade pip

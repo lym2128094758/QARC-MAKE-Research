@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-003\repair.py", line 304, in <module>
+    run(parser.parse_args())
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-003\repair.py", line 243, in run
+    parent = json.loads((args.parent / "inputs.json").read_bytes())
+             ^^^^
+NameError: name 'json' is not defined. Did you forget to import 'json'?

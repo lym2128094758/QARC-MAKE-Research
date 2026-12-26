@@ -1,0 +1,40 @@
+{
+  "task": "QARC-NEXT-003",
+  "scope": "exploratory single-dataset public cohort",
+  "base_commit": "47e5014",
+  "input_receipt": "runs/QARC-NEXT-002/evidence/verification.json",
+  "input_cohort": "all 3000; repeat summaries without six V4 thumbnails",
+  "models": ["vit", "rn50"],
+  "siglip": {"id": "google/siglip-base-patch16-224", "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed", "calibration_seed": 2027, "cross_model_diagnostic": "top-k k=4 all tau, own query and fixed ViT query", "prompt": "This is a photo of {lowercase class name}."},
+  "query": {
+    "primary": "top", "primary_k": 4, "top_k": [4, 1, 2, 8],
+    "controls": ["threshold", "random", "antichain", "shared_ancestor", "shared_descendant"],
+    "control_k": 4, "threshold": 0.5, "threshold_cap": 8, "threshold_rule": ">=",
+    "order": "descending calibrated score then ascending MID",
+    "random_seed": 20261226,
+    "matching": "rank-greedy antichain with maximum-cardinality fallback; best lexicographic rank tuple of strict-descendant or strict-ancestor groups",
+    "empty_and_unmatched": "separate status; excluded from N/D/K"
+  },
+  "budgets": {"epsilon": "0.10", "tau": ["0.15", "0.20", "0.30"], "delta_l0": 1, "delta_l1": ["0.15", "0.30"], "withdrawal_retained_edit_limits": [0, 1]},
+  "arithmetic": "exact binary32 input on a checked integer lattice times 25; exact decimal epsilon/tau; minimized background radius recorded on twice that lattice",
+  "events": "D all inclusive singleton L0 <=1; K joint L0 >1 among D; joint infeasible counted as +infinity in inclusive view and removed from D in finite-only view",
+  "legacy": "same graph and inputs with editable anchors constrained by tau; exact structural comparison",
+  "enumeration": {"minimum_per_model_top_k_tau": 30, "selection": "sha256 ordering, round-robin over distinct joint/singleton legacy/new states", "timeout_seconds": 15},
+  "bootstrap": {"draws": 2000, "seed": 20261227, "cluster": "ImageID", "interval": "percentile paired rate difference; report full and common eligible support"},
+  "baselines": {
+    "population": "all top-4 ViT and RN50 bundle-budget evaluations",
+    "greedy_local": "largest violated implied difference, favor endpoint covering more current conflicts then lower confidence then MID",
+    "confidence_order": "release lowest confidence first until feasible",
+    "projection": "minimize sum of query absolute displacement with same background boxes; verify feasible repair and report resulting edit count independently"
+  },
+  "M5": {
+    "population": "top-4 events in the union of legacy and revised inclusive hidden sets; retain full parent counts",
+    "policy": ["exact minimum", "lowest confidence", "highest violation", "random"],
+    "random_repeats": 50,
+    "random_seed": 20261226,
+    "tie": "preserve base withdrawal policy, then fewest retained edits, least displayed L1, stable MID",
+    "metrics": "count, verified feasibility, edited/withdrawn MIDs, remaining annotated coverage; classification metrics conditional on implemented tie and common known labels"
+  },
+  "execution": {"smoke_images": 16, "batch_images": 64, "wall_limit_seconds_per_run": 7200, "projection_lp_limit_seconds": 2, "resume": "atomic batch checkpoints with protocol and input hash verification"},
+  "confirmation": "pending author signoff; no second-domain or M6 run"
+}

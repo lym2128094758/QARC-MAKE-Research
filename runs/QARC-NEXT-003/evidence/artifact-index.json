@@ -1,0 +1,59 @@
+{
+  "data_root": "E:\\QARC-Research-Assets\\QARC-NEXT-003",
+  "protocol_sha256": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2",
+  "lattice_scale": 27487790694400,
+  "raw_checkpoint_groups": {
+    "smoke": {
+      "checkpoints": 2,
+      "compressed_bytes": 10661,
+      "full_receipt": "smoke-runtime.json"
+    },
+    "full": {
+      "checkpoints": 94,
+      "compressed_bytes": 1892332,
+      "full_receipt": "full-runtime.json"
+    },
+    "siglip-checks": {
+      "checkpoints": 47,
+      "compressed_bytes": 275126,
+      "full_receipt": "siglip-checks-runtime.json"
+    },
+    "repair-smoke": {
+      "checkpoints": 2,
+      "compressed_bytes": 7532,
+      "full_receipt": "repair-smoke-runtime.json"
+    },
+    "repair-full": {
+      "checkpoints": 94,
+      "compressed_bytes": 1157782,
+      "full_receipt": "repair-full-runtime.json"
+    }
+  },
+  "model_score_artifacts": {
+    "smoke": {
+      "file": "siglip-smoke/scores.npz",
+      "bytes": 248238,
+      "sha256": "b7ac4c5f5dac5460cac1a741e08e1e06c4001e644b5e5db808f019b01ac66652"
+    },
+    "full": {
+      "file": "siglip-full/scores.npz",
+      "bytes": 29136342,
+      "sha256": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757"
+    }
+  },
+  "top4_csv_rows": 36000,
+  "top4_csv_sha256": "691f0ed126954b1c7eb241762262f4170e0c6734ae7493110b55a37dc6514fc2",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scripts_sha256": {
+    "diagnose.py": "48e6a526cf8fe6889233dc644710e48e1cbe380c5f574667ada2df1f5d9ee10f",
+    "export_evidence.py": "285f98568516d8d878ea084084816ec93a2bfb46e78c80dc9bdd14c288bbd2ad",
+    "plot.py": "b73608ec00287f1541a53a9f876f8eef9b52bfc83bf57b9c00423e62a3541d08",
+    "repair.py": "08c6bfdfe8ce5dfefbc4f542a73e6467d6a82856e4e872c263ced3e7cab05f02",
+    "siglip.py": "ebd82808f136c4f002fce8f5c6651d88195290322afe054460c766345a8faf4a",
+    "summarize.py": "4c50183a83d2ce092f10e9687dc03ddacb436bf754a27cbf3bc13bea6e71f17a",
+    "verify_saved.py": "9325c5ba9cc7fcc59b8f0846bc5b93448dc70fb248e89ade29e254b31335c9a8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "projection": 18000,
+    "greedy": 18000,
+    "confidence": 18000,
+    "withdrawal_delta0": 30104,
+    "withdrawal_delta1": 30104
+  },
+  "failures": [],
+  "elapsed_seconds": 5.145485100001679
+}

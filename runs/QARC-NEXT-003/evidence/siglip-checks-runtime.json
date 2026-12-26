@@ -1,0 +1,245 @@
+{
+  "wall_seconds": 2.857477600002312,
+  "peak_working_set_bytes": 165625856,
+  "batches": [
+    {
+      "file": "batch-siglip-0000-0064.jsonl.gz",
+      "sha256": "e546e0db19393ff6086b006cf569d9d51124c7a8fe34f608c047fa029ac41dac",
+      "bytes": 5897
+    },
+    {
+      "file": "batch-siglip-0064-0128.jsonl.gz",
+      "sha256": "ac43ec71787a65ea6688d00deedd90949e1c4b1651f6a3442efe347e849c9eed",
+      "bytes": 5789
+    },
+    {
+      "file": "batch-siglip-0128-0192.jsonl.gz",
+      "sha256": "1efdd2217ccd3f8a759133163a8c6e3a1c14494ba2b95d59a867061dac3884b1",
+      "bytes": 5724
+    },
+    {
+      "file": "batch-siglip-0192-0256.jsonl.gz",
+      "sha256": "4b67ef50ea37543028fccd6db393987d416f8401c8eb25c9614dc53d5680dbf6",
+      "bytes": 5986
+    },
+    {
+      "file": "batch-siglip-0256-0320.jsonl.gz",
+      "sha256": "805d6abe3f294c3634770d49f3e088884a453c7b54333ba23149f5c01a68e8f7",
+      "bytes": 6010
+    },
+    {
+      "file": "batch-siglip-0320-0384.jsonl.gz",
+      "sha256": "90d79d141df5fc8c176cbd7e0098901e534ff38bbbf0cf3f819350d2b215a697",
+      "bytes": 5897
+    },
+    {
+      "file": "batch-siglip-0384-0448.jsonl.gz",
+      "sha256": "931e5e8ed78de07ff35bc8d616ace036e18a2964a8506cbd0e8aebdfd0eaf264",
+      "bytes": 5740
+    },
+    {
+      "file": "batch-siglip-0448-0512.jsonl.gz",
+      "sha256": "c61041c0a702faf126b855a4a543e2f2c1f340d17d67ca7095ad36166ecbc2c8",
+      "bytes": 5981
+    },
+    {
+      "file": "batch-siglip-0512-0576.jsonl.gz",
+      "sha256": "16c6dfd6c57345de6b8d46b16c3f4822e234104334feaf2ec7e8366c57c09092",
+      "bytes": 5943
+    },
+    {
+      "file": "batch-siglip-0576-0640.jsonl.gz",
+      "sha256": "81b9fbc98db6dc6b63a37c49a6748065e30275dce9032fc95f1fb1e1468445dc",
+      "bytes": 5980
+    },
+    {
+      "file": "batch-siglip-0640-0704.jsonl.gz",
+      "sha256": "9da525ae436d059eaa9a10a96b9cfbcbdd5434f4ac3506f17b3a72895fcc8714",
+      "bytes": 5821
+    },
+    {
+      "file": "batch-siglip-0704-0768.jsonl.gz",
+      "sha256": "7f391f42f93951e4e8a123e791b4774f9c1eda0bf82d65a5c8d2dad9659e8fbe",
+      "bytes": 5917
+    },
+    {
+      "file": "batch-siglip-0768-0832.jsonl.gz",
+      "sha256": "b466efed320721d8005b1038cdee605ddc39726b2af5808879e4172adee22927",
+      "bytes": 5971
+    },
+    {
+      "file": "batch-siglip-0832-0896.jsonl.gz",
+      "sha256": "a54528bbb429780ac62ae1457aa4c3c4730ae6782462694a8b0c299224cba40f",
+      "bytes": 5708
+    },
+    {
+      "file": "batch-siglip-0896-0960.jsonl.gz",
+      "sha256": "0f821f4f55dc6480f1bdc9033915e0e588935df5b2a76a65cea0bb91a9ac5c2c",
+      "bytes": 5812
+    },
+    {
+      "file": "batch-siglip-0960-1024.jsonl.gz",
+      "sha256": "e04fdff9974d06fb86907266faa5bd547d15747085500466b1bedc42a8285b29",
+      "bytes": 6003
+    },
+    {
+      "file": "batch-siglip-1024-1088.jsonl.gz",
+      "sha256": "dc3f2f454928c01240af7a3c7544738b6aa9fed1477a87c16265c48e125d2a0f",
+      "bytes": 5985
+    },
+    {
+      "file": "batch-siglip-1088-1152.jsonl.gz",
+      "sha256": "ce0952dbf15f4f3d3d11d7c57621414b420e7b57e8f98d2fc67e305615103636",
+      "bytes": 5868
+    },
+    {
+      "file": "batch-siglip-1152-1216.jsonl.gz",
+      "sha256": "8576c1a033acab2eefcf1ae39a76e666e5989bf554c7b2566bc4b200759d9f61",
+      "bytes": 5802
+    },
+    {
+      "file": "batch-siglip-1216-1280.jsonl.gz",
+      "sha256": "742eb02b8c1ed4cc222f6c426ca0787b74173c269957d11c955136ad6a0aa66f",
+      "bytes": 5472
+    },
+    {
+      "file": "batch-siglip-1280-1344.jsonl.gz",
+      "sha256": "da311325067ebb4e7f99722b281f25f7e80b5838ed70682e425b47f441040be2",
+      "bytes": 5905
+    },
+    {
+      "file": "batch-siglip-1344-1408.jsonl.gz",
+      "sha256": "9eaa1dfec52b75cb5fc5fd11a101d1c5d2c724f0b58c23b3c34114daee33f15b",
+      "bytes": 5995
+    },
+    {
+      "file": "batch-siglip-1408-1472.jsonl.gz",
+      "sha256": "5dc622d61b367552a5aba7ae51a010be9ef54bce9a8894244050fce8e47e4c92",
+      "bytes": 5813
+    },
+    {
+      "file": "batch-siglip-1472-1536.jsonl.gz",
+      "sha256": "47a3bab2ced958beaba2d43c0402a3e471e7a9d5b2d192557920aee60c288ba1",
+      "bytes": 5990
+    },
+    {
+      "file": "batch-siglip-1536-1600.jsonl.gz",
+      "sha256": "0e75cfc30587d4d11c913d29c23b732fe6d04e382f8995e4c523373ea6def0bd",
+      "bytes": 5775
+    },
+    {
+      "file": "batch-siglip-1600-1664.jsonl.gz",
+      "sha256": "0542d44923b9564e4f1e7260000eabe6ba7ffe9b93e0b9faaff72df595d8fb0b",
+      "bytes": 5850
+    },
+    {
+      "file": "batch-siglip-1664-1728.jsonl.gz",
+      "sha256": "91f1c82cc193a8502e60728f723286f0b0fb0e38c4b1003eea489742ec0b5330",
+      "bytes": 5952
+    },
+    {
+      "file": "batch-siglip-1728-1792.jsonl.gz",
+      "sha256": "6a4947fdb470d178461851db0d985c823f232481fd8ba3ac12d8d9e907d22727",
+      "bytes": 5962
+    },
+    {
+      "file": "batch-siglip-1792-1856.jsonl.gz",
+      "sha256": "dcdaf488fee7697214ddb41e229d474fe9994e1186f2f6fc4b980678cee88358",
+      "bytes": 6023
+    },
+    {
+      "file": "batch-siglip-1856-1920.jsonl.gz",
+      "sha256": "aefae9615b321dad23b0aaad5399cd912851ee4d618580e5fd6d63dc0cd163db",
+      "bytes": 5631
+    },
+    {
+      "file": "batch-siglip-1920-1984.jsonl.gz",
+      "sha256": "a5489b4892eb7ce6ba78553dbf4bd69990fe5fc13f3727f3a12e2a137af173f5",
+      "bytes": 5993
+    },
+    {
+      "file": "batch-siglip-1984-2048.jsonl.gz",
+      "sha256": "19d7e2691799cce79ac25e4d4b8bd3761ffbbecfe99bf73ac09131bd7d7b1bc6",
+      "bytes": 5939
+    },
+    {
+      "file": "batch-siglip-2048-2112.jsonl.gz",
+      "sha256": "56cd2c7e8fcaba05fb94e31d70a5330686259affe762c4161d45e413b76416ff",
+      "bytes": 5926
+    },
+    {
+      "file": "batch-siglip-2112-2176.jsonl.gz",
+      "sha256": "d593d5544eee89d510c5987680b2cf4f34f05546f12467969fcbf5673b2ae43e",
+      "bytes": 5871
+    },
+    {
+      "file": "batch-siglip-2176-2240.jsonl.gz",
+      "sha256": "76c54cd8e5411b7915019986628415bdb5f0ce510367e293d9123efb7cca4fa5",
+      "bytes": 6141
+    },
+    {
+      "file": "batch-siglip-2240-2304.jsonl.gz",
+      "sha256": "9d817226e10ef64c96eb8ec245d8383fffaeb700bb97bb0754639036411e9ee1",
+      "bytes": 5725
+    },
+    {
+      "file": "batch-siglip-2304-2368.jsonl.gz",
+      "sha256": "e37ec22c39acec1d6a75bc266d33442249c3e76e048ca36eef6f97638266e9b3",
+      "bytes": 5973
+    },
+    {
+      "file": "batch-siglip-2368-2432.jsonl.gz",
+      "sha256": "63a62025e2c84fa7c02635ff0678bfc345595aeb2abb8c0cdca19c2a12d0ad55",
+      "bytes": 5778
+    },
+    {
+      "file": "batch-siglip-2432-2496.jsonl.gz",
+      "sha256": "9e3fec454b2e0bbb62281891a1eb3cf9817894495dab15d1f030e7ba4ddc0af4",
+      "bytes": 5677
+    },
+    {
+      "file": "batch-siglip-2496-2560.jsonl.gz",
+      "sha256": "2eb5d2df5f901fd454d9b7a7dcba7bfc79f029b3b743cf4d041d6e74b73c138e",
+      "bytes": 5884
+    },
+    {
+      "file": "batch-siglip-2560-2624.jsonl.gz",
+      "sha256": "a77b67254745bc16c06c70668d2de9d2bd9b910e132a25505c0b3b1b0f530045",
+      "bytes": 5778
+    },
+    {
+      "file": "batch-siglip-2624-2688.jsonl.gz",
+      "sha256": "fafce540ca3470edca86fd0fb52b6c0cabf08e93fdf761b46a6ceb66d4f1a02b",
+      "bytes": 5873
+    },
+    {
+      "file": "batch-siglip-2688-2752.jsonl.gz",
+      "sha256": "c31379364c55d160ea3bc0c5e48ceaacd97507e4ff10d5914d9ffdfddd795d8a",
+      "bytes": 5897
+    },
+    {
+      "file": "batch-siglip-2752-2816.jsonl.gz",
+      "sha256": "8b2f96443b97792d1e036e46f151dde42662dea8aebc2bfe4367dc191dd43ffd",
+      "bytes": 5782
+    },
+    {
+      "file": "batch-siglip-2816-2880.jsonl.gz",
+      "sha256": "c8e502c5ea26eee226ffb51a13226236ae9bb946b2caa95436020870bb87958f",
+      "bytes": 5713
+    },
+    {
+      "file": "batch-siglip-2880-2944.jsonl.gz",
+      "sha256": "cbef64bcacd6cd29ebf7103f305c14392c62ba933b37dd77561de88014ef1c1a",
+      "bytes": 5999
+    },
+    {
+      "file": "batch-siglip-2944-3000.jsonl.gz",
+      "sha256": "a105f877b0f7c066c96717f644e02b9947ff2c1ada57c8115054a7fbc61af43d",
+      "bytes": 4975
+    }
+  ],
+  "models": [
+    "siglip"
+  ],
+  "images_per_model": 3000
+}

@@ -1,0 +1,2 @@
+repair batch-vit-0000-0016.jsonl.gz 48 rows; wall 0.5s
+repair batch-rn50-0000-0016.jsonl.gz 48 rows; wall 1.0s

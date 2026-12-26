@@ -1,0 +1,28 @@
+{
+  "state": "draft_requires_author_signoff",
+  "approval": null,
+  "exploratory_evidence": "protocol.json",
+  "data": {
+    "primary_candidate": "Open Images V4 validation; public-rebuild-v1 3000 or separately approved holdout",
+    "confirmatory_split_and_sha256": null,
+    "six_v4_thumbnail_policy": null,
+    "independent_domain": null,
+    "independent_domain_candidates": ["authorized MIMIC-CXR-JPG v2.1.0 with patient split and reviewed clinical subtype DAG", "other independently sourced multi-label hierarchy with audited label semantics"],
+    "independent_domain_required_evidence": ["dataset/version and permission", "split/sample seed and artifact hashes", "image/class overlap", "known-label coverage", "nodes, edges, roots, components, cycle and multiple-parent checks", "independent stable label mapping"],
+    "if_no_independent_domain": "single-dataset scope subject to author approval"
+  },
+  "models": {
+    "primary_candidate": "OpenAI CLIP ViT-B/32",
+    "architecture_control": "OpenAI CLIP RN50",
+    "different_family_candidate": "google/siglip-base-patch16-224@7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "supervised_multilabel_model": null,
+    "supervised_candidate_blocker": "ML-Decoder Open Images official endpoint returned HTTP 403; 9605-output idx_to_class-to-MID join needs checkpoint and disambiguation audit"
+  },
+  "query": {"primary_candidate": "top-k", "k_primary_candidate": 4, "k_sensitivity": [1, 2, 8], "controls": ["threshold", "random", "antichain", "shared_ancestor", "shared_descendant"], "tie": "descending score then ascending MID", "random_seed": 20261226},
+  "budgets": {"epsilon_candidate": "0.10", "tau_candidates": ["0.15", "0.20", "0.30"], "l0_delta_candidate": 1, "l1_delta_candidates": ["0.15", "0.30"], "infeasible_inclusion_primary": null},
+  "withdrawal": {"primary_retained_edit_budget": null, "reported_sensitivities": [0, 1], "selection_population": null, "candidate_tie": ["fewest withdrawals", "fewest retained edits", "least displayed L1", "ascending MID"], "random_draws_per_bundle": 50, "metric_common_mask_and_minimum_coverage": null},
+  "calibration": {"primary_candidate": "five-fold clean-only scalar fit per model, seed 2027", "controls_to_lock": ["uncalibrated cosine with a bounded solver contract", "global sigmoid", "cross-fitted standardization and sigmoid", "held-out temperature or Platt calibration using known labels"], "cross_model_scale_and_common_D_inference_to_lock": true},
+  "statistics": {"primary_candidate": "K/D for corrected L0", "units": ["image", "unique image-query bundle", "bundle-budget evaluation", "event"], "descriptive_interval": "Wilson 95%", "paired_interval_candidate": "2000 bootstrap draws clustered on original image or patient group; seed 20261227", "multiplicity_plan": null, "precision_scope": "secondary descriptive, with label coverage"},
+  "degradation": {"M6_status": "awaiting separately signed protocol", "controls_to_lock": ["JPEG encoder and quality / subsampling", "fixed-clean and own-query", "noise/blur exploratory controls", "actual multimedia claims only with an independent appropriate task"]},
+  "release_gates": ["author signoff", "clean-room input and dependency hash verification", "exact checks and certificate audit", "statistics and figure audit", "claim-to-evidence linkage", "manuscript consistency"]
+}

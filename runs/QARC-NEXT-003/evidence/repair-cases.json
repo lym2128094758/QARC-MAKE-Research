@@ -1,0 +1,2488 @@
+{
+  "vit/0/infeasible": {
+    "id": "00141571d986d241",
+    "i": 0,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      579,
+      173,
+      191,
+      375
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": null,
+    "edits": [],
+    "legacy": null,
+    "legacy_edits": [],
+    "single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "legacy_single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "a2": 12255492177920,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 18,
+    "greedy": {
+      "status": "infeasible",
+      "us": 4
+    },
+    "confidence": {
+      "status": "infeasible",
+      "us": 2
+    },
+    "projection": {
+      "status": "infeasible",
+      "decision": [
+        "infeasible",
+        "infeasible"
+      ],
+      "us": 76
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/0l3ms",
+      "/m/02lbcq",
+      "/m/02w3_ws",
+      "/m/076lb9"
+    ]
+  },
+  "vit/1/M5_event": {
+    "id": "00b585e025287555",
+    "i": 8,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      79,
+      479,
+      206,
+      124
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": 2,
+    "edits": [
+      79,
+      124
+    ],
+    "legacy": 2,
+    "legacy_edits": [
+      79,
+      124
+    ],
+    "single": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "legacy_single": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "a2": 16945251614720,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 86,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        79,
+        124
+      ],
+      "removed": [],
+      "disp": 3782750044160,
+      "displayed": [
+        25073662033920,
+        21018998865920,
+        24523790745600,
+        25377338163200
+      ],
+      "released": [
+        79,
+        124
+      ],
+      "us": 111
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        79,
+        124,
+        206,
+        479
+      ],
+      "removed": [],
+      "disp": 6443073863680,
+      "displayed": [
+        25073662033920,
+        21018998865920,
+        25073662033920,
+        27487790694400
+      ],
+      "released": [
+        79,
+        124,
+        206,
+        479
+      ],
+      "us": 61
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        79,
+        124
+      ],
+      "removed": [],
+      "disp": 3782750044160,
+      "displayed": [
+        25073662033920,
+        21018998865920,
+        24523790745600,
+        25377338163200
+      ],
+      "lower": 3782750044160,
+      "upper": 3782750044160,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          79,
+          1
+        ],
+        [
+          "signed_minus",
+          124,
+          1
+        ]
+      ],
+      "us": 1632
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            79,
+            124
+          ],
+          "disp": 0,
+          "displayed": [
+            24523790745600,
+            25377338163200
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            79,
+            124,
+            206,
+            479
+          ],
+          "disp": 0,
+          "displayed": []
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            79,
+            124
+          ],
+          "disp": 0,
+          "displayed": [
+            24523790745600,
+            25377338163200
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              79,
+              124,
+              206,
+              479
+            ],
+            "disp": 0,
+            "displayed": []
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 543
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            79
+          ],
+          "removed": [
+            124
+          ],
+          "disp": 807682375680,
+          "displayed": [
+            25073662033920,
+            24523790745600,
+            25377338163200
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            79
+          ],
+          "removed": [
+            124
+          ],
+          "disp": 807682375680,
+          "displayed": [
+            25073662033920,
+            24523790745600,
+            25377338163200
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            79
+          ],
+          "removed": [
+            124
+          ],
+          "disp": 807682375680,
+          "displayed": [
+            25073662033920,
+            24523790745600,
+            25377338163200
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              79
+            ],
+            "removed": [
+              124
+            ],
+            "disp": 807682375680,
+            "displayed": [
+              25073662033920,
+              24523790745600,
+              25377338163200
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1274
+      }
+    },
+    "query_mid": [
+      "/m/01j51",
+      "/m/0cyfs",
+      "/m/02zt3",
+      "/m/02068x"
+    ]
+  },
+  "vit/1/infeasible": {
+    "id": "0133f1385b13e8bf",
+    "i": 14,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      437,
+      349,
+      295,
+      560
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": null,
+    "edits": [],
+    "legacy": null,
+    "legacy_edits": [],
+    "single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "legacy_single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "a2": 11283617218560,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 8,
+    "greedy": {
+      "status": "infeasible",
+      "us": 0
+    },
+    "confidence": {
+      "status": "infeasible",
+      "us": 0
+    },
+    "projection": {
+      "status": "infeasible",
+      "decision": [
+        "infeasible",
+        "infeasible"
+      ],
+      "us": 20
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/09ld4",
+      "/m/06bt6",
+      "/m/04m9y",
+      "/m/0jbk"
+    ]
+  },
+  "vit/0/M5_event": {
+    "id": "01b9021aa05e6e46",
+    "i": 20,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      284,
+      165,
+      324,
+      139
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": 3,
+    "edits": [
+      139,
+      284,
+      324
+    ],
+    "legacy": 3,
+    "legacy_edits": [
+      139,
+      284,
+      324
+    ],
+    "single": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "legacy_single": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "a2": 13148639723520,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 101,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        139,
+        284,
+        324
+      ],
+      "removed": [],
+      "disp": 7335074201600,
+      "displayed": [
+        21304429772800,
+        25728647168000,
+        23346541363200,
+        23131888025600
+      ],
+      "released": [
+        139,
+        284,
+        324
+      ],
+      "us": 61
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        139,
+        165,
+        284,
+        324
+      ],
+      "removed": [],
+      "disp": 9094217728000,
+      "displayed": [
+        21304429772800,
+        27487790694400,
+        23346541363200,
+        23131888025600
+      ],
+      "released": [
+        139,
+        165,
+        284,
+        324
+      ],
+      "us": 49
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        139,
+        284,
+        324
+      ],
+      "removed": [],
+      "disp": 7335074201600,
+      "displayed": [
+        21304429772800,
+        25728647168000,
+        23346541363200,
+        23131888025600
+      ],
+      "lower": 7335074201600,
+      "upper": 7335074201600,
+      "decision": [
+        "over",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          139,
+          1
+        ],
+        [
+          "signed_minus",
+          284,
+          1
+        ],
+        [
+          "signed_minus",
+          324,
+          1
+        ]
+      ],
+      "us": 1266
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            139,
+            284,
+            324
+          ],
+          "disp": 0,
+          "displayed": [
+            25728647168000
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            139,
+            165,
+            284,
+            324
+          ],
+          "disp": 0,
+          "displayed": []
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            139,
+            284,
+            324
+          ],
+          "disp": 0,
+          "displayed": [
+            25728647168000
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              139,
+              165,
+              284,
+              324
+            ],
+            "disp": 0,
+            "displayed": []
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 489
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            284
+          ],
+          "removed": [
+            139,
+            324
+          ],
+          "disp": 2437262540800,
+          "displayed": [
+            25728647168000,
+            23346541363200
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            284
+          ],
+          "removed": [
+            139,
+            324
+          ],
+          "disp": 2437262540800,
+          "displayed": [
+            25728647168000,
+            23346541363200
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            284
+          ],
+          "removed": [
+            139,
+            324
+          ],
+          "disp": 2437262540800,
+          "displayed": [
+            25728647168000,
+            23346541363200
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              324
+            ],
+            "removed": [
+              139,
+              165,
+              284
+            ],
+            "disp": 2451151257600,
+            "displayed": [
+              23131888025600
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1186
+      }
+    },
+    "query_mid": [
+      "/m/04ctx",
+      "/m/02gzp",
+      "/m/058qzx",
+      "/m/0268lbt"
+    ]
+  },
+  "vit/2/M5_event": {
+    "id": "103a14e073bd3482",
+    "i": 204,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      489,
+      36,
+      114,
+      102
+    ],
+    "status": "evaluated",
+    "t": 2,
+    "l0": 2,
+    "edits": [
+      114,
+      489
+    ],
+    "legacy": 2,
+    "legacy_edits": [
+      114,
+      489
+    ],
+    "single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "legacy_single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "a2": 19581761617920,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 82,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        114,
+        489
+      ],
+      "removed": [],
+      "disp": 1783305338880,
+      "displayed": [
+        24693389721600,
+        22735898214400,
+        23850382786560,
+        23850382786560
+      ],
+      "released": [
+        114,
+        489
+      ],
+      "us": 56
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        36,
+        102,
+        114,
+        489
+      ],
+      "removed": [],
+      "disp": 9329598791680,
+      "displayed": [
+        27487790694400,
+        27487790694400,
+        23850382786560,
+        23850382786560
+      ],
+      "released": [
+        36,
+        102,
+        114,
+        489
+      ],
+      "us": 47
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        114,
+        489
+      ],
+      "removed": [],
+      "disp": 1783305338880,
+      "displayed": [
+        24693389721600,
+        22735898214400,
+        23850382786560,
+        23850382786560
+      ],
+      "lower": 1783305338880,
+      "upper": 1783305338880,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          114,
+          1
+        ],
+        [
+          "signed_minus",
+          489,
+          1
+        ]
+      ],
+      "us": 1212
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            114,
+            489
+          ],
+          "disp": 0,
+          "displayed": [
+            24693389721600,
+            22735898214400
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            36,
+            102,
+            114,
+            489
+          ],
+          "disp": 0,
+          "displayed": []
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            114,
+            489
+          ],
+          "disp": 0,
+          "displayed": [
+            24693389721600,
+            22735898214400
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              102,
+              114,
+              489
+            ],
+            "disp": 0,
+            "displayed": [
+              24693389721600
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 653
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            114
+          ],
+          "removed": [
+            489
+          ],
+          "disp": 238761738240,
+          "displayed": [
+            24693389721600,
+            22735898214400,
+            23850382786560
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            489
+          ],
+          "removed": [
+            102,
+            114
+          ],
+          "disp": 1544543600640,
+          "displayed": [
+            24693389721600,
+            23850382786560
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            114
+          ],
+          "removed": [
+            489
+          ],
+          "disp": 238761738240,
+          "displayed": [
+            24693389721600,
+            22735898214400,
+            23850382786560
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              114
+            ],
+            "removed": [
+              489
+            ],
+            "disp": 238761738240,
+            "displayed": [
+              24693389721600,
+              22735898214400,
+              23850382786560
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1516
+      }
+    },
+    "query_mid": [
+      "/m/0dbzx",
+      "/m/018p4k",
+      "/m/01xq0k1",
+      "/m/01prls"
+    ]
+  },
+  "vit/1/L1_edits_exceed_L0": {
+    "id": "462763091a23ce49",
+    "i": 867,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      562,
+      488,
+      21,
+      425
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": 1,
+    "edits": [
+      21
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      21
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 131,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        21
+      ],
+      "removed": [],
+      "disp": 6563505766400,
+      "displayed": [
+        27487790694400,
+        20365434880000,
+        24941787545600,
+        26533709414400
+      ],
+      "released": [
+        21
+      ],
+      "us": 58
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        21,
+        425
+      ],
+      "removed": [],
+      "disp": 13685861580800,
+      "displayed": [
+        27487790694400,
+        27487790694400,
+        24941787545600,
+        26533709414400
+      ],
+      "released": [
+        21,
+        425
+      ],
+      "us": 119
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        21,
+        562
+      ],
+      "removed": [],
+      "disp": 2860645416960,
+      "displayed": [
+        22193008476160,
+        20365434880000,
+        24941787545600,
+        24941787545600
+      ],
+      "lower": 2860645416960,
+      "upper": 2860645416960,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          21,
+          562,
+          1
+        ],
+        [
+          "plus",
+          21,
+          1
+        ],
+        [
+          "signed_minus",
+          562,
+          1
+        ]
+      ],
+      "us": 1139
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/0jly1",
+      "/m/0dbvp",
+      "/m/015p6",
+      "/m/09ddx"
+    ]
+  },
+  "vit/2/L1_edits_exceed_L0": {
+    "id": "462763091a23ce49",
+    "i": 867,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      562,
+      488,
+      21,
+      425
+    ],
+    "status": "evaluated",
+    "t": 2,
+    "l0": 1,
+    "edits": [
+      21
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      21
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 86,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        21
+      ],
+      "removed": [],
+      "disp": 6563505766400,
+      "displayed": [
+        27487790694400,
+        20365434880000,
+        24941787545600,
+        26533709414400
+      ],
+      "released": [
+        21
+      ],
+      "us": 56
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        21,
+        425
+      ],
+      "removed": [],
+      "disp": 13685861580800,
+      "displayed": [
+        27487790694400,
+        27487790694400,
+        24941787545600,
+        26533709414400
+      ],
+      "released": [
+        21,
+        425
+      ],
+      "us": 45
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        21,
+        562
+      ],
+      "removed": [],
+      "disp": 2860645416960,
+      "displayed": [
+        22193008476160,
+        20365434880000,
+        24941787545600,
+        24941787545600
+      ],
+      "lower": 2860645416960,
+      "upper": 2860645416960,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          21,
+          562,
+          1
+        ],
+        [
+          "plus",
+          21,
+          1
+        ],
+        [
+          "signed_minus",
+          562,
+          1
+        ]
+      ],
+      "us": 1106
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/0jly1",
+      "/m/0dbvp",
+      "/m/015p6",
+      "/m/09ddx"
+    ]
+  },
+  "vit/0/L1_edits_exceed_L0": {
+    "id": "bb423386ba5dedb2",
+    "i": 2188,
+    "model": "vit",
+    "family": "top",
+    "k": 4,
+    "q": [
+      593,
+      570,
+      403,
+      102
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": 1,
+    "edits": [
+      102
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      102
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 101,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        102
+      ],
+      "removed": [],
+      "disp": 3404845219840,
+      "displayed": [
+        24736646103040,
+        21987867033600,
+        24231116800000,
+        24312933580800
+      ],
+      "released": [
+        102
+      ],
+      "us": 53
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        102
+      ],
+      "removed": [],
+      "disp": 3404845219840,
+      "displayed": [
+        24736646103040,
+        21987867033600,
+        24231116800000,
+        24312933580800
+      ],
+      "released": [
+        102
+      ],
+      "us": 41
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        102,
+        593
+      ],
+      "removed": [],
+      "disp": 232353628160,
+      "displayed": [
+        21482337730560,
+        21987867033600,
+        24231116800000,
+        24231116800000
+      ],
+      "lower": 232353628160,
+      "upper": 232353628160,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          102,
+          593,
+          1
+        ],
+        [
+          "plus",
+          102,
+          1
+        ],
+        [
+          "signed_minus",
+          593,
+          1
+        ]
+      ],
+      "us": 1104
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/0pg52",
+      "/m/0k4j",
+      "/m/07yv9",
+      "/m/01prls"
+    ]
+  },
+  "rn50/0/infeasible": {
+    "id": "0035c28612c035fd",
+    "i": 2,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      292,
+      192,
+      19,
+      410
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": null,
+    "edits": [],
+    "legacy": null,
+    "legacy_edits": [],
+    "single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "legacy_single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "a2": 10638927298560,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 11,
+    "greedy": {
+      "status": "infeasible",
+      "us": 4
+    },
+    "confidence": {
+      "status": "infeasible",
+      "us": 1
+    },
+    "projection": {
+      "status": "infeasible",
+      "decision": [
+        "infeasible",
+        "infeasible"
+      ],
+      "us": 50
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/04kkgm",
+      "/m/02wbm",
+      "/m/01_5g",
+      "/m/084rd"
+    ]
+  },
+  "rn50/0/M5_event": {
+    "id": "00846fb55a143fbe",
+    "i": 6,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      161,
+      474,
+      556,
+      184
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": 2,
+    "edits": [
+      161,
+      556
+    ],
+    "legacy": 2,
+    "legacy_edits": [
+      161,
+      556
+    ],
+    "single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "legacy_single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "a2": 14704929669120,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 98,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        161,
+        556
+      ],
+      "removed": [],
+      "disp": 5344341196800,
+      "displayed": [
+        19163145830400,
+        19986109235200,
+        20840148172800,
+        17485878067200
+      ],
+      "released": [
+        161,
+        556
+      ],
+      "us": 63
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        161,
+        184,
+        474,
+        556
+      ],
+      "removed": [],
+      "disp": 9568555991040,
+      "displayed": [
+        19163145830400,
+        21265236131840,
+        23785236070400,
+        17485878067200
+      ],
+      "released": [
+        161,
+        184,
+        474,
+        556
+      ],
+      "us": 49
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        161,
+        556
+      ],
+      "removed": [],
+      "disp": 5344341196800,
+      "displayed": [
+        19163145830400,
+        19986109235200,
+        20840148172800,
+        17485878067200
+      ],
+      "lower": 5344341196800,
+      "upper": 5344341196800,
+      "decision": [
+        "over",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          161,
+          1
+        ],
+        [
+          "signed_minus",
+          556,
+          1
+        ]
+      ],
+      "us": 1411
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            556
+          ],
+          "disp": 0,
+          "displayed": [
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            184,
+            474,
+            556
+          ],
+          "disp": 0,
+          "displayed": []
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            556
+          ],
+          "disp": 0,
+          "displayed": [
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              161,
+              556
+            ],
+            "disp": 0,
+            "displayed": [
+              19986109235200,
+              20840148172800
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 511
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            556
+          ],
+          "disp": 2115044966400,
+          "displayed": [
+            19163145830400,
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            184,
+            556
+          ],
+          "disp": 2115044966400,
+          "displayed": [
+            19163145830400,
+            20840148172800
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            556
+          ],
+          "disp": 2115044966400,
+          "displayed": [
+            19163145830400,
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              161
+            ],
+            "removed": [
+              556
+            ],
+            "disp": 2115044966400,
+            "displayed": [
+              19163145830400,
+              19986109235200,
+              20840148172800
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1171
+      }
+    },
+    "query_mid": [
+      "/m/02f9f_",
+      "/m/0ct4f",
+      "/m/0hnnb",
+      "/m/02rgn06"
+    ]
+  },
+  "rn50/1/M5_event": {
+    "id": "00846fb55a143fbe",
+    "i": 6,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      161,
+      474,
+      556,
+      184
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": 2,
+    "edits": [
+      161,
+      556
+    ],
+    "legacy": 2,
+    "legacy_edits": [
+      161,
+      556
+    ],
+    "single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "legacy_single": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "a2": 14704929669120,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 83,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        161,
+        556
+      ],
+      "removed": [],
+      "disp": 2595562127360,
+      "displayed": [
+        20537535365120,
+        19986109235200,
+        20840148172800,
+        18860267601920
+      ],
+      "released": [
+        161,
+        556
+      ],
+      "us": 132
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        161,
+        184,
+        474,
+        556
+      ],
+      "removed": [],
+      "disp": 9568555991040,
+      "displayed": [
+        20537535365120,
+        22639625666560,
+        25159625605120,
+        18860267601920
+      ],
+      "released": [
+        161,
+        184,
+        474,
+        556
+      ],
+      "us": 57
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        161,
+        556
+      ],
+      "removed": [],
+      "disp": 2595562127360,
+      "displayed": [
+        20537535365120,
+        19986109235200,
+        20840148172800,
+        18860267601920
+      ],
+      "lower": 2595562127360,
+      "upper": 2595562127360,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          161,
+          1
+        ],
+        [
+          "signed_minus",
+          556,
+          1
+        ]
+      ],
+      "us": 1731
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            556
+          ],
+          "disp": 0,
+          "displayed": [
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            184,
+            474,
+            556
+          ],
+          "disp": 0,
+          "displayed": []
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            161,
+            556
+          ],
+          "disp": 0,
+          "displayed": [
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              161,
+              556
+            ],
+            "disp": 0,
+            "displayed": [
+              19986109235200,
+              20840148172800
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 536
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            556
+          ],
+          "disp": 740655431680,
+          "displayed": [
+            20537535365120,
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            184,
+            556
+          ],
+          "disp": 740655431680,
+          "displayed": [
+            20537535365120,
+            20840148172800
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            161
+          ],
+          "removed": [
+            556
+          ],
+          "disp": 740655431680,
+          "displayed": [
+            20537535365120,
+            19986109235200,
+            20840148172800
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              161
+            ],
+            "removed": [
+              556
+            ],
+            "disp": 740655431680,
+            "displayed": [
+              20537535365120,
+              19986109235200,
+              20840148172800
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1174
+      }
+    },
+    "query_mid": [
+      "/m/02f9f_",
+      "/m/0ct4f",
+      "/m/0hnnb",
+      "/m/02rgn06"
+    ]
+  },
+  "rn50/1/infeasible": {
+    "id": "020c23f7e78ed8fa",
+    "i": 23,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      41,
+      477,
+      409,
+      373
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": null,
+    "edits": [],
+    "legacy": null,
+    "legacy_edits": [],
+    "single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "legacy_single": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "a2": 13410620866560,
+    "a_no_query_component": true,
+    "antichain": true,
+    "solver_us": 8,
+    "greedy": {
+      "status": "infeasible",
+      "us": 1
+    },
+    "confidence": {
+      "status": "infeasible",
+      "us": 0
+    },
+    "projection": {
+      "status": "infeasible",
+      "decision": [
+        "infeasible",
+        "infeasible"
+      ],
+      "us": 22
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/019h78",
+      "/m/0cydv",
+      "/m/084hf",
+      "/m/0755b"
+    ]
+  },
+  "rn50/2/M5_event": {
+    "id": "087d9274f12a6a47",
+    "i": 100,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      372,
+      362,
+      44,
+      524
+    ],
+    "status": "evaluated",
+    "t": 2,
+    "l0": 2,
+    "edits": [
+      44,
+      362
+    ],
+    "legacy": 2,
+    "legacy_edits": [
+      44,
+      362
+    ],
+    "single": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "legacy_single": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "a2": 20356442193920,
+    "a_no_query_component": false,
+    "antichain": true,
+    "solver_us": 91,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        44,
+        362
+      ],
+      "removed": [],
+      "disp": 2588086026240,
+      "displayed": [
+        17674952130560,
+        19323009433600,
+        23134545510400,
+        19135855001600
+      ],
+      "released": [
+        44,
+        362
+      ],
+      "us": 149
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        44,
+        362,
+        524
+      ],
+      "removed": [],
+      "disp": 4419966976000,
+      "displayed": [
+        17674952130560,
+        19323009433600,
+        23134545510400,
+        20967735951360
+      ],
+      "released": [
+        44,
+        362,
+        524
+      ],
+      "us": 64
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        44,
+        362
+      ],
+      "removed": [],
+      "disp": 2588086026240,
+      "displayed": [
+        17674952130560,
+        19323009433600,
+        23134545510400,
+        19135855001600
+      ],
+      "lower": 2588086026240,
+      "upper": 2588086026240,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "signed_minus",
+          44,
+          1
+        ],
+        [
+          "signed_minus",
+          362,
+          1
+        ]
+      ],
+      "us": 1777
+    },
+    "withdrawal": {
+      "0": {
+        "exact": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            44,
+            362
+          ],
+          "disp": 0,
+          "displayed": [
+            23134545510400,
+            19135855001600
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            44,
+            362,
+            524
+          ],
+          "disp": 0,
+          "displayed": [
+            23134545510400
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [],
+          "removed": [
+            44,
+            362
+          ],
+          "disp": 0,
+          "displayed": [
+            23134545510400,
+            19135855001600
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [],
+            "removed": [
+              44,
+              362,
+              372,
+              524
+            ],
+            "disp": 0,
+            "displayed": []
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 646
+      },
+      "1": {
+        "exact": {
+          "status": "feasible",
+          "edits": [
+            362
+          ],
+          "removed": [
+            44
+          ],
+          "disp": 656202137600,
+          "displayed": [
+            19323009433600,
+            23134545510400,
+            19135855001600
+          ]
+        },
+        "lowest": {
+          "status": "feasible",
+          "edits": [
+            362
+          ],
+          "removed": [
+            44,
+            524
+          ],
+          "disp": 656202137600,
+          "displayed": [
+            19323009433600,
+            23134545510400
+          ]
+        },
+        "violation": {
+          "status": "feasible",
+          "edits": [
+            362
+          ],
+          "removed": [
+            44
+          ],
+          "disp": 656202137600,
+          "displayed": [
+            19323009433600,
+            23134545510400,
+            19135855001600
+          ]
+        },
+        "random": {
+          "first_draw": {
+            "status": "feasible",
+            "edits": [
+              362
+            ],
+            "removed": [
+              44,
+              372,
+              524
+            ],
+            "disp": 656202137600,
+            "displayed": [
+              19323009433600
+            ]
+          },
+          "draws": 50,
+          "feasible": 50
+        },
+        "us": 1270
+      }
+    },
+    "query_mid": [
+      "/m/074d1",
+      "/m/06pcq",
+      "/m/01b638",
+      "/m/0gd2v"
+    ]
+  },
+  "rn50/0/L1_edits_exceed_L0": {
+    "id": "4236641eddcfa9a1",
+    "i": 823,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      423,
+      571,
+      5,
+      403
+    ],
+    "status": "evaluated",
+    "t": 0,
+    "l0": 1,
+    "edits": [
+      403
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      403
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 98,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 48
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 68
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        403,
+        571
+      ],
+      "removed": [],
+      "disp": 856349736960,
+      "displayed": [
+        20986868531200,
+        20737782251520,
+        26235340390400,
+        23486561320960
+      ],
+      "lower": 856349736960,
+      "upper": 856349736960,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          403,
+          571,
+          1
+        ],
+        [
+          "plus",
+          403,
+          1
+        ],
+        [
+          "signed_minus",
+          571,
+          1
+        ]
+      ],
+      "us": 1121
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/09ct_",
+      "/m/0k5j",
+      "/m/012n7d",
+      "/m/07yv9"
+    ]
+  },
+  "rn50/1/L1_edits_exceed_L0": {
+    "id": "4236641eddcfa9a1",
+    "i": 823,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      423,
+      571,
+      5,
+      403
+    ],
+    "status": "evaluated",
+    "t": 1,
+    "l0": 1,
+    "edits": [
+      403
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      403
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 134,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 56
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 43
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        403,
+        571
+      ],
+      "removed": [],
+      "disp": 856349736960,
+      "displayed": [
+        20986868531200,
+        20737782251520,
+        26235340390400,
+        23486561320960
+      ],
+      "lower": 856349736960,
+      "upper": 856349736960,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          403,
+          571,
+          1
+        ],
+        [
+          "plus",
+          403,
+          1
+        ],
+        [
+          "signed_minus",
+          571,
+          1
+        ]
+      ],
+      "us": 1108
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/09ct_",
+      "/m/0k5j",
+      "/m/012n7d",
+      "/m/07yv9"
+    ]
+  },
+  "rn50/2/L1_edits_exceed_L0": {
+    "id": "4236641eddcfa9a1",
+    "i": 823,
+    "model": "rn50",
+    "family": "top",
+    "k": 4,
+    "q": [
+      423,
+      571,
+      5,
+      403
+    ],
+    "status": "evaluated",
+    "t": 2,
+    "l0": 1,
+    "edits": [
+      403
+    ],
+    "legacy": 1,
+    "legacy_edits": [
+      403
+    ],
+    "single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "legacy_single": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2": null,
+    "a_no_query_component": false,
+    "antichain": false,
+    "solver_us": 81,
+    "greedy": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 66
+    },
+    "confidence": {
+      "status": "feasible",
+      "edits": [
+        403
+      ],
+      "removed": [],
+      "disp": 7507576422400,
+      "displayed": [
+        20986868531200,
+        27487790694400,
+        26235340390400,
+        23585343078400
+      ],
+      "released": [
+        403
+      ],
+      "us": 44
+    },
+    "projection": {
+      "status": "optimal",
+      "edits": [
+        403,
+        571
+      ],
+      "removed": [],
+      "disp": 856349736960,
+      "displayed": [
+        20986868531200,
+        20737782251520,
+        26235340390400,
+        23486561320960
+      ],
+      "lower": 856349736960,
+      "upper": 856349736960,
+      "decision": [
+        "within",
+        "within"
+      ],
+      "dual": [
+        [
+          "path",
+          403,
+          571,
+          1
+        ],
+        [
+          "plus",
+          403,
+          1
+        ],
+        [
+          "signed_minus",
+          571,
+          1
+        ]
+      ],
+      "us": 1096
+    },
+    "withdrawal": null,
+    "query_mid": [
+      "/m/09ct_",
+      "/m/0k5j",
+      "/m/012n7d",
+      "/m/07yv9"
+    ]
+  }
+}

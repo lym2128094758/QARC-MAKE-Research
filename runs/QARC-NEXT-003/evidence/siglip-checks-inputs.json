@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "labels.npz": "5fd596e009b06d7fc8f4488c34fea7cf9a232df56fe63fd0bf26d97d8f56a4a5",
+    "predictions/vit-full/scores.npz": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+    "predictions/rn50-full/scores.npz": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9",
+    "siglip-full/scores.npz": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+    "hierarchy": "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612"
+  },
+  "images": 3000,
+  "labels": 601,
+  "label_counts": {
+    "-1": 1787819,
+    "1": 10213,
+    "0": 4968
+  },
+  "fold_counts": [
+    600,
+    600,
+    600,
+    600,
+    600
+  ],
+  "topology": {
+    "vocabulary": 601,
+    "raw_subcategory_nodes": 602,
+    "edges": 557,
+    "roots": 90,
+    "multiple_parents": 45,
+    "max_indegree": 3,
+    "weak_components": 77,
+    "isolated": 63,
+    "largest_component": 423,
+    "is_dag": true,
+    "ignored_part_links": 39,
+    "vocabulary_nodes_absent_from_subcategory_tree": 0
+  },
+  "strict_reachable_pairs": 920,
+  "thumbnail_ids": [
+    "4082e55b75462ecc",
+    "4f9fde4c5bc5921f",
+    "8c5957cc9ba43e9f",
+    "982dc7ae6449ef6d",
+    "ac9dbbe1e4b0607c",
+    "bd5c4b6253c459bc"
+  ],
+  "score_scale": 27487790694400,
+  "protocol_sha256": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2",
+  "source_sha256": "48e6a526cf8fe6889233dc644710e48e1cbe380c5f574667ada2df1f5d9ee10f",
+  "version": "47e5014abf0d099641cc9db7229bbb2831b3b273",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.5"
+}

@@ -1,0 +1,1181 @@
+{
+  "rn50/0/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        333,
+        455,
+        563,
+        232
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 3610907279360,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 98,
+      "q_mid": [
+        "/m/05s2s",
+        "/m/0c9ph5",
+        "/m/0jqgx",
+        "/m/03fp41"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "i": 9,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        76,
+        504,
+        416,
+        529
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 5720833884160,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 97,
+      "q_mid": [
+        "/m/01hrv5",
+        "/m/0f571",
+        "/m/08p92x",
+        "/m/0gm28"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "0128080be1b488d7",
+      "i": 13,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        125,
+        373,
+        463,
+        262
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 4915423477760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 96,
+      "q_mid": [
+        "/m/020jm",
+        "/m/0755b",
+        "/m/0cjq5",
+        "/m/03vt0"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "rn50/1/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        333,
+        455,
+        563,
+        232
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 3610907279360,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 81,
+      "q_mid": [
+        "/m/05s2s",
+        "/m/0c9ph5",
+        "/m/0jqgx",
+        "/m/03fp41"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "i": 9,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        76,
+        504,
+        416,
+        529
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 5720833884160,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 82,
+      "q_mid": [
+        "/m/01hrv5",
+        "/m/0f571",
+        "/m/08p92x",
+        "/m/0gm28"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "0128080be1b488d7",
+      "i": 13,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        125,
+        373,
+        463,
+        262
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 4915423477760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 81,
+      "q_mid": [
+        "/m/020jm",
+        "/m/0755b",
+        "/m/0cjq5",
+        "/m/03vt0"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "rn50/2/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        333,
+        455,
+        563,
+        232
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 3610907279360,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 79,
+      "q_mid": [
+        "/m/05s2s",
+        "/m/0c9ph5",
+        "/m/0jqgx",
+        "/m/03fp41"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00b9f24a5a9f3f7b",
+      "i": 9,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        76,
+        504,
+        416,
+        529
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 5720833884160,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 80,
+      "q_mid": [
+        "/m/01hrv5",
+        "/m/0f571",
+        "/m/08p92x",
+        "/m/0gm28"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "0128080be1b488d7",
+      "i": 13,
+      "model": "rn50",
+      "family": "top",
+      "k": 4,
+      "q": [
+        125,
+        373,
+        463,
+        262
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 4915423477760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 79,
+      "q_mid": [
+        "/m/020jm",
+        "/m/0755b",
+        "/m/0cjq5",
+        "/m/03vt0"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "siglip/0/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        232,
+        455,
+        333,
+        563
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11676256501760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 11,
+      "q_mid": [
+        "/m/03fp41",
+        "/m/0c9ph5",
+        "/m/05s2s",
+        "/m/0jqgx"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "i": 10,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        378,
+        66,
+        217,
+        484
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 13130424770560,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 11,
+      "q_mid": [
+        "/m/079cl",
+        "/m/01fdzj",
+        "/m/033rq4",
+        "/m/0d4v4"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "020c23f7e78ed8fa",
+      "i": 23,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        41,
+        409,
+        477,
+        266
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11405159874560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 14,
+      "q_mid": [
+        "/m/019h78",
+        "/m/084hf",
+        "/m/0cydv",
+        "/m/03xxp"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "siglip/1/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        232,
+        455,
+        333,
+        563
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11676256501760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 9,
+      "q_mid": [
+        "/m/03fp41",
+        "/m/0c9ph5",
+        "/m/05s2s",
+        "/m/0jqgx"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "i": 10,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        378,
+        66,
+        217,
+        484
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 13130424770560,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 8,
+      "q_mid": [
+        "/m/079cl",
+        "/m/01fdzj",
+        "/m/033rq4",
+        "/m/0d4v4"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "020c23f7e78ed8fa",
+      "i": 23,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        41,
+        409,
+        477,
+        266
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11405159874560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 9,
+      "q_mid": [
+        "/m/019h78",
+        "/m/084hf",
+        "/m/0cydv",
+        "/m/03xxp"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "siglip/2/A_query_free_component": [
+    {
+      "id": "001a78754e43abc5",
+      "i": 1,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        232,
+        455,
+        333,
+        563
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 11676256501760,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 160,
+      "q_mid": [
+        "/m/03fp41",
+        "/m/0c9ph5",
+        "/m/05s2s",
+        "/m/0jqgx"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "00be50b9dd13f9db",
+      "i": 10,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        378,
+        66,
+        217,
+        484
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 13130424770560,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 137,
+      "q_mid": [
+        "/m/079cl",
+        "/m/01fdzj",
+        "/m/033rq4",
+        "/m/0d4v4"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "020c23f7e78ed8fa",
+      "i": 23,
+      "model": "siglip",
+      "family": "top",
+      "k": 4,
+      "q": [
+        41,
+        409,
+        477,
+        266
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 11405159874560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 101,
+      "q_mid": [
+        "/m/019h78",
+        "/m/084hf",
+        "/m/0cydv",
+        "/m/03xxp"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "vit/0/A_query_free_component": [
+    {
+      "id": "0035c28612c035fd",
+      "i": 2,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        361,
+        192,
+        292,
+        281
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 8519927234560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 11,
+      "q_mid": [
+        "/m/06nwz",
+        "/m/02wbm",
+        "/m/04kkgm",
+        "/m/04brg2"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "i": 15,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        445,
+        560,
+        46,
+        50
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 8952942428160,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 11,
+      "q_mid": [
+        "/m/0bt9lr",
+        "/m/0jbk",
+        "/m/01b9xk",
+        "/m/01bl7v"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "018d4a117c1d7e16",
+      "i": 18,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        360,
+        350,
+        69,
+        532
+      ],
+      "status": "evaluated",
+      "t": 0,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11030460661760,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 11,
+      "q_mid": [
+        "/m/06nrc",
+        "/m/06c54",
+        "/m/01g3x7",
+        "/m/0gxl3"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "vit/1/A_query_free_component": [
+    {
+      "id": "0035c28612c035fd",
+      "i": 2,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        361,
+        192,
+        292,
+        281
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 8519927234560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 101,
+      "q_mid": [
+        "/m/06nwz",
+        "/m/02wbm",
+        "/m/04kkgm",
+        "/m/04brg2"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "i": 15,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        445,
+        560,
+        46,
+        50
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 8952942428160,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 96,
+      "q_mid": [
+        "/m/0bt9lr",
+        "/m/0jbk",
+        "/m/01b9xk",
+        "/m/01bl7v"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "018d4a117c1d7e16",
+      "i": 18,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        360,
+        350,
+        69,
+        532
+      ],
+      "status": "evaluated",
+      "t": 1,
+      "l0": null,
+      "edits": [],
+      "legacy": null,
+      "legacy_edits": [],
+      "single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_single": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "a2": 11030460661760,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 8,
+      "q_mid": [
+        "/m/06nrc",
+        "/m/06c54",
+        "/m/01g3x7",
+        "/m/0gxl3"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ],
+  "vit/2/A_query_free_component": [
+    {
+      "id": "0035c28612c035fd",
+      "i": 2,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        361,
+        192,
+        292,
+        281
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 8519927234560,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 85,
+      "q_mid": [
+        "/m/06nwz",
+        "/m/02wbm",
+        "/m/04kkgm",
+        "/m/04brg2"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "015da7bf2a2f1c14",
+      "i": 15,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        445,
+        560,
+        46,
+        50
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 8952942428160,
+      "a_no_query_component": true,
+      "antichain": false,
+      "solver_us": 83,
+      "q_mid": [
+        "/m/0bt9lr",
+        "/m/0jbk",
+        "/m/01b9xk",
+        "/m/01bl7v"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    },
+    {
+      "id": "018d4a117c1d7e16",
+      "i": 18,
+      "model": "vit",
+      "family": "top",
+      "k": 4,
+      "q": [
+        360,
+        350,
+        69,
+        532
+      ],
+      "status": "evaluated",
+      "t": 2,
+      "l0": 0,
+      "edits": [],
+      "legacy": 0,
+      "legacy_edits": [],
+      "single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_single": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "a2": 11030460661760,
+      "a_no_query_component": true,
+      "antichain": true,
+      "solver_us": 93,
+      "q_mid": [
+        "/m/06nrc",
+        "/m/06c54",
+        "/m/01g3x7",
+        "/m/0gxl3"
+      ],
+      "edit_mids": [],
+      "legacy_edit_mids": []
+    }
+  ]
+}

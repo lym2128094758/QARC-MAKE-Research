@@ -1,0 +1,2606 @@
+[
+  {
+    "model": "rn50",
+    "t": 0,
+    "tau": "0.15",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "1": 387,
+      "0": 1663,
+      "None": 790,
+      "2": 117,
+      "3": 33,
+      "4": 10
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "feasible": 2210,
+          "infeasible": 790
+        },
+        "verified_feasible": 2210,
+        "avg_edits": 0.3438914027149321,
+        "mean_display_L1": 0.029921329159003036,
+        "equal_L0": 2210,
+        "more_than_L0": 0,
+        "within_edit_budget": 2050,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 42.0
+      },
+      "confidence": {
+        "status": {
+          "feasible": 2210,
+          "infeasible": 790
+        },
+        "verified_feasible": 2210,
+        "avg_edits": 0.6606334841628959,
+        "mean_display_L1": 0.06386631098133407,
+        "equal_L0": 1813,
+        "more_than_L0": 397,
+        "within_edit_budget": 1779,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 37.0
+      },
+      "projection": {
+        "status": {
+          "optimal": 2210,
+          "infeasible": 790
+        },
+        "verified_feasible": 2210,
+        "avg_edits": 0.34434389140271493,
+        "mean_display_L1": 0.02831523678691139,
+        "equal_L0": 2209,
+        "more_than_L0": 1,
+        "within_edit_budget": 2049,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "within": 2065,
+            "infeasible": 790,
+            "over": 145
+          },
+          {
+            "within": 2180,
+            "infeasible": 790,
+            "over": 30
+          }
+        ],
+        "median_solve_us": 54.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 101,
+        "exact_lower_bound": {
+          "equal": 101
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 37,
+            "removed": 229,
+            "edits": 0,
+            "mean_removed": 2.267326732673267,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.36633663366336633,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 21,
+            "removed": 347,
+            "edits": 0,
+            "mean_removed": 3.4356435643564356,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.2079207920792079,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": -1.1683168316831682,
+              "ci95": [
+                -1.3130456741326306,
+                -1.0309046391752577
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 37,
+            "removed": 229,
+            "edits": 0,
+            "mean_removed": 2.267326732673267,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.36633663366336633,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 5050,
+            "feasible": 5050,
+            "infeasible": 0,
+            "covered": 710,
+            "removed": 17318,
+            "edits": 0,
+            "mean_removed": 3.4293069306930692,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.1405940594059406,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": -1.161980198019802,
+              "ci95": [
+                -1.2236211903392755,
+                -1.0926781209043253
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 27,
+          "positive": 26,
+          "coverage": 0.06683168316831684,
+          "metrics": {
+            "original": {
+              "F1": 0.9811320754716981,
+              "micro_AP": 0.9826190680534105,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 26,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.9629629629629629
+            },
+            "exact": {
+              "F1": 0.9811320754716981,
+              "micro_AP": 0.9826190680534105,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 26,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.9629629629629629
+            },
+            "lowest": {
+              "F1": 0.9811320754716981,
+              "micro_AP": 0.9826190680534105,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 26,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.9629629629629629
+            },
+            "violation": {
+              "F1": 0.9811320754716981,
+              "micro_AP": 0.9826190680534105,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 26,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.9629629629629629
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 101,
+        "exact_lower_bound": {
+          "equal": 101
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 50,
+            "removed": 128,
+            "edits": 101,
+            "mean_removed": 1.2673267326732673,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.49504950495049505,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 45,
+            "removed": 207,
+            "edits": 101,
+            "mean_removed": 2.0495049504950495,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.44554455445544555,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": -0.7821782178217822,
+              "ci95": [
+                -0.9381755701343331,
+                -0.6382978723404256
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 101,
+            "feasible": 101,
+            "infeasible": 0,
+            "covered": 50,
+            "removed": 128,
+            "edits": 101,
+            "mean_removed": 1.2673267326732673,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.49504950495049505,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 5050,
+            "feasible": 5050,
+            "infeasible": 0,
+            "covered": 1999,
+            "removed": 9420,
+            "edits": 5050,
+            "mean_removed": 1.8653465346534654,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.39584158415841586,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 101,
+              "estimate": -0.5980198019801981,
+              "ci95": [
+                -0.6294636113296617,
+                -0.5630374847622919
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 46,
+          "positive": 44,
+          "coverage": 0.11386138613861387,
+          "metrics": {
+            "original": {
+              "F1": 0.9777777777777777,
+              "micro_AP": 0.9732697369346393,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 44,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9565217391304348
+            },
+            "exact": {
+              "F1": 0.9777777777777777,
+              "micro_AP": 0.9702922489877408,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 44,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9565217391304348
+            },
+            "lowest": {
+              "F1": 0.9777777777777777,
+              "micro_AP": 0.9702922489877408,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 44,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9565217391304348
+            },
+            "violation": {
+              "F1": 0.9777777777777777,
+              "micro_AP": 0.9702922489877408,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 44,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9565217391304348
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "rn50",
+    "t": 1,
+    "tau": "0.20",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "1": 403,
+      "0": 2331,
+      "2": 122,
+      "None": 93,
+      "3": 47,
+      "4": 4
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "feasible": 2907,
+          "infeasible": 93
+        },
+        "verified_feasible": 2907,
+        "avg_edits": 0.27657378740970073,
+        "mean_display_L1": 0.024361697176620643,
+        "equal_L0": 2907,
+        "more_than_L0": 0,
+        "within_edit_budget": 2734,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 40.0
+      },
+      "confidence": {
+        "status": {
+          "feasible": 2907,
+          "infeasible": 93
+        },
+        "verified_feasible": 2907,
+        "avg_edits": 0.5352597179222566,
+        "mean_display_L1": 0.05434289910885982,
+        "equal_L0": 2476,
+        "more_than_L0": 431,
+        "within_edit_budget": 2452,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 37.0
+      },
+      "projection": {
+        "status": {
+          "optimal": 2907,
+          "infeasible": 93
+        },
+        "verified_feasible": 2907,
+        "avg_edits": 0.27691778465772277,
+        "mean_display_L1": 0.022831478367402947,
+        "equal_L0": 2906,
+        "more_than_L0": 1,
+        "within_edit_budget": 2733,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "within": 2753,
+            "over": 154,
+            "infeasible": 93
+          },
+          {
+            "within": 2866,
+            "infeasible": 93,
+            "over": 41
+          }
+        ],
+        "median_solve_us": 54.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 141,
+        "exact_lower_bound": {
+          "equal": 141
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 46,
+            "removed": 321,
+            "edits": 0,
+            "mean_removed": 2.276595744680851,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.3262411347517731,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 24,
+            "removed": 499,
+            "edits": 0,
+            "mean_removed": 3.5390070921985815,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.1702127659574468,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": -1.2624113475177305,
+              "ci95": [
+                -1.3731597116458523,
+                -1.1521574440052702
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 46,
+            "removed": 321,
+            "edits": 0,
+            "mean_removed": 2.276595744680851,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.3262411347517731,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 7050,
+            "feasible": 7050,
+            "infeasible": 0,
+            "covered": 985,
+            "removed": 24041,
+            "edits": 0,
+            "mean_removed": 3.4100709219858154,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.1397163120567376,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": -1.1334751773049645,
+              "ci95": [
+                -1.1845973767885534,
+                -1.0832132867132866
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 32,
+          "positive": 31,
+          "coverage": 0.05673758865248227,
+          "metrics": {
+            "original": {
+              "F1": 0.9841269841269841,
+              "micro_AP": 0.9664961983690589,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 31,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.96875
+            },
+            "exact": {
+              "F1": 0.9841269841269841,
+              "micro_AP": 0.9664961983690589,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 31,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.96875
+            },
+            "lowest": {
+              "F1": 0.9841269841269841,
+              "micro_AP": 0.9664961983690589,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 31,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.96875
+            },
+            "violation": {
+              "F1": 0.9841269841269841,
+              "micro_AP": 0.9664961983690589,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 31,
+              "FP": 1,
+              "FN": 0,
+              "precision": 0.96875
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 141,
+        "exact_lower_bound": {
+          "equal": 141
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 57,
+            "removed": 180,
+            "edits": 141,
+            "mean_removed": 1.2765957446808511,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.40425531914893614,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 58,
+            "removed": 302,
+            "edits": 141,
+            "mean_removed": 2.141843971631206,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.41134751773049644,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": -0.8652482269503546,
+              "ci95": [
+                -0.9919386840757809,
+                -0.7463741077222583
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 141,
+            "feasible": 141,
+            "infeasible": 0,
+            "covered": 57,
+            "removed": 180,
+            "edits": 141,
+            "mean_removed": 1.2765957446808511,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.40425531914893614,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 7050,
+            "feasible": 7050,
+            "infeasible": 0,
+            "covered": 2367,
+            "removed": 13151,
+            "edits": 7050,
+            "mean_removed": 1.8653900709219857,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.33574468085106385,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 141,
+              "estimate": -0.5887943262411347,
+              "ci95": [
+                -0.6150880773361976,
+                -0.5631573787409702
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 65,
+          "positive": 59,
+          "coverage": 0.11524822695035461,
+          "metrics": {
+            "original": {
+              "F1": 0.9516129032258065,
+              "micro_AP": 0.9381059523029355,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 59,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.9076923076923077
+            },
+            "exact": {
+              "F1": 0.9516129032258065,
+              "micro_AP": 0.9358306918814697,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 59,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.9076923076923077
+            },
+            "lowest": {
+              "F1": 0.9516129032258065,
+              "micro_AP": 0.9358306918814697,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 59,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.9076923076923077
+            },
+            "violation": {
+              "F1": 0.9516129032258065,
+              "micro_AP": 0.9358306918814697,
+              "macro_AP": 1.0,
+              "AP_classes": 1,
+              "TP": 59,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.9076923076923077
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "rn50",
+    "t": 2,
+    "tau": "0.30",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "0": 2740,
+      "1": 223,
+      "2": 30,
+      "3": 6,
+      "4": 1
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "feasible": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.10166666666666667,
+        "mean_display_L1": 0.008143108381827672,
+        "equal_L0": 3000,
+        "more_than_L0": 0,
+        "within_edit_budget": 2963,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 38.0
+      },
+      "confidence": {
+        "status": {
+          "feasible": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.22066666666666668,
+        "mean_display_L1": 0.0237310243477424,
+        "equal_L0": 2809,
+        "more_than_L0": 191,
+        "within_edit_budget": 2801,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 36.0
+      },
+      "projection": {
+        "status": {
+          "optimal": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.10233333333333333,
+        "mean_display_L1": 0.006452607713143032,
+        "equal_L0": 2998,
+        "more_than_L0": 2,
+        "within_edit_budget": 2961,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "within": 2966,
+            "over": 34
+          },
+          {
+            "within": 2995,
+            "over": 5
+          }
+        ],
+        "median_solve_us": 53.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 37,
+        "exact_lower_bound": {
+          "equal": 37
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 16,
+            "removed": 82,
+            "edits": 0,
+            "mean_removed": 2.2162162162162162,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.43243243243243246,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 10,
+            "removed": 123,
+            "edits": 0,
+            "mean_removed": 3.324324324324324,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.2702702702702703,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": -1.1081081081081081,
+              "ci95": [
+                -1.3428794642857143,
+                -0.8611111111111112
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 16,
+            "removed": 84,
+            "edits": 0,
+            "mean_removed": 2.27027027027027,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.43243243243243246,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": -0.05405405405405406,
+              "ci95": [
+                -0.14007142857142857,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 1850,
+            "feasible": 1850,
+            "infeasible": 0,
+            "covered": 347,
+            "removed": 6189,
+            "edits": 0,
+            "mean_removed": 3.345405405405405,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.18756756756756757,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": -1.1291891891891892,
+              "ci95": [
+                -1.2313462962962962,
+                -1.014537081339713
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 11,
+          "positive": 7,
+          "coverage": 0.07432432432432433,
+          "metrics": {
+            "original": {
+              "F1": 0.7777777777777778,
+              "micro_AP": 0.8486394557823129,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 7,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.6363636363636364
+            },
+            "exact": {
+              "F1": 0.7777777777777778,
+              "micro_AP": 0.8486394557823129,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 7,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.6363636363636364
+            },
+            "lowest": {
+              "F1": 0.7777777777777778,
+              "micro_AP": 0.8486394557823129,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 7,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.6363636363636364
+            },
+            "violation": {
+              "F1": 0.7777777777777778,
+              "micro_AP": 0.8486394557823129,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 7,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.6363636363636364
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 37,
+        "exact_lower_bound": {
+          "equal": 37
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 19,
+            "removed": 45,
+            "edits": 37,
+            "mean_removed": 1.2162162162162162,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5135135135135135,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 17,
+            "removed": 75,
+            "edits": 37,
+            "mean_removed": 2.027027027027027,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.4594594594594595,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": -0.8108108108108109,
+              "ci95": [
+                -1.0909090909090908,
+                -0.5384615384615384
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 37,
+            "feasible": 37,
+            "infeasible": 0,
+            "covered": 19,
+            "removed": 45,
+            "edits": 37,
+            "mean_removed": 1.2162162162162162,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5135135135135135,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 1850,
+            "feasible": 1850,
+            "infeasible": 0,
+            "covered": 739,
+            "removed": 3269,
+            "edits": 1850,
+            "mean_removed": 1.767027027027027,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.3994594594594595,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 37,
+              "estimate": -0.5508108108108108,
+              "ci95": [
+                -0.6126439144736842,
+                -0.48408333333333353
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 18,
+          "positive": 13,
+          "coverage": 0.12162162162162163,
+          "metrics": {
+            "original": {
+              "F1": 0.8387096774193549,
+              "micro_AP": 0.8417887667887667,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 13,
+              "FP": 5,
+              "FN": 0,
+              "precision": 0.7222222222222222
+            },
+            "exact": {
+              "F1": 0.8387096774193549,
+              "micro_AP": 0.8490860446742801,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 13,
+              "FP": 5,
+              "FN": 0,
+              "precision": 0.7222222222222222
+            },
+            "lowest": {
+              "F1": 0.8387096774193549,
+              "micro_AP": 0.8490860446742801,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 13,
+              "FP": 5,
+              "FN": 0,
+              "precision": 0.7222222222222222
+            },
+            "violation": {
+              "F1": 0.8387096774193549,
+              "micro_AP": 0.8490860446742801,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 13,
+              "FP": 5,
+              "FN": 0,
+              "precision": 0.7222222222222222
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "vit",
+    "t": 0,
+    "tau": "0.15",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "None": 1143,
+      "1": 332,
+      "0": 1349,
+      "3": 37,
+      "2": 131,
+      "4": 8
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "infeasible": 1143,
+          "feasible": 1857
+        },
+        "verified_feasible": 1857,
+        "avg_edits": 0.39687668282175553,
+        "mean_display_L1": 0.036017122595106074,
+        "equal_L0": 1857,
+        "more_than_L0": 0,
+        "within_edit_budget": 1681,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 41.0
+      },
+      "confidence": {
+        "status": {
+          "infeasible": 1143,
+          "feasible": 1857
+        },
+        "verified_feasible": 1857,
+        "avg_edits": 0.7840603123317178,
+        "mean_display_L1": 0.07681376849154213,
+        "equal_L0": 1461,
+        "more_than_L0": 396,
+        "within_edit_budget": 1430,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 36.0
+      },
+      "projection": {
+        "status": {
+          "infeasible": 1143,
+          "optimal": 1857
+        },
+        "verified_feasible": 1857,
+        "avg_edits": 0.3974151857835218,
+        "mean_display_L1": 0.03435911846115952,
+        "equal_L0": 1856,
+        "more_than_L0": 1,
+        "within_edit_budget": 1680,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "infeasible": 1143,
+            "within": 1707,
+            "over": 150
+          },
+          {
+            "infeasible": 1143,
+            "within": 1814,
+            "over": 43
+          }
+        ],
+        "median_solve_us": 53.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 112,
+        "exact_lower_bound": {
+          "equal": 112
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 43,
+            "removed": 253,
+            "edits": 0,
+            "mean_removed": 2.2589285714285716,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.38392857142857145,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 16,
+            "removed": 408,
+            "edits": 0,
+            "mean_removed": 3.642857142857143,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.14285714285714285,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": -1.3839285714285714,
+              "ci95": [
+                -1.5217487495190458,
+                -1.2417410714285715
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 44,
+            "removed": 254,
+            "edits": 0,
+            "mean_removed": 2.267857142857143,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.39285714285714285,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": -0.008928571428571428,
+              "ci95": [
+                -0.0297029702970297,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 5600,
+            "feasible": 5600,
+            "infeasible": 0,
+            "covered": 799,
+            "removed": 19046,
+            "edits": 0,
+            "mean_removed": 3.4010714285714285,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.14267857142857143,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": -1.1421428571428573,
+              "ci95": [
+                -1.2027403907496013,
+                -1.0808613505747127
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 16,
+          "positive": 14,
+          "coverage": 0.03571428571428571,
+          "metrics": {
+            "original": {
+              "F1": 0.9333333333333333,
+              "micro_AP": 0.8758539079967651,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.875
+            },
+            "exact": {
+              "F1": 0.9333333333333333,
+              "micro_AP": 0.8758539079967651,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.875
+            },
+            "lowest": {
+              "F1": 0.9333333333333333,
+              "micro_AP": 0.8758539079967651,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.875
+            },
+            "violation": {
+              "F1": 0.9333333333333333,
+              "micro_AP": 0.8758539079967651,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.875
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 112,
+        "exact_lower_bound": {
+          "equal": 112
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 52,
+            "removed": 141,
+            "edits": 112,
+            "mean_removed": 1.2589285714285714,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.4642857142857143,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 44,
+            "removed": 233,
+            "edits": 112,
+            "mean_removed": 2.080357142857143,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.39285714285714285,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": -0.8214285714285714,
+              "ci95": [
+                -0.9714353099730458,
+                -0.6837458745874588
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 112,
+            "feasible": 112,
+            "infeasible": 0,
+            "covered": 52,
+            "removed": 141,
+            "edits": 112,
+            "mean_removed": 1.2589285714285714,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.4642857142857143,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 5600,
+            "feasible": 5600,
+            "infeasible": 0,
+            "covered": 1994,
+            "removed": 10315,
+            "edits": 5600,
+            "mean_removed": 1.8419642857142857,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.3560714285714286,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 112,
+              "estimate": -0.5830357142857142,
+              "ci95": [
+                -0.616809281894576,
+                -0.5495338843690497
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 46,
+          "positive": 42,
+          "coverage": 0.10267857142857142,
+          "metrics": {
+            "original": {
+              "F1": 0.9545454545454546,
+              "micro_AP": 0.9155748559967058,
+              "macro_AP": 1.0,
+              "AP_classes": 2,
+              "TP": 42,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.9130434782608695
+            },
+            "exact": {
+              "F1": 0.9545454545454546,
+              "micro_AP": 0.908365665664266,
+              "macro_AP": 0.75,
+              "AP_classes": 2,
+              "TP": 42,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.9130434782608695
+            },
+            "lowest": {
+              "F1": 0.9545454545454546,
+              "micro_AP": 0.908365665664266,
+              "macro_AP": 0.75,
+              "AP_classes": 2,
+              "TP": 42,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.9130434782608695
+            },
+            "violation": {
+              "F1": 0.9545454545454546,
+              "micro_AP": 0.908365665664266,
+              "macro_AP": 0.75,
+              "AP_classes": 2,
+              "TP": 42,
+              "FP": 4,
+              "FN": 0,
+              "precision": 0.9130434782608695
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "vit",
+    "t": 1,
+    "tau": "0.20",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "1": 442,
+      "0": 2241,
+      "2": 126,
+      "None": 158,
+      "3": 28,
+      "4": 5
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "feasible": 2842,
+          "infeasible": 158
+        },
+        "verified_feasible": 2842,
+        "avg_edits": 0.28078817733990147,
+        "mean_display_L1": 0.024644966860793992,
+        "equal_L0": 2842,
+        "more_than_L0": 0,
+        "within_edit_budget": 2683,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 41.0
+      },
+      "confidence": {
+        "status": {
+          "feasible": 2842,
+          "infeasible": 158
+        },
+        "verified_feasible": 2842,
+        "avg_edits": 0.5731878958479943,
+        "mean_display_L1": 0.058064974772099626,
+        "equal_L0": 2390,
+        "more_than_L0": 452,
+        "within_edit_budget": 2366,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 37.0
+      },
+      "projection": {
+        "status": {
+          "optimal": 2842,
+          "infeasible": 158
+        },
+        "verified_feasible": 2842,
+        "avg_edits": 0.28184377199155525,
+        "mean_display_L1": 0.02275782608172157,
+        "equal_L0": 2839,
+        "more_than_L0": 3,
+        "within_edit_budget": 2681,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "within": 2696,
+            "infeasible": 158,
+            "over": 146
+          },
+          {
+            "within": 2808,
+            "infeasible": 158,
+            "over": 34
+          }
+        ],
+        "median_solve_us": 54.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 134,
+        "exact_lower_bound": {
+          "equal": 134
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 57,
+            "removed": 295,
+            "edits": 0,
+            "mean_removed": 2.201492537313433,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.4253731343283582,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 34,
+            "removed": 468,
+            "edits": 0,
+            "mean_removed": 3.4925373134328357,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.2537313432835821,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": -1.291044776119403,
+              "ci95": [
+                -1.4098360655737705,
+                -1.170731707317073
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 57,
+            "removed": 296,
+            "edits": 0,
+            "mean_removed": 2.208955223880597,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.4253731343283582,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": -0.007462686567164179,
+              "ci95": [
+                -0.02564102564102564,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 6700,
+            "feasible": 6700,
+            "infeasible": 0,
+            "covered": 1141,
+            "removed": 22621,
+            "edits": 0,
+            "mean_removed": 3.3762686567164177,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.17029850746268657,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": -1.174776119402985,
+              "ci95": [
+                -1.2225799120234604,
+                -1.1219110720375105
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 37,
+          "positive": 35,
+          "coverage": 0.06902985074626866,
+          "metrics": {
+            "original": {
+              "F1": 0.9722222222222222,
+              "micro_AP": 0.9583799413160715,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 35,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9459459459459459
+            },
+            "exact": {
+              "F1": 0.9722222222222222,
+              "micro_AP": 0.9583799413160715,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 35,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9459459459459459
+            },
+            "lowest": {
+              "F1": 0.9722222222222222,
+              "micro_AP": 0.9583799413160715,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 35,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9459459459459459
+            },
+            "violation": {
+              "F1": 0.9722222222222222,
+              "micro_AP": 0.9583799413160715,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 35,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.9459459459459459
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 134,
+        "exact_lower_bound": {
+          "equal": 134
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 67,
+            "removed": 161,
+            "edits": 134,
+            "mean_removed": 1.2014925373134329,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 63,
+            "removed": 252,
+            "edits": 134,
+            "mean_removed": 1.8805970149253732,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.4701492537313433,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": -0.6791044776119403,
+              "ci95": [
+                -0.7986458333333334,
+                -0.5596949692098946
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 134,
+            "feasible": 134,
+            "infeasible": 0,
+            "covered": 67,
+            "removed": 161,
+            "edits": 134,
+            "mean_removed": 1.2014925373134329,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 6700,
+            "feasible": 6700,
+            "infeasible": 0,
+            "covered": 2474,
+            "removed": 12011,
+            "edits": 6700,
+            "mean_removed": 1.7926865671641792,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.3692537313432836,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 134,
+              "estimate": -0.5911940298507462,
+              "ci95": [
+                -0.618530462184874,
+                -0.5622635472074469
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 80,
+          "positive": 74,
+          "coverage": 0.14925373134328357,
+          "metrics": {
+            "original": {
+              "F1": 0.961038961038961,
+              "micro_AP": 0.9531409616436763,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 74,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.925
+            },
+            "exact": {
+              "F1": 0.961038961038961,
+              "micro_AP": 0.9452286716318771,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 74,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.925
+            },
+            "lowest": {
+              "F1": 0.961038961038961,
+              "micro_AP": 0.9452286716318771,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 74,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.925
+            },
+            "violation": {
+              "F1": 0.961038961038961,
+              "micro_AP": 0.9452286716318771,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 74,
+              "FP": 6,
+              "FN": 0,
+              "precision": 0.925
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "vit",
+    "t": 2,
+    "tau": "0.30",
+    "N": 3000,
+    "exact_L0_distribution": {
+      "0": 2727,
+      "1": 230,
+      "2": 36,
+      "3": 6,
+      "4": 1
+    },
+    "baseline": {
+      "greedy": {
+        "status": {
+          "feasible": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.108,
+        "mean_display_L1": 0.008778327678640684,
+        "equal_L0": 3000,
+        "more_than_L0": 0,
+        "within_edit_budget": 2957,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 38.0
+      },
+      "confidence": {
+        "status": {
+          "feasible": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.232,
+        "mean_display_L1": 0.025877821200092636,
+        "equal_L0": 2806,
+        "more_than_L0": 194,
+        "within_edit_budget": 2799,
+        "max_l1_certificate_gap": null,
+        "threshold_decisions": null,
+        "median_solve_us": 36.0
+      },
+      "projection": {
+        "status": {
+          "optimal": 3000
+        },
+        "verified_feasible": 3000,
+        "avg_edits": 0.109,
+        "mean_display_L1": 0.006794909305373828,
+        "equal_L0": 2997,
+        "more_than_L0": 3,
+        "within_edit_budget": 2954,
+        "max_l1_certificate_gap": 0.0,
+        "threshold_decisions": [
+          {
+            "within": 2964,
+            "over": 36
+          },
+          {
+            "within": 2996,
+            "over": 4
+          }
+        ],
+        "median_solve_us": 53.0
+      }
+    },
+    "withdrawal": [
+      {
+        "delta": 0,
+        "union_hidden_K": 43,
+        "exact_lower_bound": {
+          "equal": 43
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 23,
+            "removed": 94,
+            "edits": 0,
+            "mean_removed": 2.186046511627907,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.5348837209302325,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 13,
+            "removed": 148,
+            "edits": 0,
+            "mean_removed": 3.441860465116279,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.3023255813953488,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": -1.255813953488372,
+              "ci95": [
+                -1.4722348484848486,
+                -1.0434551341350602
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 23,
+            "removed": 94,
+            "edits": 0,
+            "mean_removed": 2.186046511627907,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.5348837209302325,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 2150,
+            "feasible": 2150,
+            "infeasible": 0,
+            "covered": 511,
+            "removed": 7267,
+            "edits": 0,
+            "mean_removed": 3.38,
+            "mean_edits": 0.0,
+            "coverage_among_feasible": 0.23767441860465116,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": -1.193953488372093,
+              "ci95": [
+                -1.28213399189463,
+                -1.0924376811594203
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 14,
+          "positive": 14,
+          "coverage": 0.08139534883720931,
+          "metrics": {
+            "original": {
+              "F1": 1.0,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 0,
+              "FN": 0,
+              "precision": 1.0
+            },
+            "exact": {
+              "F1": 1.0,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 0,
+              "FN": 0,
+              "precision": 1.0
+            },
+            "lowest": {
+              "F1": 1.0,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 0,
+              "FN": 0,
+              "precision": 1.0
+            },
+            "violation": {
+              "F1": 1.0,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 14,
+              "FP": 0,
+              "FN": 0,
+              "precision": 1.0
+            }
+          }
+        }
+      },
+      {
+        "delta": 1,
+        "union_hidden_K": 43,
+        "exact_lower_bound": {
+          "equal": 43
+        },
+        "methods": {
+          "exact": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 24,
+            "removed": 51,
+            "edits": 43,
+            "mean_removed": 1.186046511627907,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5581395348837209,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            }
+          },
+          "lowest": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 24,
+            "removed": 84,
+            "edits": 43,
+            "mean_removed": 1.9534883720930232,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5581395348837209,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": -0.7674418604651163,
+              "ci95": [
+                -0.975609756097561,
+                -0.5651895206243034
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "violation": {
+            "evaluations": 43,
+            "feasible": 43,
+            "infeasible": 0,
+            "covered": 25,
+            "removed": 51,
+            "edits": 43,
+            "mean_removed": 1.186046511627907,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.5813953488372093,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "defined_draws": 2000
+            }
+          },
+          "random": {
+            "evaluations": 2150,
+            "feasible": 2150,
+            "infeasible": 0,
+            "covered": 996,
+            "removed": 3840,
+            "edits": 2150,
+            "mean_removed": 1.786046511627907,
+            "mean_edits": 1.0,
+            "coverage_among_feasible": 0.46325581395348836,
+            "diagnostic_common_known": {
+              "F1": null,
+              "micro_AP": null,
+              "macro_AP": null,
+              "AP_classes": 0.0,
+              "TP": 0.0,
+              "FP": 0.0,
+              "FN": 0.0,
+              "precision": null
+            },
+            "exact_minus_method_paired": {
+              "common_feasible_bundles": 43,
+              "estimate": -0.6,
+              "ci95": [
+                -0.6551397354801611,
+                -0.539363597972973
+              ],
+              "defined_draws": 2000
+            }
+          }
+        },
+        "common_known_pairs": 0,
+        "common_known_positive": 0,
+        "common_known_negative": 0,
+        "common_known_over_all_query_cells": 0.0,
+        "raw_scores_common_known": {
+          "F1": null,
+          "micro_AP": null,
+          "macro_AP": null,
+          "AP_classes": 0,
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null
+        },
+        "deterministic_common_known": {
+          "pairs": 25,
+          "positive": 23,
+          "coverage": 0.14534883720930233,
+          "metrics": {
+            "original": {
+              "F1": 0.9583333333333334,
+              "micro_AP": 0.9782875617180662,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 23,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.92
+            },
+            "exact": {
+              "F1": 0.9583333333333334,
+              "micro_AP": 0.9763206880120621,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 23,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.92
+            },
+            "lowest": {
+              "F1": 0.9583333333333334,
+              "micro_AP": 0.9763206880120621,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 23,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.92
+            },
+            "violation": {
+              "F1": 0.9583333333333334,
+              "micro_AP": 0.9763206880120621,
+              "macro_AP": null,
+              "AP_classes": 0,
+              "TP": 23,
+              "FP": 2,
+              "FN": 0,
+              "precision": 0.92
+            }
+          }
+        }
+      }
+    ]
+  }
+]
