@@ -1,0 +1,136 @@
+{
+  "utc": "2026-12-26T17:10:21.667434+00:00",
+  "independent_base": "51352e021707d07847d226a0f1205972efb25669",
+  "pinned_author_source": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "upstream_read_only": true,
+  "refs": {
+    "paper-MAKE-E-L0/NEXT_AUTHOR_HANDOFF_20261223.md": {
+      "bytes": 16418,
+      "sha256": "a3939c21f5b90b7be4dd9005bd0cb34e8979272ded9a6d3b0ff891d135b1b1ba",
+      "blob": "c24136998de1903d73c8505d6f5d225dab4e0501"
+    },
+    "paper-MAKE-E-L0/working-v2/Experiment-Plan-v2.md": {
+      "bytes": 6205,
+      "sha256": "c4d05e66f2ce9a27ac3dc854cc2379684caf90d5dba3960a2691f4a36d611834",
+      "blob": "5048ac4d4a7381166153704f14ad5587985594ae"
+    },
+    "paper-MAKE-E-L0/Revision-Risk-Audit-zh.md": {
+      "bytes": 12853,
+      "sha256": "12163d5f552017c6b6a75c2bfa7a6c6211c30e157c6eb1dc1c1cf09854fb25bd",
+      "blob": "7ff3756e128f8f9f6068b37664ff3363836d6d7a"
+    },
+    "paper-MAKE-E-L0/Manuscript-MAKE-E-L0-zh.md": {
+      "bytes": 33195,
+      "sha256": "ca5c5a59d748e8196e23bd4f0f76b8cade08dfa335a2ac1d00b17c4b7dbd319b",
+      "blob": "65ebd5a4fdc5e24b106e9e88dcf58b6e573cc7db"
+    }
+  },
+  "freeze": {
+    "formal_tree": "a0fc51c6cdbb50a51bd640837de4fc9f9d22ab29",
+    "manuscript_blob": "34a053822229bc09a5d73abdbedc937f2a99a999"
+  },
+  "source_receipts": {
+    "runs/QARC-NEXT-001/README.md": {
+      "bytes": 2779,
+      "sha256": "cbee9da01e445ccf12ff2d0ebbe212dce1fea654be5b031c7797923e02f182b5"
+    },
+    "runs/QARC-NEXT-002/evidence/verification.json": {
+      "bytes": 3897,
+      "sha256": "4202248b3fba61450aa1daa7422fb53f06901021a56f79b64a85b6222c4d1f77"
+    },
+    "runs/QARC-NEXT-003/protocol.json": {
+      "bytes": 3346,
+      "sha256": "d11b9490f679c5efecf8ecfa731897347bb28fb50513bd31d3b0c261a33842b2"
+    },
+    "runs/QARC-NEXT-003/evidence/full-runtime.json": {
+      "bytes": 15630,
+      "sha256": "920c5dfd1e9f12afeb663a940f37d605441b9048c6e2012d8ec713ee42c8c626"
+    },
+    "runs/QARC-NEXT-003/evidence/siglip-checks-runtime.json": {
+      "bytes": 7960,
+      "sha256": "826b676fbac66f8b11ca753022b6581c6e5de03e30813b6a87a41d2fd600ae8e"
+    },
+    "runs/QARC-NEXT-003/evidence/repair-full-runtime.json": {
+      "bytes": 17516,
+      "sha256": "e86404433920072185664ab3cbdcb63ea13cd6dcbde28a452653f8916150a2d7"
+    },
+    "runs/QARC-NEXT-004/protocol.json": {
+      "bytes": 5317,
+      "sha256": "18c75773fe2669804d27abd88016d3bc07b01c8baf1c36f9541fb13253f75f25"
+    },
+    "runs/QARC-NEXT-005/protocol.json": {
+      "bytes": 23168,
+      "sha256": "516ec6c93c60fb5799ba42a740336983d1de02970545bc1bfc9a143ce5614807"
+    },
+    "runs/QARC-NEXT-006/protocol.json": {
+      "bytes": 7489,
+      "sha256": "c6674818344c27575960a26a92823535f28c7464a5788d8157e632dc74cbc818"
+    },
+    "runs/QARC-NEXT-007/evidence/prevalence.json": {
+      "bytes": 2220,
+      "sha256": "1744c88728b01b342bbc46c63b11d37ea8a338bc9c613b41cd55f50d69e9fab0"
+    },
+    "runs/QARC-NEXT-007B/protocol.json": {
+      "bytes": 6110,
+      "sha256": "af9d84ee2159f69e4a5a16fa4827960c6a30a108a9f6f25c5fc67a92b5022de6"
+    },
+    "runs/QARC-NEXT-008/README.md": {
+      "bytes": 9275,
+      "sha256": "8389e7f5651f143b79b3b28592a9b04eeca48d3df482e9fb1f7e41d7b196f16e"
+    },
+    "README.md": {
+      "bytes": 4514,
+      "sha256": "27f301dfb488c00bcfaa072261d03fd4a8c2272161b0238953be6d57717cba21"
+    },
+    "AGENTS.md": {
+      "bytes": 1466,
+      "sha256": "7ec42652410ec25fed9d262b131eb5c48a7473ddc62c528aa9b4e6adfdf15518"
+    },
+    "tasks/QARC-NEXT-009.md": {
+      "bytes": 6421,
+      "sha256": "724a400efba2316a771756bc0482f42f26681e367bef78b93ed2be4bb09331de"
+    },
+    "tasks/NEXT_TASK.md": {
+      "bytes": 3236,
+      "sha256": "c80dda8dc482e123ebec909e05ff51c2ce2d9e536ab4ff4317b98054a3861217"
+    }
+  },
+  "assets": {
+    "public-rebuild-v1": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\public-rebuild-v1"
+    },
+    "QARC-NEXT-003": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-003"
+    },
+    "QARC-NEXT-004": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-004"
+    },
+    "QARC-NEXT-005": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-005"
+    },
+    "QARC-NEXT-006": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-006"
+    },
+    "QARC-NEXT-007B": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-007B"
+    },
+    "QARC-NEXT-008": {
+      "exists": true,
+      "folder": "E:\\QARC-Research-Assets\\QARC-NEXT-008"
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "os": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "storage_free_bytes": 49641709568
+  },
+  "formal_access": "published prevalence summary; frozen tree metadata only"
+}

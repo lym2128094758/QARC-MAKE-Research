@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\train_overlap.py", line 89, in <module>
+    main(args.assets,args.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\train_overlap.py", line 44, in main
+    with io.TextIOWrapper(bundle.extractfile(member),encoding='utf8',newline='') as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\tarfile.py", line 649, in seekable
+    return self.fileobj.seekable()
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_Stream' object has no attribute 'seekable'

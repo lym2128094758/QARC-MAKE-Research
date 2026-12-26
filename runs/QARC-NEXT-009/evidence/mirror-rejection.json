@@ -1,0 +1,32 @@
+{
+  "revision": "a1f8febe3b9d6af9de19e23e75787c39c2119523",
+  "archive_sha256": "313f1f34e6a5af870f1d4f0750b41c5463be33e575a9008bfb5ef2a7b752e68f",
+  "architecture": "ltresnet_v2",
+  "epoch": 37,
+  "head_dims": [
+    9605,
+    512
+  ],
+  "mapped_numeric_only": 9605,
+  "mapped_to_official_oi_mid": 0,
+  "axis_examples": [
+    [
+      1,
+      "1"
+    ],
+    [
+      2,
+      "2"
+    ],
+    [
+      3,
+      "3"
+    ],
+    [
+      4,
+      "4"
+    ]
+  ],
+  "official_mirror_equivalence": false,
+  "status": "rejected: no source MID crosswalk bound to checkpoint; head differs from Model Zoo TResNet-M"
+}

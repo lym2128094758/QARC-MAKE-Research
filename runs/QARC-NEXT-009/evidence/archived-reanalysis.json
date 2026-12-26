@@ -1,0 +1,27 @@
+{
+  "table2b": {
+    "rows": 44,
+    "evaluated_bundle_budgets": 110976,
+    "total_events_across_strata": 2343,
+    "count_unit_warning": "strata reuse images; totals are processing volumes, no pooled inference"
+  },
+  "table2a": {
+    "images": 100,
+    "cases": 300,
+    "feasible": 251,
+    "failed": 0,
+    "joint_finite_singleton_infeasible": 8,
+    "structure_eligible": 243,
+    "structural_positive": 10,
+    "max_singleton_difference": 9.020562075079397e-17,
+    "max_difference": 2.220446049250313e-16,
+    "max_primal_residual": 2.7755575615628914e-17
+  },
+  "table5": {
+    "cases": 18000,
+    "threshold_evaluations": 36000,
+    "independently_reverified_joint_intervals": 15816,
+    "singleton_denominator_method": "raw-edge propagation with one released anchor per solve, no L0 substitution"
+  },
+  "wall_seconds": 12.342810799978906
+}

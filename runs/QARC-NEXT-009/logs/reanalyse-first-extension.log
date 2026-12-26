@@ -1,0 +1,4 @@
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\reanalyse.py", line 183
+    return np.maximum(0, np.maximum(lo[ix]-score[ix], score[ix]-hi[ix]).tolist()
+                     ^
+SyntaxError: '(' was never closed

@@ -6,6 +6,8 @@
 
 **Phase 1、2 仍有缺项。** [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md) 为当前入口。NEXT-007 仅完成单项发生率。第 5、6 节的[阶段性结果摘录](paper/MAKE-sections-5-6-zh.md) 暂缓合稿，不作为 v2 验收依据。
 
+- [QARC-NEXT-009 执行报告](runs/QARC-NEXT-009/README.md) · [覆盖矩阵](runs/QARC-NEXT-009/evidence/coverage.csv) · [剩余缺口](runs/QARC-NEXT-009/缺口清单.md) — 官方监督多标签模型完成 100 图预检，核查 FSD50K 官方评测元数据并复算表 1–5 的可用证据。第二领域及全套 v2 配置仍待锁定。
+
 - [QARC-NEXT-008 执行报告](runs/QARC-NEXT-008/README.md) · [任务书](tasks/QARC-NEXT-008.md) · [论文主张—证据表](runs/QARC-NEXT-008/主张与证据.md) — 完成 225 个真实事件的 M5、3,998 张 COCO-Stuff 的真实 JPEG M6 和修复基线；NEXT-007 保持冻结。
 
 - [QARC-NEXT-007B 执行报告](runs/QARC-NEXT-007B/README.md) · [任务与验收](tasks/QARC-NEXT-007B.md) — COCO-Stuff 官方 val，1,000 图拟合与 3,998 图独立分析。ViT-B/32 和 RN50 均在预设主映射观察到隐藏事件，原生 sigmoid 各格为零。

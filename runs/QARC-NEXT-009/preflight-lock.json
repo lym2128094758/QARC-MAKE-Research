@@ -1,0 +1,25 @@
+{
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "base": "51352e021707d07847d226a0f1205972efb25669",
+  "status": "asset preflight and archived evidence reanalysis only",
+  "candidate_model": {
+    "release": "Open Images V2 ResNet V1 101, official 2017-10-20 release, public 2017_07 assets",
+    "storage_md5": "4c2080b6b17548401100863ae310b30f",
+    "public_mid_order": "https://storage.googleapis.com/openimages/2017_07/classes-trainable.txt",
+    "pixels": "first 100 sorted successful NEXT-002 CVDF image IDs, SHA-256 verified",
+    "split": "old exploratory V4 validation",
+    "scope": "published MetaGraph forward only; original 5000 outputs; MID intersection; no calibration, labels, confirmed effects, or missing score imputation"
+  },
+  "archived_reanalysis": {
+    "support": "NEXT-003 own top-4 and fixed-ViT, NEXT-006 independent standardized own top-4, NEXT-007B own top-4 standardized/native, NEXT-007 published summary only",
+    "cluster_key": "ImageID within dataset; unique bundle adds sorted query within model/mapping/family",
+    "L1_preflight": "first 100 verified old image IDs from NEXT-002, archival ViT anti-4 rows, all three existing tau; exact interval by edge propagation; full sparse LP cross-check; reused scoring",
+    "epsilon": 0.1,
+    "tau": [0.15, 0.20, 0.30],
+    "delta_l0": 1,
+    "delta_l1": [0.15, 0.30],
+    "stop": "Stop a subtask on changed SHA, inconsistent masks, unexpected solver disagreement or output axis; preserve logs. No new formal multiplier or dataset cells before upstream lock."
+  },
+  "audio_policy": "Read metadata only. Exclude known frontend smoke IDs, recording families and uploaders, prior dev exposure, and unlicensed/music candidates before independent audio may be scored. No raw evaluation audio accessed.",
+  "frozen_test": "No NEXT-007 official test pixels, labels, scores or per-image outcomes are opened. Source is a published summary JSON only."
+}

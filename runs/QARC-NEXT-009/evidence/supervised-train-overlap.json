@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "44d1f4fa342b5ee697c1ab4a1286244e254438be0910482177c947160ce91435",
+  "metadata_sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+  "scanned_v2_train_rows": 9011219,
+  "old_validation": {
+    "images": 3000,
+    "overlap_counts": {
+      "id": 0,
+      "OriginalMD5": 0,
+      "OriginalURL": 0,
+      "flickr_photo_id": 0
+    },
+    "any_exact_key_overlap": 0,
+    "matched_v4_ids": [],
+    "source_md5_missing": 0,
+    "flickr_photo_id_missing": 4
+  },
+  "independent_fit_validation": {
+    "images": 1000,
+    "overlap_counts": {
+      "id": 0,
+      "OriginalMD5": 0,
+      "OriginalURL": 0,
+      "flickr_photo_id": 0
+    },
+    "any_exact_key_overlap": 0,
+    "matched_v4_ids": [],
+    "source_md5_missing": 0,
+    "flickr_photo_id_missing": 1
+  },
+  "limits": "Train metadata membership is a conservative proxy, not training log. No visual near-duplicate check or unseen source-reuse proof. Official test data never queried.",
+  "wall_seconds": 41.18574030001764
+}

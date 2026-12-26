@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\comparison.py", line 105, in <module>
+    main(parser.parse_args().out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\comparison.py", line 88, in main
+    m5 = list(audit_masks())
+         ^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\comparison.py", line 58, in audit_masks
+    entries = {name:displayed(policies[name],row['q']) for name in DETERMINISTIC}
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\comparison.py", line 19, in displayed
+    if any(value != result['full_witness_grid'][key] for key,value in pairs.items()):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\comparison.py", line 19, in <genexpr>
+    if any(value != result['full_witness_grid'][key] for key,value in pairs.items()):
+                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'full_witness_grid'

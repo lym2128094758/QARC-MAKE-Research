@@ -1,0 +1,10 @@
+task,target,results,status,condition,source
+QARC-NEXT-001,Phase 0,frozen v1 aggregates and dependency preflight,historical only,missing original row-level frozen inputs,runs/QARC-NEXT-001/06_需要原作者提供的材料.md
+QARC-NEXT-002,Phase 0 / Table 1,"3,000 old images, labels, hierarchy, crossfit and two CLIP scores",reusable assets,"not the author frozen 3,000",runs/QARC-NEXT-002/evidence/verification.json
+QARC-NEXT-003,Tables 1/2/3/5,"crossfit query matrix, SigLIP, baseline, M5 and joint projection intervals",reusable exploratory,L1 singleton status absent from old archives,runs/QARC-NEXT-003/README.md
+QARC-NEXT-004,Tables 1/4,"four scoring maps, matched comparisons, JPEG pilot, model/domain probes",reusable exploratory,"JPEG pilot not full Open Images, no noise/blur",runs/QARC-NEXT-004/README.md
+QARC-NEXT-005,Tables 1/4,"affine and real greedy counterexample, fits/test manifest, AST dev",reusable exploratory,300 sound development outcomes do not close domain gate,runs/QARC-NEXT-005/README.md
+QARC-NEXT-006,Table 1,"independent 1,000 fit and old 3,000 rehearsal, grouped audio audit",reusable separate fit lane,"the 1,000 are fitting units; no test refitting",runs/QARC-NEXT-006/README.md
+QARC-NEXT-007,Table 1,one frozen prevalence statistic and L0 audit,frozen published summary,no arms or release-time extensions on this cohort,runs/QARC-NEXT-007/evidence/prevalence.json
+QARC-NEXT-007B,Table 1,"3,998 COCO multimodel exploration; induced depth-one publisher hierarchy",reusable cross-dataset,natural-image domain; control topology differs,runs/QARC-NEXT-007B/README.md
+QARC-NEXT-008,Tables 3/4/5,"paired M5 policies, baseline summaries and COCO JPEG evidence",reusable exploratory,"classification masks, noise/blur and full L1 remain open",runs/QARC-NEXT-008/README.md

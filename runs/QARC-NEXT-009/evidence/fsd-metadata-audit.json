@@ -1,0 +1,72 @@
+{
+  "modality": "real audio (Freesound); separate from supervised visual model",
+  "resolved_version": "Zenodo 4060432",
+  "release_sha256": {
+    "metadata": "9a738e032546f9a2c6e3d04566928d04a65fb79b422cc9d78bb781723537bd19",
+    "ground": "db2396260a7b1fb06feb6ccac71685794fc89917d71c3a8d64a1de85c2cc0ebf",
+    "ontology-pinned": "9c685f4403eecc3ca9be37fd7285cf212feaaea6ff7229d3e7ca89e0d1f2d15d",
+    "classindex": "cdd1049833c4b86127c2773ac0d14a2754b6a6d0d1798002ed5c66e699708429",
+    "ast/config.json": "a93d525511d77e8ecc933d09674b85099815bbbb417c228a4edd655e252fb9ff",
+    "ast/model.safetensors": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d"
+  },
+  "eval_clips": 10231,
+  "dev_clips": 40966,
+  "eval_distinct_uploaders": 2297,
+  "dev_distinct_uploaders": 4946,
+  "dev_eval_id_overlap": 0,
+  "dev_eval_group_overlap": 0,
+  "dev_eval_uploader_overlap": 0,
+  "prior_eval_frontend_ids": 16,
+  "prior_dev_used": 400,
+  "licenses": {
+    "http://creativecommons.org/publicdomain/zero/1.0/": 4914,
+    "http://creativecommons.org/licenses/by/3.0/": 3489,
+    "http://creativecommons.org/licenses/by-nc/3.0/": 1425,
+    "http://creativecommons.org/licenses/sampling+/1.0/": 403
+  },
+  "exclusion_counts": {
+    "outside environmental metadata scope": 3291,
+    "not CC0 or incomplete grouping metadata": 5315,
+    "prior frontend uploader or title group": 109,
+    "previous frontend media ID": 16,
+    "no mapped positive annotation": 6
+  },
+  "graph": {
+    "nodes": 192,
+    "edges": 136,
+    "roots": 62,
+    "cyclic": false,
+    "multiparent": 5,
+    "max_indegree": 3,
+    "max_depth": 4,
+    "max_outdegree": 11
+  },
+  "ground_truth_vocabulary": 200,
+  "map_missing": [
+    "/m/01dwxx",
+    "/m/05mxj0q",
+    "/m/07q8k13",
+    "/m/09hlz4",
+    "/m/09l8g",
+    "/m/0bm0k",
+    "/t/dd00012",
+    "/t/dd00071"
+  ],
+  "oid_exact_mid_overlap": 49,
+  "oid_media_unit_overlap": "different media; shared recordings via other sources not tested",
+  "screen_candidates": 1494,
+  "distinct_candidate_uploaders": 572,
+  "distinct_candidate_title_groups": 1407,
+  "title_groups_with_multiple_clips": 60,
+  "candidate_known_positive_cells": 4805,
+  "candidate_positive_mid_count": 128,
+  "candidate_annotated_parent_scope": "official propagated positive annotations; absence is not explicit negative",
+  "training_overlap": "AST trained on AudioSet/YouTube; no authoritative PCM/recording-family crosswalk with Freesound",
+  "ordering_seed": "qarc-next-009-fsd-audit-v1",
+  "ordered_candidate_id_list_sha256": "5b93d4adfb2870dc798cfcb9f52395b952c75002942a47faa82b0c0208721bb0",
+  "raw_eval_media_accessed": 0,
+  "pilot_fit_units": "earlier development fit 100, not refit in this audit",
+  "unresolved": [
+    "Actual audio contents/near duplicates, training-source overlap, selection of a fit/eval cluster policy, approval as second domain"
+  ]
+}

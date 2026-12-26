@@ -1,0 +1,10 @@
+{'table2b': {'rows': 44, 'evaluated_bundle_budgets': 110976, 'total_events_across_strata': 2343, 'count_unit_warning': 'strata reuse images; totals are processing volumes, no pooled inference'}}
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\reanalyse.py", line 349, in <module>
+    main(args.assets,args.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\reanalyse.py", line 336, in main
+    totals['table2a']=table2a(assets,out,ids,data,edgeboxes)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-009\reanalyse.py", line 251, in table2a
+    raise ValueError('antichain preflight failed')
+ValueError: antichain preflight failed
