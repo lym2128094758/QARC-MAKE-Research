@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+- [QARC-NEXT-003](tasks/QARC-NEXT-003.md) — 使用重建公开分数开展 Phase 1 实现与独立探索性分析，正式 v2 仍待配置签核。
+
 - [QARC-NEXT-002 执行报告](runs/QARC-NEXT-002/README.md) · [任务与验收](tasks/QARC-NEXT-002.md) — 已重建 3,000 张图及两套 CLIP 干净分数。
 - [NEXT_TASK.md](tasks/NEXT_TASK.md) — NEXT-001 的历史任务与完成记录。
 - [QARC-NEXT-001 执行归档](runs/QARC-NEXT-001/README.md) · [最小材料移交清单](runs/QARC-NEXT-001/06_需要原作者提供的材料.md)
