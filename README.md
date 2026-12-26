@@ -2,6 +2,10 @@
 
 本仓库属于后续研究团队，用于交接调研、审计、实验协议、执行记录和可复验结果。原作者仓库 [Deep-FlowQuiet/CASM](https://github.com/Deep-FlowQuiet/CASM) 作为只读上游参考。不要把我们的新文件推送到上游，也不要把旧 CASM 知识追踪项目混入 QARC/MAKE。
 
+## 论文写作
+
+[第 5、6 节中文初稿 · 实验设计与结果](paper/MAKE-sections-5-6-zh.md) — 正式主终点与探索结果分列，附证据索引。尚待合稿与文献编号核对。
+
 ## 当前任务入口
 
 - [QARC-NEXT-008 执行报告](runs/QARC-NEXT-008/README.md) · [任务书](tasks/QARC-NEXT-008.md) · [论文主张—证据表](runs/QARC-NEXT-008/主张与证据.md) — 完成 225 个真实事件的 M5、3,998 张 COCO-Stuff 的真实 JPEG M6 和修复基线；NEXT-007 保持冻结。
