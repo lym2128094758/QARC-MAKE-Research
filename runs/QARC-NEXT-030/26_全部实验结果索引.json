@@ -1,5 +1,5 @@
 {
- "snapshot": "b95e70bdaabea621d26fab2b5148456cb98bb3e3",
+ "snapshot": "4ed3d1e0ddbe4b333c6a76ba2bb695f28ad71fd8",
  "note": "Git blobs excluding delivery copies, not a new preregistration. See per-run receipts for production commits.",
  "official_endpoint": "E01 public aggregate only",
  "record_scope": {
@@ -828,8 +828,8 @@
   },
   {
    "path": "runs/QARC-LONG-002/D/audit.py",
-   "bytes": 2004,
-   "sha256": "0ff81b80865355588132c6f7525dc4c2c07946dc5f82c2a32e2150955949b981"
+   "bytes": 2013,
+   "sha256": "5673b599923e2e7d3fe73636c0bffced156ca3e188084730c32e1acfa3730bd8"
   },
   {
    "path": "runs/QARC-LONG-002/D/gpu01.err",
@@ -858,8 +858,8 @@
   },
   {
    "path": "runs/QARC-LONG-002/D/math-index.csv",
-   "bytes": 5680,
-   "sha256": "f5f0804c3a864fb015139a84383d4f90c69bae1ca932443e4a01cd2c9fd1586f"
+   "bytes": 5679,
+   "sha256": "07594b081407ed461ecd1369f1154b50329c575602e89b98646e843cb44a2792"
   },
   {
    "path": "runs/QARC-LONG-002/D/pixel.csv",
@@ -1138,8 +1138,8 @@
   },
   {
    "path": "runs/QARC-LONG-002/EXPERIMENT_REGISTRY.csv",
-   "bytes": 983702,
-   "sha256": "dad80765c84160bd7d4a05b2ff9ac135105b0308e7664650eb19906e69e90bdc"
+   "bytes": 991079,
+   "sha256": "fdf180a9377b1a1e16feb2d2511da3d9d0243c5b793f39501444d03a5bb0566e"
   },
   {
    "path": "runs/QARC-LONG-002/F/.gitattributes",
@@ -1238,13 +1238,13 @@
   },
   {
    "path": "runs/QARC-LONG-002/STATUS.json",
-   "bytes": 3908,
-   "sha256": "dee915baf8ea72b234c2bff2260801e24fbefa3098874eb5a0f0bd98eb3010cf"
+   "bytes": 3938,
+   "sha256": "3a33753c981dd92318ff5566b3cc9b3485785208d863366e1fb39f5c72039ddf"
   },
   {
    "path": "runs/QARC-LONG-002/queue_long.py",
-   "bytes": 7026,
-   "sha256": "3502c1c2cc5841228ac8f5721714c3ed9a0b24fb9c3cf8eca5d910bd216de428"
+   "bytes": 8739,
+   "sha256": "09a1ec2074439780081d4ded25a47b239a85380fef2bbda59ef4870bd8e23be3"
   },
   {
    "path": "runs/QARC-LONG-002/replica/.gitattributes",
@@ -1362,7 +1362,17 @@
    "sha256": "461c038a923fef7b8dee7e2314c59a7ce52bd28875a24b0c8c49369bc5783e39"
   },
   {
+   "path": "runs/QARC-LONG-002/verification/A-1798381107687498500.log",
+   "bytes": 91,
+   "sha256": "461c038a923fef7b8dee7e2314c59a7ce52bd28875a24b0c8c49369bc5783e39"
+  },
+  {
    "path": "runs/QARC-LONG-002/verification/B-1798380284372079400.log",
+   "bytes": 178,
+   "sha256": "9091bab08b9fe22d2dc90588f00998c111194b3664f8ff743547ebf72f7078cf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/B-1798381108946364100.log",
    "bytes": 178,
    "sha256": "9091bab08b9fe22d2dc90588f00998c111194b3664f8ff743547ebf72f7078cf"
   },
@@ -1372,7 +1382,17 @@
    "sha256": "54de76b9feea10e1c84ef555c64f26e5b12b6e89cb5d4a8f80f06d5e7788bfb9"
   },
   {
+   "path": "runs/QARC-LONG-002/verification/C-1798381112885388300.log",
+   "bytes": 139,
+   "sha256": "54de76b9feea10e1c84ef555c64f26e5b12b6e89cb5d4a8f80f06d5e7788bfb9"
+  },
+  {
    "path": "runs/QARC-LONG-002/verification/D-1798380289163401900.log",
+   "bytes": 76,
+   "sha256": "82662253489316dd8456c1cf6cabb02d13842601434700a62dcfb863c83343fc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/D-1798381113182400200.log",
    "bytes": 76,
    "sha256": "82662253489316dd8456c1cf6cabb02d13842601434700a62dcfb863c83343fc"
   },
@@ -1382,7 +1402,17 @@
    "sha256": "6ba8f8f0bd46509f1472452bd26e5bee4063236fb6a108da1e70b8456e38ee70"
   },
   {
+   "path": "runs/QARC-LONG-002/verification/F-1798381113634595300.log",
+   "bytes": 136,
+   "sha256": "6ba8f8f0bd46509f1472452bd26e5bee4063236fb6a108da1e70b8456e38ee70"
+  },
+  {
    "path": "runs/QARC-LONG-002/verification/edges-1798380289979060400.log",
+   "bytes": 1080,
+   "sha256": "4aeb862fff2ff94348e30cf4b3808b005f31b7621eaffde4b3f3a874fbcc9ccf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/edges-1798381113873735800.log",
    "bytes": 1080,
    "sha256": "4aeb862fff2ff94348e30cf4b3808b005f31b7621eaffde4b3f3a874fbcc9ccf"
   },
@@ -1392,7 +1422,17 @@
    "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
   },
   {
+   "path": "runs/QARC-LONG-002/verification/matching-1798381114196435200.log",
+   "bytes": 293,
+   "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
+  },
+  {
    "path": "runs/QARC-LONG-002/verification/paper-1798380290576082600.log",
+   "bytes": 356,
+   "sha256": "ec1163f30062dbbaf27d85a747a80a440955500dc5fbe4fa60393b23d1bbd023"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/paper-1798381114409318100.log",
    "bytes": 356,
    "sha256": "ec1163f30062dbbaf27d85a747a80a440955500dc5fbe4fa60393b23d1bbd023"
   },
