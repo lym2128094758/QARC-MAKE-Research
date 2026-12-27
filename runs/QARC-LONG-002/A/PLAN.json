@@ -1,0 +1,79 @@
+{
+  "id": "QARC-LONG-002/A",
+  "revision": 1,
+  "scope": "Exploratory replay only; no test, retraining or pixel inference. Historical anchor uses NEXT-010 OI folds (2027) and raw ViT cosine top4. The ten seeds specified in the expanded user request precede the last twenty template seeds. No cross product.",
+  "seed_pool": [
+    42,
+    123,
+    3407,
+    2024,
+    2025,
+    2026,
+    2027,
+    7777,
+    8888,
+    9999,
+    731011,
+    731012,
+    731013,
+    731014,
+    731015,
+    731016,
+    731017,
+    731018,
+    731019,
+    731020,
+    731021,
+    731022,
+    731023,
+    731024,
+    731025,
+    731026,
+    731027,
+    731028,
+    731029,
+    731030
+  ],
+  "seeding": "SHA256(factor|seed|stable unit key) UTF-8, first eight bytes big-endian for PCG64; whole digest sorting for balanced folds and edge deletion. No model ID. Historical folds use permutation 2027 (different generator).",
+  "datasets": {
+    "OI": [
+      "vit",
+      "siglip",
+      "oidv2"
+    ],
+    "COCO": [
+      "vit",
+      "rn50",
+      "siglip"
+    ],
+    "FSD": [
+      "ast"
+    ]
+  },
+  "input": "NEXT-010/visual-freeze.json + audio-freeze.json and LONG-001 datasets.py SHA-checked loaders. No NEXT-007 inputs. Hold evaluation identity and graph constant, except deletion. Independent fit pools OI and COCO 1000, FSD 100 groups. Old OI 3000, COCO 3998, FSD 219. Fixed cosine ViT top4 except FSD own top4. Desc score then MID ascending; own on grid, fixed raw cosine. Tau 0.2 primary, 0.15/0.3 secondary.",
+  "parameters": {
+    "taus": [
+      20,
+      15,
+      30
+    ],
+    "eps": 0.1,
+    "k": 4,
+    "b": 1,
+    "S": 27487790694400
+  },
+  "experiments": {
+    "crossfit5": "10 OI only. Sorted hash ranks mod 5; leave own fold out; evaluation logits over other 4 clean folds; fixed and own.",
+    "independent": "100% training mean and population sd followed by sigmoid, no fitting on evaluation. Source OI/AST logits, COCO cosine. Own top4.",
+    "ensemble": "10 seeds shared balanced folds of fit pool, mean of five sigmoid mappings trained on each four-fold complement. Own.",
+    "subset": "10 seeds hash order first 80% fit without replacement. Own.",
+    "upload": "10 FSD fit uploader cluster bootstrap seeds, pooled moments with replacement. Own.",
+    "random": "30 seeds per unit, uniform four distinct labels from entire graph. OI historical common scores, COCO and FSD independent. Compare own.",
+    "delete": "30 OI seeds, floor(10%,20%*edges) nested by hash. Fixed clean ViT top4. Compare historical fixed."
+  },
+  "metrics": "N D K D/N K/N K/D joint infeasible common-D paired changes, eligibility changes, unestimated for empty support. Raw bitsets per condition. Seed t intervals are simulation summaries, not population intervals. Worst seed means lowest event rate (not quality).",
+  "stats": "Per-image mean paired K indicator difference over seeds by factor/track vs paired reference, cluster percentile bootstrap 2000; two-sided sign-flip permutation 9999; Holm over all primary tracks. No post hoc exclusions. Independent release-set check all K plus 100 hash-sampled non-K for each primary cell.",
+  "stat_seed": 831003,
+  "validation": "Historical OI common fixed primary 121/2795, 19/174, 3/2431, no further fitting to match. Check four-item denominator invariant and deletion monotonicity. Failures quarantined, no silent retry, hash-lock successful shards.",
+  "limits": "CPU 1 thread; 20 minutes per model. Reuse only verified shards. No GPU."
+}
