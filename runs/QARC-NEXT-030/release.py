@@ -22,7 +22,7 @@ def validate(data):
         assert len(x)<95*2**20 and Path(k).suffix not in ['.npz','.mp3','.wav','.jpg','.pt','.npy','.safetensors','.pkl','.pth','.env']
         if k.endswith(('.py','.tex','.ps1','.md','.csv','.json','.log','.txt','.err','.bib')):
             s=x.decode('utf8')
-            assert not re.search(r'(?i)([a-z]:[\\/]+users[\\/]+[^\\/\s]+|ghp_[a-z0-9]{25,}|github_pat_\w+|sk-[a-z0-9]{28,}|-----BEGIN PRIVATE KEY-----)',s),k
+            assert not re.search(r'(?i)([a-z]:[\\/]+users[\\/]+[^\\/\s]+|ghp_[a-z0-9]{25,}|github_pat_\w+|sk-[a-z0-9]{28,}|-{5}BEGIN PRIVATE KEY-{5})',s),k
         if k.endswith(('.zip','.docx')):
             with zipfile.ZipFile(io.BytesIO(x)) as z:
                 assert z.testzip() is None and all(not p.startswith('/') and '..' not in Path(p).parts for p in z.namelist())
