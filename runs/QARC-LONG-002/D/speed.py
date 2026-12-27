@@ -44,7 +44,7 @@ def high():
     class PM(ctypes.Structure):
         _fields_=[('size',ctypes.c_ulong),('fault',ctypes.c_ulong)]+[(v,ctypes.c_size_t) for v in 'abcdefgh']
     p=PM();p.size=ctypes.sizeof(p)
-    assert ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(),ctypes.byref(p),p.size)
+    assert ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.c_void_p(-1),ctypes.byref(p),p.size)
     return p.a/2**20
 def boundary():
     for s,q,E in [([],[],[]),([20],[],[]),([20],[0,0],[]),([float('nan')],[0],[]),([101],[0],[]),([1,2],[0],[(1,0),(0,1)]),([1],[1],[])]:
@@ -68,7 +68,7 @@ def run():
     perf=time.perf_counter
     with (H/'scale.csv').open('w',encoding='utf8',newline='') as f:
         w=csv.writer(f,lineterminator='\n')
-        w.writerow('git_commit n family h k seed iteration setup graph query validate p2 enumerate reverse peak_MiB D K throughput_s start_utc end_utc input_sha'.split())
+        w.writerow('git_commit n family h k seed iteration setup graph query validate p2 enumerate reverse peak_MiB D K throughput_s warm_p2 warm_enum start_utc end_utc input_sha'.split())
         for n in (10,50,100,500,1000,5000,10000,50000,100000):
             for family,k in [('chain',4),('star',min(n,8)),('diamond',min(n,16)),('sparse',4)]:
                 for trial in range(3):
@@ -85,7 +85,8 @@ def run():
                     validate(s,q,E,t,10);d=perf();r=decide(s,q,E,t,10);g=perf()
                     r2=decide(s,q,E,t,10,False);h=perf();r3=reverse(s,q,E,t,10);j=perf()
                     assert r==r2==r3
-                    w.writerow([git,n,family,len(E),k,seed,trial,a-start,b-a,c-b,d-c,g-d,h-g,j-h,high(),*map(int,r),1/(g-d),utc,now(),hashlib.sha256(json.dumps([s,q,E,t]).encode()).hexdigest()])
+                    t0=perf();assert decide(s,q,E,t,10,False)==r;t1=perf();assert decide(s,q,E,t,10)==r;t2=perf()
+                    w.writerow([git,n,family,len(E),k,seed,trial,a-start,b-a,c-b,d-c,g-d,h-g,j-h,high(),*map(int,r),1/(g-d),t2-t1,t1-t0,utc,now(),hashlib.sha256(json.dumps([s,q,E,t]).encode()).hexdigest()])
                     f.flush()
             print('scale',n,'peak process MiB',high(),flush=True)
 if __name__=='__main__':run()

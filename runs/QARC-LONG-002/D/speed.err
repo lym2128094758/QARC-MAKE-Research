@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-LONG-002\D\speed.py", line 91, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-LONG-002\D\speed.py", line 88, in run
+    w.writerow([git,n,family,len(E),k,seed,trial,a-start,b-a,c-b,d-c,g-d,h-g,j-h,high(),*map(int,r),1/(g-d),utc,now(),hashlib.sha256(json.dumps([s,q,E,t]).encode()).hexdigest()])
+                                                                                 ^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-LONG-002\D\speed.py", line 47, in high
+    assert ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(),ctypes.byref(p),p.size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
