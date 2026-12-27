@@ -1,0 +1,11 @@
+noise 8 3998
+noise 1008 3998
+noise 2008 3998
+noise 3008 3998
+noise 3998 3998
+blur 8 3998
+blur 1008 3998
+blur 2008 3998
+blur 3008 3998
+blur 3998 3998
+M6 real-image perturbation variants 7996 wall 574.5056181999971

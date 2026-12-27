@@ -1,0 +1,39 @@
+{
+  "freeze": "51268850a31df53243f73ffda54d9628434f1aaf",
+  "independent_fit": {
+    "vit": {
+      "mu": 18.31170119399456,
+      "sd": 2.6869220787688786,
+      "fit_n": 1000,
+      "score_sha": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+      "fit_sha": "5a28246f88db646805a5b414202e931106e569fc0af28f1e45dadfdd00274b8f",
+      "max_moment_delta": 0.0
+    },
+    "siglip": {
+      "mu": -15.580584867723273,
+      "sd": 2.938746900322807,
+      "fit_n": 1000,
+      "score_sha": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+      "fit_sha": "11f5d1c761f820db39ad1618ca0d38d984321c13eff31e1e7eab6a0fe8451507",
+      "max_moment_delta": 4.440892098500626e-16
+    },
+    "oidv2": {
+      "mu": -7.747310551768862,
+      "sd": 1.056163485459802,
+      "fit_n": 1000,
+      "score_sha": "cc011430d9f82484f89a9d79b9fe39c163511d798a79f5f876bbc14fe605902e",
+      "fit_sha": "16d79e2a7db80117d124ab747482002614807afbcb33351fba28e22d907a6aea",
+      "max_moment_delta": 0.0
+    }
+  },
+  "withdrawal_contract_cases": 306,
+  "feasibility_witnesses": 16218,
+  "repair_cases": 153,
+  "independent_fit_cells": 9,
+  "raw_sha256": {
+    "m5-common": "b2aa887cc12209810c931a9db637f358e92d5a5347f3b7048e3d3fd125b3a756",
+    "repair-common": "6e2e0f538a15a3690a110554df97cca122de7ad8050405923ce358b73f4fcfcb",
+    "independent-fit": "fc107fbb89ed5ca3747c239be2a38a21447a469c4dae921494bc822e26bcbd0e"
+  },
+  "elapsed_seconds": 13.56242669999483
+}

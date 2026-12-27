@@ -1,0 +1,41 @@
+{
+  "freeze": "9f38a84897e280ed20c0e79efd123ed13784bc50",
+  "checks": [
+    {
+      "fold": 0,
+      "fit_rows": 80,
+      "reconstructed_rows": 20,
+      "max_abs_error": 0.0
+    },
+    {
+      "fold": 1,
+      "fit_rows": 80,
+      "reconstructed_rows": 20,
+      "max_abs_error": 0.0
+    },
+    {
+      "fold": 2,
+      "fit_rows": 80,
+      "reconstructed_rows": 20,
+      "max_abs_error": 0.0
+    },
+    {
+      "fold": 3,
+      "fit_rows": 80,
+      "reconstructed_rows": 20,
+      "max_abs_error": 0.0
+    },
+    {
+      "fold": 4,
+      "fit_rows": 80,
+      "reconstructed_rows": 20,
+      "max_abs_error": 0.0
+    },
+    {
+      "fold": null,
+      "fit_rows": 100,
+      "reconstructed_rows": 100,
+      "max_abs_error": 0.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "visual": {
+    "candidate113": 113,
+    "common_fixed": 9,
+    "common_own_extra": 6
+  },
+  "visual_candidate_remaining": 0,
+  "own_and_fixed_visual_count": 128,
+  "additional_visual_independent_fit_cells": 9,
+  "anti4": 8700,
+  "secondary_L1_visual_cells": 36,
+  "m5_contract_cases": 306,
+  "m6_exploratory_cells": 4,
+  "audio": {
+    "l0_cells": 24,
+    "l1_cells": 6,
+    "fit": 100,
+    "analysis": 219
+  },
+  "frozen_tree_verified": true
+}

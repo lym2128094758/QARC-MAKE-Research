@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\m6.py", line 159, in <module>
+    run(args.assets,args.out,args.freeze,args.device)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\m6.py", line 57, in run
+    encode,_,scale,bias,engine=load_engine(assets,recipe,'vit',names,device)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-006\infer.py", line 100, in load_engine
+    from score import NORMALIZE_MEAN, NORMALIZE_STD
+ImportError: cannot import name 'NORMALIZE_MEAN' from 'score' (E:\QARC-MAKE-Research\runs\QARC-NEXT-007B\score.py)

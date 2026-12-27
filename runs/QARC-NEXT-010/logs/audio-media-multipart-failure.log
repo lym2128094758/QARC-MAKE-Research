@@ -1,0 +1,40 @@
+Audio admitted bytes examined 10/350: {('dev', 'verified'): 5, ('eval', 'verified'): 5}
+Audio admitted bytes examined 20/350: {('dev', 'verified'): 10, ('eval', 'verified'): 10}
+Audio admitted bytes examined 30/350: {('dev', 'verified'): 15, ('eval', 'verified'): 15}
+Audio admitted bytes examined 40/350: {('dev', 'verified'): 20, ('eval', 'verified'): 20}
+Audio admitted bytes examined 50/350: {('dev', 'verified'): 25, ('eval', 'verified'): 25}
+Audio admitted bytes examined 60/350: {('dev', 'verified'): 30, ('eval', 'verified'): 30}
+Audio admitted bytes examined 70/350: {('dev', 'verified'): 34, ('eval', 'verified'): 35, ('dev', 'rejected_or_unavailable'): 1}
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 267, in <module>
+    main(args.assets,args.out,args.freeze,args.limit)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 252, in main
+    for j,result in enumerate(pool.map(fetch,items),start=1):
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\ROG\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 228, in fetch
+    raw=grab(key,catalogs[part][key],names,sizes,tries)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 96, in grab
+    packed=get(disk,offset+30+local[-2]+local[-1],fields[8])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 88, in get
+    return first if count==n else first+get(disk+1,0,count-n)
+                                        ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\audio_media.py", line 83, in get
+    while offset>=sizes[disk]:
+                  ~~~~~^^^^^^
+IndexError: list index out of range

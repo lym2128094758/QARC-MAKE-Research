@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\finalize.py", line 155, in <module>
+    report(args.local,args.out)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\finalize.py", line 145, in report
+    m6_exploratory_cells=m6,audio=audio(out),frozen_tree_verified=True)
+                                  ^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\finalize.py", line 107, in audio
+    for j,delta in enumerate((3*SCALE//20,3*SCALE//10)):
+                                ^^^^^
+NameError: name 'SCALE' is not defined

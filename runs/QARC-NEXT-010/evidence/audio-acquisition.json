@@ -5,5 +5,8 @@
     "eval/verified": 220
   },
   "wall_seconds": 520.6790445000224,
-  "freeze": "4e4fe24dbb3c9fdd90a748e70464107a96ff5c56"
+  "freeze": "4e4fe24dbb3c9fdd90a748e70464107a96ff5c56",
+  "range_archive_sha256": "29eb8da65e55619c3918627244409dba2d42572bf0032b86d902166bbb7c7528",
+  "range_rows": 843,
+  "final_wav_bytes": 409734102
 }
