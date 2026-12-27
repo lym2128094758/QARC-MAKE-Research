@@ -1,0 +1,236 @@
+{
+  "source_sha256": "5c675ead0f31443ab1da690dbd7eeb46dbe8ac80d2396b9959b71a21fe91537b",
+  "names_sha256": "f101dfd97c6c2e080d2f7f65b1f7f3b098e25edb975568dfc608332ce90c9f52",
+  "cell": 25,
+  "records": [
+    {
+      "key": "b021c1e68f43751554d0",
+      "q": [
+        218,
+        64,
+        154,
+        126
+      ],
+      "joint": 2,
+      "parent": 303,
+      "child": 64,
+      "edit": 218,
+      "all_feasible_single_releases": [
+        218
+      ],
+      "labels": {
+        "64": [
+          "/m/01g3x7",
+          "Bow and arrow"
+        ],
+        "126": [
+          "/m/024g6",
+          "Cocktail"
+        ],
+        "154": [
+          "/m/02gzp",
+          "Dagger"
+        ],
+        "218": [
+          "/m/03g8mr",
+          "Baseball bat"
+        ],
+        "303": [
+          "/m/05y5lj",
+          "Sports equipment"
+        ]
+      }
+    },
+    {
+      "key": "6303896b396bdffdfd98",
+      "q": [
+        525,
+        64,
+        303,
+        162
+      ],
+      "joint": 2,
+      "parent": 370,
+      "child": 64,
+      "edit": 525,
+      "all_feasible_single_releases": [
+        525,
+        303
+      ],
+      "labels": {
+        "64": [
+          "/m/01g3x7",
+          "Bow and arrow"
+        ],
+        "162": [
+          "/m/02lbcq",
+          "Stretcher"
+        ],
+        "303": [
+          "/m/05y5lj",
+          "Sports equipment"
+        ],
+        "370": [
+          "/m/083kb",
+          "Weapon"
+        ],
+        "525": [
+          "/m/0l3ms",
+          "Balance beam"
+        ]
+      }
+    },
+    {
+      "key": "c2b529c094dc892def39",
+      "q": [
+        155,
+        15,
+        433,
+        356
+      ],
+      "joint": 2,
+      "parent": 251,
+      "child": 155,
+      "edit": 356,
+      "all_feasible_single_releases": [
+        356
+      ],
+      "labels": {
+        "15": [
+          "/m/0152hh",
+          "Snowman"
+        ],
+        "155": [
+          "/m/02h19r",
+          "Scarf"
+        ],
+        "251": [
+          "/m/0463sg",
+          "Fashion accessory"
+        ],
+        "356": [
+          "/m/07j7r",
+          "Tree"
+        ],
+        "433": [
+          "/m/0cvnqh",
+          "Bench"
+        ]
+      }
+    },
+    {
+      "key": "f7c965d51d687ec01cb5",
+      "q": [
+        176,
+        3,
+        491,
+        155
+      ],
+      "joint": 2,
+      "parent": 394,
+      "child": 155,
+      "edit": 491,
+      "all_feasible_single_releases": [
+        491
+      ],
+      "labels": {
+        "3": [
+          "/m/01226z",
+          "Football"
+        ],
+        "155": [
+          "/m/02h19r",
+          "Scarf"
+        ],
+        "176": [
+          "/m/02w3_ws",
+          "Personal care"
+        ],
+        "394": [
+          "/m/09j2d",
+          "Clothing"
+        ],
+        "491": [
+          "/m/0h8mhzd",
+          "Sports uniform"
+        ]
+      }
+    },
+    {
+      "key": "ed56b71e28353277f07f",
+      "q": [
+        544,
+        183,
+        91,
+        9
+      ],
+      "joint": 2,
+      "parent": 303,
+      "child": 544,
+      "edit": 183,
+      "all_feasible_single_releases": [
+        183
+      ],
+      "labels": {
+        "9": [
+          "/m/0138tl",
+          "Toy"
+        ],
+        "91": [
+          "/m/01n5jq",
+          "Poster"
+        ],
+        "183": [
+          "/m/02x8cch",
+          "Salt and pepper shakers"
+        ],
+        "303": [
+          "/m/05y5lj",
+          "Sports equipment"
+        ],
+        "544": [
+          "/m/0zvk5",
+          "Helmet"
+        ]
+      }
+    },
+    {
+      "key": "e074c531e5d0794103de",
+      "q": [
+        363,
+        544,
+        3,
+        491
+      ],
+      "joint": 3,
+      "parent": 394,
+      "child": 544,
+      "edit": 491,
+      "all_feasible_single_releases": [
+        491
+      ],
+      "labels": {
+        "3": [
+          "/m/01226z",
+          "Football"
+        ],
+        "363": [
+          "/m/07qxg_",
+          "Football helmet"
+        ],
+        "394": [
+          "/m/09j2d",
+          "Clothing"
+        ],
+        "491": [
+          "/m/0h8mhzd",
+          "Sports uniform"
+        ],
+        "544": [
+          "/m/0zvk5",
+          "Helmet"
+        ]
+      }
+    }
+  ]
+}
