@@ -1,0 +1,11 @@
+common-hub_remove-20 393 4 2827 80
+common-indegree_remove-20 393 4 2814 90
+common-chain_append-20 589 98 605 243
+common-add_parent-20 589 4 1253 114
+common-replace_parent-20 491 4 1272 114
+coco-hub_remove-20 81 1 3833 73
+coco-indegree_remove-20 81 1 3834 81
+coco-chain_append-20 121 20 2523 761
+coco-add_parent-20 121 2 3160 108
+coco-replace_parent-20 101 2 3163 108
+PASS 70

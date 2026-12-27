@@ -1,0 +1,33 @@
+{
+  "id": "QARC-LONG-002",
+  "status": "retrospective stage index, not a new preregistration",
+  "scope": "NEXT018A–030. Use each original lock and git history before that experiment. No fresh confirmatory cohort.",
+  "freeze": {
+    "raw_edges": "e7534d1",
+    "A": "5ddaec1",
+    "B": "d95d77e",
+    "C": "6125c5c",
+    "D_pixel": "8285c79",
+    "D_grid": "50eb7ab",
+    "D_scale": "d8c7be7",
+    "D_structure": "6ed40b9",
+    "F": "25a107c",
+    "replica": "784b493"
+  },
+  "seeds": [
+    42,
+    123,
+    3407,
+    2024,
+    2025,
+    2026,
+    2027,
+    7777,
+    8888,
+    9999
+  ],
+  "extra": "731011–731030",
+  "branch": "research/qarc-018-030",
+  "frozen_test": "public aggregates only",
+  "outputs": "individual receipts and explicit failures. Some pilot and engineering attempts lack complete timing. Do not infer timestamps from git."
+}
