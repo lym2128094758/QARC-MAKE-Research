@@ -1,0 +1,129 @@
+{
+  "elapsed_seconds": 450.3,
+  "phase": "final",
+  "counts": {
+    "PASS": 24
+  },
+  "tasks": {
+    "cal-OI-vit-primary": {
+      "status": "PASS",
+      "seconds": 7.897,
+      "attempt": 1
+    },
+    "archive": {
+      "status": "PASS",
+      "seconds": 0.376,
+      "attempt": 1
+    },
+    "cal-OI-siglip-primary": {
+      "status": "PASS",
+      "seconds": 7.72,
+      "attempt": 1
+    },
+    "cal-OI-oidv2-primary": {
+      "status": "PASS",
+      "seconds": 5.924,
+      "attempt": 1
+    },
+    "cal-COCO-vit-primary": {
+      "status": "PASS",
+      "seconds": 1.27,
+      "attempt": 1
+    },
+    "cal-COCO-rn50-primary": {
+      "status": "PASS",
+      "seconds": 1.286,
+      "attempt": 1
+    },
+    "cal-COCO-siglip-primary": {
+      "status": "PASS",
+      "seconds": 1.185,
+      "attempt": 1
+    },
+    "cal-FSD-ast-primary": {
+      "status": "PASS",
+      "seconds": 0.887,
+      "attempt": 1
+    },
+    "audio": {
+      "status": "PASS",
+      "seconds": 1.551,
+      "attempt": 1
+    },
+    "cal-OI-vit-expanded": {
+      "status": "PASS",
+      "seconds": 15.625,
+      "attempt": 1
+    },
+    "cal-OI-siglip-expanded": {
+      "status": "PASS",
+      "seconds": 15.877,
+      "attempt": 1
+    },
+    "cal-OI-oidv2-expanded": {
+      "status": "PASS",
+      "seconds": 9.512,
+      "attempt": 1
+    },
+    "cal-COCO-vit-expanded": {
+      "status": "PASS",
+      "seconds": 3.065,
+      "attempt": 1
+    },
+    "cal-COCO-rn50-expanded": {
+      "status": "PASS",
+      "seconds": 3.088,
+      "attempt": 1
+    },
+    "cal-COCO-siglip-expanded": {
+      "status": "PASS",
+      "seconds": 3.058,
+      "attempt": 1
+    },
+    "cal-FSD-ast-expanded": {
+      "status": "PASS",
+      "seconds": 0.911,
+      "attempt": 1
+    },
+    "m5": {
+      "status": "PASS",
+      "seconds": 0.733,
+      "attempt": 1
+    },
+    "audio-branches": {
+      "status": "PASS",
+      "seconds": 1.065,
+      "attempt": 1
+    },
+    "full-OI-vit": {
+      "status": "PASS",
+      "seconds": 29.513,
+      "attempt": 1
+    },
+    "full-OI-siglip": {
+      "status": "PASS",
+      "seconds": 29.581,
+      "attempt": 1
+    },
+    "full-COCO-vit": {
+      "status": "PASS",
+      "seconds": 6.052,
+      "attempt": 1
+    },
+    "full-COCO-rn50": {
+      "status": "PASS",
+      "seconds": 5.727,
+      "attempt": 1
+    },
+    "full-COCO-siglip": {
+      "status": "PASS",
+      "seconds": 6.006,
+      "attempt": 1
+    },
+    "full-OI-oidv2": {
+      "status": "PASS",
+      "seconds": 19.193,
+      "attempt": 1
+    }
+  }
+}

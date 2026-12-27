@@ -1,0 +1,20 @@
+{
+  "signature": "historical data replay",
+  "raw_rows": 3000,
+  "D": 174,
+  "K": 19,
+  "archive_anchors": {
+    "vit": [
+      2795,
+      121
+    ],
+    "siglip": [
+      174,
+      19
+    ],
+    "oidv2": [
+      2431,
+      3
+    ]
+  }
+}

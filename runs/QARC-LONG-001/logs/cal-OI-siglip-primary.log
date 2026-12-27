@@ -1,0 +1,8 @@
+OI siglip primary cos_raw_equal fixed 0.2 3000 0
+OI siglip primary cos_raw_numeric fixed 0.2 3000 0
+OI siglip primary affine fixed 0.2 3000 0
+OI siglip primary native fixed 0.2 2912 4
+OI siglip primary fivefold fixed 0.2 174 19
+OI siglip primary platt fixed 0.2 2824 170
+OI siglip primary independent fixed 0.2 175 18
+OI siglip primary platt_independent fixed 0.2 2819 171

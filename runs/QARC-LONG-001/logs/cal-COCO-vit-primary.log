@@ -1,0 +1,6 @@
+COCO vit primary cos_raw_equal fixed 0.2 3998 0
+COCO vit primary cos_raw_numeric fixed 0.2 3998 0
+COCO vit primary affine fixed 0.2 3998 0
+COCO vit primary native fixed 0.2 3998 0
+COCO vit primary fivefold fixed 0.2 3833 91
+COCO vit primary independent fixed 0.2 3833 91

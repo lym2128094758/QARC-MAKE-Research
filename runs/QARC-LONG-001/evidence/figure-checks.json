@@ -1,0 +1,37 @@
+{
+  "method": "programmatic only, SVG canvas and PNG ink bounds, isolated redraw",
+  "verified": [
+    {
+      "file": "calibration.svg",
+      "sha256": "3bc8e2a848b8ce87fb99b938002a5c2bdf3b023364728336a666c13fc0b89a87"
+    },
+    {
+      "file": "calibration.png",
+      "sha256": "d4e8fd32f0cb52379d29e24398d22da278e1905252185e02b70e152ababb51a6"
+    },
+    {
+      "file": "siglip-transitions.svg",
+      "sha256": "05dd3f34e2046178c91cc6dc0ea3af15ef6960e06db125f60ef4f7e4a6708fa6"
+    },
+    {
+      "file": "siglip-transitions.png",
+      "sha256": "a64e3f3c73af9a69cbed96807f39817ec329fa98c99238ba0cb1d6245b47c428"
+    },
+    {
+      "file": "audio-edges.svg",
+      "sha256": "5aef441f934199b98f1dfe194a30fb3dd7de50ced5dfc85e9a82f2c0ef46be22"
+    },
+    {
+      "file": "audio-edges.png",
+      "sha256": "be39b215270639185efed9f8d9194dbccc7b2359eaa2a40ac56f32c1db9cbac5"
+    },
+    {
+      "file": "m5-estimability.svg",
+      "sha256": "749469065e4d3958c893f5a216883b3693ea7499db31bcd3d11bd2e72036202c"
+    },
+    {
+      "file": "m5-estimability.png",
+      "sha256": "7d9dd3328fe1a9ab7e066a9bb8c05ba79aba90001b17d8cfdbbd66e5cf24f9fa"
+    }
+  ]
+}

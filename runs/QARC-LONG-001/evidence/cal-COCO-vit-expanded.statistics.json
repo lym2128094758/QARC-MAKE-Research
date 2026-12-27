@@ -1,0 +1,1694 @@
+{
+  "dataset": "COCO",
+  "model": "vit",
+  "tier": "expanded",
+  "cells": [
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_equal",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "raw budget equals twice the frozen affine budget",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_equal",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "raw budget equals twice the frozen affine budget",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.2,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "raw budget equals twice the frozen affine budget",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "raw budget equals twice the frozen affine budget",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "raw budget equals twice the frozen affine budget",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_numeric",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "same numeric epsilon and tau in the original domain",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_numeric",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "same numeric epsilon and tau in the original domain",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.2,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "same numeric epsilon and tau in the original domain",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "same numeric epsilon and tau in the original domain",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[-1,1]",
+      "method": "same numeric epsilon and tau in the original domain",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "affine",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[0,1]",
+      "method": "fixed (cos+1)/2",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "affine",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[0,1]",
+      "method": "fixed (cos+1)/2",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.2,
+      "source": "cosine",
+      "domain": "[0,1]",
+      "method": "fixed (cos+1)/2",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.15,
+      "source": "cosine",
+      "domain": "[0,1]",
+      "method": "fixed (cos+1)/2",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.3,
+      "source": "cosine",
+      "domain": "[0,1]",
+      "method": "fixed (cos+1)/2",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "sigmoid at unit scale; no fitting",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "sigmoid at unit scale; no fitting",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.2,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "sigmoid at unit scale; no fitting",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "sigmoid at unit scale; no fitting",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "sigmoid at unit scale; no fitting",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 100,
+      "positive_checks": 0,
+      "joint_infeasible": 0,
+      "topology_support": {
+        "direct": 0,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3998,
+      "K": 0,
+      "D_N": 1.0,
+      "K_N": 0.0,
+      "K_D": 0.0,
+      "D_N_CI": [
+        0.999040077209399,
+        1.0
+      ],
+      "K_N_CI": [
+        0.0,
+        0.0009599227906010469
+      ],
+      "K_D_CI": [
+        0.0,
+        0.0009599227906010469
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "OI logits, COCO cosine, AST logits",
+      "domain": "[0,1]",
+      "method": "population moments; existing OI folds, deterministic fit-only folds otherwise",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 174,
+      "positive_checks": 74,
+      "joint_infeasible": 418,
+      "topology_support": {
+        "direct": 556,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3442,
+      "K": 74,
+      "D_N": 0.8609304652326163,
+      "K_N": 0.018509254627313655,
+      "K_D": 0.02149912841371296,
+      "D_N_CI": [
+        0.8498578250767233,
+        0.8713101746297114
+      ],
+      "K_N_CI": [
+        0.0147699945050699,
+        0.023172902629450865
+      ],
+      "K_D_CI": [
+        0.017160531352156692,
+        0.026904600673000496
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "OI logits, COCO cosine, AST logits",
+      "domain": "[0,1]",
+      "method": "population moments; existing OI folds, deterministic fit-only folds otherwise",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 139,
+      "positive_checks": 39,
+      "joint_infeasible": 1,
+      "topology_support": {
+        "direct": 1,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3997,
+      "K": 39,
+      "D_N": 0.9997498749374687,
+      "K_N": 0.00975487743871936,
+      "K_D": 0.009757317988491368,
+      "D_N_CI": [
+        0.9985844618657621,
+        0.9999558454200704
+      ],
+      "K_N_CI": [
+        0.0071442337317731,
+        0.013306716077920774
+      ],
+      "K_D_CI": [
+        0.007146023120359984,
+        0.013310038351473014
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.2,
+      "source": "OI logits, COCO cosine, AST logits",
+      "domain": "[0,1]",
+      "method": "population moments; existing OI folds, deterministic fit-only folds otherwise",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 191,
+      "positive_checks": 91,
+      "joint_infeasible": 93,
+      "topology_support": {
+        "direct": 165,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3833,
+      "K": 91,
+      "D_N": 0.9587293646823412,
+      "K_N": 0.02276138069034517,
+      "K_D": 0.02374119488651187,
+      "D_N_CI": [
+        0.9521103854558076,
+        0.9644676543651217
+      ],
+      "K_N_CI": [
+        0.018576033253625182,
+        0.02786295258152579
+      ],
+      "K_D_CI": [
+        0.019377281874651413,
+        0.029058771794820516
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.15,
+      "source": "OI logits, COCO cosine, AST logits",
+      "domain": "[0,1]",
+      "method": "population moments; existing OI folds, deterministic fit-only folds otherwise",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 174,
+      "positive_checks": 74,
+      "joint_infeasible": 418,
+      "topology_support": {
+        "direct": 556,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3442,
+      "K": 74,
+      "D_N": 0.8609304652326163,
+      "K_N": 0.018509254627313655,
+      "K_D": 0.02149912841371296,
+      "D_N_CI": [
+        0.8498578250767233,
+        0.8713101746297114
+      ],
+      "K_N_CI": [
+        0.0147699945050699,
+        0.023172902629450865
+      ],
+      "K_D_CI": [
+        0.017160531352156692,
+        0.026904600673000496
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.3,
+      "source": "OI logits, COCO cosine, AST logits",
+      "domain": "[0,1]",
+      "method": "population moments; existing OI folds, deterministic fit-only folds otherwise",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 139,
+      "positive_checks": 39,
+      "joint_infeasible": 1,
+      "topology_support": {
+        "direct": 1,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3997,
+      "K": 39,
+      "D_N": 0.9997498749374687,
+      "K_N": 0.00975487743871936,
+      "K_D": 0.009757317988491368,
+      "D_N_CI": [
+        0.9985844618657621,
+        0.9999558454200704
+      ],
+      "K_N_CI": [
+        0.0071442337317731,
+        0.013306716077920774
+      ],
+      "K_D_CI": [
+        0.007146023120359984,
+        0.013310038351473014
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "pooled explicit labels only; same OI training folds; 30 per sign minimum",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "pooled explicit labels only; same OI training folds; 30 per sign minimum",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.2,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "pooled explicit labels only; same OI training folds; 30 per sign minimum",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "pooled explicit labels only; same OI training folds; 30 per sign minimum",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "pooled explicit labels only; same OI training folds; 30 per sign minimum",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "OI and AST logits, COCO cosine",
+      "domain": "[0,1]",
+      "method": "clean 1000 visual / 100 audio development units",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 173,
+      "positive_checks": 73,
+      "joint_infeasible": 418,
+      "topology_support": {
+        "direct": 556,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3442,
+      "K": 73,
+      "D_N": 0.8609304652326163,
+      "K_N": 0.01825912956478239,
+      "K_D": 0.021208599651365484,
+      "D_N_CI": [
+        0.8498578250767233,
+        0.8713101746297114
+      ],
+      "K_N_CI": [
+        0.014547696620403162,
+        0.022895430590551127
+      ],
+      "K_D_CI": [
+        0.01690221492268466,
+        0.026582507346567943
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "OI and AST logits, COCO cosine",
+      "domain": "[0,1]",
+      "method": "clean 1000 visual / 100 audio development units",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 139,
+      "positive_checks": 39,
+      "joint_infeasible": 1,
+      "topology_support": {
+        "direct": 1,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3997,
+      "K": 39,
+      "D_N": 0.9997498749374687,
+      "K_N": 0.00975487743871936,
+      "K_D": 0.009757317988491368,
+      "D_N_CI": [
+        0.9985844618657621,
+        0.9999558454200704
+      ],
+      "K_N_CI": [
+        0.0071442337317731,
+        0.013306716077920774
+      ],
+      "K_D_CI": [
+        0.007146023120359984,
+        0.013310038351473014
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.2,
+      "source": "OI and AST logits, COCO cosine",
+      "domain": "[0,1]",
+      "method": "clean 1000 visual / 100 audio development units",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 191,
+      "positive_checks": 91,
+      "joint_infeasible": 93,
+      "topology_support": {
+        "direct": 165,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3833,
+      "K": 91,
+      "D_N": 0.9587293646823412,
+      "K_N": 0.02276138069034517,
+      "K_D": 0.02374119488651187,
+      "D_N_CI": [
+        0.9521103854558076,
+        0.9644676543651217
+      ],
+      "K_N_CI": [
+        0.018576033253625182,
+        0.02786295258152579
+      ],
+      "K_D_CI": [
+        0.019377281874651413,
+        0.029058771794820516
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.15,
+      "source": "OI and AST logits, COCO cosine",
+      "domain": "[0,1]",
+      "method": "clean 1000 visual / 100 audio development units",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 173,
+      "positive_checks": 73,
+      "joint_infeasible": 418,
+      "topology_support": {
+        "direct": 556,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3442,
+      "K": 73,
+      "D_N": 0.8609304652326163,
+      "K_N": 0.01825912956478239,
+      "K_D": 0.021208599651365484,
+      "D_N_CI": [
+        0.8498578250767233,
+        0.8713101746297114
+      ],
+      "K_N_CI": [
+        0.014547696620403162,
+        0.022895430590551127
+      ],
+      "K_D_CI": [
+        0.01690221492268466,
+        0.026582507346567943
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.3,
+      "source": "OI and AST logits, COCO cosine",
+      "domain": "[0,1]",
+      "method": "clean 1000 visual / 100 audio development units",
+      "reason": "",
+      "allocated": 3998,
+      "status": "PASS",
+      "executed": 3998,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "checks": 139,
+      "positive_checks": 39,
+      "joint_infeasible": 1,
+      "topology_support": {
+        "direct": 1,
+        "multihop_only": 0
+      },
+      "N": 3998,
+      "D": 3997,
+      "K": 39,
+      "D_N": 0.9997498749374687,
+      "K_N": 0.00975487743871936,
+      "K_D": 0.009757317988491368,
+      "D_N_CI": [
+        0.9985844618657621,
+        0.9999558454200704
+      ],
+      "K_N_CI": [
+        0.0071442337317731,
+        0.013306716077920774
+      ],
+      "K_D_CI": [
+        0.007146023120359984,
+        0.013310038351473014
+      ]
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt_independent",
+      "track": "fixed",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "independent clean 1000; same explicit-label rule",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt_independent",
+      "track": "fixed",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "independent clean 1000; same explicit-label rule",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.2,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "independent clean 1000; same explicit-label rule",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.15,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "independent clean 1000; same explicit-label rule",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    },
+    {
+      "dataset": "COCO",
+      "model": "vit",
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.3,
+      "source": "logits",
+      "domain": "[0,1]",
+      "method": "independent clean 1000; same explicit-label rule",
+      "reason": "现有标签无独立明确负标签",
+      "allocated": 3998,
+      "status": "NA",
+      "executed": 0,
+      "reused": 0,
+      "failed": 0,
+      "unresolved": 0,
+      "N": null,
+      "D": null,
+      "K": null
+    }
+  ],
+  "parameters": {
+    "affine": {
+      "domain": "affine"
+    },
+    "cos_raw_equal": {
+      "domain": "native cosine"
+    },
+    "cos_raw_numeric": {
+      "domain": "native cosine"
+    },
+    "fivefold": [
+      {
+        "fold": 0,
+        "mu": 0.18506892363936908,
+        "sigma": 0.025968382442377026,
+        "fit_n": 800
+      },
+      {
+        "fold": 1,
+        "mu": 0.18492258693541175,
+        "sigma": 0.026211360188971574,
+        "fit_n": 800
+      },
+      {
+        "fold": 2,
+        "mu": 0.18464994387995537,
+        "sigma": 0.026035135243710678,
+        "fit_n": 800
+      },
+      {
+        "fold": 3,
+        "mu": 0.1846561330104054,
+        "sigma": 0.026111401897822486,
+        "fit_n": 800
+      },
+      {
+        "fold": 4,
+        "mu": 0.18450683560784392,
+        "sigma": 0.025864062610936243,
+        "fit_n": 800
+      }
+    ],
+    "independent": {
+      "mu": 0.1847608846145971,
+      "sigma": 0.026039141529337166,
+      "fit_n": 1000
+    }
+  },
+  "score_grid": 27487790694400,
+  "axis": [
+    "leaf:001",
+    "leaf:002",
+    "leaf:003",
+    "leaf:004",
+    "leaf:005",
+    "leaf:006",
+    "leaf:007",
+    "leaf:008",
+    "leaf:009",
+    "leaf:010",
+    "leaf:011",
+    "leaf:013",
+    "leaf:014",
+    "leaf:015",
+    "leaf:016",
+    "leaf:017",
+    "leaf:018",
+    "leaf:019",
+    "leaf:020",
+    "leaf:021",
+    "leaf:022",
+    "leaf:023",
+    "leaf:024",
+    "leaf:025",
+    "leaf:027",
+    "leaf:028",
+    "leaf:031",
+    "leaf:032",
+    "leaf:033",
+    "leaf:034",
+    "leaf:035",
+    "leaf:036",
+    "leaf:037",
+    "leaf:038",
+    "leaf:039",
+    "leaf:040",
+    "leaf:041",
+    "leaf:042",
+    "leaf:043",
+    "leaf:044",
+    "leaf:046",
+    "leaf:047",
+    "leaf:048",
+    "leaf:049",
+    "leaf:050",
+    "leaf:051",
+    "leaf:052",
+    "leaf:053",
+    "leaf:054",
+    "leaf:055",
+    "leaf:056",
+    "leaf:057",
+    "leaf:058",
+    "leaf:059",
+    "leaf:060",
+    "leaf:061",
+    "leaf:062",
+    "leaf:063",
+    "leaf:064",
+    "leaf:065",
+    "leaf:067",
+    "leaf:070",
+    "leaf:072",
+    "leaf:073",
+    "leaf:074",
+    "leaf:075",
+    "leaf:076",
+    "leaf:077",
+    "leaf:078",
+    "leaf:079",
+    "leaf:080",
+    "leaf:081",
+    "leaf:082",
+    "leaf:084",
+    "leaf:085",
+    "leaf:086",
+    "leaf:087",
+    "leaf:088",
+    "leaf:089",
+    "leaf:090",
+    "leaf:092",
+    "leaf:093",
+    "leaf:094",
+    "leaf:095",
+    "leaf:097",
+    "leaf:098",
+    "leaf:099",
+    "leaf:100",
+    "leaf:101",
+    "leaf:103",
+    "leaf:104",
+    "leaf:105",
+    "leaf:106",
+    "leaf:107",
+    "leaf:108",
+    "leaf:109",
+    "leaf:110",
+    "leaf:111",
+    "leaf:112",
+    "leaf:113",
+    "leaf:114",
+    "leaf:116",
+    "leaf:117",
+    "leaf:118",
+    "leaf:119",
+    "leaf:120",
+    "leaf:122",
+    "leaf:124",
+    "leaf:125",
+    "leaf:127",
+    "leaf:128",
+    "leaf:129",
+    "leaf:130",
+    "leaf:131",
+    "leaf:132",
+    "leaf:133",
+    "leaf:134",
+    "leaf:135",
+    "leaf:136",
+    "leaf:137",
+    "leaf:138",
+    "leaf:139",
+    "leaf:140",
+    "leaf:141",
+    "leaf:143",
+    "leaf:144",
+    "leaf:145",
+    "leaf:146",
+    "leaf:147",
+    "leaf:148",
+    "leaf:149",
+    "leaf:150",
+    "leaf:151",
+    "leaf:152",
+    "leaf:153",
+    "leaf:154",
+    "leaf:155",
+    "leaf:156",
+    "leaf:158",
+    "leaf:159",
+    "leaf:161",
+    "leaf:162",
+    "leaf:163",
+    "leaf:165",
+    "leaf:166",
+    "leaf:168",
+    "leaf:169",
+    "leaf:170",
+    "leaf:171",
+    "leaf:172",
+    "leaf:174",
+    "leaf:175",
+    "leaf:176",
+    "leaf:177",
+    "leaf:179",
+    "leaf:180",
+    "leaf:182",
+    "super:accessory",
+    "super:animal",
+    "super:appliance",
+    "super:building",
+    "super:ceiling",
+    "super:electronic",
+    "super:floor",
+    "super:food",
+    "super:furniture",
+    "super:kitchen",
+    "super:plant",
+    "super:rawmaterial",
+    "super:sports",
+    "super:textile",
+    "super:vehicle",
+    "super:wall",
+    "super:water"
+  ],
+  "checks": 3632,
+  "positives": 632
+}

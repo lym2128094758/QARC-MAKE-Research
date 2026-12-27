@@ -1,0 +1,8 @@
+OI vit primary cos_raw_equal fixed 0.2 3000 0
+OI vit primary cos_raw_numeric fixed 0.2 3000 0
+OI vit primary affine fixed 0.2 3000 0
+OI vit primary native fixed 0.2 3000 0
+OI vit primary fivefold fixed 0.2 2795 121
+OI vit primary platt fixed 0.2 3000 3
+OI vit primary independent fixed 0.2 2770 127
+OI vit primary platt_independent fixed 0.2 3000 2

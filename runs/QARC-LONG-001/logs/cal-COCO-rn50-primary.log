@@ -1,0 +1,6 @@
+COCO rn50 primary cos_raw_equal fixed 0.2 3998 0
+COCO rn50 primary cos_raw_numeric fixed 0.2 3998 0
+COCO rn50 primary affine fixed 0.2 3998 0
+COCO rn50 primary native fixed 0.2 3998 0
+COCO rn50 primary fivefold fixed 0.2 3925 110
+COCO rn50 primary independent fixed 0.2 3925 110

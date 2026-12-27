@@ -1,0 +1,218 @@
+{
+  "dataset": "OI",
+  "model": "oidv2",
+  "cells": [
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3000,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "platt_independent",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3000,
+      "optimum_and_ties": true
+    }
+  ],
+  "verified": 90000,
+  "method": "direct raw edge for all 16 release subsets, shared D from unrestricted background"
+}

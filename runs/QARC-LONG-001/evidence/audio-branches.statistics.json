@@ -1,0 +1,518 @@
+{
+  "rows": [
+    {
+      "root": "/m/015p6",
+      "nodes": 3,
+      "tau": 0.15,
+      "enter": 39,
+      "D": 33,
+      "K": 0,
+      "comparable": 15,
+      "comparable_D": 15,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.10426999754245206
+      ]
+    },
+    {
+      "root": "/m/015p6",
+      "nodes": 3,
+      "tau": 0.2,
+      "enter": 39,
+      "D": 35,
+      "K": 0,
+      "comparable": 15,
+      "comparable_D": 15,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09890099232440404
+      ]
+    },
+    {
+      "root": "/m/015p6",
+      "nodes": 3,
+      "tau": 0.3,
+      "enter": 39,
+      "D": 38,
+      "K": 3,
+      "comparable": 15,
+      "comparable_D": 15,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.07894736842105263,
+      "CIs": [
+        0.02721459550698771,
+        0.20799371457771457
+      ]
+    },
+    {
+      "root": "/m/025rv6n",
+      "nodes": 2,
+      "tau": 0.15,
+      "enter": 2,
+      "D": 2,
+      "K": 0,
+      "comparable": 0,
+      "comparable_D": 0,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    {
+      "root": "/m/025rv6n",
+      "nodes": 2,
+      "tau": 0.2,
+      "enter": 2,
+      "D": 2,
+      "K": 0,
+      "comparable": 0,
+      "comparable_D": 0,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    {
+      "root": "/m/025rv6n",
+      "nodes": 2,
+      "tau": 0.3,
+      "enter": 2,
+      "D": 2,
+      "K": 0,
+      "comparable": 0,
+      "comparable_D": 0,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    {
+      "root": "/m/02dgv",
+      "nodes": 2,
+      "tau": 0.15,
+      "enter": 38,
+      "D": 37,
+      "K": 0,
+      "comparable": 25,
+      "comparable_D": 25,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09405782583720249
+      ]
+    },
+    {
+      "root": "/m/02dgv",
+      "nodes": 2,
+      "tau": 0.2,
+      "enter": 38,
+      "D": 38,
+      "K": 1,
+      "comparable": 25,
+      "comparable_D": 25,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.02631578947368421,
+      "CIs": [
+        0.004660587685768783,
+        0.13494876115952126
+      ]
+    },
+    {
+      "root": "/m/02dgv",
+      "nodes": 2,
+      "tau": 0.3,
+      "enter": 38,
+      "D": 38,
+      "K": 0,
+      "comparable": 25,
+      "comparable_D": 25,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09180986822558396
+      ]
+    },
+    {
+      "root": "/m/02mk9",
+      "nodes": 2,
+      "tau": 0.15,
+      "enter": 37,
+      "D": 37,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09405782583720249
+      ]
+    },
+    {
+      "root": "/m/02mk9",
+      "nodes": 2,
+      "tau": 0.2,
+      "enter": 37,
+      "D": 37,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09405782583720249
+      ]
+    },
+    {
+      "root": "/m/02mk9",
+      "nodes": 2,
+      "tau": 0.3,
+      "enter": 37,
+      "D": 37,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.09405782583720249
+      ]
+    },
+    {
+      "root": "/m/03vt0",
+      "nodes": 2,
+      "tau": 0.15,
+      "enter": 24,
+      "D": 24,
+      "K": 0,
+      "comparable": 17,
+      "comparable_D": 17,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1379762046749802
+      ]
+    },
+    {
+      "root": "/m/03vt0",
+      "nodes": 2,
+      "tau": 0.2,
+      "enter": 24,
+      "D": 24,
+      "K": 0,
+      "comparable": 17,
+      "comparable_D": 17,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1379762046749802
+      ]
+    },
+    {
+      "root": "/m/03vt0",
+      "nodes": 2,
+      "tau": 0.3,
+      "enter": 24,
+      "D": 24,
+      "K": 0,
+      "comparable": 17,
+      "comparable_D": 17,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1379762046749802
+      ]
+    },
+    {
+      "root": "/m/068hy",
+      "nodes": 3,
+      "tau": 0.15,
+      "enter": 22,
+      "D": 22,
+      "K": 0,
+      "comparable": 11,
+      "comparable_D": 11,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1486548746086209
+      ]
+    },
+    {
+      "root": "/m/068hy",
+      "nodes": 3,
+      "tau": 0.2,
+      "enter": 22,
+      "D": 22,
+      "K": 0,
+      "comparable": 11,
+      "comparable_D": 11,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1486548746086209
+      ]
+    },
+    {
+      "root": "/m/068hy",
+      "nodes": 3,
+      "tau": 0.3,
+      "enter": 22,
+      "D": 22,
+      "K": 0,
+      "comparable": 11,
+      "comparable_D": 11,
+      "comparable_K": 0,
+      "pinned_query_conflict": 0,
+      "conflict_D": 0,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.1486548746086209
+      ]
+    },
+    {
+      "root": "/m/07k1x",
+      "nodes": 4,
+      "tau": 0.15,
+      "enter": 33,
+      "D": 33,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.10426999754245206
+      ]
+    },
+    {
+      "root": "/m/07k1x",
+      "nodes": 4,
+      "tau": 0.2,
+      "enter": 33,
+      "D": 33,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.10426999754245206
+      ]
+    },
+    {
+      "root": "/m/07k1x",
+      "nodes": 4,
+      "tau": 0.3,
+      "enter": 33,
+      "D": 33,
+      "K": 0,
+      "comparable": 14,
+      "comparable_D": 14,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.10426999754245206
+      ]
+    },
+    {
+      "root": "/m/07yv9",
+      "nodes": 13,
+      "tau": 0.15,
+      "enter": 170,
+      "D": 160,
+      "K": 0,
+      "comparable": 112,
+      "comparable_D": 109,
+      "comparable_K": 0,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.02344619517150519
+      ]
+    },
+    {
+      "root": "/m/07yv9",
+      "nodes": 13,
+      "tau": 0.2,
+      "enter": 170,
+      "D": 164,
+      "K": 2,
+      "comparable": 112,
+      "comparable_D": 110,
+      "comparable_K": 1,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.012195121951219513,
+      "CIs": [
+        0.00335073809355977,
+        0.04336870104734519
+      ]
+    },
+    {
+      "root": "/m/07yv9",
+      "nodes": 13,
+      "tau": 0.3,
+      "enter": 170,
+      "D": 169,
+      "K": 5,
+      "comparable": 112,
+      "comparable_D": 112,
+      "comparable_K": 2,
+      "pinned_query_conflict": 1,
+      "conflict_D": 1,
+      "conflict_K": 0,
+      "frequency": 0.029585798816568046,
+      "CIs": [
+        0.012702123174862884,
+        0.0673796981377729
+      ]
+    },
+    {
+      "root": "/m/0838f",
+      "nodes": 5,
+      "tau": 0.15,
+      "enter": 68,
+      "D": 58,
+      "K": 0,
+      "comparable": 60,
+      "comparable_D": 50,
+      "comparable_K": 0,
+      "pinned_query_conflict": 5,
+      "conflict_D": 5,
+      "conflict_K": 0,
+      "frequency": 0.0,
+      "CIs": [
+        0.0,
+        0.062117855787202914
+      ]
+    },
+    {
+      "root": "/m/0838f",
+      "nodes": 5,
+      "tau": 0.2,
+      "enter": 68,
+      "D": 62,
+      "K": 2,
+      "comparable": 60,
+      "comparable_D": 54,
+      "comparable_K": 2,
+      "pinned_query_conflict": 5,
+      "conflict_D": 5,
+      "conflict_K": 0,
+      "frequency": 0.03225806451612903,
+      "CIs": [
+        0.008891371499816628,
+        0.1102046959498544
+      ]
+    },
+    {
+      "root": "/m/0838f",
+      "nodes": 5,
+      "tau": 0.3,
+      "enter": 68,
+      "D": 67,
+      "K": 5,
+      "comparable": 60,
+      "comparable_D": 59,
+      "comparable_K": 5,
+      "pinned_query_conflict": 5,
+      "conflict_D": 5,
+      "conflict_K": 0,
+      "frequency": 0.07462686567164178,
+      "CIs": [
+        0.03229604916632266,
+        0.16309036792776987
+      ]
+    }
+  ],
+  "interpretation": "Branch membership means at least one queried MID at root or descendant. A recording may enter multiple branches; a positive is not attributed causally to all branches entered. Pinned query conflict uses both queried nodes along an original directed path."
+}

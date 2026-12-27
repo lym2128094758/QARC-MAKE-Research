@@ -1,0 +1,6 @@
+COCO siglip primary cos_raw_equal fixed 0.2 3998 0
+COCO siglip primary cos_raw_numeric fixed 0.2 3998 0
+COCO siglip primary affine fixed 0.2 3998 0
+COCO siglip primary native fixed 0.2 3917 0
+COCO siglip primary fivefold fixed 0.2 1053 57
+COCO siglip primary independent fixed 0.2 1053 57

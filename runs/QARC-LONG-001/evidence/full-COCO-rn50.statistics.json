@@ -1,0 +1,260 @@
+{
+  "dataset": "COCO",
+  "model": "rn50",
+  "cells": [
+    {
+      "recipe": "affine",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "affine",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "affine",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "affine",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_equal",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "cos_raw_numeric",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "fivefold",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "independent",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "fixed",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.15,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.2,
+      "verified": 3998,
+      "optimum_and_ties": true
+    },
+    {
+      "recipe": "native",
+      "track": "own",
+      "tau": 0.3,
+      "verified": 3998,
+      "optimum_and_ties": true
+    }
+  ],
+  "verified": 143928,
+  "method": "direct raw edge for all 16 release subsets, shared D from unrestricted background"
+}
