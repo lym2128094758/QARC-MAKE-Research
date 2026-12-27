@@ -43,11 +43,11 @@ def sig():
         b.bar_label(bars,labels=[str(v) for v in vals],padding=2,fontsize=9)
     for x in (.3,.4,.6):
         a.axvline(x,color='#90a1a8',lw=.8,ls=':',zorder=0)
-    a.set(xlim=(-.01,.90),ylim=(-.02,1.055),xlabel='Conflict threshold  2蟿',ylabel='Eligible images  D / N')
+    a.set(xlim=(-.01,.90),ylim=(-.02,1.055),xlabel='Conflict threshold  2τ',ylabel='Eligible images  D / N')
     a.set_xticks([0,.15,.30,.40,.60,.75,.90])
     a.yaxis.set_major_formatter(PercentFormatter(1))
     a.legend(loc='center left',frameon=False)
-    b.set_xticks(range(3),[f"蟿 = {r['tau']}\nn = {int(r['common']):,}" for r in pp])
+    b.set_xticks(range(3),[f"τ = {r['tau']}\nn = {int(r['common']):,}" for r in pp])
     b.set(ylim=(0,15.5),ylabel='Events / shared eligible images')
     b.yaxis.set_major_formatter(PercentFormatter(100,decimals=0))
     b.legend(loc='upper center',frameon=False,ncol=2)
@@ -64,7 +64,7 @@ def multi():
         bars=a.bar(xx,vals,width=.225,color=c,hatch=['','..','///'][j],edgecolor='white',label=label)
         a.bar_label(bars,padding=2,fontsize=8)
     a.set_xticks(range(6),[f"{'601' if ds=='old601' else '545'}\n{t:.2f}" for ds,t in groups])
-    a.set(ylabel='Event records',xlabel='Open Images graph size  /  蟿',ylim=(0,2800))
+    a.set(ylabel='Event records',xlabel='Open Images graph size  /  τ',ylim=(0,2800))
     a.legend(frameon=False,loc='upper right',fontsize=8)
     r=tab('contracts.csv')
     for i,(label,c,marker) in enumerate([('Strict',blue,'o'),('One edit',orange,'s')]):
@@ -72,7 +72,7 @@ def multi():
         b.scatter(x,np.arange(5),c=c,label=label,s=45,marker=marker,zorder=3)
     for j in range(5):
         b.plot([float(r[2*j+i]['mean']) for i in (0,1)],[j,j],lw=1.4,color='#9faeb6')
-    b.set_yticks(range(5),['601 路 ViT','COCO 路 ViT','545 路 ViT','545 路 SigLIP','545 路 R101'])
+    b.set_yticks(range(5),['601 · ViT','COCO · ViT','545 · ViT','545 · SigLIP','545 · R101'])
     b.set(xlim=(.75,2.7),ylim=(4.55,-1.25),xlabel='Mean removed from four labels')
     b.legend(frameon=False,loc='upper center',ncol=2,fontsize=8)
     save(fig,'structure')
