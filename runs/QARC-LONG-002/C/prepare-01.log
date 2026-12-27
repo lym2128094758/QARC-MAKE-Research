@@ -1,0 +1,4 @@
+parsed 82115 67567 unmapped manual terms 0
+dedup 66762 2458
+{'nodes': 440, 'edges': 479, 'max_depth': 13, 'mean_depth': 5.618181818181818, 'max_indegree': 3, 'multi': 48, 'multi_fraction': 0.10909090909090909, 'weak_components': 4, 'roots': 11, 'leaves': 187, 'directed_density': 0.002479809484365293, 'reachable': 2667}
+{'fit': {'n': 250, 'labels_present': 245, 'ordered_ids_sha': '37b8d1bd039c4f2426059dfc076d62a7650821b72039d03f24ca743de399c3c7'}, 'analysis': {'n': 1000, 'labels_present': 987, 'ordered_ids_sha': 'fd9cd04c8e2bb09a0d38c9aec909088e48f63a7fd4d0c8ab4c269906732729b9'}, 'train': {'n': 40000, 'labels_present': 39555, 'ordered_ids_sha': 'b2a80dfd0ed2a914ac50d825a727a4294156091a4f9bee41a70c303141a107c0'}}
