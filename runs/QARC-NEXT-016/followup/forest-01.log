@@ -1,0 +1,11 @@
+Verified original 016 evidence and input snapshot. Scale 27487790694400
+old601 primary first 2337 sec 10.37
+old601 primary last 2396 sec 16.57
+old601 primary oracle 2471 sec 23.0
+old601 global and cell optimization complete
+common primary first 1087 sec 52.62
+common primary last 1052 sec 63.15
+common primary oracle 1167 sec 72.55
+common plus-native oracle 1181 sec 82.65
+common global and cell optimization complete
+factors 3715 changes 11751 seconds 82.88539760001004 source 1e4bae8ec9012f398aa24b50073bb933e325689356a251670d1368e935614767

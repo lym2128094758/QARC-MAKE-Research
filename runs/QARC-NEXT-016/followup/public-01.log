@@ -1,0 +1,7 @@
+radius records 163278 false inclusions 1343
+old601 primary 2501 2471 30 max assignments per block 512
+common primary 1200 1167 33 max assignments per block 32
+common plus-native 1214 1181 33 max assignments per block 32
+old601 dedup 1894 1872 22 max assignments per block 512
+common dedup 875 855 20 max assignments per block 32
+OK: exact optima 74 path records 3715 pair certificates 173 transitions 11751

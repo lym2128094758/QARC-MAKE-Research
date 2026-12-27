@@ -1,0 +1,11 @@
+Verified original 016 evidence and input snapshot. Scale 27487790694400
+common siglip archive-own 18000 7.95
+common siglip fivefold-fixed 36000 10.04
+common siglip native-fixed 54000 11.1
+common vit archive-own 72000 16.67
+common oidv2 archive-own 90000 22.7
+coco vit archive-own 113988 23.22
+coco rn50 archive-own 137976 23.78
+coco siglip archive-own 161964 24.28
+audio ast archive-own 163278 24.59
+rows 163278 source a0bab48c55323f4237cc3688b0e61fdef8bef66fbf822084cee7b3a849a9807d seconds 25.78727590001654

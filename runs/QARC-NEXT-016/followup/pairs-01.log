@@ -1,0 +1,5 @@
+Verified original 016 evidence and input snapshot. Scale 27487790694400
+old601 [{'graph': 'old601', 'scope': 'primary', 'loss': 30, 'disjoint_pairs': 30, 'gap': 0}, {'graph': 'old601', 'scope': 'dedup', 'loss': 22, 'disjoint_pairs': 22, 'gap': 0}] 1894
+common [{'graph': 'common', 'scope': 'primary', 'loss': 33, 'disjoint_pairs': 31, 'gap': 2}, {'graph': 'common', 'scope': 'plus-native', 'loss': 33, 'disjoint_pairs': 31, 'gap': 2}, {'graph': 'common', 'scope': 'dedup', 'loss': 20, 'disjoint_pairs': 19, 'gap': 1}] 875
+bounds with nonzero gap [{'graph': 'old601', 'scope': 'cell-8', 'loss': 5, 'disjoint_pairs': 4, 'gap': 1}, {'graph': 'common', 'scope': 'primary', 'loss': 33, 'disjoint_pairs': 31, 'gap': 2}, {'graph': 'common', 'scope': 'plus-native', 'loss': 33, 'disjoint_pairs': 31, 'gap': 2}, {'graph': 'common', 'scope': 'cell-24', 'loss': 5, 'disjoint_pairs': 4, 'gap': 1}, {'graph': 'common', 'scope': 'cell-27', 'loss': 5, 'disjoint_pairs': 4, 'gap': 1}, {'graph': 'common', 'scope': 'dedup', 'loss': 20, 'disjoint_pairs': 19, 'gap': 1}]
+seconds 18.273497799993493 source 99d408d5b7d901ecb79d4d4c520b2332701ac4c00c86a9f067ce381dfedb5688

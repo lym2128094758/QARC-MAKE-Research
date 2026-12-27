@@ -6,7 +6,7 @@
 
 [投稿前内部评审](reviews/QARC-pre-submission-016.md) · [NEXT-016 关键核验](tasks/QARC-NEXT-016.md)。[NEXT-016 中文总报告](runs/QARC-NEXT-016/README.md) · [数学推导](runs/QARC-NEXT-016/数学核验.md) · [实证与图表](runs/QARC-NEXT-016/实验结果.md) · [勘误](runs/QARC-NEXT-016/正文勘误.md) · [文献对照](runs/QARC-NEXT-016/创新性对照.md)。
 
-NEXT-016 已完成逐样本核验。合格分母引理在限定条件下成立，真实入边敏感性不足以证明多父结构不可替代。建议限定主张后启动内部初稿，正式送审仍需勘误和独立签核。
+[NEXT-016 补充审查与图表](runs/QARC-NEXT-016/followup/README.md) · [可公开复核的证明与命令](runs/QARC-NEXT-016/followup/RUN.md)。合格分母引理在限定条件下成立。两种 Open Images 层级中，每次只选一棵固定单父森林，至少分别损失 30/2,501 和 33/1,200 条原阳性。单个阳性仍能分别保留。建议限定主张后启动内部初稿，正式送审仍需勘误和独立签核。
 
 前次交付为 [NEXT-015 M5 真数据盲覆盖检查](runs/QARC-NEXT-015/README.md)。在 3,907 张此前未进入 COCO M5 的图像上，SigLIP 与 RN50 的全策略共同保留标签均为零，依预设条件停止该队列的补标。
 
