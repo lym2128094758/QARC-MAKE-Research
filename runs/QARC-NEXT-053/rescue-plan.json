@@ -1,0 +1,5 @@
+{
+  "motivation": "Exploratory after seeing same COCO reversal under both arms; existing A K counts seen. An extra query is allowed to be released. It cannot silently change the old request. Not a new confirmation or semantic metric.",
+  "selection": "All natural A D and own top4 K, both models and data sources separately. No extra assets. No tuning. Start ONLY from original top4. Additional editable concept can be any single graph node outside original query. Audit all choices without truth; assess reachability within ranks 5-8, 9-16, 17-32 and >32. Compare highest score next and expected uniform success per graph, one action per event.",
+  "rules": "Fixed eps .1, tau .2, delta=1, old display still frozen. Predict a solution iff all violating paths share one outside endpoint. Verify all proposed added releases and all impossible alternatives by full original-edge propagation, report empty sets, number of valid choices, actual displacement and threshold crossing. No user-facing recommendation or independent prevalence interpretation."
+}

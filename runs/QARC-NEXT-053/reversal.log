@@ -1,0 +1,3 @@
+Counter({'transitions': 82180, 'from_alert': 2378}) 2 1
+coco rn50 3e9372d8e66237de4f34 0 [('sports equipment', 'pair of skis', 0.24714096657717163), ('sports equipment', 'snowboard', 0.25437972429826916)] sports equipment 0.5617374324247066 [0.8161171567229758, 1.0]
+coco rn50 3e9372d8e66237de4f34 1 [('sports equipment', 'pair of skis', 0.24714096657717163), ('sports equipment', 'snowboard', 0.25437972429826916)] sports equipment 0.5617374324247066 [0.8161171567229758, 1.0]
