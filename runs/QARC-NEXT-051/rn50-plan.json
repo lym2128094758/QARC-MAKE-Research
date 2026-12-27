@@ -1,0 +1,6 @@
+{
+  "status": "Secondary exploratory comparison. ViT results seen. Original primary frozen and unchanged.",
+  "samples": "all 14621 admitted NEXT050 images, no changes or further draws. Only A used in transfer comparisons. pilot and B separate. Cohort key matched.",
+  "weights": "OpenAI CLIP RN50 afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762. Official transforms, FP32, same prompts as NEXT050, no training. Unknown pretraining overlap.",
+  "cal": "006 RN50 standard 1000 OI, 007B RN50 COCO. Same eps .10 tau .20, top4 own and fixed ViT. Same original, score, max gap and regret. Main diagnostic is common D on A and paired change of K with exact binomial conditional signs, no claim of superiority. Estimate action bounds among alerts. Counterfactual all-model agreement only within RN50-optimal family using mean RN50/ViT score. Explicit y never used for choice."
+}
