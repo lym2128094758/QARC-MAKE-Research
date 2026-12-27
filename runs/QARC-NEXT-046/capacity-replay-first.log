@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-046\capacity.py", line 162, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-046\capacity.py", line 157, in main
+    assert p.read_text(encoding='utf8')==buf.getvalue() and json.load(gzip.open(h))==payload
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

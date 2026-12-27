@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-046\capacity.py", line 162, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-046\capacity.py", line 131, in main
+    size,y,u,x,z=formula(g,r)
+                 ^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-046\capacity.py", line 73, in formula
+    assert loss==worst(g,r,x)<=worst(g,r,y)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
