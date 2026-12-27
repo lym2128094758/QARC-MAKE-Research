@@ -1,0 +1,8 @@
+{
+  "when": "2026-12-27T13:40:40.929001+00:00",
+  "git_commit": "5ddaec12d711ae417939735d9940aad63f057db9",
+  "exit_status": "FAIL",
+  "run_id": "OI-vit-1798378840929001800",
+  "failure_reason": "OverflowError('Python int too large to convert to C long')",
+  "stack": "Traceback (most recent call last):\n  File \"<repo>\\runs\\QARC-LONG-002\\A\\run.py\", line 106, in main\n    try:run(ds,m,'--anchor' in sys.argv,finger,commit)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>\\runs\\QARC-LONG-002\\A\\run.py\", line 72, in run\n    if ds=='OI':cell('fixed',historical,fixedq,g,'fixed')\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>\\runs\\QARC-LONG-002\\A\\run.py\", line 52, in cell\n    state=score(z,q,gg)\n          ^^^^^^^^^^^^^\n  File \"<repo>\\runs\\QARC-LONG-002\\A\\engine.py\", line 62, in score\n    bad=gap>bg*t\n            ~~^~\nOverflowError: Python int too large to convert to C long\n"
+}

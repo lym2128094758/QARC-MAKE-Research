@@ -1,0 +1,4 @@
+FAILED OI-vit-1798378840929001800 OverflowError('Python int too large to convert to C long')
+FAILED OI-siglip-1798378845429217400 OverflowError('Python int too large to convert to C long')
+FAILED OI-oidv2-1798378850916290200 OverflowError('Python int too large to convert to C long')
+exit 2026-12-27T13:40:50.923310+00:00 failed ['OI-vit-1798378840929001800', 'OI-siglip-1798378845429217400', 'OI-oidv2-1798378850916290200']

@@ -59,7 +59,7 @@ def score(s,q,g):
         for tau in taus:
             t=S*tau//100
             d=worst<=2*t
-            bad=gap>bg*t
+            bad=gap>bg.astype(np.int64)*t
             # nonempty intersection iff some single release suffices
             common=np.bitwise_and.reduce(np.where(bad,m,15),axis=1)
             inf=(bad&(m==0)).any(axis=1)
