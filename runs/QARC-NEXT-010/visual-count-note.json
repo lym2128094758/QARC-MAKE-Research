@@ -1,0 +1,5 @@
+{
+  "binds_visual_freeze": "4e4fe24dbb3c9fdd90a748e70464107a96ff5c56",
+  "correction": "The common-grid own top-4 for ViT and SigLIP is 6 additional cells and 18,000 bundle-budget evaluations, not 18 cells. The supervision own top-4 is already in the 27 coverage gap cells.",
+  "unchanged_exact_scope": "113 candidate cells, plus 6 common-grid own cells, and 9 fixed ViT cells (27,000 bundle-budget evaluations). All options unchanged."
+}
