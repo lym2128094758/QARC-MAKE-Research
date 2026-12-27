@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+[LONG-002 多种子与独立层级验证](tasks/QARC-LONG-002.md) · [种子与参数模板](tasks/QARC-LONG-002-design.json)。包含 NEXT-018 的原始边证明任务，执行状态以实际回执为准。
+
 [中文核心工作稿](paper/QARC-core-017-zh.md) · [NEXT-017 内部初稿整合与证据核验](tasks/QARC-NEXT-017.md)。已整合[中文初稿](paper/internal-v1/README.md)及 [PDF](paper/internal-v1/QARC-017-zh.pdf)，尚未外部签核。
 
 [初稿二读意见](reviews/NEXT-017-second-read.md) · [NEXT-018 原边验证与修订任务](tasks/QARC-NEXT-018.md)

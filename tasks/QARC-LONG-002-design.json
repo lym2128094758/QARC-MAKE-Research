@@ -1,0 +1,97 @@
+{
+  "id": "QARC-LONG-002",
+  "base": "612a954ae009a9cfb28d53781d844467f83f18af",
+  "status": "design_only",
+  "window_hours": 6,
+  "closeout_minutes": 30,
+  "seed_rule": "First n values in seed_pool. Derive child streams with SHA256 of UTF-8 stream|seed|stable_unit_key. Record generator and version. No model ID in a paired stream.",
+  "seed_pool": [
+    731001,
+    731002,
+    731003,
+    731004,
+    731005,
+    731006,
+    731007,
+    731008,
+    731009,
+    731010,
+    731011,
+    731012,
+    731013,
+    731014,
+    731015,
+    731016,
+    731017,
+    731018,
+    731019,
+    731020,
+    731021,
+    731022,
+    731023,
+    731024,
+    731025,
+    731026,
+    731027,
+    731028,
+    731029,
+    731030
+  ],
+  "experiments": [
+    {
+      "id": "crossfit5",
+      "seeds": 10,
+      "scope": "OI-old-3000"
+    },
+    {
+      "id": "fit_split_5fold_ensemble",
+      "seeds": 10,
+      "scope": "OI-fit-1000;COCO-fit-1000;FSD-fit-100"
+    },
+    {
+      "id": "random_bundle_k4",
+      "seeds": 30,
+      "scope": "OI-old-3000;COCO-analysis-3998;FSD-eval-219"
+    },
+    {
+      "id": "nested_edge_deletion",
+      "seeds": 30,
+      "scope": "OI-old-3000-common545"
+    },
+    {
+      "id": "gaussian_noise",
+      "seeds": 10,
+      "scope": "COCO-analysis-3998"
+    },
+    {
+      "id": "fit_cluster_bootstrap",
+      "seeds": 10,
+      "scope": "FSD-fit-100"
+    },
+    {
+      "id": "fit_subset_80pct",
+      "seeds": 10,
+      "scope": "OI-fit-1000;COCO-fit-1000;FSD-fit-100"
+    },
+    {
+      "id": "forest_image_holdout",
+      "seeds": 5,
+      "scope": "OI-old-3000 grouped 80/20"
+    }
+  ],
+  "primary_tau": 0.2,
+  "sensitivity_tau": [
+    0.15,
+    0.3
+  ],
+  "epsilon": 0.1,
+  "delta_l0": 1,
+  "k": 4,
+  "forest_cluster_bootstrap": {
+    "replicates": 1000,
+    "seed": 831001,
+    "unit": "image",
+    "reoptimize": true
+  },
+  "frozen_test_access": false
+}
