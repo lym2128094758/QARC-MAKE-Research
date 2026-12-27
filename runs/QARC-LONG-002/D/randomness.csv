@@ -1,0 +1,154 @@
+source,line,context_not_proof_of_execution
+runs/QARC-LONG-001/PLAN.json,11,"""seed"": 20261228,"
+runs/QARC-LONG-001/PLAN.json,16,"""fit_only_fivefold"": ""hash sort fit unit with fixed seed, rank modulo five; average five sigmoid maps on untouched evaluation; never fit evaluation audio or COCO"","
+runs/QARC-LONG-001/controls.py,126,rng=np.random.default_rng(20261228)
+runs/QARC-LONG-001/datasets.py,9,from protocol import SEED
+runs/QARC-LONG-001/protocol.py,17,SEED=20261228
+runs/QARC-LONG-001/protocol.py,40,"bootstrap=dict(seed=SEED,repeats=2000,unit='image or admitted recording group, shared draw across budgets'),"
+runs/QARC-LONG-001/protocol.py,42,"fit_only_fivefold='hash sort fit unit with fixed seed, rank modulo five; average five sigmoid maps on untouched evaluation; never fit evaluation audio or COCO',"
+runs/QARC-LONG-001/report.py,121,"draws[n]=np.random.default_rng(20261228).integers(n,size=(2000,n),dtype=np.int32)"
+runs/QARC-LONG-001/science.py,12,"from protocol import cells, SEED"
+runs/QARC-NEXT-001/04_Phase0完成情况.md,8,|Precision|保持附录探索性，主表列撤回、束覆盖率、F1 与 mAP。历史随机策略 K=50 属同束重复|真实重算需有标注掩码、逐策略保留集和随机种子。置信区间的重复单位按原图|
+runs/QARC-NEXT-001/05_Phase1至3实施方案.md,8,2. 用同分数扫描 top-k=1/2/4/8。阈值族候选为 0.5、固定最多 8 个，空束列为不可估。随机束按图像稳定哈希与预登记种子无放回抽取；反链和共享祖先/后代组在固定 k 下记录找不到匹配的图像。比较共同支持集，稳定 MID 处理并列。避免挑选最有利 k。
+runs/QARC-NEXT-001/05_Phase1至3实施方案.md,11,5. 固定干净样本五折，种子 2027。每个评估折使用另外四折拟合，保存按图 ID 映射、参数与校准重建误差。原始 logits 可作排序控制，进入优化前用已登记的有界映射。温度或 Platt 根据已核验标签掩码拟合。不同模型分别拟合，退化复用该模型的干净折和参数。
+runs/QARC-NEXT-001/05_Phase1至3实施方案.md,23,"- 按 dataset × backbone × query family × τ 汇报 N、D、K、D/N、K/D 和 Wilson 95%。D=0 标不可估。明确四种统计单位。分层敏感性置信区间按原图组配对重采样，报告共同支持与因分母进出造成的变化。候选 bootstrap 用种子 20261227、2,000 次。探索网格另标，多重比较采用预登记族与校"
+runs/QARC-NEXT-001/05_Phase1至3实施方案.md,24,- A0 快照输入摘要、数据出入记录、运行环境、种子和代码。A3 独立检查分层样本、证书上下界、退出条件及旧新边界。A4 每项声明映射配置、逐图表、统计与图源。A5 clean-room 重跑并核验关键摘要。A6 通过后再填 v2 的正文与图表，同步摘要、范围、贡献与数据可用性。
+runs/QARC-NEXT-001/preregistration.draft.json,8,"""historical_sample_seed"": 20261217,"
+runs/QARC-NEXT-001/preregistration.draft.json,35,"""random_seed"": 20261226"
+runs/QARC-NEXT-001/preregistration.draft.json,49,"""seed"": 2027,"
+runs/QARC-NEXT-001/preregistration.draft.json,61,"""bootstrap_seed"": 20261227,"
+runs/QARC-NEXT-002/README.md,7,"- 使用上游 `dfa52ae267cc1b1599f05e4836398f72c62e552c` 的 `select_sample_3000.py`，种子 `20261217`。41,620 条候选按 91 个分层生成配额，包含 355 张无正标注层的入选图。91 个配额全满，3,000 个 ID 与 3,000 个图像 SHA-256 均唯一，入选 ID"
+runs/QARC-NEXT-002/README.md,17,原始分数保存为 `float32` 的 L2 归一化余弦值与其乘以模型 `exp(logit_scale)` 得到的 logits。五折采用升序 `ImageID`、`default_rng(2027)`，第 `k` 折取 `permutation[k::5]`，用其余四折全部干净余弦单元拟合一个均值和标准差，再对留出行应用 `sigmoid((cos−μ)
+runs/QARC-NEXT-002/check_assets.py,88,permutation = np.random.default_rng(2027).permutation(len(rows))
+runs/QARC-NEXT-002/prepare.py,103,"return dict(upstream=REF, sampling_seed=20261217, metadata=records, sampling_scripts=script_records,"
+runs/QARC-NEXT-002/score.py,23,FOLD_SEED = 2027
+runs/QARC-NEXT-002/score.py,36,perm = np.random.default_rng(FOLD_SEED).permutation(len(cos))
+runs/QARC-NEXT-002/score.py,153,"receipt.update(fold_seed=FOLD_SEED, reconstruction_max_abs_error=error,"
+runs/QARC-NEXT-003/README.md,19,"- 所有配对区间用相同的 2,000 次 ImageID 聚类重采样，种子 `20261227`。τ=.20 的 RN50–ViT own 差值区间为 −0.88 至 +1.14 个百分点；共同 `D=2,683` 上为 −1.01 至 +0.96。SigLIP own 与 fixed 在同一 `D=166` 上相差 +3.01 个百分点，区间 −2.45 "
+runs/QARC-NEXT-003/confirmation-draft.json,11,"""independent_domain_required_evidence"": [""dataset/version and permission"", ""split/sample seed and artifact hashes"", ""image/class overlap"", ""known-label coverage"", ""nodes, edges, ro"
+runs/QARC-NEXT-003/confirmation-draft.json,21,"""query"": {""primary_candidate"": ""top-k"", ""k_primary_candidate"": 4, ""k_sensitivity"": [1, 2, 8], ""controls"": [""threshold"", ""random"", ""antichain"", ""shared_ancestor"", ""shared_descendant"
+runs/QARC-NEXT-003/confirmation-draft.json,24,"""calibration"": {""primary_candidate"": ""five-fold clean-only scalar fit per model, seed 2027"", ""controls_to_lock"": [""uncalibrated cosine with a bounded solver contract"", ""global sigm"
+runs/QARC-NEXT-003/confirmation-draft.json,25,"""statistics"": {""primary_candidate"": ""K/D for corrected L0"", ""units"": [""image"", ""unique image-query bundle"", ""bundle-budget evaluation"", ""event""], ""descriptive_interval"": ""Wilson 95"
+runs/QARC-NEXT-003/diagnose.py,72,fold_order = np.argsort(np.random.default_rng(2027).permutation(3000)) % 5
+runs/QARC-NEXT-003/diagnose.py,166,"def seed_for(seed, *keys):"
+runs/QARC-NEXT-003/diagnose.py,167,"return int.from_bytes(sha256("":"".join(map(str, (seed, *keys))).encode()).digest()[:8], ""big"")"
+runs/QARC-NEXT-003/diagnose.py,177,"rng = np.random.default_rng(seed_for(20261226, iid, k))"
+runs/QARC-NEXT-003/protocol.json,8,"""siglip"": {""id"": ""google/siglip-base-patch16-224"", ""revision"": ""7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed"", ""calibration_seed"": 2027, ""cross_model_diagnostic"": ""top-k k=4 all tau, o"
+runs/QARC-NEXT-003/protocol.json,14,"""random_seed"": 20261226,"
+runs/QARC-NEXT-003/protocol.json,23,"""bootstrap"": {""draws"": 2000, ""seed"": 20261227, ""cluster"": ""ImageID"", ""interval"": ""percentile paired rate difference; report full and common eligible support""},"
+runs/QARC-NEXT-003/protocol.json,34,"""random_seed"": 20261226,"
+runs/QARC-NEXT-003/repair.py,14,"read_rows, save_rows, seed_for)"
+runs/QARC-NEXT-003/repair.py,181,"rng = np.random.default_rng(seed_for(PROTOCOL[""M5""][""random_seed""], iid, ""M5""))"
+runs/QARC-NEXT-003/siglip.py,104,"fold_seed=known[""calibration_seed""], folds=folds, max_reconstruction_error=error,"
+runs/QARC-NEXT-003/summarize.py,89,"def collect_diagnostic(inputs, fallback, seed):"
+runs/QARC-NEXT-003/summarize.py,101,rng = np.random.default_rng(seed)
+runs/QARC-NEXT-003/summarize.py,155,"return dict(cells=output, totals=totals, cross_model=cross, bootstrap_seed=seed,"
+runs/QARC-NEXT-003/summarize.py,354,"diagnostic, cases, draws = collect_diagnostic(dirs, set(receipt[""thumbnail_ids""]), PROTOCOL[""bootstrap""][""seed""])"
+runs/QARC-NEXT-004/README.md,17,"`D` 为每个 singleton 都可用至多一次编辑修复的图数，`K` 为其中联合超预算的图数。联合不可行按无穷纳入 inclusive 口径，另报告 finite-only；全体联合不可行单列。汇总包含 `D/N`、`K/N`、`K/D`、Wilson 95%、跨预算事件与唯一图束数。配对差值使用同一套 2,000 次 ImageID 重采样，种子 `2"
+runs/QARC-NEXT-004/boundary.py,11,"from common import LOCK,P3,SCALE,TAUS,Scores,audit_pick,digest,dump,inputs,rate,read_rows,reference,save_rows,seed_for"
+runs/QARC-NEXT-004/boundary.py,107,"order=lambda r:seed_for(20261227,""boundary"",model,family,t,r[""id""])"
+runs/QARC-NEXT-004/common.py,15,"from diagnose import SCALE, TAUS, Scores, digest, dump, load, read_rows, save_rows, seed_for"
+runs/QARC-NEXT-004/common.py,128,"return np.random.default_rng(LOCK[""bootstrap""][""seed""]).choice(ids,(2000,len(ids)),replace=True)"
+runs/QARC-NEXT-004/freeze.py,14,"def seed(key, salt):"
+runs/QARC-NEXT-004/freeze.py,46,"calibration_ref=""NEXT-003 five-fold clean-only, seed 2027"","
+runs/QARC-NEXT-004/freeze.py,66,"bootstrap=dict(draws=2000, seed=20261227, cluster=""ImageID"", ci=""percentile paired full and common-D; Wilson 95% marginal""),"
+runs/QARC-NEXT-004/freeze.py,74,"cohorts=dict(n=300, strata=91, smoke=16, seed=""20261228-jpeg"", smoke_seed=""20261228-smoke"","
+runs/QARC-NEXT-004/protocol.json,6,"""calibration_ref"": ""NEXT-003 five-fold clean-only, seed 2027"","
+runs/QARC-NEXT-004/protocol.json,56,"""seed"": 20261227,"
+runs/QARC-NEXT-004/protocol.json,99,"""seed"": ""20261228-jpeg"","
+runs/QARC-NEXT-004/protocol.json,100,"""smoke_seed"": ""20261228-smoke"","
+runs/QARC-NEXT-005/README.md,11,"固定 `[0,1]` 和原 `ε/τ` 后，相同排序产生不同结果。对本题约束，将任意恢复分数逐分量裁切到 `[.25,.75]` 会保持锚点、τ 盒及容差非负的差分约束，并且 L0、L1 不会增加。因此固定组外围域的放宽无法改善这些最优量，差异来自绝对参数相对尺度的变化。以下为 `τ=.20`、固定 ViT-clean 查询的 `K/D`。`D` 是所有单查"
+runs/QARC-NEXT-005/audio.py,76,"return sha256(f""{LOCK['audio']['seed']}:{s}"".encode()).hexdigest()"
+runs/QARC-NEXT-005/freeze.py,46,"bootstrap=dict(draws=2000,seed=20261227,cluster=""ImageID""),"
+runs/QARC-NEXT-005/freeze.py,51,"evaluation_n=3000,fitting_n=1000,seed=""20261230-holdout-v1"","
+runs/QARC-NEXT-005/freeze.py,61,"seed=""20261231-fsd-dev-v1"",eval_n=300,fit_n=100,smoke_n=16,"
+runs/QARC-NEXT-005/holdout.py,22,"return sha256(f""{LOCK['holdout']['seed']}:{key}"".encode()).hexdigest()"
+runs/QARC-NEXT-005/protocol.json,507,"""seed"": 20261227,"
+runs/QARC-NEXT-005/protocol.json,525,"""seed"": ""20261230-holdout-v1"","
+runs/QARC-NEXT-005/protocol.json,537,"""seed"": ""20261231-fsd-dev-v1"","
+runs/QARC-NEXT-005/publish.py,204,"draws=2000,seed=20261227,cells=paired_cells))"
+runs/QARC-NEXT-005/replay.py,10,"from shared import LOCK,P4,SCALE,TAUS,Scores,checked,digest,dump,inputs,paired,paired_draws,read_rows,save_rows,seed_for"
+runs/QARC-NEXT-005/scale.py,13,"from shared import LOCK,P4,RUN,SCALE,TAUS,audit_pick,digest,dump,inputs,marginal,paired,paired_draws,read_rows,save_rows,seed_for,top4"
+runs/QARC-NEXT-005/shared.py,13,from diagnose import seed_for
+runs/QARC-NEXT-006/audio_review.py,44,"picks = np.random.default_rng(20261227).choice(300, (2000, 300), replace=True)"
+runs/QARC-NEXT-006/audio_review.py,77,"""fitting_analysis_intersection"": 0, ""bootstrap_seed"": 20261227, ""draws"": 2000,"
+runs/QARC-NEXT-006/audit_intervals.py,23,"sampled = np.random.default_rng(20261227).integers(0, n, (2000,n), dtype=np.int32)"
+runs/QARC-NEXT-006/freeze.py,79,"""bootstrap"": {""clusters"": ""ImageID"", ""draws"": 2000, ""seed"": 20261227},"
+runs/QARC-NEXT-006/freeze.py,84,"""bootstrap_draws"": 2000, ""seed"": 20261227, ""no_new_media_access"": True},"
+runs/QARC-NEXT-006/protocol.json,147,"""seed"": 20261227"
+runs/QARC-NEXT-006/protocol.json,156,"""seed"": 20261227,"
+runs/QARC-NEXT-006/statistics006.py,49,"def bootstrap(groups, draws=2000, seed=20261227):"
+runs/QARC-NEXT-006/statistics006.py,56,rng = np.random.default_rng(seed)
+runs/QARC-NEXT-007B/cohort.py,23,"SEED = ""QARC-NEXT-007B-cocostuff-v1-20261226"""
+runs/QARC-NEXT-007B/cohort.py,27,"return sha256(f""{SEED}:{iid}"".encode()).hexdigest()"
+runs/QARC-NEXT-007B/cohort.py,231,"seed=SEED,split=dict(fit=report(fit),analysis=report(analysis),retained=report(accepted)),"
+runs/QARC-NEXT-007B/freeze.py,32,"counts=dict(fit=fit,analysis=analysis),sample_order=""deterministic SHA-256(seed + colon + indexed COCO ImageID)"","
+runs/QARC-NEXT-007B/freeze.py,33,"seed=cohort[""seed""],"
+runs/QARC-NEXT-007B/freeze.py,50,"statistics=dict(bootstrap_seed=20261227,draws=2000,cluster=""COCO ImageID after near-duplicate grouping"","
+runs/QARC-NEXT-007B/protocol.json,36,"""sample_order"": ""deterministic SHA-256(seed + colon + indexed COCO ImageID)"","
+runs/QARC-NEXT-007B/protocol.json,37,"""seed"": ""QARC-NEXT-007B-cocostuff-v1-20261226"","
+runs/QARC-NEXT-007B/protocol.json,86,"""bootstrap_seed"": 20261227,"
+runs/QARC-NEXT-008/protocol.json,50,"""random_seed"": 20261226,"
+runs/QARC-NEXT-008/protocol.json,51,"""random_order"": ""hash seed + dataset + image ID and shared 50 permutations across budgets"","
+runs/QARC-NEXT-008/protocol.json,78,"""bootstrap_seed"": 20261227,"
+runs/QARC-NEXT-008/protocol.py,13,SEED=20261227
+runs/QARC-NEXT-008/protocol.py,14,RANDOM_SEED=20261226
+runs/QARC-NEXT-008/protocol.py,144,"random_repeats=50,random_seed=RANDOM_SEED,"
+runs/QARC-NEXT-008/protocol.py,145,"random_order=""hash seed + dataset + image ID and shared 50 permutations across budgets"","
+runs/QARC-NEXT-008/protocol.py,153,"intervals=dict(bootstrap_seed=SEED,draws=2000,cluster=""original ImageID; random 50 averaged within ImageID"","
+runs/QARC-NEXT-008/verify_release.py,55,"fresh=np.random.default_rng(20261227).integers(0,len(ids),size=(2000,len(ids)),dtype=np.int32)"
+runs/QARC-NEXT-008/withdrawal.py,9,from protocol import RANDOM_SEED
+runs/QARC-NEXT-008/withdrawal.py,26,"seed=int.from_bytes(sha256(f""{RANDOM_SEED}:{dataset}:{iid}:M5"".encode()).digest()[:8],""big"")"
+runs/QARC-NEXT-008/withdrawal.py,27,generator=np.random.default_rng(seed)
+runs/QARC-NEXT-008/withdrawal.py,119,"order=dict(lowest=order_low,violation=order_high),random_seed=seed,random_orders=random_orders)"
+runs/QARC-NEXT-009/domain_audit.py,106,seed = 'qarc-next-009-fsd-audit-v1'
+runs/QARC-NEXT-009/domain_audit.py,125,"ordering_seed=seed, ordered_candidate_id_list_sha256=sha256(('\n'.join(ordered)+'\n').encode()).hexdigest(),"
+runs/QARC-NEXT-009/缺口清单.md,23,| 配置总门 | 仅预检条件已固定 | 锁定第二领域、两类模型权重及轴、split/seed、标签人工覆盖、重叠筛查、输入依赖、统计单位、撤回并列与主要定义。先签入配置和回读，再按 100 张预跑、独立检查、批次扩量。沿用 ε=.10、τ=.15/.20/.30、L0 δ=1、L1 δ=.15/.30、主 k=4。 |
+runs/QARC-NEXT-009/缺口清单.md,33,- **FSD50K / AudioSet**。Freesound 录音和 AudioSet 类属候选与自然图像来源、模态和层级均不同。匹配轴的 49/192 个同 MID 仅代表概念复用。固定候选审查排序种子见 JSON。dev 既有 100 拟合和 300 分析只用于探索；官方 eval 仍未解码。需要逐类核对 AudioSet 中抽象、环境共现、部件与
+runs/QARC-NEXT-009-followup/audio.py,22,SEED = 'next-009-followup-fsd-cluster-20261227'
+runs/QARC-NEXT-009-followup/audio.py,266,"dump(id_path,dict(ordering_seed=SEED,reserve_ids=selected,flags={k:sorted(v) for k,v in flags.items() if v}))"
+runs/QARC-NEXT-009-followup/audio.py,281,"reserve_seed=SEED,local_reserve_manifest_sha256=digest(id_path),"
+runs/QARC-NEXT-009-followup/scope.json,22,"""cluster_order_seed"": ""next-009-followup-fsd-cluster-20261227"","
+runs/QARC-NEXT-010/audio-freeze.json,13,"""seed"": ""eval inherited next-009-followup-fsd-cluster-20261227; fit qarc-next-010-fit-v1; paired bootstrap 20261227"","
+runs/QARC-NEXT-010/audio-freeze.json,14,"""fold_seed"": ""qarc-next-010-audio-fit-folds-20261227"","
+runs/QARC-NEXT-010/audio-freeze.json,17,"""queries"": ""own top-4 main; 1/2/8, threshold cap8 at .50, random seed 20261226, antichain, shared strict ancestor; no shared-descendant k4 on this DAG"","
+runs/QARC-NEXT-010/audio_media.py,24,BLIND_SEED='qarc-next-010-fit-v1'
+runs/QARC-NEXT-010/audio_media.py,197,"fit_seed=BLIND_SEED,prior_identified=len(prior),fit_independent_uploaders=len(selected),"
+runs/QARC-NEXT-010/audio_score.py,79,"def pair_boot(counts,seed):"
+runs/QARC-NEXT-010/audio_score.py,83,rng=np.random.default_rng(seed)
+runs/QARC-NEXT-010/finalize.py,65,rng=np.random.default_rng(20261227+t)
+runs/QARC-NEXT-010/m5-freeze.json,10,"""resampling"": ""2000 independent ImageID resamples over paired policy differences, seed 20261227"""
+runs/QARC-NEXT-010/m6.py,77,"rng=np.random.default_rng(int.from_bytes(sha256(f'qarc-next010-noise-20261227:{key}'.encode()).digest()[:8],'big'))"
+runs/QARC-NEXT-010/m6.py,140,rng=np.random.default_rng(20261227)
+runs/QARC-NEXT-010/secondary-freeze.json,6,"""topology_sensitivity"": {""scope"":""old Open Images common ViT own top4 fixed across graph perturbations, same 3000 images and taus"",""delete_fractions"":[0.10,0.20],""seed"":""qarc-next0"
+runs/QARC-NEXT-010/secondary-freeze.json,7,"""m6"": {""scope"":""COCO-Stuff archived 3998 consistent clean baseline, ViT only, tau .20; controlled noise and blur applied to existing pixels"",""noise"":""Gaussian per RGB channel, std "
+runs/QARC-NEXT-010/secondary.py,225,rng=np.random.default_rng(20261227)
+runs/QARC-NEXT-010/secondary.py,241,"seed='qarc-next010-edges-20261227',removed_ranked_edges=[[g.mids[a],g.mids[b]] for a,b in ranks[:int(len(ranks)*.2)]],"
+runs/QARC-NEXT-010/visual-freeze.json,9,"""sampling"": ""previously frozen caches; old analysis folds from frozen seed 2027"","
+runs/QARC-NEXT-010/visual-freeze.json,16,"""sampling"": ""reuse published seed, group split and two excluded near duplicates from NEXT-007B protocol; no edits""},"
+runs/QARC-NEXT-010/visual-freeze.json,38,"""sensitivity"": ""top-1/2/8; q>=.50 cap8; rank-prioritized antichain; hash random seed 20261226; shared strict ancestry and descendancy"","
+runs/QARC-NEXT-010/withdraw_fit.py,150,rng=np.random.default_rng(20261227)
+runs/QARC-NEXT-011/A6-release.md,12,"| 五折 clean-only 和拟合评测分离 | 视觉共同图通过，范围需说明 | 视觉共同图 15 个折的锁定种子、样本键和参数独立复算，训练部分与该折评估部分分离。更早的独立拟合对照为 1,000/3,000。COCO 和 FSD50K 用各自独立拟合。监督旧图原始打分作为已授权资产准备早于视觉主配置，预登记约束适用于主分析。Git 祖先、内容哈希和本地"
+runs/QARC-NEXT-011/README.md,10,"- 表 5 的删边从档案重建 27,000 行和 9 个格，检查预设 10%/20% 嵌套删边清单、各自的分母和配对区间，并以原始边重解 900 个束。ViT 在 τ=.20 由 121/2,795 变为 102/2,806 和 77/2,819。这是指定层级和删边种子的消融。 [删边复核](evidence/ablation-replay.json)"
+runs/QARC-NEXT-011/RUN.md,49,`verify_data.py` 也可按 `diagnose`、`audio`、`certificates`、`m5`、`anti4` 分开运行。共同图和删边使用原始边的确定性盒传播及枚举。全图 LP 的变量覆盖原始节点及无锚点分量，以原始边作为约束。独立证书校验用整数原始可行性、双侧界和保守对偶端点校正。`20261228-next011-stratifi
+runs/QARC-NEXT-011/ablation.py,1,"""""""Rebuild the edge-drop table and independently solve a seeded subset."""""""
+runs/QARC-NEXT-011/ablation.py,10,"from io11 import TAU, T, bound, dump, e, interval, read, rows, seeded"
+runs/QARC-NEXT-011/ablation.py,53,rng = np.random.default_rng(20261227)
+runs/QARC-NEXT-011/ablation.py,82,"independent_image_sample=sorted(sample), fixed_edge_seed=reference['seed'], paired_seed=20261227,"
+runs/QARC-NEXT-011/forward.py,13,"from io11 import bound,digest,dump,e,git,read,rows,seeded,table"
+runs/QARC-NEXT-011/io11.py,14,SEED='20261228-next011-stratified-v1'
+runs/QARC-NEXT-011/io11.py,70,def seeded(*parts):
+runs/QARC-NEXT-011/io11.py,71,"return sha256(':'.join([SEED,*(str(v) for v in parts)]).encode()).digest()"
+runs/QARC-NEXT-011/models.py,85,simulated=np.argsort(np.random.default_rng(2027).permutation(3000))%5
+runs/QARC-NEXT-011/rebuild.py,277,"def paired(data,seed):"
+runs/QARC-NEXT-011/rebuild.py,281,rng=np.random.default_rng(seed)
+runs/QARC-NEXT-011/rebuild.py,293,"jpeg_pick=np.random.default_rng(20261227).integers(0,len(jpeg_order),size=(2000,len(jpeg_order)),dtype=np.int32)"
+runs/QARC-NEXT-011/rebuild.py,330,"interval_seed=20261227,resampling='full paired image cohort, recompute common eligibility per draw'))"
+runs/QARC-NEXT-011/rebuild.py,345,rng=np.random.default_rng(20261227)
+runs/QARC-NEXT-011/rebuild.py,356,"common_D=len(diff),delta=float(diff.mean()),ci=ci,interval_seed=20261227))"
+runs/QARC-NEXT-011/resnet_forward.py,9,"from io11 import bound,digest,dump,e,read,seeded,table"
+runs/QARC-NEXT-011/verify_data.py,13,"from io11 import EPS,SCALE,TAU,T,SEED,bound,csv_out,digest,dump,e,interval,read,rows,seeded,table"
+runs/QARC-NEXT-011/verify_data.py,428,"dump(out/f'runtime-{stage}.json',dict(stage=stage,wall_seconds=perf_counter()-started,seed=SEED))"
+runs/QARC-NEXT-015/PLAN.json,12,"""random_seed"": 20261226,"
+runs/QARC-NEXT-015/coverage_gate.py,21,"from withdrawal import evaluate_case,RANDOM_SEED"
+runs/QARC-NEXT-015/coverage_gate.py,95,"methods=['exact','lowest','violation','random'], random_repeats=50, random_seed=RANDOM_SEED,"
