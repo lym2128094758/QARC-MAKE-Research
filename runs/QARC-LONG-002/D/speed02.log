@@ -1,0 +1,10 @@
+boundary invalid rejected 7, exact crosschecks 19452
+scale 10 peak process MiB 19.875
+scale 50 peak process MiB 19.89453125
+scale 100 peak process MiB 19.93359375
+scale 500 peak process MiB 20.2890625
+scale 1000 peak process MiB 20.7578125
+scale 5000 peak process MiB 24.203125
+scale 10000 peak process MiB 27.16796875
+scale 50000 peak process MiB 46.81640625
+scale 100000 peak process MiB 70.06640625

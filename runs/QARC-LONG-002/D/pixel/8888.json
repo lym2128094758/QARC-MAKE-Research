@@ -1,0 +1,60 @@
+{
+ "experiment_id": "NEXT024-pixel",
+ "run_id": "8888",
+ "git_commit": "8285c79fc0e785a08aa9437e26fa197a53a6cb36",
+ "implementation": "3df68804b18b3a1cba504b8e08bfd02dc9e31e598e3dbc5bd03005c411860d2b",
+ "dataset": "COCO-Stuff",
+ "dataset_version": "2017 val/007B",
+ "dataset_hash": "232c85a3e2eff3ab6301c54aef202032323854d0d4697a26acffaf91d3c93df5",
+ "model": "CLIP ViT-B/32",
+ "model_checkpoint": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+ "method": "RGB Gaussian 8/255 fp32",
+ "configuration": "D/PLAN.json",
+ "seed": 8888,
+ "split": "analysis",
+ "sample_count": 3998,
+ "metric_definition": "D and K at 0.20; joint D transitions",
+ "start_time": "2026-12-27T13:46:33.735367+00:00",
+ "end_time": "2026-12-27T13:47:17.365543+00:00",
+ "runtime": 43.629937799996696,
+ "hardware": "NVIDIA GeForce RTX 4070 Laptop GPU",
+ "environment": [
+  "3.12.14",
+  "2.9.1+cu128",
+  "2.5.5"
+ ],
+ "exit_status": 0,
+ "output_path": "8888.jsonl.gz",
+ "failure_reason": null,
+ "sha256": "8dca84e979bc42878965ca005a3d84cdbb6ef94cbd8db47d83b5cbbfc9a1fdbe",
+ "score_hash": "946b48f0d2c712511e97efa056273988c895c8fcfa2a723c7ac40de830f2e01f",
+ "block_digest": "7114b522aa496dc60508a4b678dbdf51fdf390ad7eaa905922ac314b55636986",
+ "batch_max_error": 1.9371509552001953e-07,
+ "peak_gpu_bytes": 949239808,
+ "summary": [
+  {
+   "arm": "fixed",
+   "N": 3998,
+   "D": 3866,
+   "K": 89,
+   "common": 3813,
+   "exit": 20,
+   "enter": 53,
+   "gain": 9,
+   "loss": 20,
+   "query_equal": 3998
+  },
+  {
+   "arm": "own",
+   "N": 3998,
+   "D": 3866,
+   "K": 88,
+   "common": 3813,
+   "exit": 20,
+   "enter": 53,
+   "gain": 11,
+   "loss": 23,
+   "query_equal": 1554
+  }
+ ]
+}
