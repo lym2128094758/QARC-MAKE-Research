@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="892.8pt" height="345.6pt" viewBox="0 0 892.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6
+L 892.8 345.6
+L 892.8 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.88 113.04
+L 137.52 113.04
+Q 140.76 113.04 140.76 109.8
+L 140.76 84.6
+Q 140.76 81.36 137.52 81.36
+L 20.88 81.36
+Q 17.64 81.36 17.64 84.6
+L 17.64 109.8
+Q 17.64 113.04 20.88 113.04
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.88 187.2
+L 137.52 187.2
+Q 140.76 187.2 140.76 183.96
+L 140.76 158.76
+Q 140.76 155.52 137.52 155.52
+L 20.88 155.52
+Q 17.64 155.52 17.64 158.76
+L 17.64 183.96
+Q 17.64 187.2 20.88 187.2
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 161.28 187.2
+L 292.32 187.2
+Q 295.56 187.2 295.56 183.96
+L 295.56 158.76
+Q 295.56 155.52 292.32 155.52
+L 161.28 155.52
+Q 158.04 155.52 158.04 158.76
+L 158.04 183.96
+Q 158.04 187.2 161.28 187.2
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 92.88 279.36
+L 209.52 279.36
+Q 212.76 279.36 212.76 276.12
+L 212.76 250.92
+Q 212.76 247.68 209.52 247.68
+L 92.88 247.68
+Q 89.64 247.68 89.64 250.92
+L 89.64 276.12
+Q 89.64 279.36 92.88 279.36
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 316.08 187.2
+L 411.12 187.2
+Q 414.36 187.2 414.36 183.96
+L 414.36 158.76
+Q 414.36 155.52 411.12 155.52
+L 316.08 155.52
+Q 312.84 155.52 312.84 158.76
+L 312.84 183.96
+Q 312.84 187.2 316.08 187.2
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 316.08 279.36
+L 411.12 279.36
+Q 414.36 279.36 414.36 276.12
+L 414.36 250.92
+Q 414.36 247.68 411.12 247.68
+L 316.08 247.68
+Q 312.84 247.68 312.84 250.92
+L 312.84 276.12
+Q 312.84 279.36 316.08 279.36
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #f2f7f9; stroke: #90b2c1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 79.2 115.761401
+Q 79.2 134.282338 79.2 150.567207
+" clip-path="url(#p6244e2fb28)" style="fill: none; stroke: #006b65; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 82.4 144.167207
+L 79.2 150.567207
+L 76 144.167207
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #006b65; stroke: #006b65; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 80.711125 188.508604
+Q 114.119666 217.439711 145.83786 244.907013
+" clip-path="url(#p6244e2fb28)" style="fill: none; stroke: #b34317; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 143.094633 238.298329
+L 145.83786 244.907013
+L 138.904976 243.136384
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #b34317; stroke: #b34317; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 225.255806 188.471689
+Q 190.079124 217.440721 156.628531 244.988269
+" clip-path="url(#p6244e2fb28)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #52687a; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 163.603148 243.389919
+L 156.628531 244.988269
+L 159.534621 238.449566
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #52687a; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #52687a; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 363.6 189.197051
+Q 363.6 217.437276 363.6 243.441434
+" clip-path="url(#p6244e2fb28)" style="fill: none; stroke: #006b65; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 366.8 237.041434
+L 363.6 243.441434
+L 360.4 237.041434
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #006b65; stroke: #006b65; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 561.6 97.02
+L 757.008 97.02
+L 757.008 78.66
+L 561.6 78.66
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #006b65"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 561.6 130.5
+L 697.536 130.5
+L 697.536 112.14
+L 561.6 112.14
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #006b65"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 561.6 163.98
+L 646.56 163.98
+L 646.56 145.62
+L 561.6 145.62
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #006b65"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 561.6 197.46
+L 638.064 197.46
+L 638.064 179.1
+L 561.6 179.1
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #58768c"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 561.6 230.94
+L 638.064 230.94
+L 638.064 212.58
+L 561.6 212.58
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #58768c"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 561.6 264.42
+L 599.832 264.42
+L 599.832 246.06
+L 561.6 246.06
+z
+" clip-path="url(#p6244e2fb28)" style="fill: #58768c"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 432 331.2
+L 432 14.4
+" clip-path="url(#p6244e2fb28)" style="fill: none; stroke: #d8e3ea; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="14.4" y="25.987646" transform="rotate(-0 14.4 25.987646)">A   同一条释义中的两组冲突端点</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #52687a" x="14.4" y="57.222764" transform="rotate(-0 14.4 57.222764)">词义记录  52ca841f20fc95d279f6   ·   质心标准化，τ = 0.20</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="79.2" y="100.7324" transform="rotate(-0 79.2 100.7324)">42  活动</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="79.2" y="174.916229" transform="rotate(-0 79.2 174.916229)">45  消遣</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="226.8" y="174.934338" transform="rotate(-0 226.8 174.934338)">208  表演艺术</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="151.2" y="267.07051" transform="rotate(-0 151.2 267.07051)">46  舞蹈</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="363.6" y="174.862854" transform="rotate(-0 363.6 174.862854)">10  人</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #153554" x="363.6" y="267.076229" transform="rotate(-0 363.6 267.076229)">326  女性</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #b34317" x="59.76" y="232.303321" transform="rotate(-0 59.76 232.303321)">必要入边</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #52687a" x="244.8" y="232.123467" transform="rotate(-0 244.8 232.123467)">另一个父类</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.4px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #52687a" x="14.4" y="320.162221" transform="rotate(-0 14.4 320.162221)">须分别编辑 46 和 326。共享解为舞蹈保留父类 45。</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="25.972412" transform="rotate(-0 453.6 25.972412)">B   原图告警与单父森林保留数</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #52687a" x="453.6" y="57.239092" transform="rotate(-0 453.6 57.239092)">每档 1,000 条相同释义，横线长度为告警记录数</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="91.267849" transform="rotate(-0 453.6 91.267849)">标准化  0.15</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="764.208" y="91.107773" transform="rotate(-0 764.208 91.107773)">46 / 46 </text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="124.747849" transform="rotate(-0 453.6 124.747849)">标准化  0.20</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="704.736" y="124.587773" transform="rotate(-0 704.736 124.587773)">32 / 32 </text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="158.227849" transform="rotate(-0 453.6 158.227849)">标准化  0.30</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="653.76" y="158.067773" transform="rotate(-0 653.76 158.067773)">20 / 20 </text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="191.725216" transform="rotate(-0 453.6 191.725216)">原尺度  0.15</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="645.264" y="191.547773" transform="rotate(-0 645.264 191.547773)">18 / 18 </text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="225.205216" transform="rotate(-0 453.6 225.205216)">原尺度  0.20</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="645.264" y="225.027773" transform="rotate(-0 645.264 225.027773)">18 / 18 </text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="453.6" y="258.685216" transform="rotate(-0 453.6 258.685216)">原尺度  0.30</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 11.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #153554" x="607.032" y="258.507773" transform="rotate(-0 607.032 258.507773)">9 / 9 </text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11.3px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #52687a" x="453.6" y="297.087431" transform="rotate(-0 453.6 297.087431)">五次线性训练在两种尺度、三档预算下均无告警。</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11.3px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #52687a" x="453.6" y="323.699181" transform="rotate(-0 453.6 323.699181)">跨条件共 143 条阳性，来自 86 条释义，全部保留。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6244e2fb28">
+   <rect x="0" y="0" width="892.8" height="345.6"/>
+  </clipPath>
+ </defs>
+</svg>

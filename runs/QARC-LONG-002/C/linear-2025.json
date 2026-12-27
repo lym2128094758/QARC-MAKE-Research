@@ -1,0 +1,53 @@
+{
+ "experiment_id": "NEXT-019",
+ "run_id": "linear-2025",
+ "git_commit": "2a6bd7c00c6b635488135bc77450f043b52ccd7e",
+ "dataset": "Princeton WordNet Gloss Corpus noun.xml",
+ "dataset_version": "3.0",
+ "dataset_hash": "d8d41ee8689f449ac03b1c072e772738dd7f2390d1fc5e1b3b8d732d7a692a11",
+ "model": "linear-2025",
+ "configuration": "da8dff57e0f72a89aa2b7970080e1e751b6d3269f8dc71335562fb1c7dee38e8",
+ "split": "train/fit/analysis",
+ "sample_count": [
+  40000,
+  250,
+  1000
+ ],
+ "start_time": "2026-12-27T13:45:47.801823+00:00",
+ "hardware": "CPU AMD Ryzen 9 7845HX, one BLAS thread",
+ "environment": [
+  "3.12.14",
+  "2.5.5",
+  "1.18.1",
+  "Windows"
+ ],
+ "exit_status": "passed",
+ "failure_reason": null,
+ "seed": 2025,
+ "initial": "8bd26f98c32ca6854c2b286beec38abb70693691b3c24a192da928eb4d598973",
+ "loss": [
+  [
+   0,
+   6.096010967121871
+  ],
+  [
+   9,
+   5.904342835740334
+  ],
+  [
+   24,
+   5.662554142311632
+  ],
+  [
+   49,
+   5.4495815326870085
+  ]
+ ],
+ "model_checkpoint": "970142ffe3874dcc3269768d5b8463ae6003f2e80e20d79f45adc84fb903626c",
+ "method": "uniform target over observed classes, multinomial softmax",
+ "output_path": "linear-2025.npy (local only)",
+ "score_file_sha": "948e6b1fe688e1f1acd2894e9cbd77972bb3d808ac2af9377e163ff54719cd35",
+ "metric_definition": "raw cosine or logit before holdout calibration",
+ "end_time": "2026-12-27T13:46:15.504028+00:00",
+ "runtime": 27.70196269999724
+}

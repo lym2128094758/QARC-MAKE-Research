@@ -10,7 +10,7 @@ def now():return dt.datetime.now(dt.timezone.utc).isoformat()
 def read(p):return json.loads(p.read_bytes())
 def fp(x):return hashlib.sha256(x.tobytes()).hexdigest()
 def meta(name):
-    return dict(experiment_id='NEXT-019',run_id=name,git_commit=sp.check_output(['git','log','-1','--format=%H','--',Path(__file__).name],cwd=H).decode().strip(),dataset='Princeton WordNet Gloss Corpus noun.xml',dataset_version='3.0',dataset_hash=sha(H/'sources.json'),model=name,configuration=sha(H/'PLAN.json'),split='train/fit/analysis',sample_count=[40000,250,1000],start_time=now(),hardware='CPU AMD Ryzen 9 7845HX, one BLAS thread',environment=[platform.python_version(),np.__version__,scipy.__version__,platform.system()],exit_status='started',failure_reason=None)
+    return dict(experiment_id='NEXT-019',run_id=name,git_commit=sp.check_output(['git','log','-1','--format=%H','--',Path(sys.argv[0]).name],cwd=Path(__file__).resolve().parent).decode().strip(),dataset='Princeton WordNet Gloss Corpus noun.xml',dataset_version='3.0',dataset_hash=sha(H/'sources.json'),model=name,configuration=sha(H/'PLAN.json'),split='train/fit/analysis',sample_count=[40000,250,1000],start_time=now(),hardware='CPU AMD Ryzen 9 7845HX, one BLAS thread',environment=[platform.python_version(),np.__version__,scipy.__version__,platform.system()],exit_status='started',failure_reason=None)
 def load():
     graph=read(H/'graph.json');assert sha(A/'gloss-local.json')==graph['prepared_sha']
     data=read(A/'gloss-local.json');freq=co.Counter(k for _,w,_ in data[1250:] for k in w);N=len(data)-1250
@@ -37,7 +37,7 @@ def run():
     for seed in [None]+read(H/'PLAN.json')['seeds']:
         name='centroid' if seed is None else 'linear-'+str(seed)
         dst=H/(name+'.json')
-        if dst.exists():
+        if dst.exists() and (A/(name+'.npy')).exists():
             assert sha(A/(name+'.npy'))==read(dst)['score_file_sha']
             print('reused',name,flush=True);continue
         z=meta(name);t=time.perf_counter();z['seed']=seed
@@ -67,5 +67,9 @@ def run():
         assert scores.shape==(1250,440) and np.isfinite(scores).all()
         np.save(A/(name+'.npy'),scores)
         z.update(output_path=name+'.npy (local only)',score_file_sha=sha(A/(name+'.npy')),metric_definition='raw cosine or logit before holdout calibration',end_time=now(),runtime=time.perf_counter()-t,exit_status='passed')
-        save(dst,z);print(name,'saved',round(z['runtime'],3),flush=True)
+        if dst.exists():
+            assert read(dst)['score_file_sha']==z['score_file_sha']
+            save(A/(name+'-repeat.json'),z)
+        else:save(dst,z)
+        print(name,'saved',round(z['runtime'],3),flush=True)
 if __name__=='__main__':run()

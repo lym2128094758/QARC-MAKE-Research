@@ -1,0 +1,2 @@
+URLError <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+https://downloads.dbpedia.org/2015-10/dbpedia_2015-10.owl 2401628 b'<rdf:RDF xml:base="http://dbpedia.org/ontology/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:cc="h'

@@ -1,0 +1,34 @@
+{
+ "experiment_id": "NEXT-019",
+ "run_id": "centroid",
+ "git_commit": "2a6bd7c00c6b635488135bc77450f043b52ccd7e",
+ "dataset": "Princeton WordNet Gloss Corpus noun.xml",
+ "dataset_version": "3.0",
+ "dataset_hash": "d8d41ee8689f449ac03b1c072e772738dd7f2390d1fc5e1b3b8d732d7a692a11",
+ "model": "centroid",
+ "configuration": "da8dff57e0f72a89aa2b7970080e1e751b6d3269f8dc71335562fb1c7dee38e8",
+ "split": "train/fit/analysis",
+ "sample_count": [
+  40000,
+  250,
+  1000
+ ],
+ "start_time": "2026-12-27T13:44:02.834461+00:00",
+ "hardware": "CPU AMD Ryzen 9 7845HX, one BLAS thread",
+ "environment": [
+  "3.12.14",
+  "2.5.5",
+  "1.18.1",
+  "Windows"
+ ],
+ "exit_status": "passed",
+ "failure_reason": null,
+ "seed": null,
+ "model_checkpoint": "02417593e920ddcba2ead11d8b486d618168b40cea7dbfa83038b507cb1aa648:0ea443407a8657d69174a1e8b3790b3080bf40ffc245c020f0e43ce43a429c0c:29f82bce5c71e12fc07216b47252e0edbf63e9dc955c4f3f358ced18504e3f40",
+ "method": "cosine to observed-positive centroid",
+ "output_path": "centroid.npy (local only)",
+ "score_file_sha": "05f017726d717b12b9b2b56b377cf69c731bab1ce8858bb7d4e5876191b0f73a",
+ "metric_definition": "raw cosine or logit before holdout calibration",
+ "end_time": "2026-12-27T13:44:02.913177+00:00",
+ "runtime": 0.07844290000502951
+}

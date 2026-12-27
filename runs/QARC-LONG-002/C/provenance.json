@@ -1,0 +1,16 @@
+{
+ "original_evaluation_code": "2af4876a4b25a468efaae4d7139b8120794ea07c",
+ "original_training_code": "2a6bd7c00c6b635488135bc77450f043b52ccd7e",
+ "scope_lock": "6125c5cb9f480bd1b41469fb1828e9857d4946b0",
+ "correction": "Original audit.json meta.git_commit identified train.py, not evaluate.py. Raw receipt retained. Cross-check of the new replay below.",
+ "rerun": {
+  "start_time": "2026-12-27T13:52:31.067276+00:00",
+  "end_time": "2026-12-27T13:52:34.545890+00:00",
+  "runtime": 3.499839600000996,
+  "exit_status": "passed"
+ },
+ "replay_hashes": {
+  "samples.jsonl.gz": "3452b873d33101b91870dae1acc162f310b20a339139c3105cbdd23a6db5b4da",
+  "paths.jsonl.gz": "32e93261c1ae7e93ffbf437d5e24b156d856f7ef932873ae01d6a74163084159"
+ }
+}

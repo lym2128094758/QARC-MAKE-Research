@@ -1,0 +1,17 @@
+{
+ "source": "https://downloads.dbpedia.org/2015-10/dbpedia_2015-10.owl",
+ "sha": "88666b69161a3e275725d0f377630073917f5637f2ce2e643bb16b260c2942d7",
+ "classes": 739,
+ "edges": 691,
+ "indegree": {
+  "1": 689,
+  "0": 49,
+  "2": 1
+ },
+ "multi": {
+  "http://dbpedia.org/ontology/Library": [
+   "http://dbpedia.org/ontology/Building",
+   "http://dbpedia.org/ontology/EducationalInstitution"
+  ]
+ }
+}

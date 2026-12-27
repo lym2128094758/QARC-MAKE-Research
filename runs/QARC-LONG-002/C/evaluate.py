@@ -148,11 +148,15 @@ def run():
                 result.append(row)
                 print(Cid,name,mode,t/S,row['D'],row['K'],Qmulti,Kmulti,Kcritical,opt['lower'],opt['upper'],flush=True)
     proof=opts(allFactors);replay(allRecords,proof)
+    dest=A if (H/'audit.json').exists() else H
     for name,items in [('samples',samples),('paths',conflicts)]:
-        with gzip.GzipFile(str(H/(name+'.jsonl.gz')),'wb',mtime=0) as f:
+        with gzip.GzipFile(str(dest/(name+'.jsonl.gz')),'wb',mtime=0) as f:
             for r in items:f.write((json.dumps(r,separators=(',',':'))+'\n').encode())
     info=meta('audit');info.update(start_time=result[0]['start_time'],end_time=now(),runtime=time.perf_counter()-t0,exit_status='passed',model_checkpoint=input_hash,configuration=sha(H/'PLAN.json'),method='reverse raw boxes and forward endpoint constraints',metric_definition='D, K, multi-parent engagement and forest losses on four distinct labels',seed=read(H/'PLAN.json')['seeds'],output_path='audit.json')
-    save(H/'audit.json',dict(meta=info,results=result,shared=proof,incident=len(overallEdges),paths=len(paths),all_unique_queries=len({(k,tuple(sorted(q))) for c,k,q,d,y in samples}),positive_units=len({k for c,k,q,d,y in samples if y})))
+    save(dest/'audit.json',dict(meta=info,results=result,shared=proof,incident=len(overallEdges),paths=len(paths),all_unique_queries=len({(k,tuple(sorted(q))) for c,k,q,d,y in samples}),positive_units=len({k for c,k,q,d,y in samples if y})))
+    if dest==A:
+        for f in ['samples.jsonl.gz','paths.jsonl.gz']:assert sha(A/f)==sha(H/f)
+        assert read(A/'audit.json')['shared']==read(H/'audit.json')['shared']
     print('all',proof['events'],proof['lower'],proof['upper'],len(overallEdges),flush=True)
 if __name__=='__main__':
     import math

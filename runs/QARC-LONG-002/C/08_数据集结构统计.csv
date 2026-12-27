@@ -1,0 +1,6 @@
+dataset,source,model_mapping,fit_units,analysis_units,evaluations,unique_unit_sets,query_coverage,incident_edges,coqueried_edges,nodes,edges,max_depth,mean_depth,max_indegree,multi,multi_fraction,weak_components,roots,leaves,directed_density,reachable
+old601,"NEXT-010 visual-run-index, evaluated non-boundaries",SigLIP OOF sigmoid,4/5 OOF,3000,72000,20906,601,557,526,601,557,4,1.4176372712146423,3,45,0.07487520798668885,77,90,525,0.0015446478092068774,920
+common,"NEXT-010 visual-run-index, evaluated non-boundaries",ViT SigLIP ResNet OOF sigmoid,4/5 OOF,3000,126000,29299,545,491,464,545,491,4,1.3724770642201836,3,40,0.07339449541284404,83,95,471,0.0016560982191041553,796
+coco,"NEXT-010 visual-run-index, evaluated non-boundaries",ViT RN50 SigLIP independent fit sigmoid,1000,3998,247876,53209,174,101,101,174,101,1,0.5804597701149425,1,0,0.0,73,73,157,0.0033552587867915753,101
+FSD50K,NEXT-010 audio-l0 evaluated,AST independent fit sigmoid,100,219,5256,1551,36,27,27,36,27,3,1.0555555555555556,1,0,0.0,9,9,21,0.02142857142857143,38
+PWN3.0,C/samples all conditions,"TF-IDF centroid and 5 multinomial models, standard sigmoid and native",250,1000,36000,2003,434,477,388,440,479,13,5.618181818181818,3,48,0.10909090909090909,4,11,187,0.002479809484365293,2667
