@@ -1,0 +1,16 @@
+E:\QARC-MAKE-Research\runs\QARC-NEXT-010\visual.py:262: FutureWarning: GzipFile was opened for writing, but this will change in future Python releases.  Specify the mode argument for opening it for writing.
+  with tmp.open('wb') as stream,gzip.GzipFile(fileobj=stream,filename='',mtime=0) as zipped:
+old601 siglip 100 3000 24 cells
+old601 siglip 3000 3000 24 cells
+common oidv2 100 3000 30 cells
+common oidv2 3000 3000 30 cells
+common vit 100 3000 6 cells
+common vit 3000 3000 6 cells
+common siglip 100 3000 6 cells
+common siglip 3000 3000 6 cells
+coco vit 100 3998 19 cells
+coco vit 3998 3998 19 cells
+coco rn50 100 3998 19 cells
+coco rn50 3998 3998 19 cells
+coco siglip 100 3998 24 cells
+coco siglip 3998 3998 24 cells

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "l1-coco-rn50.raw.jsonl.gz",
+    "sha256": "17048d3cac9c877812f395fb3bb6910700d05e85a5014a2eb59a7f872ea87c49",
+    "wall_seconds": 5.928149999992456
+  },
+  {
+    "file": "l1-coco-siglip.raw.jsonl.gz",
+    "sha256": "06bc1c3f36009733d91e262eb2e65bb5b08fe593791cbbe1258616d30beae1ab",
+    "wall_seconds": 5.868294699990656
+  },
+  {
+    "file": "l1-coco-vit.raw.jsonl.gz",
+    "sha256": "1738521c60db67d5bf11d31a319405c2a651a0b33bb6d5f13ee2c79cddecb9a0",
+    "wall_seconds": 6.342907000012929
+  },
+  {
+    "file": "l1-common-oidv2.raw.jsonl.gz",
+    "sha256": "36ed822277dc406204719b8ec9c52869336fe1955af923acd9ba372aeee316b3",
+    "wall_seconds": 5.590487300010864
+  },
+  {
+    "file": "l1-common-siglip.raw.jsonl.gz",
+    "sha256": "81d6635b864f2dbaa22811cd189d6127700e9369773fcfed0ad8eba958f051a1",
+    "wall_seconds": 5.899965299991891
+  },
+  {
+    "file": "l1-common-vit.raw.jsonl.gz",
+    "sha256": "9c0b8a363a50ba86fee0d9cd2abab56adf494ab0c43d8b044e575a785af0da71",
+    "wall_seconds": 7.3201783999975305
+  }
+]

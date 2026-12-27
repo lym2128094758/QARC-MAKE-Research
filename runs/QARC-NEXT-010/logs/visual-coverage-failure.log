@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\visual.py", line 328, in <module>
+    compute(dataset,model,args.assets,args.out,args.freeze)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\visual.py", line 191, in compute
+    raise ValueError('requested lane has no new cells')
+ValueError: requested lane has no new cells

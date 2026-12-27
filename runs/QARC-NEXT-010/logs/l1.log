@@ -1,0 +1,6 @@
+L1 common vit 3000 images
+L1 common siglip 3000 images
+L1 common oidv2 3000 images
+L1 coco vit 3998 images
+L1 coco rn50 3998 images
+L1 coco siglip 3998 images

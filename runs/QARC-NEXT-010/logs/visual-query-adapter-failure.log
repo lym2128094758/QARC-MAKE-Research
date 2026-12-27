@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\visual.py", line 329, in <module>
+    compute(dataset,model,args.assets,args.out,args.freeze)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-010\visual.py", line 219, in compute
+    queries={(f,k):q for f,k,q in query_sets(graph,score[j],iid)}
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-003\diagnose.py", line 189, in query_sets
+    for name, groups in (("shared_ancestor", graph.desc), ("shared_descendant", graph.anc)):
+                                             ^^^^^^^^^^
+AttributeError: 'ExternalGraph' object has no attribute 'desc'
