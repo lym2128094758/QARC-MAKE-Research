@@ -1,0 +1,8 @@
+{
+  "primary_freeze": "4e4fe24dbb3c9fdd90a748e70464107a96ff5c56",
+  "status": "approved follow-through on already-inspected real visual assets",
+  "anti4": {"scope":"remaining 2900 NEXT-003 archived ViT antichain images, excludes exact NEXT-009 first 100 IDs", "tau":["0.15","0.20","0.30"],"full_LP":"raw full graph on joint plus each singleton; 1e-8 agreement; classify only on appropriate finite support"},
+  "l1": {"scope":"own top-4, common and COCO matrices with prior score definitions","delta":["0.15","0.30"],"reference":"independent conservative certificate and four independent singleton envelopes; sample full LP","n_full_reference":16},
+  "topology_sensitivity": {"scope":"old Open Images common ViT own top4 fixed across graph perturbations, same 3000 images and taus","delete_fractions":[0.10,0.20],"seed":"qarc-next010-edges-20261227","rule":"SHA256(seed:parent:child), first floor(edge_count*fraction); nested deletion; keep nodes and all components","comparison":"paired common eligible support and exact raw-edge enumeration first 100"},
+  "m6": {"scope":"COCO-Stuff archived 3998 consistent clean baseline, ViT only, tau .20; controlled noise and blur applied to existing pixels","noise":"Gaussian per RGB channel, std 8 on 8-bit pixel scale, seed SHA256(qarc-next010-noise-20261227:ImageID) first 8 bytes unsigned big endian, round and clip","blur":"Pillow GaussianBlur radius 1.6 pixels","scoring":"locked NEXT-007B ViT graph and original clean independent fit; own and fixed clean queries separately, same image pairing, 2000 bootstraps","classification":"exploratory controlled imaging perturbations, separate from second domain and archived real JPEG"}
+}
