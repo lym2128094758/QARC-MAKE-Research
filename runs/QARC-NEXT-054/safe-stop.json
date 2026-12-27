@@ -1,0 +1,93 @@
+{
+ "status": "stopped",
+ "id": "1798391958287571500",
+ "pin": "0b0689a064483caede898a52e7ab27440f7677ff42a7ca06bd6ca2a9b491e160",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "scipy": "1.16.3",
+ "results": {
+  "00-44-small": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391958287571500-00-44-small-0.log",
+   "sha": "28c82fea0a3a9b10c4934ebf3ce721be5f9a39f40aeafd3df2cc773119e87621",
+   "attempt": 1
+  },
+  "01-44-game": {
+   "ok": true,
+   "seconds": 1.008,
+   "file": "1798391958287571500-01-44-game-0.log",
+   "sha": "62a576ffc462a7a7196be29590105bc64c54797ca3541ca78b4bdb371f465597",
+   "attempt": 1
+  },
+  "02-46-real": {
+   "ok": true,
+   "seconds": 1.209,
+   "file": "1798391958287571500-02-46-real-0.log",
+   "sha": "e04fe831fae350142129c83e8ba7456a355ca23e91e1fadc27a053fbb77aba9a",
+   "attempt": 1
+  },
+  "03-46-frontier": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391958287571500-03-46-frontier-0.log",
+   "sha": "ccfa6642eee14c36f44daff80520ece26d71a5c7143477253f136db9c412045c",
+   "attempt": 1
+  },
+  "04-49-verify49": {
+   "ok": true,
+   "seconds": 3.811,
+   "file": "1798391958287571500-04-49-verify49-0.log",
+   "sha": "9aaddab3bf8fd6f4290dca5f329f9db10d22f838490620f63992402313a1790d",
+   "attempt": 1
+  },
+  "05-51-verify_games": {
+   "ok": true,
+   "seconds": 0.808,
+   "file": "1798391958287571500-05-51-verify_games-0.log",
+   "sha": "92c8ad72bc6eec4835604624526aea900218dcf2be1d3d2d8f9488bf1793be06",
+   "attempt": 1
+  },
+  "06-53-density": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391958287571500-06-53-density-0.log",
+   "sha": "c5cdfd0878a0a521115c28ff3e1515325d3779f69adb35230a0eeaa452833a60",
+   "attempt": 1
+  },
+  "07-53-space": {
+   "ok": true,
+   "seconds": 1.81,
+   "file": "1798391958287571500-07-53-space-0.log",
+   "sha": "aa941d7a49bc229b6b1e6fb5ed138600edb973bf0b74d1aa66e4daf3e0a593a4",
+   "attempt": 1
+  },
+  "08-54-audit": {
+   "ok": true,
+   "seconds": 2.42,
+   "file": "1798391958287571500-08-54-audit-0.log",
+   "sha": "9f4a35c252744ecc67ff3dfa413cc36de51d9922dc6cb5a78b23b35bbcdcb673",
+   "attempt": 1
+  },
+  "09-54-compare": {
+   "ok": true,
+   "seconds": 1.209,
+   "file": "1798391958287571500-09-54-compare-0.log",
+   "sha": "96c446c61fee57402c8336834c347a3e0bee8b368a29212983e54ced264ffe6b",
+   "attempt": 1
+  },
+  "10-54-challenge": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391958287571500-10-54-challenge-0.log",
+   "sha": "fc1cacf8649415dee4529868d2b15ca4071dd16b8c1c74d8d271376ebf474d79",
+   "attempt": 1
+  }
+ },
+ "started": "2026-12-27T17:19:18.289055+00:00",
+ "jobs": 15,
+ "skipped": 0,
+ "elapsed": 14.78,
+ "current": "10-54-challenge",
+ "finished": "2026-12-27T17:19:33.069154+00:00"
+}

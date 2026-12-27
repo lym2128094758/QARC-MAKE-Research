@@ -1,0 +1,120 @@
+{
+ "status": "pass",
+ "id": "1798391081080618600",
+ "pin": "07b3e8121e376aa81c4c10c4b0fb8d71d46eaedbcc9313fa2e2c7c8078058019",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "scipy": "1.16.3",
+ "results": {
+  "00-44-small": {
+   "ok": true,
+   "seconds": 0.432,
+   "file": "1798391017246948000-00-44-small-0.log",
+   "sha": "28c82fea0a3a9b10c4934ebf3ce721be5f9a39f40aeafd3df2cc773119e87621",
+   "attempt": 1
+  },
+  "01-44-game": {
+   "ok": true,
+   "seconds": 1.427,
+   "file": "1798391017246948000-01-44-game-0.log",
+   "sha": "62a576ffc462a7a7196be29590105bc64c54797ca3541ca78b4bdb371f465597",
+   "attempt": 1
+  },
+  "02-46-real": {
+   "ok": true,
+   "seconds": 1.233,
+   "file": "1798391017246948000-02-46-real-0.log",
+   "sha": "2cac643275c024ef6afe6457eb9c1eedafe9dbb43128ec41289930c3bfa468f8",
+   "attempt": 1
+  },
+  "03-46-frontier": {
+   "ok": true,
+   "seconds": 0.427,
+   "file": "1798391017246948000-03-46-frontier-0.log",
+   "sha": "ccfa6642eee14c36f44daff80520ece26d71a5c7143477253f136db9c412045c",
+   "attempt": 1
+  },
+  "04-49-verify49": {
+   "ok": true,
+   "seconds": 4.038,
+   "file": "1798391017246948000-04-49-verify49-0.log",
+   "sha": "9aaddab3bf8fd6f4290dca5f329f9db10d22f838490620f63992402313a1790d",
+   "attempt": 1
+  },
+  "05-51-verify_games": {
+   "ok": true,
+   "seconds": 1.018,
+   "file": "1798391017246948000-05-51-verify_games-0.log",
+   "sha": "92c8ad72bc6eec4835604624526aea900218dcf2be1d3d2d8f9488bf1793be06",
+   "attempt": 1
+  },
+  "06-53-density": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391017246948000-06-53-density-0.log",
+   "sha": "c5cdfd0878a0a521115c28ff3e1515325d3779f69adb35230a0eeaa452833a60",
+   "attempt": 1
+  },
+  "07-53-space": {
+   "ok": true,
+   "seconds": 2.017,
+   "file": "1798391017246948000-07-53-space-0.log",
+   "sha": "2ffb0c8bd62c9c9dd513379cee30a88d8142e3be4cba02f627768a841accf630",
+   "attempt": 1
+  },
+  "08-54-audit": {
+   "ok": true,
+   "seconds": 2.813,
+   "file": "1798391017246948000-08-54-audit-0.log",
+   "sha": "143e00377ace0fb079bb8c8e1940541f1fe897d897a16ca5c8c887ff3537a9c3",
+   "attempt": 1
+  },
+  "09-54-compare": {
+   "ok": true,
+   "seconds": 1.21,
+   "file": "1798391017246948000-09-54-compare-0.log",
+   "sha": "ec05a208f89e739cb49a1bd865ee8eaf5bc7c752ceaf3763f0f47633030ef790",
+   "attempt": 1
+  },
+  "10-54-challenge": {
+   "ok": true,
+   "seconds": 0.411,
+   "file": "1798391017246948000-10-54-challenge-0.log",
+   "sha": "fc1cacf8649415dee4529868d2b15ca4071dd16b8c1c74d8d271376ebf474d79",
+   "attempt": 1
+  },
+  "11-54-audit": {
+   "ok": true,
+   "seconds": 2.614,
+   "file": "1798391017246948000-11-54-audit-0.log",
+   "sha": "f6c8bd99f09da403df00deade158ef4af541e2e48ac9adec2a0e1e6bf2bf619c",
+   "attempt": 1
+  },
+  "12-54-compare": {
+   "ok": true,
+   "seconds": 1.612,
+   "file": "1798391017246948000-12-54-compare-0.log",
+   "sha": "550093864225e7b07886290e575ed0ef6ba6af35162692e32febb39cef737b9f",
+   "attempt": 1
+  },
+  "13-54-challenge": {
+   "ok": true,
+   "seconds": 0.409,
+   "file": "1798391017246948000-13-54-challenge-0.log",
+   "sha": "06887e6463da9fad08da33bba450a633b5db76f605df81e96d1c2956798053dd",
+   "attempt": 1
+  },
+  "14-46-verify": {
+   "ok": true,
+   "seconds": 17.637,
+   "file": "1798391017246948000-14-46-verify-0.log",
+   "sha": "f0193bf6dc5519ac30f87035103bfe284c5ac46b685087116d9f953bcc1621bf",
+   "attempt": 1
+  }
+ },
+ "started": "2026-12-27T17:04:41.081623+00:00",
+ "jobs": 15,
+ "skipped": 15,
+ "elapsed": 0.127,
+ "finished": "2026-12-27T17:04:41.209003+00:00"
+}

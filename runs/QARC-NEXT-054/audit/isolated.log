@@ -1,0 +1,13 @@
+3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)] 2.3.5 1.16.3
+audit.py 045 PASS
+compare.py 045 PASS
+challenge.py 045 cases 459 non-shadow 0 identified wins or losses 20
+audit.py 050 PASS
+compare.py 050 PASS
+challenge.py 050 cases 483 non-shadow 0 identified wins or losses 17
+PASS 25 exact width covers, 50 marginal sign expectations and 40000 joint stopping certificates. Simulations only; no private files.
+LF SHA256 045-bounds.csv 143ba741bb4f4cc615ed159858d70647b1036af2df023d9826f53c4c1ae2fe50
+LF SHA256 045-challenge.json d4ce3a9724c8615198ca0b434c8a1c6ab79126e7b4c865c0db5f992d678e1c03
+LF SHA256 050-bounds.csv fd51487bd1e3cbc31a2a14c5fa802594dbf5fb96891a53c11161d7fd3441c374
+LF SHA256 050-challenge.json 373449ed19f2b50be3658da27a0653e2c64e28d9c49a6d065cb545dc520a3d20
+PASS 22 isolated input files, elapsed 15.43

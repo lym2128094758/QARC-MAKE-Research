@@ -1,0 +1,15 @@
+{
+ "receipt": "PASS",
+ "dataset": "045",
+ "budget_records": 918,
+ "joint_truth_tables": 4590,
+ "method_intervals": 36720,
+ "empty_strict_truth_tables_at_cost1": 10,
+ "stats_rows": 480,
+ "bootstrap_resamples": 4000,
+ "files": {
+  "045-risk.gz": "1c211fe84bd54c8baed9e3d55a85ecebc7452ba7c5b330778773fee0254b6c2c",
+  "045-estimates.csv": "67debd6285b8ab409790b4d5693883e3387c3436b77aaba70ab45eb12a233205"
+ },
+ "seconds": 0.955
+}

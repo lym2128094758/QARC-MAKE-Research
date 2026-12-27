@@ -1,0 +1,71 @@
+{
+ "status": "PASS",
+ "contracts": 459,
+ "images": 352,
+ "budget_rows": 918,
+ "role_boxes": 22032,
+ "valid_boxes": 7017,
+ "statistics": 98,
+ "policy_decisions": 5508,
+ "uniform_permutations": 22032,
+ "linear_program_role_checks": 336,
+ "sampled_linear_programs": [
+  [
+   "historic",
+   "old601",
+   "vit",
+   "249436816bb09a4f468b",
+   16
+  ],
+  [
+   "historic",
+   "coco",
+   "vit",
+   "b0767f25cd761837ce4b",
+   16
+  ],
+  [
+   "historic",
+   "common",
+   "vit",
+   "249436816bb09a4f468b",
+   16
+  ],
+  [
+   "historic",
+   "common",
+   "siglip",
+   "f58756469c02edc1e08a",
+   9
+  ],
+  [
+   "historic",
+   "common",
+   "oidv2",
+   "261271268002269ed70b",
+   16
+  ],
+  [
+   "transfer043",
+   "old601",
+   "vit",
+   "8ff825b735ed05c620f6",
+   16
+  ],
+  [
+   "transfer043",
+   "old601",
+   "vit",
+   "994117f70d3655840a59",
+   23
+  ]
+ ],
+ "sha256": {
+  "graphs.json": "816ee8060fc7afa456ddeac0a8b05ef16d5c2399362195b2b743d3d51bcd5aa7",
+  "contracts.gz": "5c1fc9aa74e02683b937f7a966cf8e17d0d0ef0cb94eb2520b6a9706575056a7",
+  "decisions.gz": "50101feb7c75c7fbf333d8f666fb388fba5ff3c8e1eaa653a163076e96b32807",
+  "membership.csv": "43b5492e70c92a2df0bce4b21c4a766dc339977deb0b45ea071fcef1b9036960",
+  "statistics.csv": "ef1461194237e701cc97b44dc6d409de3dbd1ae6752edb2277c6e2ba6cd66fc0"
+ },
+ "seconds": 1.819
+}

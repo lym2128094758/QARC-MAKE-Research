@@ -1,0 +1,4 @@
+PROOF EXERCISE k=1..4 families: {1: 2, 2: 5, 3: 16, 4: 95} total 118 all five cost ratios checked
+k=5 mathematical case: edges [(0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (2, 3)] s/100 [45, 45, 60, 75, 60] all feasible [7, 11, 13, 15, 23, 27, 28, 29, 30, 31] opt [7, 11, 13, 28] uniform 1/2 optimum 2/5
+k=5 tree mathematical case: [(0, 1), (0, 2), (1, 3), (3, 4)] s/100 [30, 40, 45, 55, 70] all feasible [11, 15, 19, 23, 25, 27, 28, 29, 30, 31] opt [11, 19, 25, 28] uniform 1/2 optimum 2/5
+HISTORICAL CERTIFICATES 45 LP-free rational checks PASS

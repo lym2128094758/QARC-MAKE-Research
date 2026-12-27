@@ -1,0 +1,73 @@
+{
+ "status": "interrupted",
+ "id": "1798390942195644700",
+ "pin": "87c85b97a0faa977e59dd1e813f68f6c5687627fefddf8378ab88a59fcaffa18",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "scipy": "1.16.3",
+ "results": {
+  "00-44-small": {
+   "ok": true,
+   "seconds": 0.428,
+   "file": "1798390942195644700-00-44-small-0.log",
+   "sha": "28c82fea0a3a9b10c4934ebf3ce721be5f9a39f40aeafd3df2cc773119e87621",
+   "attempt": 1
+  },
+  "01-44-game": {
+   "ok": true,
+   "seconds": 1.631,
+   "file": "1798390942195644700-01-44-game-0.log",
+   "sha": "62a576ffc462a7a7196be29590105bc64c54797ca3541ca78b4bdb371f465597",
+   "attempt": 1
+  },
+  "02-46-real": {
+   "ok": true,
+   "seconds": 1.434,
+   "file": "1798390942195644700-02-46-real-0.log",
+   "sha": "14e738c715eb904668c1a9ff2229dce3c4026f2fe53721a69490cc5442eac0ae",
+   "attempt": 1
+  },
+  "03-46-frontier": {
+   "ok": false,
+   "seconds": 0.632,
+   "file": "1798390942195644700-03-46-frontier-1.log",
+   "sha": "ffaf3b270582ac3dd8c47fa7edbb18deed03f1a300e7310aeefe018667547f88",
+   "attempt": 2
+  },
+  "04-49-verify49": {
+   "ok": true,
+   "seconds": 4.219,
+   "file": "1798390942195644700-04-49-verify49-0.log",
+   "sha": "9aaddab3bf8fd6f4290dca5f329f9db10d22f838490620f63992402313a1790d",
+   "attempt": 1
+  },
+  "05-51-verify_games": {
+   "ok": true,
+   "seconds": 1.012,
+   "file": "1798390942195644700-05-51-verify_games-0.log",
+   "sha": "92c8ad72bc6eec4835604624526aea900218dcf2be1d3d2d8f9488bf1793be06",
+   "attempt": 1
+  },
+  "06-53-density": {
+   "ok": true,
+   "seconds": 0.611,
+   "file": "1798390942195644700-06-53-density-0.log",
+   "sha": "c5cdfd0878a0a521115c28ff3e1515325d3779f69adb35230a0eeaa452833a60",
+   "attempt": 1
+  },
+  "07-53-space": {
+   "ok": false,
+   "seconds": 2.425,
+   "file": "1798390942195644700-07-53-space-0.log",
+   "sha": "c5ea99c231100b1436ebdcf5e566125be6473ab7bc8983e001ab9bf3a7330bff",
+   "attempt": 1
+  }
+ },
+ "started": "2026-12-27T17:02:22.195644+00:00",
+ "jobs": 15,
+ "skipped": 0,
+ "elapsed": 14.095,
+ "current": "07-53-space",
+ "error": "Traceback (most recent call last):\n  File \"E:\\QARC-MAKE-Research\\runs\\QARC-NEXT-054\\queue.py\", line 74, in run\n    if info['disk_free']<2**30 or info.get('ram_free',2**30)<256*2**20:raise RuntimeError('insufficient resources')\n                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: insufficient resources\n",
+ "finished": "2026-12-27T17:02:36.290691+00:00"
+}

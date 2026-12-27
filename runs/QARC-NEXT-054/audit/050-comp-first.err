@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-NEXT-054\audit\compare.py", line 76, in <module>
+    if __name__=='__main__':verify(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^^^
+  File "<repo>\runs\QARC-NEXT-054\audit\compare.py", line 59, in verify
+    for r in tab(w):
+             ^^^^^^
+  File "<repo>\runs\QARC-NEXT-054\audit\compare.py", line 11, in tab
+    with p.open(encoding='utf-8-sig') as f:yield from csv.DictReader(f)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\QARC-MAKE-Research\\runs\\QARC-NEXT-052\\050-estimates.csv'

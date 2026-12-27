@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "cohort": {
+    "oi_eligible": 34877,
+    "coco_eligible": 30371,
+    "not_in_OI_prior_ids": 6743,
+    "oi_source": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+    "coco_source": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "oi_matrix": "42e53388428c80e277735b84ea62894997889861d57c255e2ec9ceb92b2b5d06",
+    "coco_matrix": "dd38a9c1fc77c19612afa58913722d489f339bd4d1612a8b43ef2d376ed0a2d8"
+  },
+  "attempts": 14660,
+  "flow": 14621,
+  "contracts": 483,
+  "screening": {
+    "oi/pilot/admit": 128,
+    "coco/pilot/admit": 32,
+    "oi/A/admit": 9978,
+    "oi/A/near": 10,
+    "oi/A/missing": 12,
+    "coco/A/admit": 992,
+    "coco/A/near": 2,
+    "coco/A/missing": 6,
+    "oi/B/admit": 2993,
+    "oi/B/near": 7,
+    "coco/B/admit": 498,
+    "coco/B/near": 1,
+    "coco/B/missing": 1
+  },
+  "events": {
+    "oi/pilot/D": 121,
+    "oi/pilot/K": 5,
+    "oi/pilot/take": 5,
+    "oi/A/D": 9141,
+    "oi/A/K": 343,
+    "oi/A/take": 343,
+    "oi/B/D": 2735,
+    "oi/B/K": 104,
+    "oi/B/take": 104,
+    "coco/pilot/D": 30,
+    "coco/pilot/K": 1,
+    "coco/pilot/take": 1,
+    "coco/A/D": 965,
+    "coco/A/K": 26,
+    "coco/A/take": 26,
+    "coco/B/D": 473,
+    "coco/B/K": 4,
+    "coco/B/take": 4
+  },
+  "seconds": 49.36
+}

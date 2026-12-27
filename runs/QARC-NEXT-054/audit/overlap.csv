@@ -1,0 +1,16 @@
+﻿table,source,historical_ids,frozen_016,pilot,A,B,sha256
+QARC-NEXT-003/siglip-full/scores.npz,oi,3000,True,0,0,0,ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757
+QARC-NEXT-006/siglip-full/scores.npz,oi,1000,True,0,0,0,11f5d1c761f820db39ad1618ca0d38d984321c13eff31e1e7eab6a0fe8451507
+QARC-NEXT-006/vit-full/scores.npz,oi,1000,True,0,0,0,5a28246f88db646805a5b414202e931106e569fc0af28f1e45dadfdd00274b8f
+QARC-NEXT-007B/rn50-analysis/scores.npz,coco,3998,True,0,0,0,cb0ccb9e78de91853357f3db8b39cf142ef0a460772a0c7f57aceb6a783299f9
+QARC-NEXT-007B/rn50-fit/scores.npz,coco,1000,True,0,0,0,b7dca77bc640505c54bc5d0aeee75861836a8c6c8b86dd88eaadebe33d5f7ee5
+QARC-NEXT-007B/vit-analysis/scores.npz,coco,3998,True,0,0,0,a015f825d3a7a1034e08e9927fb76150816fe64dbeb74e6f5abc8d6e57185296
+QARC-NEXT-007B/vit-fit/scores.npz,coco,1000,True,0,0,0,f983ce79ddf3456c28d54a8c5d865c970ba9118f439d168a9ad8dbdd6adf94b9
+QARC-NEXT-010/coco-siglip-analysis/scores.npz,coco,3998,True,0,0,0,522e53aa1c741ba294f4c892ff2984439d971ff0725185799d1fddc5f3e8d0a7
+QARC-NEXT-010/coco-siglip-fit/scores.npz,coco,1000,True,0,0,0,6c69ec58138d634115268151bc345521178411e6d0fb857cd63a0c790852c1ee
+QARC-NEXT-010/resnet-fit/scores.npz,oi,1000,True,0,0,0,16d79e2a7db80117d124ab747482002614807afbcb33351fba28e22d907a6aea
+QARC-NEXT-010/resnet-old/scores.npz,oi,3000,True,0,0,0,cc011430d9f82484f89a9d79b9fe39c163511d798a79f5f876bbc14fe605902e
+public-rebuild-v1/predictions/vit-full/scores.npz,oi,3000,True,0,0,0,c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828
+public-rebuild-v1/predictions/rn50-full/scores.npz,oi,3000,False,0,0,0,4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9
+QARC-NEXT-009/oidv2-old-100-native.npz,oi,100,False,0,0,0,80d5f23f02940ebd0781503ab7d5014b22e5f63971189125a1269ee0bc1a9186
+QARC-032-042/clip-v2/scores.npz,oi,3000,False,0,0,0,10ca220929a1ca8bfa4aa0cbcbfd4b0e1d34d06c1b659a62dc8c80a1305b8eaa

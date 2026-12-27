@@ -1,0 +1,133 @@
+{
+ "jobs": [
+  [
+   44,
+   "small.py"
+  ],
+  [
+   44,
+   "game.py"
+  ],
+  [
+   46,
+   "real.py"
+  ],
+  [
+   46,
+   "frontier.py",
+   "--check"
+  ],
+  [
+   49,
+   "verify49.py"
+  ],
+  [
+   51,
+   "verify_games.py"
+  ],
+  [
+   53,
+   "audio/density.py",
+   "--check"
+  ],
+  [
+   53,
+   "audio/space.py",
+   "--check"
+  ],
+  [
+   54,
+   "audit/audit.py",
+   "045"
+  ],
+  [
+   54,
+   "audit/compare.py",
+   "045"
+  ],
+  [
+   54,
+   "audit/challenge.py",
+   "045"
+  ],
+  [
+   54,
+   "audit/audit.py",
+   "050"
+  ],
+  [
+   54,
+   "audit/compare.py",
+   "050"
+  ],
+  [
+   54,
+   "audit/challenge.py",
+   "050"
+  ],
+  [
+   46,
+   "verify.py",
+   "--check"
+  ]
+ ],
+ "sha256": {
+  "QARC-NEXT-036/axis.json": "ef6a8c420b818418a537f13aafb402913a12c855779772d56e72b6ce2f204d27",
+  "QARC-NEXT-036/conditions.csv": "b70b2a69710120c5cca6f218024ae4c2bec28fbb2c2dcf8ec52af1cdc15f0312",
+  "QARC-NEXT-036/logits.npz": "31c60736ee0be652380258759999393c9b3a83d6b76d63004d59b9cf141daa0b",
+  "QARC-NEXT-037/cohort.json": "53712afa72f5d44710d866fd865ad97cbf3ac5bba761be7820807691a361182d",
+  "QARC-NEXT-037/conditions.csv": "8c0a5a8876511b218c7e0966cf8c5190d144d0dff645e1c24ec0a4a5d1aa5199",
+  "QARC-NEXT-037/features.npz": "fd8c7a9d1180b744c69b2efa9affc640c6a2b642d109091485760d4c345bbf58",
+  "QARC-NEXT-037/raw_validation_scores.npy": "f628872e5624c0806d68e0ccb1d124151c9c75d68244e7c8eef1d5a2f34e43da",
+  "QARC-NEXT-043/positions.jsonl.gz": "1155b0132f4ce7441917f89c6710c6228ce4fa8a27aa6bb459c4a6d11e9f3a9e",
+  "QARC-NEXT-044/game.json": "3650f268fa7acf78ab4a111fcf74aeac23aebe98f8f4cb913dd636a82d26d13d",
+  "QARC-NEXT-044/game.py": "199e1b748588cda3c8d1a4dae7b9bb2012dfc084b35917b6e9965542188d984f",
+  "QARC-NEXT-044/small.py": "86f1c9db4c116890e196150818914a0968680b5cd6f7f80893729dab7193921f",
+  "QARC-NEXT-045/contracts.gz": "5c1fc9aa74e02683b937f7a966cf8e17d0d0ef0cb94eb2520b6a9706575056a7",
+  "QARC-NEXT-045/decisions.gz": "50101feb7c75c7fbf333d8f666fb388fba5ff3c8e1eaa653a163076e96b32807",
+  "QARC-NEXT-045/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+  "QARC-NEXT-045/membership.csv": "0d25afb7db66d0d8fc4f2216f8cd622ce01f756767664a49e175f83533b3033f",
+  "QARC-NEXT-045/statistics.csv": "50377decce6b1e9783923ae6b1259f7d95d1dee3a2c9f9590f86124a307d40fe",
+  "QARC-NEXT-046/families.json": "2142d6cb4dd855243bf1f0302e2c97b97d92d9e4106072e245952d0d3cdcb883",
+  "QARC-NEXT-046/finite.json": "4474570ac628ccc19372f523e40cf45772564d711628cfdbe657d9cb6a4b81f7",
+  "QARC-NEXT-046/frontier.csv": "63e3b71e03b3e7f42e8a7a4e275363ea447e81daa1f0e4b15448bb099e719700",
+  "QARC-NEXT-046/frontier.json.gz": "f87a1292b974727eae2b7870f1f80fb49a29f22468ce30f21cfb32254afa5a6f",
+  "QARC-NEXT-046/frontier.py": "f3acb2dc2c85ed3d5cc8ff049d4744a2e189f7964226d9706a5dbb19a0750eb7",
+  "QARC-NEXT-046/projection.py": "77c13d5221dcda75af7bf87cc3ab0b1cdd3aade0cb266ac16638bea6bf831f0a",
+  "QARC-NEXT-046/proof-input.json.gz": "4f3992f87d36decab02e374ddd4f191c8ff56195acebd68cd7cd55d6256a2713",
+  "QARC-NEXT-046/real.py": "da83853de0b32f2afd21f77c75e35d874f6fbe3ba81b0214a0687cbb7cc28fe0",
+  "QARC-NEXT-046/tree_dp.py": "e5f4118eb8fb3ed1ff4fe81c9d78da3da79227c0525bc7658b7822d2c644612b",
+  "QARC-NEXT-046/verify.py": "2ea991dd8809eeb00e94771fffd42e7951c80c763cad865d565d851fba64dad6",
+  "QARC-NEXT-047/045-risk.gz": "1c211fe84bd54c8baed9e3d55a85ecebc7452ba7c5b330778773fee0254b6c2c",
+  "QARC-NEXT-047/050-risk.gz": "b352e671b7c15306174908d8f6b57bea3bd2880cce5e36b25d57dddbc117531b",
+  "QARC-NEXT-049/minimum.csv": "ef42639933dca4b5066b57d1f53d68d73f06acb908cf7f915d5b9252c7379e0b",
+  "QARC-NEXT-049/problem.json": "9f88c242068760768ac6741f8c0af4b7fbef7cb4aa38469a376d661505d8d4a7",
+  "QARC-NEXT-049/sign.csv": "79ba81c49eb7d55f0837285aba583715f467f91133887b00d2600528e0df5fc0",
+  "QARC-NEXT-049/simulation.jsonl.gz": "78053779c378c02ede743413138bc80f95fc8501236602d9bcbaed1bd878d367",
+  "QARC-NEXT-049/verify49.py": "903023e490b77c9b9a08d53c39921ffe51530d2b87e688385c114d6a340bbed9",
+  "QARC-NEXT-050/PLAN.json": "13acab2204533e17623385337c4011cae3e6c8395636b57eefa6e540665ac73e",
+  "QARC-NEXT-050/contracts.gz": "2bad93b5a37eeaa67410d68215d9dcc89329a69d590ec68ce43e9ba7e1d29095",
+  "QARC-NEXT-050/decisions.gz": "65e5d4d0618c9631a4ca6627b3c3357351f9b1ab3008f1b0e3a604221000fb5e",
+  "QARC-NEXT-050/flow.csv": "08dae552c701065cf888842ba8e59234e574bb9d7137b6a45fa27ac0a44b267c",
+  "QARC-NEXT-050/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+  "QARC-NEXT-050/membership.csv": "486d06d9e37f1f0281b0c91b7e7f003d0f0a67788cabaf292d2ed412ab45f731",
+  "QARC-NEXT-050/statistics.csv": "389f730bd46a33eb847013b14bc449ad5decd41ed8e796d755dd1d73e8804210",
+  "QARC-NEXT-051/045-certificate.gz": "65e6a1606ee8100e9ccf32c057c32cf34b7a855200c1b39b489b6e476662d518",
+  "QARC-NEXT-051/045-marginal.csv": "8a400e87122c6f4b60163bb1f565e7d900c410e69be813a87fb48e86be2b3311",
+  "QARC-NEXT-051/050-certificate.gz": "af81a823b11a59ed07cb9acfbb55a36f0c6057eeac0c0179722b20327150a5e5",
+  "QARC-NEXT-051/050-marginal.csv": "66d0cfe859144cabd603440b5ad7dab407dab98d5cf437f60da024e014d4b46a",
+  "QARC-NEXT-051/verify_games.py": "bb2588e9f62362cc1235648b90bb01b0888d0a19c61b1ef71a6941dc4331043e",
+  "QARC-NEXT-052/045-estimates.csv": "0e9f00445b99964aa678ab88127f400eac07721bfed87444146ccb9228b6f45c",
+  "QARC-NEXT-052/050-estimates.csv": "b75b942607bb3648f7fe4cf99c3b8509e628a052bdce279f8a2b98d264cf159d",
+  "QARC-NEXT-053/audio/density.json": "abd33ced82dc8534f950de88e7f67cfcfd92bcf91df90ff47903903e04941ad7",
+  "QARC-NEXT-053/audio/density.py": "3d5bf393e5597d8dea4e92d84322a6004af685d4949f6ee101bfbe54dbe8c9cb",
+  "QARC-NEXT-053/audio/space.json": "b2d0d3120b86923ca0dbcfbdffb31393ccb58313b6325ec16a81abd9e2d63ced",
+  "QARC-NEXT-053/audio/space.jsonl.gz": "f5a6677643e0dede33fe332b9f8b98aebb5b092d575df6e111f7384e58e738f2",
+  "QARC-NEXT-053/audio/space.py": "97e6fe2c7ad593ba578836cd83bf8c5fa5db5b4c9a99bffeb512640bc48dd651",
+  "QARC-NEXT-054/audit/audit.py": "469fbb47e5a58d9006766c17a26ebdbae5cb3083e7de0e4d5bf1a54538662933",
+  "QARC-NEXT-054/audit/challenge.py": "a84bde2d7c006dffb962a05876dbc613a501678f2dca7efcfd3099474f2c8e32",
+  "QARC-NEXT-054/audit/compare.py": "6e4400615dd4b7e6ca05ce5859e7b25a2223e541ae593b786a1fc2f44a48d1fd",
+  "QARC-NEXT-054/queue.py": "d415364285c64b77f647ae32cf815663890a2d20cf042320eebc53e88f2217b5",
+  "QARC-NEXT-054/run.ps1": "2aded807c392163d5cb3c518b2f108fb960e534c851042bac29e2061d9bbe2ac"
+ }
+}

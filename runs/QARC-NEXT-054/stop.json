@@ -1,0 +1,80 @@
+{
+ "status": "interrupted",
+ "id": "1798391917025684100",
+ "pin": "07b3e8121e376aa81c4c10c4b0fb8d71d46eaedbcc9313fa2e2c7c8078058019",
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "scipy": "1.16.3",
+ "results": {
+  "00-44-small": {
+   "ok": true,
+   "seconds": 0.424,
+   "file": "1798391917025684100-00-44-small-0.log",
+   "sha": "28c82fea0a3a9b10c4934ebf3ce721be5f9a39f40aeafd3df2cc773119e87621",
+   "attempt": 1
+  },
+  "01-44-game": {
+   "ok": true,
+   "seconds": 1.225,
+   "file": "1798391917025684100-01-44-game-0.log",
+   "sha": "62a576ffc462a7a7196be29590105bc64c54797ca3541ca78b4bdb371f465597",
+   "attempt": 1
+  },
+  "02-46-real": {
+   "ok": true,
+   "seconds": 1.232,
+   "file": "1798391917025684100-02-46-real-0.log",
+   "sha": "23adba4712e0fb48e6cbbad1e4df1c532fa76ae6991db56522b725ac5f6b078e",
+   "attempt": 1
+  },
+  "03-46-frontier": {
+   "ok": true,
+   "seconds": 0.423,
+   "file": "1798391917025684100-03-46-frontier-0.log",
+   "sha": "ccfa6642eee14c36f44daff80520ece26d71a5c7143477253f136db9c412045c",
+   "attempt": 1
+  },
+  "04-49-verify49": {
+   "ok": true,
+   "seconds": 3.829,
+   "file": "1798391917025684100-04-49-verify49-0.log",
+   "sha": "9aaddab3bf8fd6f4290dca5f329f9db10d22f838490620f63992402313a1790d",
+   "attempt": 1
+  },
+  "05-51-verify_games": {
+   "ok": true,
+   "seconds": 0.815,
+   "file": "1798391917025684100-05-51-verify_games-0.log",
+   "sha": "92c8ad72bc6eec4835604624526aea900218dcf2be1d3d2d8f9488bf1793be06",
+   "attempt": 1
+  },
+  "06-53-density": {
+   "ok": true,
+   "seconds": 0.408,
+   "file": "1798391917025684100-06-53-density-0.log",
+   "sha": "c5cdfd0878a0a521115c28ff3e1515325d3779f69adb35230a0eeaa452833a60",
+   "attempt": 1
+  },
+  "07-53-space": {
+   "ok": true,
+   "seconds": 1.81,
+   "file": "1798391917025684100-07-53-space-0.log",
+   "sha": "809e61a1bfaf7945f59b1409f3e1b596b0ec93e016ac2524c5ba2c605aea9bf4",
+   "attempt": 1
+  },
+  "08-54-audit": {
+   "ok": false,
+   "seconds": 0.225,
+   "file": "1798391917025684100-08-54-audit-0.log",
+   "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "attempt": 1
+  }
+ },
+ "started": "2026-12-27T17:18:37.025684+00:00",
+ "jobs": 15,
+ "skipped": 0,
+ "elapsed": 11.192,
+ "current": "08-54-audit",
+ "error": "Traceback (most recent call last):\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 627, in _rmtree_unsafe\n    os.rmdir(fullname)\nPermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'E:\\\\QARC-Research-Assets\\\\QARC-044-055\\\\stop-test\\\\tmpgetzs_s2\\\\runs'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 909, in onexc\n    _os.unlink(path)\nPermissionError: [WinError 5] 拒绝访问。: 'E:\\\\QARC-Research-Assets\\\\QARC-044-055\\\\stop-test\\\\tmpgetzs_s2\\\\runs'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 637, in _rmtree_unsafe\n    os.rmdir(path)\nPermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'E:\\\\QARC-Research-Assets\\\\QARC-044-055\\\\stop-test\\\\tmpgetzs_s2\\\\runs'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 909, in onexc\n    _os.unlink(path)\nPermissionError: [WinError 5] 拒绝访问。: 'E:\\\\QARC-Research-Assets\\\\QARC-044-055\\\\stop-test\\\\tmpgetzs_s2\\\\runs'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"E:\\QARC-MAKE-Research\\runs\\QARC-NEXT-054\\queue.py\", line 60, in run\n    with tempfile.TemporaryDirectory(dir=B) as tmp:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 950, in __exit__\n    self.cleanup()\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 954, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 934, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 781, in rmtree\n    return _rmtree_unsafe(path, onexc)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 629, in _rmtree_unsafe\n    onexc(os.rmdir, fullname, err)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 924, in onexc\n    cls._rmtree(path, ignore_errors=ignore_errors,\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 934, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 781, in rmtree\n    return _rmtree_unsafe(path, onexc)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 639, in _rmtree_unsafe\n    onexc(os.rmdir, path, err)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 924, in onexc\n    cls._rmtree(path, ignore_errors=ignore_errors,\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\tempfile.py\", line 934, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 781, in rmtree\n    return _rmtree_unsafe(path, onexc)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 639, in _rmtree_unsafe\n    onexc(os.rmdir, path, err)\n  File \"HOME\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\shutil.py\", line 637, in _rmtree_unsafe\n    os.rmdir(path)\nPermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'E:\\\\QARC-Research-Assets\\\\QARC-044-055\\\\stop-test\\\\tmpgetzs_s2\\\\runs'\n",
+ "finished": "2026-12-27T17:18:48.217933+00:00"
+}
