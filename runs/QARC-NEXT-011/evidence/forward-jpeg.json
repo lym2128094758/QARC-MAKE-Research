@@ -1,0 +1,124 @@
+{
+  "codec": {
+    "pillow": "13.0.0",
+    "libjpeg_turbo": "3.2.0",
+    "options": {
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false
+    },
+    "qualities": [
+      90,
+      50,
+      20
+    ],
+    "track": [
+      "fixed_clean",
+      "own"
+    ],
+    "priority": "Q20 fixed_clean versus archived clean",
+    "clean_smoke": "first 16 by NEXT-007B frozen manifest order; 1e-4 cosine, same top-4",
+    "full_audit": "independent direct propagation for every anomaly or event transition and >=30 stable hash selected images per changed condition/track",
+    "local_only": "verified original and reencoded JPEG media stay local or transient; hashes retained",
+    "failed_media": "record each image and quality, exclude only from paired resolved support and report allocated denominators"
+  },
+  "checks": [
+    {
+      "id": "000000372718",
+      "quality": 90,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "a8cbd5017edc8a6e8fc733f1478a11012e92665a9bd0265b75f51d54f8618108"
+    },
+    {
+      "id": "000000301376",
+      "quality": 90,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "57ead4a94a6df986a161c014c0719b6c37b52ea2aa2246c297ec44db06eb7a2e"
+    },
+    {
+      "id": "000000515445",
+      "quality": 90,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "15d8ad3e4d6cad3aabe60e5401274bb0d83179d126164e24b95e091caaf4ec83"
+    },
+    {
+      "id": "000000450488",
+      "quality": 90,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "614c9d0e6ef853584b20402da353bc46a949d16c224bd2e3b7758fa4a3a068b2"
+    },
+    {
+      "id": "000000372718",
+      "quality": 50,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "a8cbd5017edc8a6e8fc733f1478a11012e92665a9bd0265b75f51d54f8618108"
+    },
+    {
+      "id": "000000301376",
+      "quality": 50,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "57ead4a94a6df986a161c014c0719b6c37b52ea2aa2246c297ec44db06eb7a2e"
+    },
+    {
+      "id": "000000515445",
+      "quality": 50,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "15d8ad3e4d6cad3aabe60e5401274bb0d83179d126164e24b95e091caaf4ec83"
+    },
+    {
+      "id": "000000450488",
+      "quality": 50,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "614c9d0e6ef853584b20402da353bc46a949d16c224bd2e3b7758fa4a3a068b2"
+    },
+    {
+      "id": "000000372718",
+      "quality": 20,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "a8cbd5017edc8a6e8fc733f1478a11012e92665a9bd0265b75f51d54f8618108"
+    },
+    {
+      "id": "000000301376",
+      "quality": 20,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "57ead4a94a6df986a161c014c0719b6c37b52ea2aa2246c297ec44db06eb7a2e"
+    },
+    {
+      "id": "000000515445",
+      "quality": 20,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "15d8ad3e4d6cad3aabe60e5401274bb0d83179d126164e24b95e091caaf4ec83"
+    },
+    {
+      "id": "000000450488",
+      "quality": 20,
+      "sampling": 2,
+      "exact_byte_match": true,
+      "pixel_hash_match": true,
+      "original_digest": "614c9d0e6ef853584b20402da353bc46a949d16c224bd2e3b7758fa4a3a068b2"
+    }
+  ],
+  "wall_seconds": 0.16798309999285266
+}

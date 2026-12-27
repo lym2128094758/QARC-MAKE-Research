@@ -1,0 +1,127 @@
+[
+  {
+    "dataset": "coco",
+    "model": "rn50",
+    "counts": {
+      "verified_interval": 11581,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 1139,
+      "whole_graph_LP": 48,
+      "recorded": 11994,
+      "singleton_L1": 47976,
+      "infeasible": 413
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 5.551115123125783e-17,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "coco",
+    "model": "siglip",
+    "counts": {
+      "infeasible": 6753,
+      "whole_graph_LP": 48,
+      "recorded": 11994,
+      "singleton_L1": 47976,
+      "verified_interval": 5241,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 1881
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 1.1102230246251565e-16,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "coco",
+    "model": "vit",
+    "counts": {
+      "verified_interval": 11482,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 1066,
+      "whole_graph_LP": 48,
+      "recorded": 11994,
+      "singleton_L1": 47976,
+      "infeasible": 512
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 1.3877787807814457e-16,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "common",
+    "model": "oidv2",
+    "counts": {
+      "infeasible": 1636,
+      "whole_graph_LP": 48,
+      "recorded": 9000,
+      "singleton_L1": 36000,
+      "verified_interval": 7364,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 248
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 5.551115123125783e-17,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "common",
+    "model": "siglip",
+    "counts": {
+      "infeasible": 6506,
+      "whole_graph_LP": 48,
+      "recorded": 9000,
+      "singleton_L1": 36000,
+      "verified_interval": 2494,
+      "max_raw_stationarity": 2,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 838
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 2.7755575615628914e-17,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "common",
+    "model": "vit",
+    "counts": {
+      "infeasible": 1252,
+      "whole_graph_LP": 48,
+      "recorded": 9000,
+      "singleton_L1": 36000,
+      "verified_interval": 7748,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 1225
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 1.3877787807814457e-16,
+    "unit_lattice": 27487790694400
+  },
+  {
+    "dataset": "audio",
+    "model": "ast",
+    "counts": {
+      "verified_interval": 657,
+      "max_raw_stationarity": 1,
+      "max_primal_residual": 0,
+      "max_dual_gap": 0,
+      "endpoint_corrected_certificates": 33,
+      "whole_graph_LP": 657,
+      "recorded": 657,
+      "singleton_L1": 2628
+    },
+    "minimum_lower": 0,
+    "positive_max_LP_discrepancy": 1.6653345369377348e-16,
+    "unit_lattice": 27487790694400
+  }
+]

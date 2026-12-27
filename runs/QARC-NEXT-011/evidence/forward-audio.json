@@ -1,0 +1,129 @@
+{
+  "audio_records": [
+    {
+      "id": "128016",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "59462",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "333917",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "316849",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "400384",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "176338",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "94718",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "35385",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "341550",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "197738",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "393703",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "216531",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "377148",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "382572",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "178632",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "148928",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "402547",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "134909",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "154788",
+      "target": true,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    },
+    {
+      "id": "202231",
+      "target": false,
+      "max_abs_error": 0.0,
+      "output_dim": 527
+    }
+  ],
+  "requested": 10,
+  "used_torch": "2.9.1+cu128",
+  "max_error": 0.0,
+  "device": "CPU official Hugging Face frontend",
+  "wall_seconds": 40.45560570000089
+}

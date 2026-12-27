@@ -1,0 +1,21 @@
+{
+  "rows": 9011219,
+  "overlaps": {
+    "old_validation": {
+      "id": 0,
+      "OriginalMD5": 0,
+      "OriginalURL": 0,
+      "flickr_photo_id": 0
+    },
+    "independent_fit_validation": {
+      "id": 0,
+      "OriginalMD5": 0,
+      "OriginalURL": 0,
+      "flickr_photo_id": 0
+    }
+  },
+  "unknown": "decoded train near duplicates; CLIP, SigLIP and AST complete training media overlap",
+  "release_sha256": "44d1f4fa342b5ee697c1ab4a1286244e254438be0910482177c947160ce91435",
+  "input_sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+  "wall_seconds": 59.18813399999635
+}

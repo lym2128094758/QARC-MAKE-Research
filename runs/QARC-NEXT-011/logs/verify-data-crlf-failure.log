@@ -1,0 +1,16 @@
+Common graph D and independent L0 512 including positive 296
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-011\verify_data.py", line 414, in <module>
+    main(a.repo,a.assets,a.out,a.stage)
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-011\verify_data.py", line 398, in main
+    au=verify_audio(repo,assets,out) if stage in ('audio','all') else audio_scores(repo,assets)[:4]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-011\verify_data.py", line 182, in verify_audio
+    ids,axis,edges,values,group=audio_scores(repo,assets)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-011\models.py", line 163, in audio_scores
+    group=read(bound(pub/'audio-groups.json',proto['admitted_manifest_sha256']))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-011\io11.py", line 27, in bound
+    raise ValueError(f'SHA-256 mismatch {path}: {actual} != {expected}')
+ValueError: SHA-256 mismatch E:\QARC-Research-Assets\QARC-NEXT-011\cleanroom\runs\QARC-NEXT-010\evidence\audio-groups.json: 5c7c079725949f5135a74ccc9ff0d542b937122bac787ecf5d23900d038b0bf8 != 277a00d48ea1b010db8728020f8d4af435825e6af17f469b81121275ab71c3c0

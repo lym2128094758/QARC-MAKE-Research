@@ -1,0 +1,114 @@
+dataset,model,query,k,tau,mapping,legacy_model_column_transposed
+old601,siglip,top,1,0.15,fivefold clean-only standardized,True
+old601,siglip,top,1,0.20,fivefold clean-only standardized,True
+old601,siglip,top,1,0.30,fivefold clean-only standardized,True
+old601,siglip,top,2,0.15,fivefold clean-only standardized,True
+old601,siglip,top,2,0.20,fivefold clean-only standardized,True
+old601,siglip,top,2,0.30,fivefold clean-only standardized,True
+old601,siglip,top,8,0.15,fivefold clean-only standardized,True
+old601,siglip,top,8,0.20,fivefold clean-only standardized,True
+old601,siglip,top,8,0.30,fivefold clean-only standardized,True
+old601,siglip,threshold,0,0.15,fivefold clean-only standardized,True
+old601,siglip,threshold,0,0.20,fivefold clean-only standardized,True
+old601,siglip,threshold,0,0.30,fivefold clean-only standardized,True
+old601,siglip,random,4,0.15,fivefold clean-only standardized,True
+old601,siglip,random,4,0.20,fivefold clean-only standardized,True
+old601,siglip,random,4,0.30,fivefold clean-only standardized,True
+old601,siglip,antichain,4,0.15,fivefold clean-only standardized,True
+old601,siglip,antichain,4,0.20,fivefold clean-only standardized,True
+old601,siglip,antichain,4,0.30,fivefold clean-only standardized,True
+old601,siglip,shared_ancestor,4,0.15,fivefold clean-only standardized,True
+old601,siglip,shared_ancestor,4,0.20,fivefold clean-only standardized,True
+old601,siglip,shared_ancestor,4,0.30,fivefold clean-only standardized,True
+old601,siglip,shared_descendant,4,0.15,fivefold clean-only standardized,True
+old601,siglip,shared_descendant,4,0.20,fivefold clean-only standardized,True
+old601,siglip,shared_descendant,4,0.30,fivefold clean-only standardized,True
+coco,vit,top,1,0.15,standardized,True
+coco,vit,top,1,0.30,standardized,True
+coco,vit,top,2,0.15,standardized,True
+coco,vit,top,2,0.20,standardized,True
+coco,vit,top,2,0.30,standardized,True
+coco,vit,top,8,0.15,standardized,True
+coco,vit,top,8,0.30,standardized,True
+coco,vit,threshold,0,0.15,standardized,True
+coco,vit,threshold,0,0.20,standardized,True
+coco,vit,threshold,0,0.30,standardized,True
+coco,vit,random,4,0.15,standardized,True
+coco,vit,random,4,0.20,standardized,True
+coco,vit,random,4,0.30,standardized,True
+coco,vit,antichain,4,0.15,standardized,True
+coco,vit,antichain,4,0.20,standardized,True
+coco,vit,antichain,4,0.30,standardized,True
+coco,vit,shared_ancestor,4,0.15,standardized,True
+coco,vit,shared_ancestor,4,0.20,standardized,True
+coco,vit,shared_ancestor,4,0.30,standardized,True
+coco,rn50,top,1,0.15,standardized,True
+coco,rn50,top,1,0.30,standardized,True
+coco,rn50,top,2,0.15,standardized,True
+coco,rn50,top,2,0.20,standardized,True
+coco,rn50,top,2,0.30,standardized,True
+coco,rn50,top,8,0.15,standardized,True
+coco,rn50,top,8,0.30,standardized,True
+coco,rn50,threshold,0,0.15,standardized,True
+coco,rn50,threshold,0,0.20,standardized,True
+coco,rn50,threshold,0,0.30,standardized,True
+coco,rn50,random,4,0.15,standardized,True
+coco,rn50,random,4,0.20,standardized,True
+coco,rn50,random,4,0.30,standardized,True
+coco,rn50,antichain,4,0.15,standardized,True
+coco,rn50,antichain,4,0.20,standardized,True
+coco,rn50,antichain,4,0.30,standardized,True
+coco,rn50,shared_ancestor,4,0.15,standardized,True
+coco,rn50,shared_ancestor,4,0.20,standardized,True
+coco,rn50,shared_ancestor,4,0.30,standardized,True
+coco,siglip,top,1,0.15,standardized,True
+coco,siglip,top,1,0.20,standardized,True
+coco,siglip,top,1,0.30,standardized,True
+coco,siglip,top,2,0.15,standardized,True
+coco,siglip,top,2,0.20,standardized,True
+coco,siglip,top,2,0.30,standardized,True
+coco,siglip,top,4,0.15,standardized,True
+coco,siglip,top,4,0.20,standardized,True
+coco,siglip,top,4,0.30,standardized,True
+coco,siglip,top,8,0.15,standardized,True
+coco,siglip,top,8,0.20,standardized,True
+coco,siglip,top,8,0.30,standardized,True
+coco,siglip,threshold,0,0.15,standardized,True
+coco,siglip,threshold,0,0.20,standardized,True
+coco,siglip,threshold,0,0.30,standardized,True
+coco,siglip,random,4,0.15,standardized,True
+coco,siglip,random,4,0.20,standardized,True
+coco,siglip,random,4,0.30,standardized,True
+coco,siglip,antichain,4,0.15,standardized,True
+coco,siglip,antichain,4,0.20,standardized,True
+coco,siglip,antichain,4,0.30,standardized,True
+coco,siglip,shared_ancestor,4,0.15,standardized,True
+coco,siglip,shared_ancestor,4,0.20,standardized,True
+coco,siglip,shared_ancestor,4,0.30,standardized,True
+common,oidv2,top,1,0.15,fivefold supervised logits,True
+common,oidv2,top,1,0.20,fivefold supervised logits,True
+common,oidv2,top,1,0.30,fivefold supervised logits,True
+common,oidv2,top,2,0.15,fivefold supervised logits,True
+common,oidv2,top,2,0.20,fivefold supervised logits,True
+common,oidv2,top,2,0.30,fivefold supervised logits,True
+common,oidv2,top,4,0.15,fivefold supervised logits,True
+common,oidv2,top,4,0.20,fivefold supervised logits,True
+common,oidv2,top,4,0.30,fivefold supervised logits,True
+common,oidv2,top,8,0.15,fivefold supervised logits,True
+common,oidv2,top,8,0.20,fivefold supervised logits,True
+common,oidv2,top,8,0.30,fivefold supervised logits,True
+common,oidv2,threshold,0,0.15,fivefold supervised logits,True
+common,oidv2,threshold,0,0.20,fivefold supervised logits,True
+common,oidv2,threshold,0,0.30,fivefold supervised logits,True
+common,oidv2,random,4,0.15,fivefold supervised logits,True
+common,oidv2,random,4,0.20,fivefold supervised logits,True
+common,oidv2,random,4,0.30,fivefold supervised logits,True
+common,oidv2,antichain,4,0.15,fivefold supervised logits,True
+common,oidv2,antichain,4,0.20,fivefold supervised logits,True
+common,oidv2,antichain,4,0.30,fivefold supervised logits,True
+common,oidv2,shared_ancestor,4,0.15,fivefold supervised logits,True
+common,oidv2,shared_ancestor,4,0.20,fivefold supervised logits,True
+common,oidv2,shared_ancestor,4,0.30,fivefold supervised logits,True
+common,oidv2,shared_descendant,4,0.15,fivefold supervised logits,True
+common,oidv2,shared_descendant,4,0.20,fivefold supervised logits,True
+common,oidv2,shared_descendant,4,0.30,fivefold supervised logits,True

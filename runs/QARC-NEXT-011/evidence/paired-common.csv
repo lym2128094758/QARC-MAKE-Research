@@ -1,0 +1,7 @@
+contrast,left_model,right_model,left_query,right_query,tau,common_D,left_K,right_K,paired_delta,CI,both_events
+between_models,vit,siglip,fixed_vit,fixed_vit,0.20,164,3,19,0.0975609756097561,"[0.04878048780487805, 0.14649390243902355]",2
+between_models,vit,oidv2,fixed_vit,fixed_vit,0.20,2264,89,3,-0.037985865724381625,"[-0.045936395759717315, -0.030477031802120143]",0
+between_models,siglip,oidv2,fixed_vit,fixed_vit,0.20,148,13,1,-0.08108108108108109,"[-0.12837837837837837, -0.033783783783783786]",0
+own_vs_fixed,vit,vit,fixed_vit,top,0.20,2795,121,121,0.0,"[0.0, 0.0]",121
+own_vs_fixed,siglip,siglip,fixed_vit,top,0.20,174,19,28,0.05172413793103448,"[0.0, 0.10359195402298772]",11
+own_vs_fixed,oidv2,oidv2,fixed_vit,top,0.20,2431,3,4,0.00041135335252982314,"[-0.0012340600575894694, 0.0020567667626491155]",1

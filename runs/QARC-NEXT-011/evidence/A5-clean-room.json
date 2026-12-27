@@ -1,0 +1,43 @@
+{
+  "statistics_canonical_sha256": "7feab86e7a39eb2a2659de0c80a4ff25b6765660a4f4e97068d4926d7fa41ee4",
+  "stable_outputs": [
+    {
+      "file": "l0-rebuilt.csv",
+      "sha256": "9a72dbb81564436827fd5880b3d5cc8b67a5ed8230b979066206a8c395d209b4"
+    },
+    {
+      "file": "unique-bundles.csv",
+      "sha256": "5e6b55a4edb9818e5e878022d0b991a364063d1a12bf1caaafa9e5992e33513e"
+    },
+    {
+      "file": "candidate-keys-normalized.csv",
+      "sha256": "360f91319ef1094a47529108bcf808979894f58059d07f0cefebe2e7ea1ecded"
+    },
+    {
+      "file": "figure-3-hidden-exposure.pdf",
+      "sha256": "b8db0bb30419035abe1d262d36d3ce66a0c9051bb25da300faf7db5c752824f0"
+    },
+    {
+      "file": "figure-3-hidden-exposure.png",
+      "sha256": "fa720b5ee4c974c299eb6e50a71b9ffca46f773cebe7bcb04e08928811578d9f"
+    },
+    {
+      "file": "figure-4-withdrawal.pdf",
+      "sha256": "d85e332c614f42156f67f4ed106407a0da51a73e171aaf5a2364e5ce093dbd3f"
+    },
+    {
+      "file": "figure-4-withdrawal.png",
+      "sha256": "b01492a27ec213af7782df3dad3521df40e2267da86fa8e725804decd0584cb5"
+    },
+    {
+      "file": "figure-5-perturbations.pdf",
+      "sha256": "84f5b3db13438813c1d33b5989f25b7777543d4d1713a56b57c87b81e0adcb8c"
+    },
+    {
+      "file": "figure-5-perturbations.png",
+      "sha256": "6e253c4fa705f2494517796c63f71c68f8d2e2b77086d616fd8966cd8d9052b0"
+    }
+  ],
+  "ignored_only": "wall time in scientific JSON",
+  "scope": "archival per-record statistics and all Figure 3–5 PDF/PNG independently rebuilt twice; score-level and original-media subsets separately checked"
+}

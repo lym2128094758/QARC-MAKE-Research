@@ -1,0 +1,355 @@
+{
+  "utc": "2026-12-27T06:21:40.686812+00:00",
+  "analysis_source_commit": "291c20dccf36e61989482aaa788482236e3891e1",
+  "upstream_pin": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "clean_tree": "detached, clean",
+  "upstream_files": {
+    "START_HERE.md": {
+      "bytes": 4800,
+      "content_sha256": "8259cf7eb68e33cf6856374270351a0bee66e628ae6142a362c6659cf77398f0"
+    },
+    "paper-MAKE-E-L0/NEXT_AUTHOR_HANDOFF_20261223.md": {
+      "bytes": 16418,
+      "content_sha256": "a3939c21f5b90b7be4dd9005bd0cb34e8979272ded9a6d3b0ff891d135b1b1ba"
+    },
+    "paper-MAKE-E-L0/working-v2/Experiment-Plan-v2.md": {
+      "bytes": 6205,
+      "content_sha256": "c4d05e66f2ce9a27ac3dc854cc2379684caf90d5dba3960a2691f4a36d611834"
+    },
+    "paper-MAKE-E-L0/working-v2/README.md": {
+      "bytes": 3037,
+      "content_sha256": "e93a2944665f9a58b9880942598d008a58d361fffa88986e5c2797a0c948f239"
+    },
+    "paper-MAKE-E-L0/Paper-Scope.md": {
+      "bytes": 5955,
+      "content_sha256": "3c7d36acd252f366087f132ddb0935a6a5328d9cfd5d81ee8cb315fe74d9fb62"
+    },
+    "paper-MAKE-E-L0/Revision-Risk-Audit-zh.md": {
+      "bytes": 12853,
+      "content_sha256": "12163d5f552017c6b6a75c2bfa7a6c6211c30e157c6eb1dc1c1cf09854fb25bd"
+    }
+  },
+  "protected_tree_oids": {
+    "runs/QARC-NEXT-007": "a0fc51c6cdbb50a51bd640837de4fc9f9d22ab29",
+    "paper": "7bad5937b949c6269797be308feb6a1b5922f099"
+  },
+  "published_input_sha256": {
+    "ablation-cells.csv": {
+      "sha256": "c7dfc8466e65b61527f09901e007a3920f7dd50644d48110d862d2578b4f9a7e",
+      "bytes": 2529
+    },
+    "ablation-summary.json": {
+      "sha256": "bd8738fa53007c8e32222f44d8654e1e3f3ee8c00125c64da252ba584ab19ae7",
+      "bytes": 11890
+    },
+    "ablation.raw.jsonl.gz": {
+      "sha256": "e32cb1cc16f4509edabd062adc98c986dadd45f628368a46c3f8ed626b85919f",
+      "bytes": 148595
+    },
+    "anti4-summary.json": {
+      "sha256": "6ed64809bde6b7584ad6bccefd282648e6014e67bdc581e90a230708718dab42",
+      "bytes": 7055
+    },
+    "anti4.raw.jsonl.gz": {
+      "sha256": "93e8caf22112a710047ac6d626368d029f812c87396c756986e48481adb4f5eb",
+      "bytes": 255930
+    },
+    "audio-acquisition.json": {
+      "sha256": "50ec766337b33528d434ed05e44d732de0ea5e49e158e880603f85e612fa2f61",
+      "bytes": 343
+    },
+    "audio-admission.json": {
+      "sha256": "5e56f152a5157ab2aa200814891731577ef1f8b411f6ef5ddd233d46f51def63",
+      "bytes": 47964
+    },
+    "audio-calibration-check.json": {
+      "sha256": "15e7d452d722c25eb15f73da475ef6ebf57a329e6cfb7ceee4f48ac308471355",
+      "bytes": 789
+    },
+    "audio-cells.csv": {
+      "sha256": "2e9c6815e1025987d423c421b8ad7ad3637ffa5d1ac38996c2f3cb5ee73de98b",
+      "bytes": 5364
+    },
+    "audio-groups.json": {
+      "sha256": "5c7c079725949f5135a74ccc9ff0d542b937122bac787ecf5d23900d038b0bf8",
+      "bytes": 175803
+    },
+    "audio-l0.raw.jsonl.gz": {
+      "sha256": "9ab5173d103e36893d85cca798d98e7d147663d4233f8c51ae04c5720c53bcc0",
+      "bytes": 38488
+    },
+    "audio-l1-cells.csv": {
+      "sha256": "8b2ec72f0f26427a43f7dc95186ab52698d09188dcba0f39d9b0c97c55494cf6",
+      "bytes": 1432
+    },
+    "audio-l1.raw.jsonl.gz": {
+      "sha256": "2ba42d11f0806c69e51276764dae1a969fff749891b07f2cb4a4b59302a1c1b5",
+      "bytes": 24585
+    },
+    "audio-score-summary.json": {
+      "sha256": "9953a34d423d7a256c4162efc75ec6f75756c060c679e64d702459e02dd04aa7",
+      "bytes": 52686
+    },
+    "audio-transfer.raw.jsonl.gz": {
+      "sha256": "29eb8da65e55619c3918627244409dba2d42572bf0032b86d902166bbb7c7528",
+      "bytes": 46974
+    },
+    "coco-rn50-l0.raw.jsonl.gz": {
+      "sha256": "33502414c86f12ded222b87c9c2f992f46cfed8b939c01e7a114291643fa4bd1",
+      "bytes": 508263
+    },
+    "coco-siglip-l0.raw.jsonl.gz": {
+      "sha256": "bd17e9baef2a0c7170f5557029ca309e02c90d9a972f6def04442e5dbfe154c4",
+      "bytes": 698952
+    },
+    "coco-vit-l0.raw.jsonl.gz": {
+      "sha256": "98b592ae80f2ed8338eac72b5426797ad0a386838a792a25118b9bfd766a5b76",
+      "bytes": 507232
+    },
+    "common-oidv2-l0.raw.jsonl.gz": {
+      "sha256": "cb848025dd43e664b06a51dc74932857f9183e4d7f8310871a892165d1afd674",
+      "bytes": 613436
+    },
+    "common-siglip-l0.raw.jsonl.gz": {
+      "sha256": "4edeacec0f7b6055456f597d9cf2978294800cc1d7ed94d6c239f4e030d5f996",
+      "bytes": 173138
+    },
+    "common-vit-l0.raw.jsonl.gz": {
+      "sha256": "5c675ead0f31443ab1da690dbd7eeb46dbe8ac80d2396b9959b71a21fe91537b",
+      "bytes": 140642
+    },
+    "delivery.json": {
+      "sha256": "689e2e7b39122f99b994441792f8b3e08f1c45698cdc6a3b49d2828ceb6f8072",
+      "bytes": 471
+    },
+    "independent-fit-cells.csv": {
+      "sha256": "03d0bfef15219c3fba9e31d7bacff2c1f3ddac4b80bbfa87f1051a9b4dd40d2e",
+      "bytes": 2572
+    },
+    "independent-fit.raw.jsonl.gz": {
+      "sha256": "fc107fbb89ed5ca3747c239be2a38a21447a469c4dae921494bc822e26bcbd0e",
+      "bytes": 255634
+    },
+    "l1-cells.csv": {
+      "sha256": "dd797247e3532053bff9c870be2caf04d7275cbfa7437a7e7f9efe1b8eade85a",
+      "bytes": 11098
+    },
+    "l1-coco-rn50.raw.jsonl.gz": {
+      "sha256": "17048d3cac9c877812f395fb3bb6910700d05e85a5014a2eb59a7f872ea87c49",
+      "bytes": 422042
+    },
+    "l1-coco-siglip.raw.jsonl.gz": {
+      "sha256": "06bc1c3f36009733d91e262eb2e65bb5b08fe593791cbbe1258616d30beae1ab",
+      "bytes": 434768
+    },
+    "l1-coco-vit.raw.jsonl.gz": {
+      "sha256": "1738521c60db67d5bf11d31a319405c2a651a0b33bb6d5f13ee2c79cddecb9a0",
+      "bytes": 416715
+    },
+    "l1-common-oidv2.raw.jsonl.gz": {
+      "sha256": "36ed822277dc406204719b8ec9c52869336fe1955af923acd9ba372aeee316b3",
+      "bytes": 287391
+    },
+    "l1-common-siglip.raw.jsonl.gz": {
+      "sha256": "81d6635b864f2dbaa22811cd189d6127700e9369773fcfed0ad8eba958f051a1",
+      "bytes": 307921
+    },
+    "l1-common-vit.raw.jsonl.gz": {
+      "sha256": "9c0b8a363a50ba86fee0d9cd2abab56adf494ab0c43d8b044e575a785af0da71",
+      "bytes": 364657
+    },
+    "l1-run-index.json": {
+      "sha256": "07d5d4d61d1c51fe439fde040ff98ad3ea8bd738a4191b970483a4c9b30be64d",
+      "bytes": 1065
+    },
+    "m5-common.csv": {
+      "sha256": "aba5b52be76eb4e69ebfa9d7683e119475c9d404ddcb8ecb228b1e261fd36965",
+      "bytes": 2508
+    },
+    "m5-common.raw.jsonl.gz": {
+      "sha256": "b2aa887cc12209810c931a9db637f358e92d5a5347f3b7048e3d3fd125b3a756",
+      "bytes": 54803
+    },
+    "m5-fit-summary.json": {
+      "sha256": "b9a18536436dfeb54631669be5017d85a65d08906d595f6350fc3f323a037f40",
+      "bytes": 1517
+    },
+    "m6-controlled.csv": {
+      "sha256": "f1213f88a2a05627d35c8803997545e54dec6bacfe7bb4e2091ffd3540bf0ceb",
+      "bytes": 1451
+    },
+    "m6-summary.json": {
+      "sha256": "6c8f6c74c2c20508d160c9760073b5b9f9d6345dd725c4e6d1a9f01b86111cd8",
+      "bytes": 80757
+    },
+    "m6.raw.jsonl.gz": {
+      "sha256": "91e698c3443af0bf058c59cec773cf89217b657f8ee1c65e7bf41d5b34c21218",
+      "bytes": 248756
+    },
+    "old601-siglip-l0.raw.jsonl.gz": {
+      "sha256": "94c645ce9d1b740ff9aac2abced08e070bebffc89d2f9a40b1ac89e290a3a51c",
+      "bytes": 574241
+    },
+    "repair-common.raw.jsonl.gz": {
+      "sha256": "6e2e0f538a15a3690a110554df97cca122de7ad8050405923ce358b73f4fcfcb",
+      "bytes": 20113
+    },
+    "visual-cells.csv": {
+      "sha256": "1f7f87c617efbaebc51dd826114eed79479344cb7a79a7a8f5f2502d0c6b4de2",
+      "bytes": 32726
+    },
+    "visual-input-audit.json": {
+      "sha256": "702b2348e7426ae114e70874747db75b53aaaf52fefd27feec22e1e673c39c2a",
+      "bytes": 21839
+    },
+    "visual-paired.csv": {
+      "sha256": "65ff2b91c4d8eabf4f7455e6de17803cac794f9544a84b7c5a862e5264108161",
+      "bytes": 1424
+    },
+    "visual-run-index.json": {
+      "sha256": "ce61bdf2f1f7bf5dd76048635b4f43f3ae99e21cb31c9281e9a0020229b4946b",
+      "bytes": 369350
+    }
+  },
+  "lock_graph": [
+    {
+      "ref": "4e4fe24dbb3c9fdd90a748e70464107a96ff5c56",
+      "git_timestamp": "2026-12-27T13:10:55+08:00",
+      "files": {
+        "visual-freeze.json": "9e49b918608cb4b8dfb60e7ccfc1a125dee644843591e7f781dc99f307b7939d",
+        "audio-selection.json": "02908926acee24345c11405be604d18a68ebb132fefc37e0bc4f3c51dc538060",
+        "authorization.json": "7d768a7926b0fbe922040ab543e318482f8cc4251ed6759bac0de89a70d76b9a"
+      }
+    },
+    {
+      "ref": "fd2ec9bb5aeeb0f29bf8fd420d76803e8708c0ad",
+      "git_timestamp": "2026-12-27T13:15:26+08:00",
+      "files": {
+        "visual-count-note.json": "85bbd0375205d8952fb16886da7afa95210b348565bab994936245121547e3a3"
+      }
+    },
+    {
+      "ref": "98992d5e425eeaa6d55f7d99ae9d3ceb39562148",
+      "git_timestamp": "2026-12-27T13:18:22+08:00",
+      "files": {
+        "secondary-freeze.json": "6754c1a235acedb7b27f42e643ea13bfc8c9b963e1f9b5e9e11f8e246875774e"
+      }
+    },
+    {
+      "ref": "df955672996305342b9f1f45b6cdc81ddb2779e8",
+      "git_timestamp": "2026-12-27T13:25:49+08:00",
+      "files": {
+        "audio-dedup-policy.json": "e63bb2101c3215394c388216cfa6149341fdd70b169b1bf247a603b353fe933a"
+      }
+    },
+    {
+      "ref": "51268850a31df53243f73ffda54d9628434f1aaf",
+      "git_timestamp": "2026-12-27T13:31:23+08:00",
+      "files": {
+        "m5-freeze.json": "c4f963b4ea6eb6744b704619e716621b2169b201fdd429e4c07a14c193f313d4"
+      }
+    },
+    {
+      "ref": "9f38a84897e280ed20c0e79efd123ed13784bc50",
+      "git_timestamp": "2026-12-27T13:32:12+08:00",
+      "files": {
+        "audio-freeze.json": "168c634a589d032b374f05ba563f979abd221dcf59ce0789a282aa245d967860"
+      }
+    }
+  ],
+  "local_receipts": {
+    "resnet-old/summary.json": {
+      "local_mtime_utc": "2026-12-27T05:15:06.863802+00:00",
+      "sha256": "3e932de1620d8c0a30bab2b6f262983b2ed8f6fa0e6acd9ae908a370cc58c507"
+    },
+    "coco-siglip-analysis/summary.json": {
+      "local_mtime_utc": "2026-12-27T05:12:40.282082+00:00",
+      "sha256": "68252ffddcccaeff047874f410a7b7241eb79651e99aa026f841a793efc6960b"
+    },
+    "common-vit-matrix/summary.json": {
+      "local_mtime_utc": "2026-12-27T05:17:05.714490+00:00",
+      "sha256": "858ab720d932427b399c6c8df19ea3544bc049826ad906cbeb7779a500e77ce7"
+    },
+    "audio-acquisition.json": {
+      "local_mtime_utc": "2026-12-27T05:30:13.189468+00:00",
+      "sha256": "021c7b494ec683c90f6d48f584bd6616f6496f0a31fdf147e781c0ac40bd6a1a"
+    },
+    "audio-admission-final.json": {
+      "local_mtime_utc": "2026-12-27T05:31:11.998172+00:00",
+      "sha256": "587dfb091449bfb59498cc1f146f978c8fe254d5760a9f1d64fde873aea16958"
+    },
+    "audio-scored/fit-0000.json": {
+      "local_mtime_utc": "2026-12-27T05:32:42.276023+00:00",
+      "sha256": "667ff466920420aeb39fc672f741890f0459e689792754e4c4ffe659d968bd26"
+    },
+    "audio-scored/first-100-gate.json": {
+      "local_mtime_utc": "2026-12-27T05:37:38.597315+00:00",
+      "sha256": "f4e2b99a3dddcf0c08ce3fba6965a7cc3e02c9e035f0bb8fd71f5da0d36e2758"
+    },
+    "audio-scored/eval-0100.json": {
+      "local_mtime_utc": "2026-12-27T05:37:41.632433+00:00",
+      "sha256": "0c8076d1dfee3603654cf061a64bbb30415b24662806e5c9260cc35f4ae5f4a7"
+    },
+    "m6/summary.json": {
+      "local_mtime_utc": "2026-12-27T05:33:55.027250+00:00",
+      "sha256": "9c2757834a1317f5d50e753c4ab3e5b983e63a048ccc983166be58a269d4bdae"
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "python_executable": "E:\\QARC-Research-Assets\\QARC-NEXT-011\\venv\\Scripts\\python.exe",
+    "dependencies": [
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "fonttools==4.69.1",
+      "kiwisolver==1.5.1",
+      "matplotlib==3.11.2",
+      "numpy==2.5.5",
+      "packaging==26.4",
+      "pillow==13.0.0",
+      "pip==25.0.1",
+      "pyparsing==3.3.4",
+      "python-dateutil==4.0.0",
+      "scipy==1.18.1",
+      "tzdata==2026.6"
+    ],
+    "isolated_sites": [
+      "E:\\QARC-Research-Assets\\QARC-NEXT-011\\venv\\Lib\\site-packages\\numpy",
+      "E:\\QARC-Research-Assets\\QARC-NEXT-011\\venv\\Lib\\site-packages\\scipy",
+      "E:\\QARC-Research-Assets\\QARC-NEXT-011\\venv\\Lib\\site-packages\\matplotlib"
+    ]
+  },
+  "chrono_limit": "git ancestry and signed-content links plus local file timestamps, not independent clock attestation; development ResNet acquisition and audio admission authorized separately",
+  "audio_manifest_sha256": "277a00d48ea1b010db8728020f8d4af435825e6af17f469b81121275ab71c3c0",
+  "git_blob_sha256": "277a00d48ea1b010db8728020f8d4af435825e6af17f469b81121275ab71c3c0",
+  "clean_checkout_manifest_sha256": "5c7c079725949f5135a74ccc9ff0d542b937122bac787ecf5d23900d038b0bf8",
+  "checkout_crlf_translation": true,
+  "audio_unique_units": {
+    "fit": {
+      "id": 100,
+      "group": 100,
+      "uploader": 100,
+      "sha256": 100,
+      "pcm_sha256": 100
+    },
+    "eval": {
+      "id": 219,
+      "group": 219,
+      "uploader": 219,
+      "sha256": 219,
+      "pcm_sha256": 219
+    }
+  },
+  "audio_fit_eval_overlap": {
+    "id": 0,
+    "group": 0,
+    "uploader": 0,
+    "sha256": 0,
+    "pcm_sha256": 0
+  },
+  "official_test": "tree identity only; no per-image rows, image bytes, annotated labels or score matrices"
+}

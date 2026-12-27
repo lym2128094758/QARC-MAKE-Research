@@ -1,0 +1,209 @@
+{
+  "available_bundle_layers": [
+    "L0"
+  ],
+  "example_missing_topology_as_zero": [
+    {
+      "dataset": "old_independent",
+      "model": "oidv2",
+      "family": "top",
+      "k": 4,
+      "lane": "old_independent",
+      "tau": "0.20",
+      "counts": {
+        "allocated": 3000,
+        "N": 3000,
+        "D": 2437,
+        "K": 4,
+        "joint_infeasible": 522,
+        "singleton_infeasible": 563,
+        "joint_feasible_singleton_infeasible": 41,
+        "joint_infeasible_in_D": 0,
+        "anti_K": 0
+      },
+      "D_N": 0.8123333333333334,
+      "D_N_Wilson95": [
+        0.797965465734573,
+        0.8259023467616734
+      ],
+      "K_D": 0.0016413623307345096,
+      "K_D_Wilson95": [
+        0.0006384731337757874,
+        0.00421291071088219
+      ],
+      "K_N": 0.0013333333333333333,
+      "K_N_Wilson95": [
+        0.0005186256496617012,
+        0.0034234794790633924
+      ],
+      "antichain_share": 0.0,
+      "antichain_share_Wilson95": [
+        0.0,
+        0.4898908364545973
+      ]
+    }
+  ],
+  "example_unidentifiable_L1_topology": [
+    {
+      "dataset": "coco",
+      "model": "rn50",
+      "tau": "0.15",
+      "delta": 0.15,
+      "counts": {
+        "N": 3998,
+        "D": 3501,
+        "K": 51,
+        "within": 3450,
+        "unresolved_in_D": 0,
+        "singleton_infeasible": 497,
+        "joint_feasible_singleton_infeasible": 122,
+        "verified_certificate": 3623,
+        "valid_bound": 3623,
+        "infeasible": 375,
+        "over": 173
+      },
+      "D_N": 0.875687843921961,
+      "D_N_Wilson95": [
+        0.8650985299748869,
+        0.8855558952219701
+      ],
+      "K_D": 0.01456726649528706,
+      "K_D_Wilson95": [
+        0.011097215581229225,
+        0.01910142822741471
+      ],
+      "K_N": 0.012756378189094548,
+      "K_N_Wilson95": [
+        0.009715862265612375,
+        0.01673232662687929
+      ],
+      "antichain_share": 0.0,
+      "antichain_share_Wilson95": [
+        0.0,
+        0.07004661989853143
+      ]
+    }
+  ],
+  "initial_JPEG_pairs": [
+    {
+      "kind": "JPEG",
+      "level": "Q90",
+      "query": "fixed_clean",
+      "N": 3998,
+      "D": 3826,
+      "K": 78,
+      "common_D": 3800,
+      "delta": -0.0034210526315789475,
+      "ci": [
+        -0.00631578947368421,
+        -0.0007894736842105263
+      ],
+      "archive_ci": [
+        -0.006292936855421889,
+        -0.0007909254500250928
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    },
+    {
+      "kind": "JPEG",
+      "level": "Q90",
+      "query": "own",
+      "N": 3998,
+      "D": 3826,
+      "K": 79,
+      "common_D": 3800,
+      "delta": -0.003157894736842105,
+      "ci": [
+        -0.006578947368421052,
+        -0.0002631578947368421
+      ],
+      "archive_ci": [
+        -0.006312550181344998,
+        -0.00026274131191525527
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    },
+    {
+      "kind": "JPEG",
+      "level": "Q50",
+      "query": "fixed_clean",
+      "N": 3998,
+      "D": 3814,
+      "K": 91,
+      "common_D": 3775,
+      "delta": 0.00026490066225165563,
+      "ci": [
+        -0.003443708609271523,
+        0.003708609271523179
+      ],
+      "archive_ci": [
+        -0.0031881189488907457,
+        0.0037315925716154648
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    },
+    {
+      "kind": "JPEG",
+      "level": "Q50",
+      "query": "own",
+      "N": 3998,
+      "D": 3814,
+      "K": 95,
+      "common_D": 3775,
+      "delta": 0.0018543046357615894,
+      "ci": [
+        -0.0023841059602649007,
+        0.0058344370860926795
+      ],
+      "archive_ci": [
+        -0.0023886302684911465,
+        0.006351265509590553
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    },
+    {
+      "kind": "JPEG",
+      "level": "Q20",
+      "query": "fixed_clean",
+      "N": 3998,
+      "D": 3801,
+      "K": 113,
+      "common_D": 3755,
+      "delta": 0.0074567243675099865,
+      "ci": [
+        0.0034620505992010654,
+        0.011451398135818908
+      ],
+      "archive_ci": [
+        0.003203395604898227,
+        0.011702283355791331
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    },
+    {
+      "kind": "JPEG",
+      "level": "Q20",
+      "query": "own",
+      "N": 3998,
+      "D": 3801,
+      "K": 134,
+      "common_D": 3755,
+      "delta": 0.013049267643142477,
+      "ci": [
+        0.007989347536617843,
+        0.017842876165113184
+      ],
+      "archive_ci": [
+        0.008033796634632103,
+        0.018548205588159426
+      ],
+      "interval_seed": 20261227,
+      "independent_new_resample": true
+    }
+  ]
+}

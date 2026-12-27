@@ -1,0 +1,44 @@
+{
+  "wall_seconds": 8.13775930000702,
+  "device": "CPU",
+  "tensorflow": "2.20.0",
+  "checks": [
+    {
+      "role": "old",
+      "id": "146e76ab38100926",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    },
+    {
+      "role": "old",
+      "id": "0e4a2294a1439e17",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    },
+    {
+      "role": "old",
+      "id": "b19528a949cafd98",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    },
+    {
+      "role": "fit",
+      "id": "8c7bc58f9c7e0791",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    },
+    {
+      "role": "fit",
+      "id": "4d3b268b8912edeb",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    },
+    {
+      "role": "fit",
+      "id": "415ec668c3dfab57",
+      "score_dimensions": 5000,
+      "max_abs_error": 0.0
+    }
+  ],
+  "max_error": 0.0
+}

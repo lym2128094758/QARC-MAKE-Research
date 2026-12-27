@@ -1,0 +1,726 @@
+{
+  "provenance": {
+    "dev_provenance": 100,
+    "eval_provenance": 219
+  },
+  "status": {
+    "evaluated": 657,
+    "D": 640
+  },
+  "events": [
+    {
+      "id": "316849",
+      "group": "4191d6869ed010e5c0e7a9c0c9c90f49fa69131341a6dbbce255292116d70744",
+      "tau": "0.30",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/015p6",
+        "/m/07yv9"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/07r10fb"
+      ],
+      "positive_query_mids": [
+        "/m/07r10fb"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.5424832345528557,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.4090990274424257,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "400384",
+      "group": "f922cb362c6c1601d5911a007cf1356e4d013a2defa43aacc0821e7ccae69402",
+      "tau": "0.20",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/07yv9",
+        "/m/0k4j"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/07r10fb"
+      ],
+      "positive_query_mids": [
+        "/m/07r10fb"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.3955470361355765,
+          "threshold": 0.2,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.2745052171547286,
+          "threshold": 0.2,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35385",
+      "group": "d3b934055b39587a4cc3a9b1f7759f60c31c9130c4c415d3882f3d43697606f3",
+      "tau": "0.30",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/07yv9",
+        "/m/0k4j"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/06mb1"
+      ],
+      "positive_query_mids": [
+        "/m/06mb1"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.5314548294949418,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.32031926559538987,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "197738",
+      "group": "fcd9b6413fb6782e9ab46744d2016702a00d2b207e85b99b3837da87b716bc4e",
+      "tau": "0.30",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/07yv9",
+        "/m/015p6"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/06mb1"
+      ],
+      "positive_query_mids": [
+        "/m/06mb1"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.5845528752446626,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.37072839160173315,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "393703",
+      "group": "8495c56cc181942254ce6a9c45445aa17a9e4d3e198b665ef6a1843090733302",
+      "tau": "0.30",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/07yv9",
+        "/m/0k4j"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/06mb1"
+      ],
+      "positive_query_mids": [
+        "/m/06mb1"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.49216698198360975,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.35743198596428555,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "178632",
+      "group": "53145a7e678e56132c0fda19143dabc45e0e5403f7d02e1244ca793194f4ccad",
+      "tau": "0.20",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/07yv9",
+        "/m/02dgv"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/07r10fb"
+      ],
+      "positive_query_mids": [
+        "/m/07r10fb"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.36764175764656104,
+          "threshold": 0.2,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.2202328662995569,
+          "threshold": 0.2,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "402547",
+      "group": "ffcfc56c6a292e68f6d1a8adbfbee8330c8786347bff9f001276817f7671707a",
+      "tau": "0.30",
+      "q": [
+        "/m/06mb1",
+        "/m/07r10fb",
+        "/m/015p6",
+        "/m/07yv9"
+      ],
+      "optimum": 2,
+      "all_optimum_sets": [
+        [
+          "/m/06mb1",
+          "/m/07r10fb"
+        ]
+      ],
+      "singleton": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "direct_positive_mids": [
+        "/m/06mb1"
+      ],
+      "positive_query_mids": [
+        "/m/06mb1"
+      ],
+      "active_paths": [
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.5258736991348997,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "mid": "/m/0838f",
+              "label": "Water"
+            },
+            {
+              "mid": "/m/06mb1",
+              "label": "Rain"
+            },
+            {
+              "mid": "/m/07r10fb",
+              "label": "Raindrop"
+            }
+          ],
+          "endpoint_roles": [
+            "background",
+            "query"
+          ],
+          "formal_path_gap": 0.39981583629542,
+          "threshold": 0.3,
+          "edge_defs": [
+            {
+              "parent": "/m/0838f",
+              "child": "/m/06mb1",
+              "parent_name": "Water",
+              "child_name": "Rain",
+              "parent_definition_hash": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+              "child_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+            },
+            {
+              "parent": "/m/06mb1",
+              "child": "/m/07r10fb",
+              "parent_name": "Rain",
+              "child_name": "Raindrop",
+              "parent_definition_hash": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+              "child_definition_hash": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unique_positive_bundles": 7,
+  "edges_from_active_paths": [
+    {
+      "parent": "/m/0838f",
+      "child": "/m/06mb1",
+      "paths": 14
+    },
+    {
+      "parent": "/m/06mb1",
+      "child": "/m/07r10fb",
+      "paths": 7
+    }
+  ],
+  "limitation": "distinct Freesound collection and admitted groups; AudioSet training content overlap unknown"
+}

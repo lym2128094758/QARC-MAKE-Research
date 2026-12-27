@@ -1,0 +1,10 @@
+model,tau,N,score_recipe,D,K,locked_recipe_D,common_D,native_only_D,locked_only_D,full_graph_same_545_fitted_mapping_D
+vit,0.15,3000,native sigmoid of frozen logits,3000,0,1787,1787,1213,0,1724
+vit,0.20,3000,native sigmoid of frozen logits,3000,0,2795,2795,205,0,2780
+vit,0.30,3000,native sigmoid of frozen logits,3000,0,2999,2999,1,0,2999
+siglip,0.15,3000,native sigmoid of frozen logits,2874,5,9,9,2865,0,6
+siglip,0.20,3000,native sigmoid of frozen logits,2912,4,174,169,2743,5,160
+siglip,0.30,3000,native sigmoid of frozen logits,2958,5,2173,2142,816,31,2170
+oidv2,0.15,3000,native sigmoid of frozen logits,2521,4,1847,1565,956,282,
+oidv2,0.20,3000,native sigmoid of frozen logits,2634,2,2431,2139,495,292,
+oidv2,0.30,3000,native sigmoid of frozen logits,2815,3,2999,2814,1,185,

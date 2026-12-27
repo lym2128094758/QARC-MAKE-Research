@@ -1,0 +1,11 @@
+Common graph D and independent L0 512 including positive 296
+Audio 657 exact primary rows, events 7 unique 7
+L1 certificates coco rn50 {'verified_interval': 11581, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 1139, 'whole_graph_LP': 48, 'recorded': 11994, 'singleton_L1': 47976, 'infeasible': 413}
+L1 certificates coco siglip {'infeasible': 6753, 'whole_graph_LP': 48, 'recorded': 11994, 'singleton_L1': 47976, 'verified_interval': 5241, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 1881}
+L1 certificates coco vit {'verified_interval': 11482, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 1066, 'whole_graph_LP': 48, 'recorded': 11994, 'singleton_L1': 47976, 'infeasible': 512}
+L1 certificates common oidv2 {'infeasible': 1636, 'whole_graph_LP': 48, 'recorded': 9000, 'singleton_L1': 36000, 'verified_interval': 7364, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 248}
+L1 certificates common siglip {'infeasible': 6506, 'whole_graph_LP': 48, 'recorded': 9000, 'singleton_L1': 36000, 'verified_interval': 2494, 'max_raw_stationarity': 2, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 838}
+L1 certificates common vit {'infeasible': 1252, 'whole_graph_LP': 48, 'recorded': 9000, 'singleton_L1': 36000, 'verified_interval': 7748, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 1225}
+L1 certificates audio ast {'verified_interval': 657, 'max_raw_stationarity': 1, 'max_primal_residual': 0, 'max_dual_gap': 0, 'endpoint_corrected_certificates': 33, 'whole_graph_LP': 657, 'recorded': 657, 'singleton_L1': 2628}
+anti4 full independent special LP checks 219
+M5 exact and all policy witnesses {'verified_policy_witness': 16218, 'checked_contracts': 306, 'baseline_primal_witness': 459, 'projection_duals': 153}

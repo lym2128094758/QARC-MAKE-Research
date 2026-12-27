@@ -4,7 +4,9 @@
 
 ## 当前任务入口
 
-当前入口为 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。上一轮 [NEXT-010 真实数据扩量与第二领域决策](tasks/QARC-NEXT-010.md)，承接 [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md)。已完成 113/113 个候选视觉格，以及 FSD50K 100 组独立拟合、219 组正式机制评测。NEXT-007 继续冻结，论文合稿暂停。
+当前入口为 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。从逐样本记录重建了 203 个汇总格，复核了 13 个复用格、三模型共同图分母与 FSD50K 全部 7 个阳性，并生成 Figure 3–5。外部独立审核、共同标注性能和稿件一致性仍是待验收项。NEXT-007 继续冻结，论文合稿暂停。
+
+- [QARC-NEXT-011 审计报告](runs/QARC-NEXT-011/README.md) · [验收与缺口](runs/QARC-NEXT-011/A6-release.md) · [主张证据矩阵](runs/QARC-NEXT-011/A4-claim-evidence.csv) · [复现](runs/QARC-NEXT-011/RUN.md)
 
 - [QARC-NEXT-010 执行报告](runs/QARC-NEXT-010/README.md) · [交付校验](runs/QARC-NEXT-010/evidence/delivery.json) · [复现](runs/QARC-NEXT-010/RUN.md)
 
