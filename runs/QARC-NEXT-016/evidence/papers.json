@@ -1,0 +1,80 @@
+[
+  {
+    "key": "ky",
+    "url": "https://proceedings.mlr.press/v40/Kyng15.pdf",
+    "sha256": "979569cd4aecbb673239b2387b8649f50d324c7e8567a1c505366781a999bf0f",
+    "bytes": 861552
+  },
+  {
+    "key": "cc",
+    "url": "https://arxiv.org/pdf/2103.13427",
+    "sha256": "b8611f6763c97eac4fc71d97ed7062de43135ef14b1878c3f9936d3295d0a7ee",
+    "bytes": 19120659
+  },
+  {
+    "key": "stp",
+    "url": "https://cse.unl.edu/~choueiry/Documents/DechterMeiri-AIJ.pdf",
+    "sha256": "cb1bdbebc4a57911e9faa40aeeb132be54c8b86c731544500993742d8b5228f2",
+    "bytes": 3590334
+  },
+  {
+    "key": "aps",
+    "url": "https://arxiv.org/pdf/0912.5182",
+    "sha256": "5121df669f489ca2f1a3a76b3d1dca20ebbee271c908d03ad78ec3c656680a88",
+    "bytes": 1521908
+  },
+  {
+    "key": "l0",
+    "url": "https://arxiv.org/pdf/2107.00251",
+    "sha256": "eea53aade2327294fff9929e1e2e2600dd2e24f5c0c316c8f665cf07c697bd3b",
+    "bytes": 217054
+  },
+  {
+    "key": "l0s",
+    "url": "https://web.eecs.umich.edu/~qstout/pap/L0IsoSecond.pdf",
+    "sha256": "05732aa773c986b7a48b6456edaf4d14362028dac95645e1f6e58b161d09f490",
+    "bytes": 282585
+  },
+  {
+    "key": "li",
+    "url": "https://web.eecs.umich.edu/~qstout/pap/LinfinityIsoReg.pdf",
+    "sha256": "c3b220db3f4eb7e63d93bfa7555d92f40e407145605afe617f7a88d0e3c90ac8",
+    "bytes": 627670
+  },
+  {
+    "key": "st",
+    "url": "https://arxiv.org/pdf/2605.02734",
+    "sha256": "3d64b5eaf92f787c85850af8a3ce2547e114b8feffcf701dd357f560e2a51d56",
+    "bytes": 1455987
+  },
+  {
+    "key": "bk",
+    "url": "https://cse.hkust.edu.hk/~jamesk/papers/tkde15.pdf",
+    "sha256": "23a14760454968cd665d4b97bdcd0a96506baf1b2d97e65582ddd9f75dcd7592",
+    "bytes": 586298
+  },
+  {
+    "key": "gi",
+    "url": "https://arxiv.org/pdf/2010.10151",
+    "sha256": "8704965999f8794cdf1044e47c2092447c6aefa698896f31f4b00b7d0096031b",
+    "bytes": 6101559
+  },
+  {
+    "key": "cs",
+    "url": "https://arxiv.org/pdf/1204.0849",
+    "sha256": "1bdcbd2bc3e24068d3608e8de462cd1d005602ad0f7843bdd6af90039149a148",
+    "bytes": 863589
+  },
+  {
+    "key": "abd",
+    "url": "https://arxiv.org/pdf/1904.09235",
+    "sha256": "29f295d366bd39f014695c090870de5655ba0d2bb100fa523edfe8e185242dfb",
+    "bytes": 1103704
+  },
+  {
+    "key": "gar",
+    "url": "https://proceedings.mlr.press/v80/garcia18a/garcia18a.pdf",
+    "sha256": "428a23b54a6c23645e7a529bda5b74795cbd6593982bd02da8b2d3a104f25a73",
+    "bytes": 447892
+  }
+]

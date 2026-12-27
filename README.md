@@ -4,9 +4,11 @@
 
 ## 当前任务入口
 
-[投稿前内部评审](reviews/QARC-pre-submission-016.md) · [NEXT-016 关键核验](tasks/QARC-NEXT-016.md)。候选引理尚待独立复核。
+[投稿前内部评审](reviews/QARC-pre-submission-016.md) · [NEXT-016 关键核验](tasks/QARC-NEXT-016.md)。[NEXT-016 中文总报告](runs/QARC-NEXT-016/README.md) · [数学推导](runs/QARC-NEXT-016/数学核验.md) · [实证与图表](runs/QARC-NEXT-016/实验结果.md) · [勘误](runs/QARC-NEXT-016/正文勘误.md) · [文献对照](runs/QARC-NEXT-016/创新性对照.md)。
 
-最新交付为 [NEXT-015 M5 真数据盲覆盖检查](runs/QARC-NEXT-015/README.md)。在 3,907 张此前未进入 COCO M5 的图像上，SigLIP 与 RN50 的全策略共同保留标签均为零，依预设条件停止该队列的补标。
+NEXT-016 已完成逐样本核验。合格分母引理在限定条件下成立，真实入边敏感性不足以证明多父结构不可替代。建议限定主张后启动内部初稿，正式送审仍需勘误和独立签核。
+
+前次交付为 [NEXT-015 M5 真数据盲覆盖检查](runs/QARC-NEXT-015/README.md)。在 3,907 张此前未进入 COCO M5 的图像上，SigLIP 与 RN50 的全策略共同保留标签均为零，依预设条件停止该队列的补标。
 
 最新补充为 [NEXT-014 M5 共同掩码可估性诊断](runs/QARC-NEXT-014/README.md)，从真实撤回记录定位了共同标签在哪一步消失，并给出标注前的覆盖检查。
 
