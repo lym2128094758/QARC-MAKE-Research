@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "zip_sha256": "9f060bc585b9a84b087e7fb169ada10fe33c4ad259f7b515fb1bd8e1f062d410",
+  "shards": [
+    {
+      "source": "cal-OI-vit-primary.samples.jsonl.gz",
+      "entry": "cal-OI-vit-primary.order",
+      "sha256": "ce8568ab9354ff860b4ee8cb4007b6ebba6026632a19730494fcc11842b5caf4",
+      "rows": 24000,
+      "nonidentity_order": 23200,
+      "tied_optimums": 216,
+      "named_edit_set_changes": 1015
+    },
+    {
+      "source": "cal-OI-vit-expanded.samples.jsonl.gz",
+      "entry": "cal-OI-vit-expanded.order",
+      "sha256": "6219a1a22c907ae41bef684f8c77ea554ee75c3c51761ec88181d183cd0ed480",
+      "rows": 120000,
+      "nonidentity_order": 115553,
+      "tied_optimums": 1038,
+      "named_edit_set_changes": 4181
+    },
+    {
+      "source": "cal-OI-siglip-primary.samples.jsonl.gz",
+      "entry": "cal-OI-siglip-primary.order",
+      "sha256": "80c4ff7396428e4b2d67025d96b6ea134fe7a5eb88010e324afa5ed4943d7b3f",
+      "rows": 24000,
+      "nonidentity_order": 23200,
+      "tied_optimums": 913,
+      "named_edit_set_changes": 1892
+    },
+    {
+      "source": "cal-OI-siglip-expanded.samples.jsonl.gz",
+      "entry": "cal-OI-siglip-expanded.order",
+      "sha256": "8c0546c15e43a298afe1ed106898d97939ff0c507aa6dcff680a053bc47367b0",
+      "rows": 120000,
+      "nonidentity_order": 115280,
+      "tied_optimums": 3059,
+      "named_edit_set_changes": 9631
+    },
+    {
+      "source": "cal-OI-oidv2-primary.samples.jsonl.gz",
+      "entry": "cal-OI-oidv2-primary.order",
+      "sha256": "49a36c93a73fef9fa1c8c9280a8b13fac5484cbca29b04259587a407184d187b",
+      "rows": 15000,
+      "nonidentity_order": 14500,
+      "tied_optimums": 265,
+      "named_edit_set_changes": 701
+    },
+    {
+      "source": "cal-OI-oidv2-expanded.samples.jsonl.gz",
+      "entry": "cal-OI-oidv2-expanded.order",
+      "sha256": "fc300f2a47a2e3f5f38baf0d4e207484c939a52124c95590d85551dab0456195",
+      "rows": 75000,
+      "nonidentity_order": 72620,
+      "tied_optimums": 3050,
+      "named_edit_set_changes": 5480
+    },
+    {
+      "source": "cal-COCO-vit-primary.samples.jsonl.gz",
+      "entry": "cal-COCO-vit-primary.order",
+      "sha256": "6b76f5721ded39287565ec0be35a4cc41377a1b2c1d3b18c5db07911f76aa3a4",
+      "rows": 23988,
+      "nonidentity_order": 22668,
+      "tied_optimums": 558,
+      "named_edit_set_changes": 992
+    },
+    {
+      "source": "cal-COCO-vit-expanded.samples.jsonl.gz",
+      "entry": "cal-COCO-vit-expanded.order",
+      "sha256": "2dc6b7950790ee5b977f0d0f1f98cc14c6b7ee82d5d0e172ddc34135771ed797",
+      "rows": 119940,
+      "nonidentity_order": 113139,
+      "tied_optimums": 2734,
+      "named_edit_set_changes": 4616
+    },
+    {
+      "source": "cal-COCO-rn50-primary.samples.jsonl.gz",
+      "entry": "cal-COCO-rn50-primary.order",
+      "sha256": "aa70989c427c34453da92123f0cea8a058f3770075f67032ef984cc18126495a",
+      "rows": 23988,
+      "nonidentity_order": 22668,
+      "tied_optimums": 762,
+      "named_edit_set_changes": 1244
+    },
+    {
+      "source": "cal-COCO-rn50-expanded.samples.jsonl.gz",
+      "entry": "cal-COCO-rn50-expanded.order",
+      "sha256": "55e93794fcd084e1fa13a64b4248656372b9626407d01292dd4b5046d1de5472",
+      "rows": 119940,
+      "nonidentity_order": 112995,
+      "tied_optimums": 2940,
+      "named_edit_set_changes": 4820
+    },
+    {
+      "source": "cal-COCO-siglip-primary.samples.jsonl.gz",
+      "entry": "cal-COCO-siglip-primary.order",
+      "sha256": "4a0ac173240f6e7345514f01e7dc0907159c58cb72a57a3eb425c5b608dc039c",
+      "rows": 23988,
+      "nonidentity_order": 22668,
+      "tied_optimums": 1119,
+      "named_edit_set_changes": 1794
+    },
+    {
+      "source": "cal-COCO-siglip-expanded.samples.jsonl.gz",
+      "entry": "cal-COCO-siglip-expanded.order",
+      "sha256": "d6b511ddd1b4d7b65785477ca417338d8746076e9069e9e95826af8409c576a1",
+      "rows": 119940,
+      "nonidentity_order": 112566,
+      "tied_optimums": 3561,
+      "named_edit_set_changes": 7281
+    },
+    {
+      "source": "cal-FSD-ast-primary.samples.jsonl.gz",
+      "entry": "cal-FSD-ast-primary.order",
+      "sha256": "2f2f41adf5486ef6d55445572d6152884b5ae5f7708783783dcee757435d0db6",
+      "rows": 657,
+      "nonidentity_order": 600,
+      "tied_optimums": 49,
+      "named_edit_set_changes": 76
+    },
+    {
+      "source": "cal-FSD-ast-expanded.samples.jsonl.gz",
+      "entry": "cal-FSD-ast-expanded.order",
+      "sha256": "b7e7611b7717bab8764d133707fc18c07c508cc4bf3680f1b4d7d7ffc2bb34e6",
+      "rows": 3285,
+      "nonidentity_order": 3000,
+      "tied_optimums": 245,
+      "named_edit_set_changes": 386
+    },
+    {
+      "source": "audio.samples.jsonl.gz",
+      "entry": "audio.order",
+      "sha256": "e4ea79df1e16b717e2af29b3ab909d464d7d1653dcbe8f91818048694f37de63",
+      "rows": 19053,
+      "nonidentity_order": 17400,
+      "tied_optimums": 510,
+      "named_edit_set_changes": 1092,
+      "baseline_audio_edits": 7
+    }
+  ],
+  "encoding": "One uint8 per original decompressed JSONL row; lexicographic permutation of (0,1,2,3) indexes the sorted a array.",
+  "scope": "LONG-001 frozen scores and published parameters, without optimization or inference"
+}

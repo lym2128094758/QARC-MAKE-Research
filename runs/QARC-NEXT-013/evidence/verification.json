@@ -1,0 +1,48 @@
+{
+  "edit_masks": {
+    "rows": 832779,
+    "nonidentity_order": 792057,
+    "tied_optimums": 21019,
+    "named_edit_set_changes": 45201,
+    "baseline_audio_edits": 7,
+    "shards": 15,
+    "example": {
+      "shard": "cal-OI-vit-primary.samples.jsonl.gz",
+      "unit": "44140985364ec8d2ed0b",
+      "labels": [
+        162,
+        176,
+        342,
+        525
+      ],
+      "permutation_code": 18,
+      "old_bitmap": 4,
+      "canonical_edit_sets": [
+        [
+          162
+        ]
+      ],
+      "sorted_label_misread": [
+        [
+          176
+        ]
+      ]
+    }
+  },
+  "audio": {
+    "variants": 87,
+    "loss_common": 21,
+    "gain_common": 0,
+    "rows": 19053
+  },
+  "m5": {
+    "contracts": 10,
+    "image_contracts": 756,
+    "deterministic_known_cells": 294,
+    "deterministic_observed_AP_classes": 0,
+    "deterministic_attainable_AP_classes": 75,
+    "empty_full": 10,
+    "full_cells": 0,
+    "deterministic_cells": 734
+  }
+}

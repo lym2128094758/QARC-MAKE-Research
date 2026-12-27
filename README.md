@@ -4,6 +4,8 @@
 
 ## 当前任务入口
 
+最新交付为 [NEXT-013 公开证据复现补齐](runs/QARC-NEXT-013/README.md)，可用公开归档逐条解码 LONG-001 的最优编辑集合，并独立复核音频删边与 M5 共同掩码。
+
 当前入口为 [LONG-001 无人值守长任务](tasks/QARC-LONG-001.md)，执行 [NEXT-012 统一校准与音频分支敏感性](tasks/QARC-NEXT-012.md)。上一轮 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。从逐样本记录重建了 203 个汇总格，复核了 13 个复用格、三模型共同图分母与 FSD50K 全部 7 个阳性，并生成 Figure 3–5。外部独立审核、共同标注性能和稿件一致性仍是待验收项。NEXT-007 继续冻结，论文合稿暂停。
 
 - [QARC-LONG-001 执行报告](runs/QARC-LONG-001/README.md) · [验收与证据边界](runs/QARC-LONG-001/验收补记.md) · [复现与恢复](runs/QARC-LONG-001/RUN.md) · [合作者简报](runs/QARC-LONG-001/合作者简报.md)
