@@ -1,0 +1,115 @@
+﻿source,path,bytes,sha256,lines,headings
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,AGENTS.md,1873,3ce97687b3c6f10492e5e9684492f1911da2b2ab0cbb8c9ee077f20658537ebb,31,## 当前唯一主线 / ## 唯一维护初稿 / ## 历史旧线 / ## 硬纪律（摘要）
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,START_HERE.md,4800,8259cf7eb68e33cf6856374270351a0bee66e628ae6142a362c6659cf77398f0,70,## 1. 当前主线（唯一） / ## 2. 历史旧线（已归档，不属于 MAKE） / ## 3. QARC/MAKE 主线流程（1 → 9） / ## 4. 开跑前必须确认 / ## 5. 文档地图 / ## 6. 后续作者下一步（必读，2026-12-24）
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/NEXT_AUTHOR_HANDOFF_20261223.md,16418,a3939c21f5b90b7be4dd9005bd0cb34e8979272ded9a6d3b0ff891d135b1b1ba,224,## 0. 一句话结论 / ## 1. 当前事实状态（截至 2026-12-24） / ## 2. MAKE 只读这一个文件 + 这些链接（文档地图） / ## 3. 绝对不能做（硬红线，写死） / ## 4. 先读文档（顺序不能乱） / ## 5. 启动 v2 前必须锁定的主配置（锁定后提交，再跑） / ## 6. 可直接执行的路线（Phase 0–3） / ## 7. 验收标准（新结果合入前逐项检查） / ## 8. 一句话给后续作者
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/Revision-Risk-Audit-zh.md,12853,12163d5f552017c6b6a75c2bfa7a6c6211c30e157c6eb1dc1c1cf09854fb25bd,310,## 1. 总体判断 / ## 2. 问题清单与严重度 / ## 3. Table 2 的真实问题 / ## 4. 反链占比应补的 Wilson 95% CI / ## 5. Precision 标注为什么存疑 / ## 6. 结果图和结构图到底缺什么 / ## 7. 参考文献数量与缺口 / ## 8. 基线、查询族和数据边界 / ## 9. 哪些贡献可以保留，哪些必须降级 / ## 10. 两条可选路线 / ## 11. 当前建议 / ## 12. 一句话结论
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/Paper-Scope.md,5955,3c7d36acd252f366087f132ddb0935a6a5328d9cfd5d81ee8cb315fe74d9fb62,26,
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/working-v2/Experiment-Plan-v2.md,6205,c4d05e66f2ce9a27ac3dc854cc2379684caf90d5dba3960a2691f4a36d611834,163,## 1. 必须解决的外部效度问题 / ## 2. 数据与层级 / ## 3. Backbone 与校准 / ## 4. 查询族 / ## 5. 基线方法 / ## 6. 指标与预登记 / ## 7. 结果图（必须生成） / ## 8. 审计与 release gate / ## 9. 当前禁止事项
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/working-v2/Formula-Audit-zh.md,5112,3c0c09f438950f92ed45776e7378f286424bc49927a0b3b63b07e703e2a09fba,90,## 1. 通过检查的公式链 / ## 2. 发现并修正的两处问题 / ## 3. 仍需保持的记号纪律 / ## 4. 结论
+CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c,paper-MAKE-E-L0/audit/round2/Audit-Baseline-SHA256.csv,456179,69c4302c5a6feed5779a1a93f2cd205c732e06e0b040e3441cf1e8c630072a38,3105,
+QARC@2357fc7,AGENTS.md,1482,8ab1c492c5ea5d3dd3d5f12435f07bf655bb5764c548c9612783911435dde442,16,## 常规 GitHub 提交
+QARC@2357fc7,README.md,8130,c4d785d00fd7885025e27294ba2f27b8007a6f8559b4d07b774b249dca938cf8,68,## 当前任务入口 / ## 状态（2026-12-27） / ## 协作方式
+QARC@2357fc7,tasks/NEXT_TASK.md,3236,c80dda8dc482e123ebec909e05ff51c2ce2d9e536ab4ff4317b98054a3861217,26,## 输入 / ## 执行顺序
+QARC@2357fc7,QARC-MAKE_科研过程与发现记录.md,11888,3c40a738b064077e9bc7ad1fb85e099451f8fb320396414c2baed687a63465aa,129,## 最初的问题 / ## 研究经过 / ## NEXT-017 后的原计划（历史快照） / ## 后续追加格式 / ## 2026-12-27 · NEXT-031 · 哪些标签真正影响策略比较？
+QARC@2357fc7,runs/QARC-NEXT-001/01_原作者任务与当前进度对照.md,2632,a3ef57a90e06aad1287b31c7fa8eb1d1f981a6fb3fe4961a4d31550ebff25e3e,16,
+QARC@2357fc7,runs/QARC-NEXT-001/02_实验资产完整性清单.md,3699,b805f7ad98ba7ea4a5658ff5f5dbc9e056002ed9508ddaf261cf4c80d66c35a3,21,## 公开元数据实测
+QARC@2357fc7,runs/QARC-NEXT-001/03_旧版缺陷影响评估.md,3622,f47f8f917f69c8c7f93820d24f52a9c9e079593c5d16dac8dc3898f56347129f,23,## 已确认的影响路径 / ## 仅由旧计数得到的逻辑界 / ## 可运行的逐图入口与阻断状态
+QARC@2357fc7,runs/QARC-NEXT-001/04_Phase0完成情况.md,2409,4f8fbdf2b360b1606abe4d01f49d7caa2fc5f0d662f513b93a91a51899879279,15,
+QARC@2357fc7,runs/QARC-NEXT-001/05_Phase1至3实施方案.md,6067,74a9e59c95b21ca3d566c3b64a13e33d5f49e1bd6cfa63f56825e24be0344c17,25,## Phase 1 · 复用分数及模型 / ## Phase 2 · 第二层级、真实退化与多媒体 / ## Phase 3 · 统计与发布
+QARC@2357fc7,runs/QARC-NEXT-001/06_需要原作者提供的材料.md,2397,32dc4175209aedb3c5c29134b5aeb15ea629fdce886ca50b143dc50f03442821,15,
+QARC@2357fc7,runs/QARC-NEXT-001/README.md,2779,cbee9da01e445ccf12ff2d0ebbe212dce1fea654be5b031c7797923e02f182b5,35,## 可复现命令
+QARC@2357fc7,runs/QARC-NEXT-001/reference-audit.md,6138,41bac16f88e939af23c6eedfee94606ed51dc24dd1160287e4b1cc259a007b9c,52,## 原文主张的处理 / ## 建议补充的 8 项引用
+QARC@2357fc7,runs/QARC-NEXT-002/README.md,9222,9b7a3d75c92f72c72274e173ee8eaf019a6571ba0830b877d1559eac473222cc,59,## 数据来源与历史差异 / ## 模型、校准与运行证据 / ## 真实输入求解器检查 / ## 数据路径与 Phase 1 交接 / ## 复现命令
+QARC@2357fc7,runs/QARC-NEXT-007/README.md,7683,ee8434b20e270c7b64ac0ed54a5c7eabb10a746f3e6b81e6b614e8d7ad143aa4,62,## 正式结果 / ## 批准与冻结输入 / ## 独立审计和异常处置 / ## 适用范围与旧图敏感性 / ## 运行时间与复现
+QARC@2357fc7,runs/QARC-NEXT-007/RUN.md,2612,0c2a450f83eb8748aeb7a288fb0ca10fdedd2a5ce49a85982ba85c1a1dac57ed,27,## 本地执行 / ## 复核及交付
+QARC@2357fc7,runs/QARC-NEXT-008/README.md,9276,6a0ba5238bf11a13d6b3543a138d89369ca47be52d2eba69265b29295c06dd41,80,## 主实验交接 / ## M5 · 两种撤回语义 / ## 同动作空间的修复基线 / ## M6 · COCO-Stuff 真实 JPEG / ## 资源、复现与写作
+QARC@2357fc7,runs/QARC-NEXT-008/protocol.json,5678,4432796a0f8d60e85e127611a73c5c121b3b210963eaac1e8057255fe87778e8,122,
+QARC@2357fc7,runs/QARC-NEXT-008/主张与证据.md,3442,9a1651e98ebbc3c306c265d975428523b5900a90df6facdaeaa0b1ebb285ec38,16,
+QARC@2357fc7,runs/QARC-NEXT-010/README.md,8314,f1cec3a41779516b0dc69b1e064555c5c9bfae3cff8e33795fc7e6cf18a48eef,67,## 视觉主矩阵 / ## FSD50K 跨模态验证 / ## 其他主线证据 / ## 运行与资源 / ## 尚未解决的边界
+QARC@2357fc7,runs/QARC-NEXT-010/RUN.md,2795,65709b739f23c76da31d59b8208da72f51af11fbeffc0ed18a84fbff18f44707,42,
+QARC@2357fc7,runs/QARC-NEXT-010/claims.md,2049,0bd573b134f69f5cc099b82bcac6ac4913ef1e0da5e04d92d7fab3af728afb44,11,
+QARC@2357fc7,runs/QARC-NEXT-011/A6-release.md,9850,a87d86009e7ca50862b7d33135e013d873bd2109e5a478d621e4400c0c67b328,43,## §5 配置与时序 / ## §7 与表 1–5 / ## 本轮修复与回归证据 / ## 剩余必做与可报告主张
+QARC@2357fc7,runs/QARC-NEXT-011/README.md,11035,b164526cc49c067257af03cc6c3200d59cf2cbd934ad1a036cd9e4112b75467d,50,## 从真实逐样本记录重建 / ## SigLIP 分母与模型差异 / ## FSD50K 阳性事件 / ## M5、M6 与数据来源 / ## 图表与复现范围
+QARC@2357fc7,runs/QARC-NEXT-011/RUN.md,5186,35ff7bc34bae3abd9a7b59f98d66acd748bd35593d41256d549555e249eae12b,66,## 从逐样本归档重建表图 / ## 用冻结分数重做独立可行性与证书验证 / ## 原始媒体抽查
+QARC@2357fc7,runs/QARC-NEXT-013/README.md,4447,814c6641c14b019dd843a61cf28fb98d72c0a2e3cd5c20a10f08aab154c45de8,37,## 最优编辑标签现在可以公开解码 / ## 音频与 M5 的公开复核 / ## 复现 / ## 尚待解决
+QARC@2357fc7,runs/QARC-NEXT-014/PLAN.json,1268,5e44329731a626d54a4c3a6e88299336df9f31035a758ed7938d6f761b542677,22,
+QARC@2357fc7,runs/QARC-NEXT-014/README.md,4760,ac8050bd85206da050ba2fe9362338523abd643a5833aaeecf6b75aab67c611b,40,## 实测发现 / ## 计算与核验 / ## 建议保留的下一步及本轮执行边界 / ## 复现命令
+QARC@2357fc7,runs/QARC-NEXT-015/PLAN.json,4009,28a5138a156fe376a5849363cd91cbacf20690cb0c856131ff119055fb308e75,78,
+QARC@2357fc7,runs/QARC-NEXT-015/README.md,3910,c0adf5f28a6c756f86350a194901ddf6894103730b613a72a830be5b5db8d90f,40,## 实测 / ## 验证与追溯 / ## 复现
+QARC@2357fc7,runs/QARC-NEXT-016/README.md,6427,d2e0735033094d8fee2331d2cc43606e74d691e807eefcd9e8535a7373442414,44,## 七项决定 / ## 三个改变判断的结果 / ## 主张与证据边界 / ## 执行与下一步
+QARC@2357fc7,runs/QARC-NEXT-016/RUN.md,6779,8c286050de02122a348530e331eb8301a386e64bd1afb001895e9e6d491f0fd2,63,## 无需分数的检查 / ## 完整缓存复算 / ## 数据字典 / ## 运行异常和修正
+QARC@2357fc7,runs/QARC-NEXT-016/followup/README.md,11551,22254d2e8cb8767fb432a4e3a2c5de94c41ff3a1fd963183188b7826073abbf2,79,## 1　同一棵森林的代价 / ## 2　单锚活动范围受限时，分母为何再次依赖查询 / ## 3　近邻文献与作者决策
+QARC@2357fc7,runs/QARC-NEXT-016/followup/RUN.md,5608,6dc0cd0c7cc5c65223c82948674487df6acde0cdc48dce3c539c29140aa3ddf6,54,## 从仓库直接复核 / ## 从本地真实资产重建 / ## 文件 / ## 补充检索
+QARC@2357fc7,runs/QARC-NEXT-016/followup/scope.md,2078,182378bbf24b07a1b89f376941ce3212b43991a3414a36338391c4bb62c7573c,13,## 固定森林与单事件森林 / ## 资格边界
+QARC@2357fc7,runs/QARC-NEXT-016/scope.md,1844,892fc50cf293415f40678da64b4a0fc7bb1c630413b92e96441ab4ec9fee64af,8,
+QARC@2357fc7,runs/QARC-NEXT-016/创新性对照.md,10058,f0de9dbd770c8414ddb6e88142f73b97bf1ae9ec1eeccd46dbf2dd6bf161faa0,53,## 核心判断 / ## 逐项对照 / ## 为什么 Kyng 的重合尤其重要 / ## 检索记录与未决范围
+QARC@2357fc7,runs/QARC-NEXT-016/实验结果.md,13221,48a4b790839bc07f99ad97f93098fc566c3d745293e5c3d7424501ba350c36c7,101,## 1　分母逐键核验 / ## 2　SigLIP 为什么只剩很小的合格分母 / ## 3　多父依赖的三个证据层次 / ## 4　撤回合同的真实差异
+QARC@2357fc7,runs/QARC-NEXT-016/数学核验.md,9783,1f238e124e35ea449eff249ad6adad001a840860146fcee0900fffb2b9a273c1,79,## 1　从原边和区间出发 / ## 2　更强的全束判据 / ## 3　最短的联合超限证明 / ## 4　两种撤回的一个精确归约 / ## 5　主动反驳与适用边界
+QARC@2357fc7,runs/QARC-NEXT-016/正文勘误.md,10173,1554710ff11839a0c9e041922732929f575c3d5b4c4234e48b892570afef1718,75,## 稿件范围与严重性 / ## 可替换文字一　§3.2、§3.3 与 §4.4 / ## 可替换文字二　§3.5 步骤 3、§4.4 与命题 3 / ## 可替换文字三　命题 4 与反链投影 / ## 可替换文字四　§4.2 证书 / ## 源码定位与复核范围
+QARC@2357fc7,runs/QARC-NEXT-016/简报.md,1438,486f0f5a14391406f36c054ba6320124b663de26d5ecf290ae1dae85f1a5baa7,11,
+QARC@2357fc7,runs/QARC-NEXT-018/README.md,3944,712b64a6cae3ae0585c3e672ec396ddf159f81096b05e7fb4a58c65a2e2dccec,37,## 最小损失的上下界 / ## 证据格式 / ## 复核命令
+QARC@2357fc7,runs/QARC-NEXT-018/check.py,12375,c51876d116f3027359dfe30290d6dc5f87344e15805d423c5da5a96831894349,182,
+QARC@2357fc7,runs/QARC-NEXT-018/scope.md,1250,4fc8da18da20345490d19e81328973ce840ad9d0527f64902c3dc71a4d832ae7,7,
+QARC@2357fc7,runs/QARC-NEXT-018/修订对照.md,2182,24cd38414cf8add215a10ac85c2405742fa2cee286571298cdfd40540786b86d,16,
+QARC@2357fc7,runs/QARC-NEXT-018/内部模拟审稿.md,2725,bf1c0e738e4785798446036348b9ee0f1c3b0eae6f38d36bc5ed654b994e13c6,17,## 修改后的接受条件
+QARC@2357fc7,runs/QARC-NEXT-018/版面与文献核验.md,2611,edb4fc5ad6662b50262712643185d5097f6620100478fd7596cabda563690100,31,
+QARC@2357fc7,runs/QARC-NEXT-018/简报.md,1107,75fd22dcd952850a35c3ee6359d01cd0ed3044fa41c18a3ad0b0a817e7a44366,9,
+QARC@2357fc7,runs/QARC-NEXT-030/00_最终科研总报告.md,4459,eba1d30b2a22e2a2298cacec4a898bac18dd56a269d00eb55ec9750cf4c2c1fe,31,## 最重要的证据 / ## 实际完成的工作 / ## 资源与失败
+QARC@2357fc7,runs/QARC-NEXT-030/01_项目完整接手报告.md,2635,c43894cee12c4e5c544f2cba8ce5d42576af0136b8c411dde4ab9d3851c9c01d,23,## 从历史到现版 / ## 权限和运行环境
+QARC@2357fc7,runs/QARC-NEXT-030/03_历史实验完整性审计.md,2061,b68719ed62c12454fe5016103aae8d5fa3a9a02e8ef6b3449d6f62ce697859db,9,
+QARC@2357fc7,runs/QARC-NEXT-030/04_实验缺口与完成情况.md,1642,f43a841a9240c4f2ac8c8fc91be83a674164c7e6624af5fde162adb6b2f34d00,17,
+QARC@2357fc7,runs/QARC-NEXT-030/05_多随机种子实验报告.md,7618,0051abb912f4d1acbf5d613efac7eff2e20b5522920b45a4c9695eb3f812d116,54,## 范围和实验单位 / ## 分母、排名与结构敏感性 / ## 拟合池与样本支持 / ## 收敛、最差实现与诊断
+QARC@2357fc7,runs/QARC-NEXT-030/07_独立新数据集研究报告.md,13085,82f0fe1657e66495dbbd015ad08656beead141aba1015ecc268d776c9eb0b9f7,69,## 数据、许可与准入 / ## 实际数据与防泄漏 / ## 模型、位置与限定 / ## 核验入口
+QARC@2357fc7,runs/QARC-NEXT-030/09_数学理论与证明审查.md,2268,507afe80bbaba5865d6ef372a4ef0edeb2f1bd53913522b561ddaf86af6513bb,12,
+QARC@2357fc7,runs/QARC-NEXT-030/10_独立最优性验证报告.md,11847,4b9e1a713a03b6f280f10904330f8fea3f26537af6f2fe8643bfb1cc594e747f,73,## 1　约束有效性与最小损失的双重检验 / ## 2　并列和权重改变了哪些解释 / ## 3　图像聚类重优化 / ## 4　分组留出和强对照 / ## 5　证据和复跑
+QARC@2357fc7,runs/QARC-NEXT-030/11_强基线对比报告.md,8600,b6f53a2321edd92a7bf3c988948ec6efee8191f20c71e368dc4f58006b69e510,73,## 一次联合编辑 / ## 传播可以保证边一致，却可能越过权限边界 / ## 在全部 24 种顺序上精确积分 / ## 观察到的标签支持与缺失 / ## 复核入口
+QARC@2357fc7,runs/QARC-NEXT-030/12_完整消融实验报告.md,1373,52a022a5a3e1b0d2afdb73197f27c321cb96f61aa6f3d000f54479b1df83c40b,16,
+QARC@2357fc7,runs/QARC-NEXT-030/13_参数敏感性报告.md,996,e42bf84f58887c1db549434ad6ca0366026cbcee6b68866b820418f199b4b571,7,
+QARC@2357fc7,runs/QARC-NEXT-030/14_鲁棒性与压力测试.md,1718,f8f3590126cfbcceec8ffed501913080b3d7ee4deb8f4a61693916341e6f7e5f,7,
+QARC@2357fc7,runs/QARC-NEXT-030/15_规模扩展与计算效率.md,1135,9dc089020a87579671f3e16ef138b2ed582a2d191c8bddc3b53a4c996766ec14,7,
+QARC@2357fc7,runs/QARC-NEXT-030/16_统计显著性分析.md,4232,ceb46cc33562504cff191b293bf9e97ae674adaa016720682b32384871e581e8,29,## 问题与量纲 / ## 结果 / ## 方差和重复测量
+QARC@2357fc7,runs/QARC-NEXT-030/17_新算法与改进研究.md,2112,f24756545cbb830d38af95cc566b746f8f0311428e2bc55e6c4952b0ab6e24a7,21,## QARC-P2 / ## 共享森林
+QARC@2357fc7,runs/QARC-NEXT-030/18_负结果与失败案例.md,1380,7334ba5ed99278c9a62bd33e4321c13ac5783f1658c8115c318fec7962708ada,14,
+QARC@2357fc7,runs/QARC-NEXT-030/19_独立复现实验报告.md,5641,6b54c21472a7c431215bc31d0ca38ae7b2de2b185633497c7c48bcc989167620,45,## 隔离约束和输入来源 / ## 独立核对 / ## 复现入口
+QARC@2357fc7,runs/QARC-NEXT-030/20_模拟审稿意见与修复记录.md,2725,bf1c0e738e4785798446036348b9ee0f1c3b0eae6f38d36bc5ed654b994e13c6,17,## 修改后的接受条件
+QARC@2357fc7,runs/QARC-NEXT-030/21_中文论文第二版.md,67082,464bb2fc8d145313aa9da077377881b7b1235e16fc81284d438de5e663ec1136,536,## 摘要 / ## 1　引言 / ## 2　相关工作和问题定位 / ## 3　展示权限与合格分母 / ## 4　从单次编辑到共享森林 / ## 5　数据、计算与报告约定 / ## 6　实验结果 / ## 7　讨论 / ## 8　结论 / ## 参考文献 / ## A　全图延拓、半径与单调性 / ## B　资格的边界与量词 / ## C　反链窗口与一般离散求解 / ## D　位移线性规划与数值判决 / ## E　撤回、空集与分量复核 / ## F　两条求解路线与独立性 / ## G　第 25 格的三对原始见证 / ## H　复核入口与统计单位
+QARC@2357fc7,runs/QARC-NEXT-030/28_投稿差距评估.md,2261,2e043ff941529ded12f704401473ae5e50159fb617e78876bb92345b7278b14b,21,
+QARC@2357fc7,runs/QARC-NEXT-030/29_下一阶段研究建议.md,1171,714376842c472132d2db4a1faf95bbb18cc1e85c8298595c41693f975312fe10,8,
+QARC@2357fc7,runs/QARC-NEXT-030/30_完整交接说明.md,1484,ef9813a8bf831bebd2f4c341ae761b1266c0957a85e489ed8584050ba1e18ba6,9,
+QARC@2357fc7,runs/QARC-NEXT-030/README.md,3157,46e9c14c64390580b1135e0f5b482b5e7d62a276362cd5e76104a01b57f6d437,45,## 按编号查阅 / ## 核验
+QARC@2357fc7,runs/QARC-NEXT-030/简报.md,1107,75fd22dcd952850a35c3ee6359d01cd0ed3044fa41c18a3ad0b0a817e7a44366,9,
+QARC@2357fc7,runs/QARC-NEXT-031/PLAN.md,1571,42dc78907faf7a12505038cfd86640f2c855bdaf37fbb9043dd3b26eddb32fb8,8,
+QARC@2357fc7,runs/QARC-NEXT-031/check.py,9892,b867bb32e84531f7c8eab5af47c110e7da679ff0a013f5840dceb47887623b97,199,
+QARC@2357fc7,runs/QARC-NEXT-031/results.json,57965,2c5d1b51fdcb38f346142c2779c9ce1811dca2901732d7482ab0feed98a2b8fe,2408,
+QARC@2357fc7,runs/QARC-LONG-001/M5可估性.md,547,c48f5ed9cd420ec4e2c2aa30099eedd392a064092e364693c1ffa06001184501,5,
+QARC@2357fc7,runs/QARC-LONG-001/PLAN.json,105133,266b318b0434f7093ef4434a8172cd9c80ee7a6fad65056ef64ad0627ed0ae5d,4055,
+QARC@2357fc7,runs/QARC-LONG-001/README.md,2873,654ba3497bbfa18b26f1d72928f9456be05e3a2a7b603ac724e8e8f7da7e68b1,23,## 科研验收 / ## 主张范围
+QARC@2357fc7,runs/QARC-LONG-001/RECOVERY.md,1239,5cf23b37b9d65621916d68c2ccf5734b446126f0c6cee22a32f71e491e46f894,10,
+QARC@2357fc7,runs/QARC-LONG-001/RUN.md,1462,99b0ec3da192541753ee32976aed013c9d8ace8be8452d371da9e8e199757aa8,18,
+QARC@2357fc7,runs/QARC-LONG-001/SigLIP归因.md,582,a0a001bbdf65684b8c912d32f1407894a995e7979d6bb2534ce91e9c8d3008fd,5,
+QARC@2357fc7,runs/QARC-LONG-001/合作者简报.md,1559,93576d96bfdbe17d20dc23a1178fe8d02a8b6ad06b59f8990a359c0a841d826b,5,
+QARC@2357fc7,runs/QARC-LONG-001/外部复核签核.md,351,aed011acbdacbc697c52e04c383cbd0fbc6bfca0feb1084dcd087c79b47c9abe,9,
+QARC@2357fc7,runs/QARC-LONG-001/审计与剩余.md,1082,06592a69a888b3fd707c979243ba5443ab5314d57f8c7a69187aa90f2bc0af42,13,## 未通过或阻塞
+QARC@2357fc7,runs/QARC-LONG-001/进度.md,993,685c7edb4a56a8d075f37639e8a918b918a065f3b7cb5ce6fa5a9bee576a26e3,30,
+QARC@2357fc7,runs/QARC-LONG-001/音频分支.md,558,2da9e79dc97541466d550fd3940b9a629867bb7250f06976484f980f6fd6b8da,5,
+QARC@2357fc7,runs/QARC-LONG-001/验收补记.md,2894,a72ac0a83b0e6f3b2f5b9dc9358c0ec726211e8a2f1ca6172f88f4efe6fb3ca4,21,## 可引用结果与限制 / ## 本地与公开复验
+QARC@2357fc7,runs/QARC-LONG-002/A/05_多随机种子实验报告.md,7485,8d89fb8f1a73099d8f2bc4441b40c5e49da8d7f8bee5ab27dcff14c1f9bd242b,54,## 范围和实验单位 / ## 分母、排名与结构敏感性 / ## 拟合池与样本支持 / ## 收敛、最差实现与诊断
+QARC@2357fc7,runs/QARC-LONG-002/A/16_统计显著性分析.md,4137,c1366faf420e66fc33cf23ce752aa1e3c13751cf53e92f3be08c40392df15b39,29,## 问题与量纲 / ## 结果 / ## 方差和重复测量
+QARC@2357fc7,runs/QARC-LONG-002/A/PLAN.json,3472,86499941cc06e096ee25726cc176ae0d9b6ba9c3ce554a8762eedd72bb7461b6,79,
+QARC@2357fc7,runs/QARC-LONG-002/A/README.md,3511,ebb38690c655609c11b3ef4b66e9c344c7cada2b0f380dfb4ab390164e4a94a7,34,## 复现 / ## 位图和时间
+QARC@2357fc7,runs/QARC-LONG-002/B/10_独立最优性验证报告.md,11508,cb860d67af95d3990b3fc6e892c3f46d71639f2812becf72a2e40a0508ef263a,73,## 1　约束有效性与最小损失的双重检验 / ## 2　并列和权重改变了哪些解释 / ## 3　图像聚类重优化 / ## 4　分组留出和强对照 / ## 5　证据和复跑
+QARC@2357fc7,runs/QARC-LONG-002/B/PLAN.json,2540,e49c22921ca7a36d8351c1283c097636ed74f2a64f34d2cb84c119bda104c056,73,
+QARC@2357fc7,runs/QARC-LONG-002/B/README.md,2979,2674f0e18c93f536aeb0d0298284dcfb0530a79db47c76156e8623a888b8e84e,35,## 运行 / ## 字段
+QARC@2357fc7,runs/QARC-LONG-002/C/07_独立新数据集研究报告.md,12768,78f3db3aa948380d2bf8e87df1fce04642620969519e2a223d4d5a72c7af33bf,69,## 数据、许可与准入 / ## 实际数据与防泄漏 / ## 模型、位置与限定 / ## 核验入口
+QARC@2357fc7,runs/QARC-LONG-002/C/PLAN.json,3560,da8dff57e0f72a89aa2b7970080e1e751b6d3269f8dc71335562fb1c7dee38e8,27,
+QARC@2357fc7,runs/QARC-LONG-002/C/README.md,2158,87a5dfae7194dd02f1838dee0edd4ff769f2dfd5d8955d92d65a9f257fbb39c2,27,
+QARC@2357fc7,runs/QARC-LONG-002/D/PLAN.json,619,92d93eacafac35df12ca6721fe2aa5f702737ccd5774aa0b74272720d0127ebc,21,
+QARC@2357fc7,runs/QARC-LONG-002/F/11_强基线对比报告.md,8454,f63f91ed3bceac1962f7ef8e6a4b348f4915ddc0f273d699a0e48d728c628e89,73,## 一次联合编辑 / ## 传播可以保证边一致，却可能越过权限边界 / ## 在全部 24 种顺序上精确积分 / ## 观察到的标签支持与缺失 / ## 复核入口
+QARC@2357fc7,runs/QARC-LONG-002/F/PLAN.json,1446,ebb0c1ca243b7b150f2e410b87693fe742912e49d9e5704d8304653d94bd89ea,11,
+QARC@2357fc7,runs/QARC-LONG-002/FAILED_EXPERIMENTS.md,1181,2c6210f01f18eea398274d297964c9d1d1ff5032ad02193aa65aea939689b7fd,7,
+QARC@2357fc7,runs/QARC-LONG-002/NEXT_RESUME.md,2396,fdeee248755ba6cae17570349e365a1ef41884f3f85060120a0682047f961503,38,## 从原输入重算
+QARC@2357fc7,runs/QARC-LONG-002/PLAN.json,853,aa6dfb024991e4c97d883fc61b12ca565520983fd7943d606c1c8b5e53e9aca7,33,
+QARC@2357fc7,runs/QARC-LONG-002/README.md,825,2264a460be4a9d1c6a6c780dcf436bdbb21682ee09612f60cbf1ff11233dba1a,12,
+QARC@2357fc7,runs/QARC-LONG-002/RESEARCH_DECISIONS.md,958,943b2eaaffe98c9262cf9dce2e058dbb7830a4be3d7ac444c42f0fdd747d154c,7,
+QARC@2357fc7,runs/QARC-LONG-002/RESEARCH_PROGRESS.md,1109,c71e9de2ef686884f7f6681259813240786ca2a22991dbc82b85e2213e7473b1,14,
+QARC@2357fc7,runs/QARC-LONG-002/replica/19_独立复现实验报告.md,5152,31638ff66732c8c3dd82be6d78fab6d514f1b1a613743580e5c97bf370ae5c29,45,## 隔离约束和输入来源 / ## 独立核对 / ## 复现入口

@@ -1,0 +1,39 @@
+dataset,reason,outcome,source_hits,derived_children
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,ancestor_implied,ANCESTOR_DERIVED,,1
+coco,unannotated,ANCESTOR_DERIVED,,1
+coco,unannotated,ANCESTOR_DERIVED,,1
+coco,unannotated,DIRECT_POSITIVE,COCO17 instance+,0
+coco,unannotated,DIRECT_POSITIVE,COCO17 instance+|LVIS +,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+coco,unannotated,UNANNOTATED,,0
+common,-1,DIRECT_POSITIVE,oi7human +|oi5human +|oi5box +,1
+common,-1,EXPLICIT_NEGATIVE,oi7human -|oi5human -,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+common,-1,UNANNOTATED,,0
+old,unknown,DIRECT_POSITIVE,oi7human +|oi5human +|oi5box +,1
+old,unknown,UNANNOTATED,,0
+old,unknown,UNANNOTATED,,0
+old,unknown,UNANNOTATED,,0
+old,unknown,UNANNOTATED,,0

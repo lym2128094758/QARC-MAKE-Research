@@ -1,0 +1,39 @@
+{
+  "oi_images": 180,
+  "coco_images": 91,
+  "lvis_linked": 86,
+  "sensitivity_flags": {
+    "point_yes": 18,
+    "AMBIGUOUS_name": 2
+  },
+  "summary": {
+    "all": {
+      "slots": 1104,
+      "resolved": 88,
+      "positive": 55,
+      "negative": 33,
+      "unique_resolved": 61
+    },
+    "violation": {
+      "slots": 38,
+      "resolved": 5,
+      "positive": 4,
+      "negative": 1,
+      "unique_resolved": 4
+    },
+    "lowest": {
+      "slots": 749,
+      "resolved": 63,
+      "positive": 40,
+      "negative": 23,
+      "unique_resolved": 44
+    },
+    "random50": {
+      "slots": 1104,
+      "resolved": 88,
+      "positive": 55,
+      "negative": 33,
+      "unique_resolved": 61
+    }
+  }
+}

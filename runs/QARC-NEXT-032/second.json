@@ -1,0 +1,41 @@
+{
+  "contracts": 756,
+  "images": 271,
+  "axis_images": 376,
+  "changed_order": 720,
+  "wrong_decodings_without_sort": 22677,
+  "common": 0,
+  "source_label_codes": {
+    "direct_positive": 526,
+    "unknown": 876,
+    "explicit_negative": 14,
+    "ancestor_implied": 124,
+    "unannotated": 260,
+    "1": 242,
+    "-1": 950,
+    "0": 32
+  },
+  "groups": 10,
+  "comparisons": {
+    "cross": 78,
+    "zero": 12
+  },
+  "max_error": 4.440892098500626e-16,
+  "queue": {
+    "all": 1104,
+    "lowest": 749,
+    "random50": 1104,
+    "violation": 38
+  },
+  "axis_blind_images": 22,
+  "blind_by_axis": {
+    "coco": 22,
+    "common": 11,
+    "old": 5
+  },
+  "old_same": 193,
+  "old_exact": 2,
+  "audio": 7,
+  "outside": 151,
+  "audio_rows": 19053
+}

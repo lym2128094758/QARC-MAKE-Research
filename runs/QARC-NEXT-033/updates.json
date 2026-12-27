@@ -1,0 +1,48 @@
+{
+  "official": {
+    "added_positions": 5,
+    "prior": {
+      "cross": 78,
+      "zero": 12,
+      "touch": 0,
+      "positive": 0,
+      "negative": 0
+    },
+    "updated": {
+      "cross": 75,
+      "zero": 12,
+      "touch": 3,
+      "positive": 0,
+      "negative": 0
+    },
+    "positions_open": 33,
+    "narrower": 42,
+    "narrower_violation": 15,
+    "max_width_removed": 0.016483516483516536,
+    "unknown_slots_before": 2210,
+    "unknown_slots_after": 2200
+  },
+  "implication": {
+    "added_positions": 17,
+    "prior": {
+      "cross": 78,
+      "zero": 12,
+      "touch": 0,
+      "positive": 0,
+      "negative": 0
+    },
+    "updated": {
+      "cross": 75,
+      "zero": 12,
+      "touch": 3,
+      "positive": 0,
+      "negative": 0
+    },
+    "positions_open": 21,
+    "narrower": 42,
+    "narrower_violation": 15,
+    "max_width_removed": 0.11538461538461542,
+    "unknown_slots_before": 2210,
+    "unknown_slots_after": 2176
+  }
+}
