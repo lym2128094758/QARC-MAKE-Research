@@ -1,0 +1,43 @@
+archive full.zip b34927d0b70edcce81bf6d4d3512cba61efa7a4aeae2ead1f043f6638b55c567
+PASS archive full 387
+PASS queue.py 33.81 pass 0 33.106
+PASS extension.py 34.38 PASS: grouped certificate check, k>4
+PASS orbits.py 34.94 PASS Counter({'covered': 2612, 'improved': 819, 'avoid_tips': 564, 'balance': 255})
+PASS capacity.py 35.94 PASS Counter({'covered': 14552, 'improved': 1061, 'extra': 432, 'extra_win': 242}) CacheInfo(hits=14366, misses=186, maxsize=None, currsize=186)
+PASS capacity_test.py 38.59 [6, 20, 5], 4: [13, 52, 20], 5: [24, 112, 54], 6: [48, 255, 144], 7: [86, 513, 320], 8: [160, 1056, 708]}
+totals [341, 2018, 1252] seconds 1.7504404000064824
+PASS price_check.py 43.56 PASS 520 candidate actions 6272 seconds 4.120380640029907
+PASS secondary.py 43.94 PASS flow rows, arms, OI discordances 83792 12 148
+PASS version records 444
+PASS audio/singapore.py 45.39 s_two': 187, 'clipped': 44395, 'sensors': 13, 'positive_sensors': 2, 'K_N': 0.0012224938875305623, 'K_D': 0.0012228676245796392}]
+runtime 0.11164290001033805
+PASS audio/casecheck.py 46.83 {(30, '1'): 8, (30, '7'): 7, (20, '11'): 5, (20, '1'): 4, (20, '9'): 4, (15, '11'): 3, (20, '7'): 3, (15, '1'): 2, (15, '9'): 2, (30, '11'): 1, (15, '7'): 1})
+rn 936 3 3 0.22631621360778809
+PASS rn recomputed structure
+siglip 205 24 17 0.050427913665771484
+PASS siglip recomputed structure
+oidv2 102 29 27 0.02341461181640625
+PASS oidv2 recomputed structure
+PASS all 48.0
+archive core.zip e55aca01d513f0e6e97f4764b5290feb93caa875519553a48197421a7890dc0b
+PASS archive core 144
+PASS queue.py 34.0 pass 0 33.515
+PASS extension.py 34.58 PASS: grouped certificate check, k>4
+PASS orbits.py 35.14 PASS Counter({'covered': 2612, 'improved': 819, 'avoid_tips': 564, 'balance': 255})
+PASS capacity.py 36.12 PASS Counter({'covered': 14552, 'improved': 1061, 'extra': 432, 'extra_win': 242}) CacheInfo(hits=14366, misses=186, maxsize=None, currsize=186)
+PASS capacity_test.py 38.69 [6, 20, 5], 4: [13, 52, 20], 5: [24, 112, 54], 6: [48, 255, 144], 7: [86, 513, 320], 8: [160, 1056, 708]}
+totals [341, 2018, 1252] seconds 1.7493412000185344
+PASS price_check.py 44.17 PASS 520 candidate actions 6272 seconds 4.647387504577637
+PASS secondary.py 44.55 PASS flow rows, arms, OI discordances 83792 12 148
+PASS version records 444
+PASS audio/singapore.py 46.17 s_two': 187, 'clipped': 44395, 'sensors': 13, 'positive_sensors': 2, 'K_N': 0.0012224938875305623, 'K_D': 0.0012228676245796392}]
+runtime 0.11302479999721982
+PASS audio/casecheck.py 47.62 {(30, '1'): 8, (30, '7'): 7, (20, '11'): 5, (20, '1'): 4, (20, '9'): 4, (15, '11'): 3, (20, '7'): 3, (15, '1'): 2, (15, '9'): 2, (30, '11'): 1, (15, '7'): 1})
+rn 936 3 3 0.21544599533081055
+PASS rn recomputed structure
+siglip 205 24 17 0.05177497863769531
+PASS siglip recomputed structure
+oidv2 102 29 27 0.021552562713623047
+PASS oidv2 recomputed structure
+PASS all 48.7
+PASS both archives
