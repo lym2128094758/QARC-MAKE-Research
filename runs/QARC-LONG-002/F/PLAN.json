@@ -1,0 +1,11 @@
+{
+  "id": "QARC-LONG-002/F",
+  "type": "retrospective new contrasts on NEXT-008 old ViT and COCO; no testing, no training",
+  "source": "NEXT-008 protocol, repair-baselines and M5 archived policies. Independent checks via original graph.",
+  "budget": "0.10 edge, 0.20 background, ≤1 display edit; strict or budgeted withdrawals at b 0 and 1",
+  "design": "Own top4 fixed, all evaluated images. Compare unchanged vector, no display change + background extension, least score edit permission, lowest eligible below 0.5, highest violation greedy (archived), exhaustive optimum, upward max strict or tolerance-aware and downward tolerance-aware. Unrestricted propagation legality separately. Count actual edits for archived algorithms. If no-change feasible, always accept before label-selection heuristic.",
+  "withdrawal": "Evaluate all 24 orders, both budgets, every archived K, same images. Compare first feasible prefix vs stored exact and 50 random repeats. Uniform over 24 orderings. No new stochastic draws.",
+  "annotation": "OI unknown=-1; direct positives only. Per image minimum leave-image-out positive support among four queried labels: 0,1..4,5..19,20+. Number explicitly labeled on query: 0,1,2,3,4. COCO positives vs implied vs unannotated. Never infer absent labels.",
+  "seed": null,
+  "metric": "number of legal outputs; no quality or superiority claims. Historical random labels retained only as summary. No tuned cutoffs."
+}
