@@ -83,9 +83,9 @@ def main():
     ax.axvline(4.78,color='#a9bac6',ls='--',lw=1)
     ax.set_xticks([j+(j>=5)*.55 for j in range(10)],[str(v) for v in plan['holdout']['seeds']]*2)
     ax.tick_params(axis='x',labelsize=9.5)
-    ax.set_yticks([0,5,10,15,20]);ax.set_ylim(-.6,22);ax.yaxis.set_major_formatter(PercentFormatter(xmax=100,decimals=0))
+    ax.set_yticks([0,5,10,15,20]);ax.set_ylim(-.6,24);ax.yaxis.set_major_formatter(PercentFormatter(xmax=100,decimals=0))
     ax.grid(axis='y',color='#d5e2e8')
-    ax.text(2,21,'545 节点',ha='center',color=ink);ax.text(7.55,21,'601 节点',ha='center',color=ink)
+    ax.text(2,22.8,'545 节点',ha='center',color=ink);ax.text(7.55,22.8,'601 节点',ha='center',color=ink)
     ax.legend(ncol=4,loc='lower left',bbox_to_anchor=(0,.985),frameon=False,fontsize=10,handlelength=1,borderaxespad=0,columnspacing=1.45)
     ax.set_xlabel('分组划分种子，两个图共用图像键',labelpad=10,color=ink,fontsize=10)
     for ext,meta in [('svg',{'Date':None}),('pdf',{'CreationDate':None}),('png',{})]:
