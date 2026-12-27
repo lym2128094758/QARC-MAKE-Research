@@ -1,0 +1,374 @@
+key,group,axis,concept,english,width,height,status,direct_V4_or_COCO,aux_signs,same_name,v5,v6,v7,v4_sign,v5_v6_sign,v7_sign,within_conflict,implied,evidence,caption_count,mentions,verified_binary,origin_unchanged
+0037475169e9516373fe,natural,old601,/m/0cgh4,Building,640,427,CROSS_VERSION_DIRECT,,+,1,Building,Building,Building,,+,+,0,1,oi5fullhuman=+|oi5human=+|oi7human=+,1,1,0,1
+008936422ccb1e616481,history,coco,super:animal,animal,640,427,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+016a158d7deca9592562,natural,old601,/m/0h8mhzd,Sports uniform,1024,683,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+01ac86ef292b0def0b0c,natural,old601,/m/076bq,Segway,679,1024,UNANNOTATED,,,1,Segway,Segway,Segway,,,,0,0,,1,0,0,1
+04124f895c2125df7b36,natural,old601,/m/0crjs,Convenience store,612,612,UNANNOTATED,,,1,Convenience store,Convenience store,Convenience store,,,,0,0,,1,0,0,1
+044877fe313623c6da9d,natural,old601,/m/0h8mhzd,Sports uniform,640,427,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+046687b40184d7ec336f,natural,old601,/m/02zt3,Kite,1024,680,UNANNOTATED,,,1,Kite,Kite,Kite,,,,0,0,,1,0,0,1
+04f39dcbf206b6d52996,natural,old601,/m/06pcq,Submarine sandwich,640,489,UNANNOTATED,,,1,Submarine sandwich,Submarine sandwich,Submarine sandwich,,,,0,0,,1,0,0,1
+054dd608b16957396556,natural,old601,/m/04kkgm,Bowl,640,480,UNANNOTATED,,,1,Bowl,Bowl,Bowl,,,,0,0,,1,0,0,1
+0578c3ada2e8aaaaef98,natural,old601,/m/01tcjp,Muffin,639,395,UNANNOTATED,,,1,Muffin,Muffin,Muffin,,,,0,0,,1,0,0,1
+06e3947af6d9a727a082,history,coco,super:food,food,612,612,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,10,1,0,1
+07007183e03bb486684c,natural,old601,/m/05y5lj,Sports equipment,640,427,UNANNOTATED,,,1,Sports equipment,Sports equipment,Sports equipment,,,,0,0,,1,0,0,1
+07910349ccf4f58ca635,natural,old601,/m/01_bhs,Fast food,640,398,UNANNOTATED,,,1,Fast food,Fast food,Fast food,,,,0,0,,1,0,0,1
+0840c03be8d98cf8297f,natural,old601,/m/01j4z9,Chainsaw,640,478,UNANNOTATED,,,1,Chainsaw,Chainsaw,Chainsaw,,,,0,0,,1,0,0,1
+0849a317e6f2b2786b7f,natural,old601,/m/02wmf,Flying disc,640,480,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+0868f20231903f940038,history,common+old,/m/04g2r,Lynx,1024,769,UNANNOTATED,,,1,Lynx,Lynx,Lynx,,,,0,0,,1,0,0,1
+08fe0a18ed5ee5f40083,natural,old601,/m/0440zs,Cocktail shaker,474,640,UNANNOTATED,,,1,Cocktail shaker,Cocktail shaker,Cocktail shaker,,,,0,0,,1,0,0,1
+0910965786e680edd800,natural,old601,/m/02wmf,Flying disc,640,337,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+09215fa5c5d4b2d54b31,natural,old601,/m/0frqm,Envelope,1024,750,UNANNOTATED,,,1,Envelope,Envelope,Envelope,,,,0,0,,1,0,0,1
+094bd7d60530531fb62a,natural,old601,/m/01lrl,Carnivore,480,640,UNANNOTATED,,,1,Carnivore,Carnivore,Carnivore,,,,0,0,,1,0,0,1
+0aacd7869c607b3b5ad8,natural,old601,/m/0hf58v5,Luggage and bags,640,470,UNANNOTATED,,,1,Luggage and bags,Luggage and bags,Luggage and bags,,,,0,0,,1,0,0,1
+0ade30588b0e33f6a7f6,natural,old601,/m/01lrl,Carnivore,427,640,UNANNOTATED,,,1,Carnivore,Carnivore,Carnivore,,,,0,0,,1,0,0,1
+0d167b8085c86cde1af2,history,coco,leaf:057,carrot,600,400,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+0da9472aa71888798dbb,natural,old601,/m/06nwz,Seafood,1024,680,UNANNOTATED,,,1,Seafood,Seafood,Seafood,,,,0,0,,1,0,0,1
+0db1bb38516be81ee63c,natural,old601,/m/0hf58v5,Luggage and bags,639,424,UNANNOTATED,,,1,Luggage and bags,Luggage and bags,Luggage and bags,,,,0,0,,1,0,0,1
+0e28b60010a55923402b,natural,old601,/m/074d1,Submarine,1024,768,UNANNOTATED,,,1,Submarine,Submarine,Submarine,,,,0,0,,1,0,0,1
+0fc4598d81b728bccd8c,natural,old601,/m/02lbcq,Stretcher,1024,680,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+0ff5d79b6d1a59811831,natural,old601,/m/0h8mhzd,Sports uniform,640,427,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+10a763bf7aaaa15e8233,natural,old601,/m/01xyhv,Suit,640,640,UNANNOTATED,,,1,Suit,Suit,Suit,,,,0,0,,1,0,0,1
+10ea411172420ab47e1f,natural,old601,/m/0167gd,Doll,1024,781,UNANNOTATED,,,1,Doll,Doll,Doll,,,,0,0,,1,0,0,1
+11857d4b512dcff5525c,natural,old601,/m/0284d,Dairy,639,428,UNANNOTATED,,,0,Dairy Product,Dairy Product,Dairy Product,,,,0,0,,1,0,0,1
+12be9351301844821591,natural,old601,/m/04tn4x,Swim cap,640,480,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+14af88ee6a3c5aa2fd83,natural,old601,/m/0m53l,Rays and skates,640,541,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+14bed6b18512435d9b9d,natural,old601,/m/040b_t,Refrigerator,640,426,UNANNOTATED,,,1,Refrigerator,Refrigerator,Refrigerator,,,,0,0,,1,0,0,1
+154dedc60c6a9e4dac74,natural,old601,/m/01bfm9,Shorts,1024,682,UNANNOTATED,,,1,Shorts,Shorts,Shorts,,,,0,0,,1,0,0,1
+16867b4ef3a30224f0f1,natural,old601,/m/01gkx_,Swimwear,640,426,CROSS_VERSION_DIRECT,,+,1,Swimwear,Swimwear,Swimwear,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi5mask=+|oi7human=+|oi7point=point_no/point_yes,1,0,0,1
+18ea34cab907778170f0,history,coco,leaf:174,wall-panel,480,640,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+198f44902fccc59fd891,natural,old601,/m/01n5jq,Poster,1024,547,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+1a657f225fee35f9797a,natural,old601,/m/01gkx_,Swimwear,640,480,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+1a66b8f4078c4c20f748,natural,old601,/m/03q5c7,Saucer,640,427,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+1abd18212351a74fa7d2,natural,old601,/m/01gkx_,Swimwear,640,329,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+1b06ac1c33859050ff89,natural,old601,/m/0319l,Horn,640,422,UNANNOTATED,,,0,French horn,French horn,French horn,,,,0,0,,1,0,0,1
+1b247219ae40d6bd5825,natural,old601,/m/02lbcq,Stretcher,640,426,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+1b4259f4eedcabdd9670,history,common,/m/013y1f,Organ,1024,683,UNANNOTATED,,,0,Organ (Musical Instrument),Organ (Musical Instrument),Organ (Musical Instrument),,,,0,0,,1,0,0,1
+1c8a76c8e24768001660,natural,old601,/m/0frqm,Envelope,640,472,UNANNOTATED,,,1,Envelope,Envelope,Envelope,,,,0,0,,1,0,0,1
+1ccab5ed7c085eb2dd31,natural,old601,/m/0frqm,Envelope,640,400,UNANNOTATED,,,1,Envelope,Envelope,Envelope,,,,0,0,,1,0,0,1
+1d24a060b7f9bdd04c77,natural,old601,/m/07crc,Taco,640,425,UNANNOTATED,,,1,Taco,Taco,Taco,,,,0,0,,1,0,0,1
+1e403e7025e1de64a8bc,natural,old601,/m/01gkx_,Swimwear,640,427,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+1ee8e4d5d3bae0e7ae1e,history,common,/m/06_72j,Digital clock,1024,1002,UNANNOTATED,,,1,Digital clock,Digital clock,Digital clock,,,,0,0,,1,0,0,1
+2080f0efb5384e3849b5,natural,old601,/m/0dbzx,Mule,1024,680,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+22ab93774b9affe30f2d,natural,old601,/m/02pdsw,Cutting board,427,640,UNANNOTATED,,,1,Cutting board,Cutting board,Cutting board,,,,0,0,,1,0,0,1
+22fa56b08fa04bd3c2db,natural,old601,/m/0h8mhzd,Sports uniform,640,451,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+2301862ea0f9dd1e906e,history,coco,super:food,food,640,480,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+237b3753d063f69160e5,natural,old601,/m/02x8cch,Salt and pepper shakers,640,559,UNANNOTATED,,,1,Salt and pepper shakers,Salt and pepper shakers,Salt and pepper shakers,,,,0,0,,1,0,0,1
+23a839bb9daceb65c904,natural,old601,/m/0h8mhzd,Sports uniform,640,618,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+23e34439acc85cc2962c,natural,old601,/m/01n5jq,Poster,575,445,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+2609e7b4f78503119bb4,natural,old601,/m/0m53l,Rays and skates,428,639,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+279e07a71151bce3a19c,natural,old601,/m/0199g,Bicycle,462,640,UNANNOTATED,,,1,Bicycle,Bicycle,Bicycle,,,,0,0,,1,0,0,1
+280c590b153e8f79ad94,natural,old601,/m/01gkx_,Swimwear,640,480,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+28fd6d7820780d809fb2,natural,old601,/m/06__v,Snowboard,640,489,UNANNOTATED,,,1,Snowboard,Snowboard,Snowboard,,,,0,0,,1,0,0,1
+290a1c6d244ef48329ed,natural,old601,/m/0420v5,Punching bag,640,427,UNANNOTATED,,,1,Punching bag,Punching bag,Punching bag,,,,0,0,,1,0,0,1
+292d0b18baca8ab9a32a,natural,old601,/m/01xq0k1,Cattle,1024,755,CROSS_VERSION_DIRECT,,+,1,Cattle,Cattle,Cattle,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi5mask=+|oi7human=+|oi7point=point_no/point_yes,1,0,0,1
+2978798ba06a000fe31e,natural,old601,/m/01gkx_,Swimwear,640,640,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+29f267a87f46e732bda0,natural,old601,/m/05gqfk,Plastic bag,575,445,UNANNOTATED,,,1,Plastic bag,Plastic bag,Plastic bag,,,,0,0,,1,0,0,1
+2a53b46e2572ceae8437,natural,old601,/m/020jm,Beetle,639,475,UNANNOTATED,,,1,Beetle,Beetle,Beetle,,,,0,0,,1,0,0,1
+2acae85be6814f8f0ec5,natural,old601,/m/025nd,Christmas tree,424,640,CROSS_VERSION_DIRECT,,+,1,Christmas tree,Christmas tree,Christmas tree,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi5mask=+|oi7human=+|oi7point=point_yes,1,0,0,1
+2c3d4825888f17e21358,natural,old601,/m/0284d,Dairy,640,480,UNANNOTATED,,,0,Dairy Product,Dairy Product,Dairy Product,,,,0,0,,1,0,0,1
+2cb82bb8e2e4174bed98,natural,old601,/m/01bjv,Bus,1024,751,UNANNOTATED,,,1,Bus,Bus,Bus,,,,0,0,,1,0,0,1
+2cd3b97aabee422518c0,natural,old601,/m/01d380,Drill,1024,681,UNANNOTATED,,,0,Drill (Tool),Drill (Tool),Drill (Tool),,,,0,0,,1,0,0,1
+2db5459b2532d439efcc,history,coco,leaf:037,sports ball,640,480,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+2e7dc20709825423dba7,natural,old601,/m/0463sg,Fashion accessory,1024,768,UNANNOTATED,,,1,Fashion accessory,Fashion accessory,Fashion accessory,,,,0,0,,1,0,0,1
+2fcd691624354923030d,natural,old601,/m/076lb9,Training bench,640,374,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+301c8bc5281eb9831a23,natural,old601,/m/01gmv2,Brassiere,640,561,UNANNOTATED,,,1,Brassiere,Brassiere,Brassiere,,,,0,0,,1,0,0,1
+30eceb11bbd6484c033c,natural,old601,/m/04tn4x,Swim cap,1024,768,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+315539927cf3ea9f10f0,history,common,/m/02lbcq,Stretcher,685,1024,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+31775a93a6cbb802cf9b,natural,old601,/m/01xs3r,Jet ski,1024,683,UNANNOTATED,,,1,Jet ski,Jet ski,Jet ski,,,,0,0,,1,0,0,1
+31a3a777dcabec9a06a9,natural,old601,/m/04tn4x,Swim cap,640,640,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+3324eda01ff008c3adf5,natural,old601,/m/019w40,Surfboard,640,427,UNANNOTATED,,,1,Surfboard,Surfboard,Surfboard,,,,0,0,,1,0,0,1
+3496adf5e6058e917f22,natural,old601,/m/0m53l,Rays and skates,640,427,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+349a462b65297baa48cd,natural,old601,/m/0cnyhnx,Bull,654,1024,CROSS_VERSION_DIRECT,,+,1,Bull,Bull,Bull,,+,+,0,0,oi5box=depiction|oi5fullhuman=+|oi5human=+|oi7human=+,1,0,0,1
+34f35e40e77a85b51d82,natural,old601,/m/03fwl,Goat,1024,680,UNANNOTATED,,,1,Goat,Goat,Goat,,,,0,0,,1,0,0,1
+354f479c6a9002d0b1de,natural,old601,/m/01n5jq,Poster,1024,768,UNRESOLVED,,,1,Poster,Poster,Poster,,,,0,0,oi7point=point_no/point_unsure,1,1,0,1
+3593549fdbe8fb7d579e,natural,old601,/m/054fyh,Pitcher,1024,768,UNANNOTATED,,,0,Pitcher (Container),Pitcher (Container),Pitcher (Container),,,,0,0,,1,0,0,1
+35a2c7cdd3f4bf6867da,natural,old601,/m/02fh7f,Eraser,640,427,UNANNOTATED,,,1,Eraser,Eraser,Eraser,,,,0,0,,1,0,0,1
+362a49641f58b2b65c70,natural,old601,/m/076lb9,Training bench,1024,578,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+3660aacb9ad06f2fd98f,natural,old601,/m/0271qf7,Wine rack,640,640,UNANNOTATED,,,1,Wine rack,Wine rack,Wine rack,,,,0,0,,1,0,0,1
+366b6c6983bb3ff86873,natural,old601,/m/01xq0k1,Cattle,640,480,UNANNOTATED,,,1,Cattle,Cattle,Cattle,,,,0,0,,1,0,0,1
+370e83e33e314a44d96a,natural,old601,/m/02wmf,Flying disc,640,480,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+3a484b5e18cac9f0b8d3,natural,old601,/m/0268lbt,Hiking equipment,480,640,UNANNOTATED,,,1,Hiking equipment,Hiking equipment,Hiking equipment,,,,0,0,,1,0,0,1
+3a6051ed63ef75bffb1d,natural,old601,/m/01rzcn,Watercraft,719,1024,CROSS_VERSION_DIRECT,,-,1,Watercraft,Watercraft,Watercraft,,-,-,0,1,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+3ac828675d9c67ae7369,natural,old601,/m/0zvk5,Helmet,640,374,CROSS_VERSION_DIRECT,,+,1,Helmet,Helmet,Helmet,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi7human=+|oi7point=point_no/point_yes,1,1,0,1
+3b126d3ec586ae0559cc,natural,old601,/m/06_72j,Digital clock,1024,504,UNANNOTATED,,,1,Digital clock,Digital clock,Digital clock,,,,0,0,,1,0,0,1
+3b4a66f046e57151d71a,natural,old601,/m/011q46kg,Container,571,640,ANCESTOR_DERIVED,,,1,Container,Container,Container,,,,0,1,,1,0,0,1
+3d3d9192c696503ece57,natural,old601,/m/040b_t,Refrigerator,557,640,UNANNOTATED,,,1,Refrigerator,Refrigerator,Refrigerator,,,,0,0,,1,0,0,1
+3d5579c0bdc247fa7f67,natural,old601,/m/025nd,Christmas tree,1024,768,UNANNOTATED,,,1,Christmas tree,Christmas tree,Christmas tree,,,,0,0,,1,0,0,1
+3f90d36bacf4ab4b683d,natural,old601,/m/01226z,Football,640,427,CROSS_VERSION_DIRECT,,-,1,Football,Football,Football,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+3faa67e8b1e66ad07123,natural,old601,/m/0hf58v5,Luggage and bags,640,404,UNANNOTATED,,,1,Luggage and bags,Luggage and bags,Luggage and bags,,,,0,0,,1,0,0,1
+40c004df42b753a4434c,natural,old601,/m/06__v,Snowboard,640,420,UNANNOTATED,,,1,Snowboard,Snowboard,Snowboard,,,,0,0,,1,0,0,1
+41d76f546f51c10fc284,history,coco,super:animal,animal,640,480,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+41e62c53f55223217dbf,natural,old601,/m/0dbzx,Mule,1024,700,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+426ead2f24815023c443,natural,old601,/m/0755b,Scorpion,1024,642,UNANNOTATED,,,1,Scorpion,Scorpion,Scorpion,,,,0,0,,1,0,0,1
+42fb1ed6d77893fa31fb,natural,old601,/m/0l3ms,Balance beam,640,457,UNANNOTATED,,,1,Balance beam,Balance beam,Balance beam,,,,0,0,,1,0,0,1
+43b39433f3df0c86073e,natural,old601,/m/04h7h,Lighthouse,640,427,UNANNOTATED,,,1,Lighthouse,Lighthouse,Lighthouse,,,,0,0,,1,0,0,1
+44e1d909c4ca806464f4,natural,old601,/m/04tn4x,Swim cap,480,640,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+454babf9888a5746ba5d,natural,old601,/m/07mhn,Trousers,480,640,UNANNOTATED,,,1,Trousers,Trousers,Trousers,,,,0,0,,1,0,0,1
+45768c8a1a6a435cac3e,natural,old601,/m/0f6nr,Unicycle,1024,683,UNANNOTATED,,,1,Unicycle,Unicycle,Unicycle,,,,0,0,,1,0,0,1
+463542a26a49eba0b9da,history,coco,leaf:079,oven,480,640,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+476fad41d68a4246bd72,natural,old601,/m/02lbcq,Stretcher,640,516,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+485ee52b52aa3aab9a55,natural,old601,/m/0dbzx,Mule,640,426,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+4878cb1f64af30c5c5ed,natural,old601,/m/07kng9,Picnic basket,640,480,UNANNOTATED,,,1,Picnic basket,Picnic basket,Picnic basket,,,,0,0,,1,0,0,1
+497fb70de7d3057f1af2,natural,old601,/m/0fj52s,Carrot,640,480,UNANNOTATED,,,1,Carrot,Carrot,Carrot,,,,0,0,,1,0,0,1
+4a6cd4ecb60038c0dc56,natural,old601,/m/02lbcq,Stretcher,640,427,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+4ca94684522c558adbd3,natural,old601,/m/0dbzx,Mule,1024,680,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+4dda60eb9ca0d53588d1,natural,old601,/m/04h8sr,Dumbbell,640,427,UNANNOTATED,,,1,Dumbbell,Dumbbell,Dumbbell,,,,0,0,,1,0,0,1
+4ea6427d4b6e2a261320,natural,old601,/m/01vbnl,Bidet,640,234,UNANNOTATED,,,1,Bidet,Bidet,Bidet,,,,0,0,,1,0,0,1
+4ec5f31b908b0ef58260,natural,old601,/m/0frqm,Envelope,640,480,UNANNOTATED,,,1,Envelope,Envelope,Envelope,,,,0,0,,1,0,0,1
+4f2278814ba286e957dd,natural,old601,/m/04v6l4,Frying pan,600,399,UNANNOTATED,,,1,Frying pan,Frying pan,Frying pan,,,,0,0,,1,0,0,1
+4f66047f0bf79dd9d40e,history,coco,leaf:174,wall-panel,640,427,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+500c94534ba70877dd85,natural,old601,/m/0zvk5,Helmet,640,561,UNANNOTATED,,,1,Helmet,Helmet,Helmet,,,,0,0,,1,0,0,1
+5084e97e48edc39427a9,natural,old601,/m/0dbzx,Mule,684,1024,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+50b250b1ba0a9255ad3b,natural,old601,/m/0crjs,Convenience store,640,480,CROSS_VERSION_DIRECT,,+,1,Convenience store,Convenience store,Convenience store,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi7human=+,1,0,0,1
+50d15480e0b8ce4d024b,history,old,/m/0gd2v,Marine mammal,1024,768,UNANNOTATED,,,1,Marine mammal,Marine mammal,Marine mammal,,,,0,0,,1,0,0,1
+51991f3f4324fa27097c,natural,old601,/m/06nwz,Seafood,640,480,CROSS_VERSION_DIRECT,,-,1,Seafood,Seafood,Seafood,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+51ea82df02de0ef6aff9,natural,old601,/m/04zwwv,Ring binder,480,640,UNANNOTATED,,,1,Ring binder,Ring binder,Ring binder,,,,0,0,,1,0,0,1
+52d4203634db817652dc,natural,old601,/m/01bfm9,Shorts,480,640,UNANNOTATED,,,1,Shorts,Shorts,Shorts,,,,0,0,,1,0,0,1
+52d5768385ba39a69027,natural,old601,/m/01gkx_,Swimwear,640,480,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+540682c1be313f17662d,natural,old601,/m/0_cp5,Oyster,640,427,UNANNOTATED,,,1,Oyster,Oyster,Oyster,,,,0,0,,1,0,0,1
+54598621b52836f12dfe,natural,old601,/m/0h8mhzd,Sports uniform,1024,596,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+545c981d0237c56723ad,natural,old601,/m/0h8mhzd,Sports uniform,640,480,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+5482a5b83a1b7362bc2f,natural,old601,/m/09f20,Hippopotamus,640,427,UNANNOTATED,,,1,Hippopotamus,Hippopotamus,Hippopotamus,,,,0,0,,1,0,0,1
+5488adbfb46fd195b24a,natural,old601,/m/02wmf,Flying disc,640,427,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+54d98423a5dc70348441,natural,old601,/m/01rzcn,Watercraft,639,447,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+55783ad7a3bd5e0c1f65,natural,old601,/m/0h8mhzd,Sports uniform,640,427,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+5586fc75f857c340bc0c,natural,old601,/m/02wmf,Flying disc,1024,683,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+56290bdae436a84dc9d0,natural,old601,/m/0584n8,Briefcase,640,427,UNANNOTATED,,,1,Briefcase,Briefcase,Briefcase,,,,0,0,,1,0,0,1
+567bd8cec2bcda02f482,natural,old601,/m/0463sg,Fashion accessory,639,395,UNANNOTATED,,,1,Fashion accessory,Fashion accessory,Fashion accessory,,,,0,0,,1,0,0,1
+57f1e24ef7c30019c25d,natural,old601,/m/0dbzx,Mule,640,427,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+580550f2661a9ddea2eb,natural,old601,/m/04tn4x,Swim cap,1024,1024,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+599a35ff8fab94a70288,natural,old601,/m/01rzcn,Watercraft,639,480,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+59ef0e2751b118be0b86,natural,old601,/m/09tvcd,Wine glass,640,640,UNANNOTATED,,,1,Wine glass,Wine glass,Wine glass,,,,0,0,,1,0,0,1
+5b32e7a6ae91bfaeeb3a,natural,old601,/m/07jdr,Train,1024,751,UNANNOTATED,,,1,Train,Train,Train,,,,0,0,,1,0,0,1
+5d99bf3617b99e45e4f5,natural,old601,/m/073bxn,Tripod,1024,769,UNANNOTATED,,,1,Tripod,Tripod,Tripod,,,,0,0,,1,0,0,1
+5dcaa47732ec4de08bc7,natural,old601,/m/01gkx_,Swimwear,480,640,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+5ecbf8bd7be78a79f362,natural,old601,/m/01cmb2,Miniskirt,882,1024,UNANNOTATED,,,1,Miniskirt,Miniskirt,Miniskirt,,,,0,0,,1,0,0,1
+5fddeea3dc4408c79cd2,natural,old601,/m/04ylt,Missile,640,400,UNANNOTATED,,,1,Missile,Missile,Missile,,,,0,0,,1,0,0,1
+602ca751728bf5f9144f,natural,old601,/m/0268lbt,Hiking equipment,639,430,UNANNOTATED,,,1,Hiking equipment,Hiking equipment,Hiking equipment,,,,0,0,,1,0,0,1
+61adcf9aed831379a84f,history,coco,super:accessory,accessory,480,640,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+62aa92a2729d3a7254d5,natural,old601,/m/025dyy,Box,480,640,UNANNOTATED,,,1,Box,Box,Box,,,,0,0,,1,0,0,1
+63120bb4cda7bb9fd7fd,natural,old601,/m/01n5jq,Poster,640,427,CROSS_VERSION_DIRECT,,+,1,Poster,Poster,Poster,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi7human=+,1,0,0,1
+64f27e9d18af1b4aa556,natural,old601,/m/054xkw,Lifejacket,913,1024,UNANNOTATED,,,0,Personal flotation device,Personal flotation device,Personal flotation device,,,,0,0,,1,0,0,1
+663639960860fdc32839,natural,old601,/m/04tn4x,Swim cap,640,407,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+665493ecdba95180f1d8,natural,old601,/m/01d380,Drill,640,457,UNANNOTATED,,,0,Drill (Tool),Drill (Tool),Drill (Tool),,,,0,0,,1,0,0,1
+669d2c84a88f83603785,natural,old601,/m/01n5jq,Poster,640,343,UNRESOLVED,,,1,Poster,Poster,Poster,,,,0,0,,1,1,0,1
+66f81ae4731ae285e7a8,natural,old601,/m/0nl46,Crown,424,640,UNANNOTATED,,,1,Crown,Crown,Crown,,,,0,0,,1,0,0,1
+6778594b7ebf333ab466,natural,old601,/m/01krhy,Tiara,640,480,UNANNOTATED,,,1,Tiara,Tiara,Tiara,,,,0,0,,1,0,0,1
+6912314470237a3b7126,natural,old601,/m/0hnnb,Umbrella,640,360,CROSS_VERSION_DIRECT,,+,1,Umbrella,Umbrella,Umbrella,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi7human=+|oi7point=point_yes,1,0,0,1
+6a0f981d2d1bf4c1d9ec,natural,old601,/m/0dbzx,Mule,639,428,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+6a79826c143f6d4fab7e,natural,old601,/m/03q5c7,Saucer,1024,768,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+6b2fa99733c34d93c33a,natural,old601,/m/01rzcn,Watercraft,640,427,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+6bb465402d9116a7e1bb,natural,old601,/m/0dv77,Squash,1024,596,UNANNOTATED,,,0,Squash (Plant),Squash (Plant),Squash (Plant),,,,0,0,,1,0,0,1
+6c25822d775a3d7af374,natural,old601,/m/0463sg,Fashion accessory,1024,769,UNANNOTATED,,,1,Fashion accessory,Fashion accessory,Fashion accessory,,,,0,0,,1,0,0,1
+6c37f066a3553c93b339,natural,old601,/m/076lb9,Training bench,1024,768,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+6c4aad887ad58133bbae,natural,old601,/m/03m3vtv,Adhesive tape,640,426,UNANNOTATED,,,1,Adhesive tape,Adhesive tape,Adhesive tape,,,,0,0,,1,0,0,1
+6d02683de2e26ad684a1,natural,old601,/m/01n5jq,Poster,521,640,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+6d38dc4e867de138e775,natural,old601,/m/03fwl,Goat,640,424,UNANNOTATED,,,1,Goat,Goat,Goat,,,,0,0,,1,0,0,1
+6ea7d598d6d2ec59e75a,natural,old601,/m/0fm3zh,Flowerpot,640,480,UNANNOTATED,,,1,Flowerpot,Flowerpot,Flowerpot,,,,0,0,,1,0,0,1
+6ecb2931ebb82b0858ad,natural,old601,/m/0167gd,Doll,1024,504,CROSS_VERSION_DIRECT,,-,1,Doll,Doll,Doll,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+6edfe8947e92f02f99cd,natural,old601,/m/0440zs,Cocktail shaker,424,640,UNANNOTATED,,,1,Cocktail shaker,Cocktail shaker,Cocktail shaker,,,,0,0,,1,0,0,1
+6fb27bfb339a06a8208e,natural,old601,/m/03q5c7,Saucer,1024,677,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+6ff68c38b1ccf02a26ea,natural,old601,/m/04f5ws,Bottle opener,1024,768,UNANNOTATED,,,1,Bottle opener,Bottle opener,Bottle opener,,,,0,0,,1,0,0,1
+700bd104eb17bf5a66cb,natural,old601,/m/05676x,Pencil case,640,427,UNANNOTATED,,,1,Pencil case,Pencil case,Pencil case,,,,0,0,,1,0,0,1
+7064aed8b2ea12e12f27,natural,old601,/m/01_bhs,Fast food,640,427,UNANNOTATED,,,1,Fast food,Fast food,Fast food,,,,0,0,,1,0,0,1
+7096a2f3d7831865eaa3,natural,old601,/m/0268lbt,Hiking equipment,480,640,UNANNOTATED,,,1,Hiking equipment,Hiking equipment,Hiking equipment,,,,0,0,,1,0,0,1
+71274f259cb30b39c8b3,natural,old601,/m/0271qf7,Wine rack,640,480,UNANNOTATED,,,1,Wine rack,Wine rack,Wine rack,,,,0,0,,1,0,0,1
+7227d9ec6c122179442a,natural,old601,/m/02f9f_,Shower,640,234,UNANNOTATED,,,1,Shower,Shower,Shower,,,,0,0,,1,0,0,1
+7287fc5962d83992e234,natural,old601,/m/01gkx_,Swimwear,1024,1024,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+729253cef778eb251051,natural,old601,/m/07jdr,Train,639,424,UNANNOTATED,,,1,Train,Train,Train,,,,0,0,,1,0,0,1
+7326e2a5c978d2c7527b,natural,old601,/m/0dbzx,Mule,640,426,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+756168753a33910b79bc,natural,old601,/m/01rzcn,Watercraft,640,197,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+768348367db388baea31,history,common,/m/05y5lj,Sports equipment,1024,1002,UNANNOTATED,,,1,Sports equipment,Sports equipment,Sports equipment,,,,0,0,,1,0,0,1
+7763311459b74824ef6f,natural,old601,/m/0fbdv,Shellfish,640,427,UNANNOTATED,,,1,Shellfish,Shellfish,Shellfish,,,,0,0,,1,0,0,1
+778c3be2af1923651c68,natural,old601,/m/0h8mhzd,Sports uniform,640,427,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+78033d52dbc607fe4299,natural,old601,/m/03d443,Rhinoceros,885,768,UNANNOTATED,,,1,Rhinoceros,Rhinoceros,Rhinoceros,,,,0,0,,1,0,0,1
+79786889c553b0ffa98d,natural,old601,/m/0zvk5,Helmet,1024,683,UNANNOTATED,,,1,Helmet,Helmet,Helmet,,,,0,0,,1,0,0,1
+7b17ffa9a7dd011ae471,natural,old601,/m/0cnyhnx,Bull,640,427,UNANNOTATED,,,1,Bull,Bull,Bull,,,,0,0,,1,0,0,1
+7b59e07cea52f30018a4,natural,old601,/m/0fly7,Jeans,768,768,UNANNOTATED,,,1,Jeans,Jeans,Jeans,,,,0,0,,1,0,0,1
+7e06afa76b87a41c37ab,natural,old601,/m/020jm,Beetle,640,446,UNANNOTATED,,,1,Beetle,Beetle,Beetle,,,,0,0,,1,0,0,1
+7e1db81350022366f231,natural,old601,/m/076lb9,Training bench,640,516,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+7f51575937957d6f97d3,natural,old601,/m/02x8cch,Salt and pepper shakers,640,478,UNANNOTATED,,,1,Salt and pepper shakers,Salt and pepper shakers,Salt and pepper shakers,,,,0,0,,1,0,0,1
+7f828acdd91ce0c29b66,natural,old601,/m/0zvk5,Helmet,640,640,UNANNOTATED,,,1,Helmet,Helmet,Helmet,,,,0,0,,1,0,0,1
+7fd154270055f9e8e4d8,natural,old601,/m/0755b,Scorpion,640,478,UNANNOTATED,,,1,Scorpion,Scorpion,Scorpion,,,,0,0,,1,0,0,1
+80a9e04853855a31a634,natural,old601,/m/0cyfs,Parachute,640,360,UNANNOTATED,,,1,Parachute,Parachute,Parachute,,,,0,0,,1,0,0,1
+80f263edde9023a5198f,natural,old601,/m/08hvt4,Jug,768,768,UNANNOTATED,,,1,Jug,Jug,Jug,,,,0,0,,1,0,0,1
+81fdb520f553be3fd8bb,history,coco,leaf:034,frisbee,640,427,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+8238eee8e66903d5e50b,natural,old601,/m/01lcw4,Limousine,612,612,UNANNOTATED,,,1,Limousine,Limousine,Limousine,,,,0,0,,1,0,0,1
+8300b3fa9f7f8e3666e1,natural,old601,/m/07qxg_,Football helmet,640,435,CROSS_VERSION_DIRECT,,-,1,Football helmet,Football helmet,Football helmet,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+847983b08b3ac96ee09f,natural,old601,/m/0hf58v5,Luggage and bags,640,480,UNANNOTATED,,,1,Luggage and bags,Luggage and bags,Luggage and bags,,,,0,0,,1,0,0,1
+848826ee0e1cffe293d1,natural,old601,/m/02f9f_,Shower,640,640,UNANNOTATED,,,1,Shower,Shower,Shower,,,,0,0,,1,0,0,1
+85a3e9c931e596455f5d,natural,old601,/m/01g3x7,Bow and arrow,1024,768,UNANNOTATED,,,1,Bow and arrow,Bow and arrow,Bow and arrow,,,,0,0,,1,0,0,1
+85ec3d06a7520f57d92e,natural,old601,/m/0gm28,Candy,424,640,UNANNOTATED,,,1,Candy,Candy,Candy,,,,0,0,,1,0,0,1
+85f0d5bec4513a73f79f,natural,old601,/m/01gkx_,Swimwear,478,640,CROSS_VERSION_DIRECT,,+,1,Swimwear,Swimwear,Swimwear,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi5mask=+|oi7human=+|oi7point=point_no/point_yes,1,0,0,1
+86755b7f0f2f3899f1de,natural,old601,/m/03nfch,Sandal,1024,768,UNANNOTATED,,,1,Sandal,Sandal,Sandal,,,,0,0,,1,0,0,1
+868fc6f5a7515722f847,natural,old601,/m/03hl4l9,Marine invertebrates,1024,768,UNANNOTATED,,,1,Marine invertebrates,Marine invertebrates,Marine invertebrates,,,,0,0,,1,0,0,1
+86912e41c5eea8abe50d,natural,old601,/m/09tvcd,Wine glass,600,600,UNANNOTATED,,,1,Wine glass,Wine glass,Wine glass,,,,0,0,,1,0,0,1
+86f8ddc475d9b225e0e6,natural,old601,/m/01_bhs,Fast food,1024,682,UNANNOTATED,,,1,Fast food,Fast food,Fast food,,,,0,0,,1,0,0,1
+8741b7004260aebac83a,natural,old601,/m/01n5jq,Poster,640,427,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+878b5f221fcc671a3744,natural,old601,/m/0271qf7,Wine rack,640,427,UNANNOTATED,,,1,Wine rack,Wine rack,Wine rack,,,,0,0,,1,0,0,1
+87d4dc5f2e0126cf4f38,natural,old601,/m/0284d,Dairy,640,427,UNANNOTATED,,,0,Dairy Product,Dairy Product,Dairy Product,,,,0,0,,1,0,0,1
+880b943a91f0c52a8c51,natural,old601,/m/01lrl,Carnivore,640,480,UNANNOTATED,,,1,Carnivore,Carnivore,Carnivore,,,,0,0,,1,0,0,1
+881902e14be614fa9182,natural,old601,/m/080n7g,Paper cutter,480,640,UNANNOTATED,,,1,Paper cutter,Paper cutter,Paper cutter,,,,0,0,,1,0,0,1
+893b2c4ff7c01c64eba5,natural,old601,/m/0m53l,Rays and skates,1024,768,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+8a6057657b0d470d1a89,natural,old601,/m/019jd,Boat,640,197,UNANNOTATED,,,1,Boat,Boat,Boat,,,,0,0,,1,0,0,1
+8b279e322ebf9c12b1bc,natural,old601,/m/02lbcq,Stretcher,639,430,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+8b6d78754d2d4dcbbc4e,natural,old601,/m/0mkg,Accordion,1024,547,UNANNOTATED,,,1,Accordion,Accordion,Accordion,,,,0,0,,1,0,0,1
+8c0b35a8149b9ef01976,natural,old601,/m/054fyh,Pitcher,480,640,UNANNOTATED,,,0,Pitcher (Container),Pitcher (Container),Pitcher (Container),,,,0,0,,1,0,0,1
+8c2f324133d8d47c2310,natural,old601,/m/02fq_6,Fedora,640,400,UNANNOTATED,,,1,Fedora,Fedora,Fedora,,,,0,0,,1,0,0,1
+8cad561af670202fa6a3,natural,old601,/m/04tn4x,Swim cap,640,480,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+8cc822ac82d944ab71c8,natural,old601,/m/0l3ms,Balance beam,1024,768,UNANNOTATED,,,1,Balance beam,Balance beam,Balance beam,,,,0,0,,1,0,0,1
+8cd97e90558786251d3f,natural,old601,/m/01xs3r,Jet ski,768,1024,UNANNOTATED,,,1,Jet ski,Jet ski,Jet ski,,,,0,0,,1,0,0,1
+8d4d10f40b33d886f813,natural,old601,/m/050gv4,Plate,1024,750,UNANNOTATED,,,1,Plate,Plate,Plate,,,,0,0,,1,0,0,1
+8d9e2f1aa7580cd422d7,natural,old601,/m/01xyhv,Suit,640,480,UNANNOTATED,,,1,Suit,Suit,Suit,,,,0,0,,1,0,0,1
+8dc18d375d0f2cde65ff,natural,old601,/m/03q5c7,Saucer,640,433,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+8f0ef433bd7fb3cf343b,natural,old601,/m/0h8mhzd,Sports uniform,640,640,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+8f2ae110426eb8ee1da1,natural,old601,/m/02y6n,French fries,640,480,UNANNOTATED,,,1,French fries,French fries,French fries,,,,0,0,,1,0,0,1
+8f74182661e8da57e034,natural,old601,/m/01rzcn,Watercraft,768,1024,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+91f4b8c82121d99af976,natural,old601,/m/0h8mhzd,Sports uniform,640,337,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+92711db3834fcd83eee9,history,coco,super:food,food,640,427,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,2,0,1
+92f0740b35048c95f3a7,natural,old601,/m/0319l,Horn,640,469,UNANNOTATED,,,0,French horn,French horn,French horn,,,,0,0,,1,0,0,1
+9673c93649c4447a3762,natural,old601,/m/0frqm,Envelope,640,427,UNANNOTATED,,,1,Envelope,Envelope,Envelope,,,,0,0,,1,0,0,1
+987158b12f53317c2e75,natural,old601,/m/025nd,Christmas tree,640,418,UNANNOTATED,,,1,Christmas tree,Christmas tree,Christmas tree,,,,0,0,,1,0,0,1
+9ad83482d581e6ad3343,natural,old601,/m/01xyhv,Suit,640,618,UNANNOTATED,,,1,Suit,Suit,Suit,,,,0,0,,1,0,0,1
+9bcdebf44a030087346c,natural,old601,/m/02rgn06,Volleyball,679,1024,UNANNOTATED,,,0,Volleyball (Ball),Volleyball (Ball),Volleyball (Ball),,,,0,0,,1,0,0,1
+9c144c6fc89cea5d2199,natural,old601,/m/03fwl,Goat,640,480,UNANNOTATED,,,1,Goat,Goat,Goat,,,,0,0,,1,0,0,1
+9c66042764cdd23a03b4,history,common+old,/m/01lcw4,Limousine,1024,769,UNANNOTATED,,,1,Limousine,Limousine,Limousine,,,,0,0,,1,0,0,1
+9de39a17035f0e1baef4,natural,old601,/m/02wmf,Flying disc,640,398,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+9dfa6120f3c5c66e7393,natural,old601,/m/0l3ms,Balance beam,640,427,UNANNOTATED,,,1,Balance beam,Balance beam,Balance beam,,,,0,0,,1,0,0,1
+9f411867703d6515bed9,natural,old601,/m/084rd,Wok,600,399,UNANNOTATED,,,1,Wok,Wok,Wok,,,,0,0,,1,0,0,1
+9f982f55f7d83c168111,natural,old601,/m/01gkx_,Swimwear,1024,768,UNRESOLVED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,oi7point=point_no/point_unsure,1,0,0,1
+a0625cd8ad280b1daae9,natural,old601,/m/0gm28,Candy,571,640,UNANNOTATED,,,1,Candy,Candy,Candy,,,,0,0,,1,0,0,1
+a2932b7eae68370bd1d5,natural,old601,/m/04tn4x,Swim cap,640,480,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+a2bd9bd0d2256372e0c2,natural,old601,/m/0dbzx,Mule,480,640,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+a2e459a21d58921b1071,natural,old601,/m/063rgb,Mixer,640,480,UNANNOTATED,,,1,Mixer,Mixer,Mixer,,,,0,0,,1,0,0,1
+a473cec19913fcd5d645,natural,old601,/m/01gkx_,Swimwear,639,480,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+a4745a95e29864018f38,history,common,/m/03kt2w,Stationary bicycle,1024,1002,UNANNOTATED,,,1,Stationary bicycle,Stationary bicycle,Stationary bicycle,,,,0,0,,1,0,0,1
+a48abaa63581e1441f11,natural,old601,/m/03q5c7,Saucer,639,428,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+a52381295c6a1b4a55e8,natural,old601,/m/02_n6y,Goggles,640,480,UNANNOTATED,,,1,Goggles,Goggles,Goggles,,,,0,0,,1,0,0,1
+a5f821ff160defd1fa86,natural,old601,/m/01x_v,Camel,640,427,UNANNOTATED,,,1,Camel,Camel,Camel,,,,0,0,,1,0,0,1
+a60c250c8d45fc88e7cc,natural,old601,/m/01gkx_,Swimwear,640,407,CROSS_VERSION_DIRECT,,+,1,Swimwear,Swimwear,Swimwear,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi7human=+|oi7point=point_no/point_yes,1,0,0,1
+a665d61df68c4438d143,natural,old601,/m/0nl46,Crown,640,427,UNANNOTATED,,,1,Crown,Crown,Crown,,,,0,0,,1,0,0,1
+a7f76f13e4ab9ed55fcb,natural,old601,/m/02p3w7d,Roller skates,683,1024,UNANNOTATED,,,1,Roller skates,Roller skates,Roller skates,,,,0,0,,1,0,0,1
+a844ce195d3b12be67ee,natural,old601,/m/074d1,Submarine,640,468,UNANNOTATED,,,1,Submarine,Submarine,Submarine,,,,0,0,,1,0,0,1
+a956042aa5a916762a0e,natural,old601,/m/02lbcq,Stretcher,719,1024,UNANNOTATED,,,1,Stretcher,Stretcher,Stretcher,,,,0,0,,1,0,0,1
+a9cc97cee314c929fa1e,natural,old601,/m/04tn4x,Swim cap,639,480,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+aa32f3458951eb7a6fd3,natural,old601,/m/02dl1y,Hat,480,640,UNANNOTATED,,,1,Hat,Hat,Hat,,,,0,0,,1,0,0,1
+aa4a07f2cb1740de428a,natural,old601,/m/03g8mr,Baseball bat,640,343,UNANNOTATED,,,1,Baseball bat,Baseball bat,Baseball bat,,,,0,0,,1,0,0,1
+aaa38e4c713d7c82e98a,natural,old601,/m/07mhn,Trousers,608,640,UNANNOTATED,,,1,Trousers,Trousers,Trousers,,,,0,0,,1,0,0,1
+abd4ba3fa1a4a3543802,natural,old601,/m/01rzcn,Watercraft,1024,683,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+acfe216059979bb32fcf,natural,old601,/m/0449p,Jaguar,640,446,UNANNOTATED,,,0,Jaguar (Animal),Jaguar (Animal),Jaguar (Animal),,,,0,0,,1,0,0,1
+adcb9ebebdbdee167b38,natural,old601,/m/025rp__,Cowboy hat,639,428,UNANNOTATED,,,1,Cowboy hat,Cowboy hat,Cowboy hat,,,,0,0,,1,0,0,1
+ae27c715a2de8b56b47f,natural,old601,/m/0cyhj_,Orange,640,420,UNANNOTATED,,,0,Orange,Orange,Orange (fruit),,,,0,0,,1,0,0,1
+aecc8d36d74adf6d9bf1,natural,old601,/m/04tn4x,Swim cap,640,427,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+b0c678ee3531f9aa4de6,natural,old601,/m/0h8mhzd,Sports uniform,640,480,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+b13de29f12f808469509,natural,old601,/m/02wmf,Flying disc,640,480,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+b1c0fb0dfa738d92ea52,natural,old601,/m/02_n6y,Goggles,640,480,CROSS_VERSION_DIRECT,,+,1,Goggles,Goggles,Goggles,,+,+,0,0,oi5box=+|oi5fullhuman=+|oi5human=+|oi6vrd=relation|oi7human=+|oi7point=point_no,1,1,0,1
+b1e10a60abf0cdcc40d5,natural,old601,/m/03fwl,Goat,640,401,UNANNOTATED,,,1,Goat,Goat,Goat,,,,0,0,,1,0,0,1
+b29340851eb19c94ed0e,natural,old601,/m/03k3r,Horse,640,559,UNANNOTATED,,,1,Horse,Horse,Horse,,,,0,0,,1,0,0,1
+b2bab42b57850fbf6107,natural,old601,/m/03q5c7,Saucer,640,426,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+b349d25ae554c13c3bb0,natural,old601,/m/02wbtzl,Sun hat,640,480,UNANNOTATED,,,1,Sun hat,Sun hat,Sun hat,,,,0,0,,1,0,0,1
+b3c5cee232c71fd82174,natural,old601,/m/0lt4_,Binoculars,640,422,UNANNOTATED,,,1,Binoculars,Binoculars,Binoculars,,,,0,0,,1,0,0,1
+b4af5b7c9e6dba10613e,natural,old601,/m/01xs3r,Jet ski,640,427,UNANNOTATED,,,1,Jet ski,Jet ski,Jet ski,,,,0,0,,1,0,0,1
+b621b68cfa29690dcea1,natural,old601,/m/02d1br,Spatula,1024,683,UNANNOTATED,,,1,Spatula,Spatula,Spatula,,,,0,0,,1,0,0,1
+b763c37a4deb15cd861c,natural,old601,/m/01d380,Drill,1024,680,UNANNOTATED,,,0,Drill (Tool),Drill (Tool),Drill (Tool),,,,0,0,,1,0,0,1
+b766e00e9360dff57b18,natural,old601,/m/02_n6y,Goggles,640,480,UNANNOTATED,,,1,Goggles,Goggles,Goggles,,,,0,0,,1,0,0,1
+b86c79ab7733fb000cca,natural,old601,/m/02zvsm,Tart,640,457,UNANNOTATED,,,1,Tart,Tart,Tart,,,,0,0,,1,0,0,1
+b8a7998a998838cc1343,natural,old601,/m/06k2mb,High heels,882,1024,UNANNOTATED,,,1,High heels,High heels,High heels,,,,0,0,,1,0,0,1
+b90a788442b0a2405e2c,natural,old601,/m/03fwl,Goat,620,400,UNANNOTATED,,,1,Goat,Goat,Goat,,,,0,0,,1,0,0,1
+b97828d527083c21fcc8,natural,old601,/m/01rzcn,Watercraft,640,494,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+ba815657a5d89c3a2a5f,natural,old601,/m/050gv4,Plate,639,447,UNANNOTATED,,,1,Plate,Plate,Plate,,,,0,0,,1,0,0,1
+badd5c906909072d4809,natural,old601,/m/0584n8,Briefcase,640,427,UNANNOTATED,,,1,Briefcase,Briefcase,Briefcase,,,,0,0,,1,0,0,1
+bbf16eff13449a9030b9,natural,old601,/m/0h8mhzd,Sports uniform,640,550,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+bcaa5f99633be719ead4,history,coco,leaf:067,dining table,612,612,UNANNOTATED,,,1,,,,,,,0,0,,10,0,0,1
+bcf4b75c3e4ddd50760d,natural,old601,/m/02zt3,Kite,640,640,UNANNOTATED,,,1,Kite,Kite,Kite,,,,0,0,,1,0,0,1
+bd066541a9de414bf667,natural,old601,/m/0m53l,Rays and skates,640,427,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+bdd359902622fcc308f4,natural,old601,/m/0h8n27j,Serving tray,1024,680,UNANNOTATED,,,1,Serving tray,Serving tray,Serving tray,,,,0,0,,1,0,0,1
+be61856bc018753faca9,natural,old601,/m/04_sv,Motorcycle,462,640,UNANNOTATED,,,1,Motorcycle,Motorcycle,Motorcycle,,,,0,0,,1,0,0,1
+c137d438ca805c1a56d8,natural,old601,/m/02wmf,Flying disc,640,480,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+c4b9a28a67ff37fe54f1,natural,old601,/m/02jfl0,Sombrero,640,480,UNANNOTATED,,,1,Sombrero,Sombrero,Sombrero,,,,0,0,,1,0,0,1
+c4d51fdeddc8435c9802,natural,old601,/m/01rzcn,Watercraft,639,480,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+c51777653d8662b54d1a,natural,old601,/m/01bfm9,Shorts,1024,680,UNANNOTATED,,,1,Shorts,Shorts,Shorts,,,,0,0,,1,0,0,1
+c630b11c97114432a097,natural,old601,/m/01lrl,Carnivore,1024,578,UNANNOTATED,,,1,Carnivore,Carnivore,Carnivore,,,,0,0,,1,0,0,1
+c8810d27309e58292abb,natural,old601,/m/08hvt4,Jug,640,480,CROSS_VERSION_DIRECT,,-,1,Jug,Jug,Jug,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+c98d7c04fdca715e7ffc,natural,old601,/m/0dbzx,Mule,640,448,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+ca7c259e14cc5e5e67ab,natural,old601,/m/03q5c7,Saucer,1024,768,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+cac0a42ff8721552763e,natural,old601,/m/01gkx_,Swimwear,1024,680,CROSS_VERSION_DIRECT,,-,1,Swimwear,Swimwear,Swimwear,,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+cac3af48ca93afdb3536,history,coco,super:animal,animal,640,427,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+cb5bb97a306b744eda2b,natural,old601,/m/01gkx_,Swimwear,640,427,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+cb982174ecd8af850b97,natural,old601,/m/03m3vtv,Adhesive tape,480,640,UNANNOTATED,,,1,Adhesive tape,Adhesive tape,Adhesive tape,,,,0,0,,1,0,0,1
+cc3314daaea8fed0642e,natural,old601,/m/02wmf,Flying disc,608,640,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+cd019eb7bc281f5d1169,natural,old601,/m/01rzcn,Watercraft,480,640,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+ce085875cd7c96871753,natural,old601,/m/01rkbr,Tie,640,480,CROSS_VERSION_DIRECT,,+,1,Tie,Tie,Tie,,,+,0,0,oi7human=+|oi7point=point_no/point_yes,1,0,0,1
+cf805354e1ef7ba1d4aa,natural,old601,/m/03q5c7,Saucer,640,640,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+d05075eb5ea71319166b,natural,old601,/m/0h8mhzd,Sports uniform,640,435,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+d0f917a5d6045068be5c,natural,old601,/m/02wv6h6,Skirt,882,1024,UNANNOTATED,,,1,Skirt,Skirt,Skirt,,,,0,0,,1,0,0,1
+d21e90f77295d2dd0912,natural,old601,/m/011q46kg,Container,1024,687,UNANNOTATED,,,1,Container,Container,Container,,,,0,0,,1,0,0,1
+d27fa56aab6e09659179,natural,old601,/m/0dbzx,Mule,640,429,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+d281a08a9bcbffb28bd3,natural,old601,/m/0h8mhzd,Sports uniform,1024,682,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+d2ce33b98036ce8baf62,natural,old601,/m/025rp__,Cowboy hat,640,348,UNANNOTATED,,,1,Cowboy hat,Cowboy hat,Cowboy hat,,,,0,0,,1,0,0,1
+d4311be4a035f34809f2,natural,old601,/m/0dbzx,Mule,640,348,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+d5436afc91d35dcc9e12,natural,old601,/m/01n5jq,Poster,639,475,UNRESOLVED,,,1,Poster,Poster,Poster,,,,0,0,,1,1,0,1
+d58dda0318a9d4881004,natural,old601,/m/02wmf,Flying disc,640,550,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+d5c35d5e9b39220d7323,history,coco,super:animal,animal,640,476,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+d6134f26a9d68b22a7bd,natural,old601,/m/01xyhv,Suit,1024,683,UNANNOTATED,,,1,Suit,Suit,Suit,,,,0,0,,1,0,0,1
+d6f8c13246ec41d592d2,natural,old601,/m/01n5jq,Poster,640,480,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+d77d915a8f3ce93d2388,natural,old601,/m/09gtd,Toilet paper,1024,768,UNANNOTATED,,,1,Toilet paper,Toilet paper,Toilet paper,,,,0,0,,1,0,0,1
+d7926d2bce573d0ef069,natural,old601,/m/0cyfs,Parachute,639,425,UNANNOTATED,,,1,Parachute,Parachute,Parachute,,,,0,0,,1,0,0,1
+d94d41bb9a639a7cc21b,natural,old601,/m/01xq0k1,Cattle,640,429,UNANNOTATED,,,1,Cattle,Cattle,Cattle,,,,0,0,,1,0,0,1
+d9b6c2a16132115e4c77,natural,old601,/m/076bq,Segway,640,640,UNANNOTATED,,,1,Segway,Segway,Segway,,,,0,0,,1,0,0,1
+da9f01c29df62a0882b3,natural,old601,/m/076lb9,Training bench,1024,681,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+daa6875d515ed443c8eb,natural,old601,/m/076lb9,Training bench,640,457,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+dc82a2bb0493bbcf4051,natural,old601,/m/0m53l,Rays and skates,640,427,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+dce388fe46b3c1f20d68,natural,old601,/m/0dbzx,Mule,640,426,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+dd9c29beee868fb7af1a,natural,old601,/m/04tn4x,Swim cap,640,427,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+ddedc5c862b4643bc6ee,natural,old601,/m/04rmv,Mouse,640,480,UNANNOTATED,,,1,Mouse,Mouse,Mouse,,,,0,0,,1,0,0,1
+df5c1d3aba5d1e31e655,natural,old601,/m/04vv5k,Snowplow,1024,683,UNANNOTATED,,,1,Snowplow,Snowplow,Snowplow,,,,0,0,,1,0,0,1
+df94d04c745ad1b3fac4,natural,old601,/m/0h8mhzd,Sports uniform,640,480,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+e0a9743fe0b21430a9fc,natural,old601,/m/03s_tn,Kettle,640,427,UNANNOTATED,,,1,Kettle,Kettle,Kettle,,,,0,0,,1,0,0,1
+e246290d71ec740c2b1e,natural,old601,/m/01gkx_,Swimwear,640,427,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+e25afca55b19b5d1fe02,natural,old601,/m/07jdr,Train,639,390,UNANNOTATED,,,1,Train,Train,Train,,,,0,0,,1,0,0,1
+e2cd60cfbd12927905f0,natural,old601,/m/0dbzx,Mule,1024,683,UNANNOTATED,,,1,Mule,Mule,Mule,,,,0,0,,1,0,0,1
+e31295c1c026df23386f,history,common+old,/m/01x3jk,Snowmobile,1024,683,UNANNOTATED,,,1,Snowmobile,Snowmobile,Snowmobile,,,,0,0,,1,0,0,1
+e37ab885f69f6af9d5f7,natural,old601,/m/04tn4x,Swim cap,640,480,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+e5fa9f6c93c3a8ad4e9b,natural,old601,/m/01n5jq,Poster,640,469,UNANNOTATED,,,1,Poster,Poster,Poster,,,,0,0,,1,0,0,1
+e6345cfee3c71f6ecabb,natural,old601,/m/0284d,Dairy,1024,768,UNANNOTATED,,,0,Dairy Product,Dairy Product,Dairy Product,,,,0,0,,1,0,0,1
+e6468da76ad9097ebf32,natural,old601,/m/018xm,Ball,620,400,AMBIGUOUS,,-,0,Ball,Ball,Ball (Object),,-,-,0,0,oi5fullhuman=-|oi5human=-|oi7human=-,1,0,0,1
+e6a991ea566351f9193e,history,coco,super:food,food,480,640,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+e6f029787d297c54d9f4,natural,old601,/m/076lb9,Training bench,640,427,UNANNOTATED,,,1,Training bench,Training bench,Training bench,,,,0,0,,1,0,0,1
+e718eede0a8c45e343b5,natural,old601,/m/0zvk5,Helmet,1024,682,UNANNOTATED,,,1,Helmet,Helmet,Helmet,,,,0,0,,1,0,0,1
+e798b4cda0d5db231cda,natural,old601,/m/03hl4l9,Marine invertebrates,557,640,UNANNOTATED,,,1,Marine invertebrates,Marine invertebrates,Marine invertebrates,,,,0,0,,1,0,0,1
+e811b618dc2af11fa02c,natural,old601,/m/0mw_6,Willow,640,427,UNANNOTATED,,,1,Willow,Willow,Willow,,,,0,0,,1,0,0,1
+e9899d459a025fd7b59e,natural,old601,/m/083kb,Weapon,640,400,UNANNOTATED,,,1,Weapon,Weapon,Weapon,,,,0,0,,1,0,0,1
+ea041f7a2d47953fafe2,natural,old601,/m/05w9t9,Hair spray,732,1024,UNANNOTATED,,,1,Hair spray,Hair spray,Hair spray,,,,0,0,,1,0,0,1
+ea3a91e519a6805851aa,natural,old601,/m/0ccs93,Canary,1024,781,UNANNOTATED,,,1,Canary,Canary,Canary,,,,0,0,,1,0,0,1
+eab2d22698450271cf86,natural,old601,/m/04tn4x,Swim cap,427,640,UNANNOTATED,,,1,Swim cap,Swim cap,Swim cap,,,,0,0,,1,0,0,1
+eadf53210d68b6c0bc34,history,coco,super:animal,animal,640,427,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,9,0,0,1
+eb11c86344e345aa2a20,natural,old601,/m/0h8mhzd,Sports uniform,640,427,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+eb5305f711b0b110bf1d,natural,old601,/m/07jdr,Train,1024,575,UNANNOTATED,,,1,Train,Train,Train,,,,0,0,,1,0,0,1
+ebb7edb28359bb9e534e,natural,old601,/m/03q5c7,Saucer,640,480,UNANNOTATED,,,1,Saucer,Saucer,Saucer,,,,0,0,,1,0,0,1
+ec95f2696e2f708e727e,natural,old601,/m/01krhy,Tiara,913,1024,UNANNOTATED,,,1,Tiara,Tiara,Tiara,,,,0,0,,1,0,0,1
+ecbca8d6e129018dcd71,natural,old601,/m/01gmv2,Brassiere,425,640,UNANNOTATED,,,1,Brassiere,Brassiere,Brassiere,,,,0,0,,1,0,0,1
+ed9347933c0836af64ce,natural,old601,/m/02_n6y,Goggles,768,768,UNANNOTATED,,,1,Goggles,Goggles,Goggles,,,,0,0,,1,0,0,1
+ee099b65794f3d549655,history,coco,super:sports,sports,640,480,UNANNOTATED,,,1,,,,,,,0,0,,6,0,0,1
+ee9c0ad564b6bc088f42,natural,old601,/m/05y5lj,Sports equipment,640,480,ANCESTOR_DERIVED,,,1,Sports equipment,Sports equipment,Sports equipment,,,,0,1,,1,0,0,1
+f05d24ffc6146a7c4cd7,natural,old601,/m/0h8mhzd,Sports uniform,428,639,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+f1334dee1e4d51384b96,natural,old601,/m/02wmf,Flying disc,1024,768,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+f4a22ff44bed9a346553,natural,old601,/m/050gv4,Plate,640,433,UNANNOTATED,,,1,Plate,Plate,Plate,,,,0,0,,1,0,0,1
+f58094b6de7c2d84b7f1,natural,old601,/m/0h8mhzd,Sports uniform,478,640,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+f6f22ecdece35c45b61d,history,coco,super:animal,animal,600,400,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+f7367044c17daabc5c62,natural,old601,/m/0284d,Dairy,1024,687,UNANNOTATED,,,0,Dairy Product,Dairy Product,Dairy Product,,,,0,0,,1,0,0,1
+f7e5c5accec1901e07a2,natural,old601,/m/04zwwv,Ring binder,521,640,UNANNOTATED,,,1,Ring binder,Ring binder,Ring binder,,,,0,0,,1,0,0,1
+f856806271cd1f0d4a9c,natural,old601,/m/01rzcn,Watercraft,1024,677,UNANNOTATED,,,1,Watercraft,Watercraft,Watercraft,,,,0,0,,1,0,0,1
+f856811aae2ebdccc306,natural,old601,/m/03dnzn,Bathtub,640,640,UNANNOTATED,,,1,Bathtub,Bathtub,Bathtub,,,,0,0,,1,0,0,1
+f934b9e8a6b46620a064,natural,old601,/m/0m53l,Rays and skates,732,1024,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+f983e4e7cf2ab277eba8,natural,old601,/m/01xq0k1,Cattle,654,1024,CROSS_VERSION_DIRECT,,+,1,Cattle,Cattle,Cattle,,+,+,0,0,oi5box=depiction|oi5fullhuman=+|oi5human=+|oi7human=+|oi7point=point_no,1,0,0,1
+f9a3dae6e50fa5e78f4a,natural,old601,/m/01gkx_,Swimwear,640,480,UNANNOTATED,,,1,Swimwear,Swimwear,Swimwear,,,,0,0,,1,0,0,1
+fa5a478ffeb2df5fe46e,natural,old601,/m/080n7g,Paper cutter,640,426,UNANNOTATED,,,1,Paper cutter,Paper cutter,Paper cutter,,,,0,0,,1,0,0,1
+fb8b369400e2afda040b,natural,old601,/m/0h8mhzd,Sports uniform,640,413,UNANNOTATED,,,1,Sports uniform,Sports uniform,Sports uniform,,,,0,0,,1,0,0,1
+fbc7cb5fe3a15ab4858c,natural,old601,/m/04zwwv,Ring binder,640,472,UNANNOTATED,,,1,Ring binder,Ring binder,Ring binder,,,,0,0,,1,0,0,1
+fc160243fe0aa781524e,natural,old601,/m/0m53l,Rays and skates,640,480,UNANNOTATED,,,1,Rays and skates,Rays and skates,Rays and skates,,,,0,0,,1,0,0,1
+fc4beeaf9f58b6df60af,natural,old601,/m/02wmf,Flying disc,640,640,UNANNOTATED,,,1,Flying disc,Flying disc,Flying disc,,,,0,0,,1,0,0,1
+fce6bbf4ee04b27c0ea6,natural,old601,/m/02rgn06,Volleyball,427,640,UNANNOTATED,,,0,Volleyball (Ball),Volleyball (Ball),Volleyball (Ball),,,,0,0,,1,0,0,1
+fd818a6ca4b07bc3e397,history,coco,super:animal,animal,480,640,ANCESTOR_DERIVED,,,1,,,,,,,0,1,,6,0,0,1
+fe0edb145608573ab73c,history,common,/m/02p3w7d,Roller skates,1024,683,UNANNOTATED,,,1,Roller skates,Roller skates,Roller skates,,,,0,0,,1,0,0,1
+ffb992c3b4f5191c5b97,natural,old601,/m/01_bhs,Fast food,640,425,UNANNOTATED,,,1,Fast food,Fast food,Fast food,,,,0,0,,1,0,0,1

@@ -1,0 +1,51 @@
+mid,english,chinese,suggested,v5,v6,v7,parents,children,example,nonexample,review,meaning
+/m/011q46kg,Container,容器,容器,Container,Container,Container,Tool,Barrel | Beaker | Bottle | Flowerpot | Jug | Picnic basket | Tin can | Waste container,盛物的篮或罐,仅桌面,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01226z,Football,足球类用球（球种不明时不确定）,Football 类运动用球（具体球种须复核）,Football,Football,Football,Ball,,可见球缝和轮廓的比赛用球,仅头盔,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/018xm,Ball,球类物体,体育用球状物,Ball,Ball,Ball (Object),Sports equipment,Cricket ball | Football | Rugby ball | Tennis ball | Volleyball,体育用球,球形灯,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01_bhs,Fast food,快餐,快餐,Fast food,Fast food,Fast food,Food,French fries | Hot dog,汉堡与炸薯条,单独餐具,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01cmb2,Miniskirt,迷你裙,迷你裙,Miniskirt,Miniskirt,Miniskirt,Skirt,,明显短于膝的裙装,仅见腰带,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01d380,Drill,钻孔工具,钻孔工具,Drill (Tool),Drill (Tool),Drill (Tool),Tool,,有钻头或夹头的钻机,螺丝刀,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01g3x7,Bow and arrow,弓和箭,弓和箭,Bow and arrow,Bow and arrow,Bow and arrow,Sports equipment | Weapon,,可识别弓身及箭,单一箭头标志,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01gkx_,Swimwear,泳装,泳装,Swimwear,Swimwear,Swimwear,Clothing,,泳衣或泳裤,仅泳帽,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01krhy,Tiara,宝冠式头饰,宝冠式头饰,Tiara,Tiara,Tiara,Clothing | Fashion accessory,,半冠状华丽头饰,普通发箍,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01lcw4,Limousine,礼宾豪华轿车,礼宾豪华轿车,Limousine,Limousine,Limousine,Car,,有明确礼宾车特征的轿车,普通轿车,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01lrl,Carnivore,食肉目动物,食肉目哺乳动物,Carnivore,Carnivore,Carnivore,Mammal,Bear | Cat | Cheetah | Dog | Fox | Jaguar | Leopard | Lion | Lynx | Otter | Raccoon | Red panda | Tiger,猫科或犬科动物,因捕食而入镜的鹰,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01n5jq,Poster,海报,海报,Poster,Poster,Poster,Office supplies,,张贴的宣传画,无内容的墙,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01xq0k1,Cattle,牛类,牛类,Cattle,Cattle,Cattle,Mammal,,可辨家牛,马,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/01xyhv,Suit,西装套装,西装套装,Suit,Suit,Suit,Clothing,,配套西服,普通外套,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/025dyy,Box,箱盒,箱盒,Box,Box,Box,Office supplies,,有箱体的盒子,平纸片,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0268lbt,Hiking equipment,徒步装备,徒步装备,Hiking equipment,Hiking equipment,Hiking equipment,Sports equipment,,登山杖或徒步背具,普通通勤用品,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0284d,Dairy,乳制品,乳制品,Dairy Product,Dairy Product,Dairy Product,Food,Cheese | Milk,奶酪或牛奶,空杯,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/02dl1y,Hat,帽子,帽子,Hat,Hat,Hat,Clothing | Fashion accessory,Cowboy hat | Fedora | Sombrero | Sun hat,有明确帽体的帽饰,仅头发,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/02_n6y,Goggles,护目镜,护目镜,Goggles,Goggles,Goggles,Fashion accessory | Personal care,,包覆眼周的护目镜,普通近视镜,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/02rgn06,Volleyball,排球,排球实物,Volleyball (Ball),Volleyball (Ball),Volleyball (Ball),Ball,,有排球拼片纹的球,仅球网,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/02x8cch,Salt and pepper shakers,盐和胡椒调味瓶,盐和胡椒调味瓶,Salt and pepper shakers,Salt and pepper shakers,Salt and pepper shakers,Tableware,,餐桌小孔调味瓶,饮料瓶,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0319l,Horn,号角类乐器，不包括动物的角,圆号候选（旧版 Horn 范围待核）,French horn,French horn,French horn,Musical instrument,,盘绕管体的圆号,动物角,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/03hl4l9,Marine invertebrates,海洋无脊椎动物,海洋无脊椎动物,Marine invertebrates,Marine invertebrates,Marine invertebrates,Invertebrate,Crab | Isopod | Jellyfish | Lobster | Shrimp | Squid | Starfish,水母或海星,鱼,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/03q5c7,Saucer,茶碟,茶碟,Saucer,Saucer,Saucer,Tableware,,托茶杯的小碟,单独杯子,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0449p,Jaguar,美洲豹,美洲豹（动物）,Jaguar (Animal),Jaguar (Animal),Jaguar (Animal),Carnivore,,可辨美洲豹玫瑰斑,汽车标志,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0463sg,Fashion accessory,时尚配饰,时尚配饰,Fashion accessory,Fashion accessory,Fashion accessory,Clothing,Belt | Crown | Earrings | Glasses | Glove | Goggles | Handbag | Hat | Necklace | Scarf | Sock | Sunglasses | Tiara | Tie | Umbrella | Watch,领带或帽饰,普通长裤,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/04rmv,Mouse,鼠类动物，不包括电脑鼠标,鼠（哺乳动物）,Mouse,Mouse,Mouse,Mammal,,可辨小鼠,电脑鼠标,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/054fyh,Pitcher,带把水罐,有柄倒水罐,Pitcher (Container),Pitcher (Container),Pitcher (Container),Tableware,,有口和柄的倒水罐,棒球投手,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/054xkw,Lifejacket,救生衣,救生衣（旧版，勿直接扩为所有个人浮具）,Personal flotation device,Personal flotation device,Personal flotation device,Sports equipment,,穿着式救生衣,普通背心,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/05w9t9,Hair spray,发胶喷雾,发胶喷雾,Hair spray,Hair spray,Hair spray,Cosmetics,,能辨用途的定型喷雾,无标记喷罐,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/05y5lj,Sports equipment,体育器材,体育器材,Sports equipment,Sports equipment,Sports equipment,,Balance beam | Ball | Baseball bat | Baseball glove | Bicycle | Billiard table | Bow and arrow | Bowling equipment | Dumbbell | Flying disc | Golf ball | Helmet | Hiking equipment | Horizontal bar | Indoor rower | Lifejacket | Paddle | Parachute | Punching bag | Racket | Roller skates | Scoreboard | Skateboard | Ski | Snowboard | Stationary bicycle | Surfboard | Training bench | Treadmill,球拍或运动用球,只见赛场,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/063rgb,Mixer,厨房搅拌器,厨房搅拌器,Mixer,Mixer,Mixer,Home appliance | Kitchen appliance,,厨房电动搅拌装置,调音台,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/06nwz,Seafood,海鲜,海鲜,Seafood,Seafood,Seafood,Food,Shellfish | Squid,作为食物的鱼虾,仅水中活鱼,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/076bq,Segway,双轮平衡车,双轮平衡车,Segway,Segway,Segway,Land vehicle,,并排双轮自平衡代步器,滑板,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/083kb,Weapon,武器,武器,Weapon,Weapon,Weapon,,Axe | Bomb | Bow and arrow | Cannon | Dagger | Handgun | Knife | Missile | Rifle | Shotgun | Sword | Tank,可辨枪械或弓箭,锤子,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/08hvt4,Jug,带柄壶罐,带柄壶罐,Jug,Jug,Jug,Container | Tableware,,有把手可倒液体的壶罐,无柄碗,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0ccs93,Canary,金丝雀,金丝雀,Canary,Canary,Canary,Bird,,能辨种类的金丝雀,仅见黄色小鸟,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0cgh4,Building,建筑物,建筑物,Building,Building,Building,,Castle | Convenience store | House | Lighthouse | Office building | Skyscraper | Tower | Tree house,房屋或商店建筑,仅见路面,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0cnyhnx,Bull,公牛,公牛,Bull,Bull,Bull,Mammal,,可确认雄性的牛,仅见牛群,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0_cp5,Oyster,牡蛎,牡蛎,Oyster,Oyster,Oyster,Invertebrate | Shellfish,,牡蛎不规则贝壳与肉,扇贝,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0crjs,Convenience store,便利店,便利店,Convenience store,Convenience store,Convenience store,Building,,可辨便利商店门面,普通民宅,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0cyhj_,Orange,橙子,橙子果实,Orange,Orange,Orange (fruit),Fruit,,橙子果实,橙色衣服,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0dbzx,Mule,骡子,骡子,Mule,Mule,Mule,Mammal,,能辨马驴杂交的骡,仅靠长耳,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0dv77,Squash,南瓜或西葫芦类,食用瓜类（含南瓜及西葫芦，具体种类待核）,Squash (Plant),Squash (Plant),Squash (Plant),Vegetable,Pumpkin | Zucchini,可辨食用南瓜或西葫芦,壁球用具,核对版本边界,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0fbdv,Shellfish,贝类或甲壳类水产,贝类或甲壳类水产,Shellfish,Shellfish,Shellfish,Animal | Seafood,Crab | Lobster | Oyster | Shrimp,虾蟹或牡蛎,有鳍鱼类,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0h8mhzd,Sports uniform,运动队服,运动队服,Sports uniform,Sports uniform,Sports uniform,Clothing,,竞赛队服,普通休闲衣,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0hf58v5,Luggage and bags,箱包,行李和箱包,Luggage and bags,Luggage and bags,Luggage and bags,Clothing,Backpack | Briefcase | Handbag | Suitcase,旅行箱或背包,只有衣物,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0mw_6,Willow,柳树,柳树,Willow,Willow,Willow,Tree,,可辨柳叶和枝条的柳树,仅一棵树,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0nl46,Crown,王冠,王冠,Crown,Crown,Crown,Fashion accessory,,环形冠冕头饰,牙冠,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。
+/m/0zvk5,Helmet,头盔,头盔,Helmet,Helmet,Helmet,Clothing | Sports equipment,Bicycle helmet | Football helmet,防护头盔,一般布帽,核对范围或可辨性,只有上位特征不足以确认本类。下位例须自身可见。定义有歧义时保留未决。

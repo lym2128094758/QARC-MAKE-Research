@@ -1,0 +1,3 @@
+OI validation records Counter({'oi7point': 10024, 'oi7human': 3219, 'oi5fullhuman': 3126, 'oi4human': 2781, 'oi5box': 2756, 'oi4box': 1707, 'oi5human': 1358, 'oi4base': 1002, 'oi6vrd': 311, 'oi5mask': 134})
+LVIS linked 13 of 13
+{'history': Counter({'UNANNOTATED': 18, 'ANCESTOR_DERIVED': 12}), 'natural': Counter({'UNANNOTATED': 315, 'CROSS_VERSION_DIRECT': 21, 'UNRESOLVED': 4, 'ANCESTOR_DERIVED': 2, 'AMBIGUOUS': 1})} [] 14.48399999999674

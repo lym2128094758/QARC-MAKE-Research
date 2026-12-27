@@ -1,0 +1,39 @@
+{
+ "counts": {
+  "image_id": {
+   "history": 20,
+   "natural": 193,
+   "overlap": 0
+  },
+  "sha256": {
+   "history": 20,
+   "natural": 193,
+   "overlap": 0
+  },
+  "pixel": {
+   "history": 20,
+   "natural": 193,
+   "overlap": 0
+  },
+  "mid": {
+   "history": 20,
+   "natural": 138,
+   "overlap": 5
+  },
+  "name": {
+   "history": 20,
+   "natural": 138,
+   "overlap": 5
+  }
+ },
+ "history_slots": 33,
+ "unique": 373,
+ "main": 341,
+ "axis_counts": {
+  "coco": 20,
+  "common": 6,
+  "common+old": 3,
+  "old": 1,
+  "old601": 343
+ }
+}

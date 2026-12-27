@@ -1,0 +1,2 @@
+tasks 373 {'image_id': {'history': 20, 'natural': 193, 'overlap': 0}, 'sha256': {'history': 20, 'natural': 193, 'overlap': 0}, 'pixel': {'history': 20, 'natural': 193, 'overlap': 0}, 'mid': {'history': 20, 'natural': 138, 'overlap': 5}, 'name': {'history': 20, 'natural': 138, 'overlap': 5}}
+images 213 Counter({'auxiliary': 140, 'original': 72, 'content_review': 1})

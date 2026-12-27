@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-059\recovery.py", line 116, in <module>
+    if __name__=='__main__':go()
+                            ^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-059\recovery.py", line 22, in go
+    assert URL['oi5fullhuman'] in src['v6page'].read_text(encoding='utf8')
+           ~~~^^^^^^^^^^^^^^^^
+KeyError: 'oi5fullhuman'
