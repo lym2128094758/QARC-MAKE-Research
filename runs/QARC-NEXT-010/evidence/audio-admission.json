@@ -1,0 +1,2377 @@
+{
+  "ready": true,
+  "missing_receipts": 0,
+  "proof": "independent source collection, unknown model-training media overlap",
+  "graph": {
+    "nodes": 36,
+    "edges": 27,
+    "roots": 9,
+    "cyclic": false,
+    "multiparent": 0,
+    "max_indegree": 1,
+    "max_depth": 3,
+    "max_outdegree": 4
+  },
+  "semantic_audit": [
+    {
+      "parent": "/m/012f08",
+      "child": "/m/01bjv",
+      "reason": "Road vehicle subtype: bus",
+      "official_definition_sha256": {
+        "parent": "59add8e279056869a26034dbbe0afc4b049a8f9621295c0499d6d4a250f57c92",
+        "child": "952555e56567534e02b1bdf278cd8ec6b0b6f3319fe44d93f5e5c88a5eb866f8"
+      }
+    },
+    {
+      "parent": "/m/012f08",
+      "child": "/m/04_sv",
+      "reason": "Road vehicle subtype: motorcycle",
+      "official_definition_sha256": {
+        "parent": "59add8e279056869a26034dbbe0afc4b049a8f9621295c0499d6d4a250f57c92",
+        "child": "8ea83218a3ae156644dd818fc51545e69ba200788a4f52dd8a5e6ebdac738c80"
+      }
+    },
+    {
+      "parent": "/m/012f08",
+      "child": "/m/07r04",
+      "reason": "Road vehicle subtype: truck",
+      "official_definition_sha256": {
+        "parent": "59add8e279056869a26034dbbe0afc4b049a8f9621295c0499d6d4a250f57c92",
+        "child": "971d7425c9e8b75314f1a94e7554a2c6f63c09f03680293baa4104d2d7cd485b"
+      }
+    },
+    {
+      "parent": "/m/012f08",
+      "child": "/m/0k4j",
+      "reason": "Road vehicle subtype: car",
+      "official_definition_sha256": {
+        "parent": "59add8e279056869a26034dbbe0afc4b049a8f9621295c0499d6d4a250f57c92",
+        "child": "a4b40f0e20950117ee870478b993aa746c40d72abe63d9d81898f3f43faec24a"
+      }
+    },
+    {
+      "parent": "/m/015p6",
+      "child": "/m/020bb7",
+      "reason": "The child explicitly denotes an avian vocalization; use publisher bird-source semantics.",
+      "official_definition_sha256": {
+        "parent": "312313986f16048c6b815859b14c0742a4373f38d223144ec002461f1e864b36",
+        "child": "5f06d9274c7e808dbeae5da3b4902f5e5a5ebd3ee106e231c69927d0a021945e"
+      }
+    },
+    {
+      "parent": "/m/015p6",
+      "child": "/m/04s8yn",
+      "reason": "Crow is a bird",
+      "official_definition_sha256": {
+        "parent": "312313986f16048c6b815859b14c0742a4373f38d223144ec002461f1e864b36",
+        "child": "b3ee74b943ed50f657118bd427465496014353c5d00b44fe2526eb8715543f36"
+      }
+    },
+    {
+      "parent": "/m/025rv6n",
+      "child": "/m/09b5t",
+      "reason": "Chicken is a fowl",
+      "official_definition_sha256": {
+        "parent": "62e6f3de8c2fc73a20a1afa56dd6c3a9275933aaacc8935a23bf9c12bb371dfa",
+        "child": "e1dad09169f86cd6242b1576a94425f5655e84165fff3103f76861259be132bd"
+      }
+    },
+    {
+      "parent": "/m/02dgv",
+      "child": "/m/02y_763",
+      "reason": "Sliding door is a door",
+      "official_definition_sha256": {
+        "parent": "66827d128477d8ea9fd75707cc531cae940b7954b0d64a8f661bebdf8cf5d6ac",
+        "child": "b7c41f7c9dd19541f880b284f1449f1af9053561eb88f3e8098acdddd7f2a4fb"
+      }
+    },
+    {
+      "parent": "/m/02mk9",
+      "child": "/t/dd00130",
+      "reason": "Explicit engine source in starting label",
+      "official_definition_sha256": {
+        "parent": "84b48c1477ea38385a00814ab44ea3e5515cb884f70fb68f4e969636c9fc50f0",
+        "child": "0c0142efb85fc9aabb49869de70dd1663b8f57e6a70cde16bc1e3ad3e178b159"
+      }
+    },
+    {
+      "parent": "/m/03vt0",
+      "child": "/m/09xqv",
+      "reason": "Cricket is an insect",
+      "official_definition_sha256": {
+        "parent": "316cd5cac68ab66a1692779c29e6ae8d0712ac8f7acd0014c60b0aa15e964d6c",
+        "child": "aaeaee13caacf4d413f0576658ec8808bd27b8eb59ef99b9f6d1783911233d58"
+      }
+    },
+    {
+      "parent": "/m/068hy",
+      "child": "/m/01yrx",
+      "reason": "Domestic cat as described by ontology",
+      "official_definition_sha256": {
+        "parent": "c6ebf3c310f6804b320f5e5a64ab0a630d6c6af75e29a22ef430bd80b23af96d",
+        "child": "9026b9dbb9fa17bfe414977f286e6f466bf8ff6df030a8c0e78ba0faef04793e"
+      }
+    },
+    {
+      "parent": "/m/068hy",
+      "child": "/m/0bt9lr",
+      "reason": "Domestic dog as described by ontology",
+      "official_definition_sha256": {
+        "parent": "c6ebf3c310f6804b320f5e5a64ab0a630d6c6af75e29a22ef430bd80b23af96d",
+        "child": "0caf29be3a3529af1f2749cc90b17c98561b6fdfd94bdebb77b88d271c33d549"
+      }
+    },
+    {
+      "parent": "/m/06d_3",
+      "child": "/m/0195fx",
+      "reason": "Subway system vehicles run on rails",
+      "official_definition_sha256": {
+        "parent": "dc482ebfc00cde6df429825988ba942fe6a8062011f006fa6b9cb3ec08774ece",
+        "child": "d070860a70a8455a2b52d3f7db9b58c313073be649aa359dfd1ed19291b71d8b"
+      }
+    },
+    {
+      "parent": "/m/06d_3",
+      "child": "/m/07jdr",
+      "reason": "Train is a rail vehicle",
+      "official_definition_sha256": {
+        "parent": "dc482ebfc00cde6df429825988ba942fe6a8062011f006fa6b9cb3ec08774ece",
+        "child": "0713cab8f4e40d7be3b4c7dbdc51d32d0cce87d86832f69ca30a3c4c21299c9c"
+      }
+    },
+    {
+      "parent": "/m/06mb1",
+      "child": "/m/07r10fb",
+      "reason": "The child description restricts the sound to a drop of rain.",
+      "official_definition_sha256": {
+        "parent": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08",
+        "child": "60ff1d903922de3a044c2994b2fa31ae58bbb9892497f06208bf060dd2273bbf"
+      }
+    },
+    {
+      "parent": "/m/07k1x",
+      "child": "/m/03l9g",
+      "reason": "Hammer is a tool",
+      "official_definition_sha256": {
+        "parent": "fd91cdb67fb2a4f2b8bd17e7f7edab4f1b9d6f710ce8f69b21dfde0bc8784b37",
+        "child": "2d580d4b426c8babd0b0e7c4cfff6e058f5ad0dfc998d28a31d68101a24897f2"
+      }
+    },
+    {
+      "parent": "/m/07k1x",
+      "child": "/m/0_ksk",
+      "reason": "Powered tool is a tool",
+      "official_definition_sha256": {
+        "parent": "fd91cdb67fb2a4f2b8bd17e7f7edab4f1b9d6f710ce8f69b21dfde0bc8784b37",
+        "child": "0f448d31d78d9f50c41732f6f472efbedfc8c7e8eb37ef1c4646a5c96510358f"
+      }
+    },
+    {
+      "parent": "/m/07yv9",
+      "child": "/m/012f08",
+      "reason": "Road vehicle subtype of vehicle",
+      "official_definition_sha256": {
+        "parent": "87b468c434af1880811347d5ff0d120fae491aba781514b60abdf0e2ef43f7ec",
+        "child": "59add8e279056869a26034dbbe0afc4b049a8f9621295c0499d6d4a250f57c92"
+      }
+    },
+    {
+      "parent": "/m/07yv9",
+      "child": "/m/019jd",
+      "reason": "Water vehicle subtype of vehicle",
+      "official_definition_sha256": {
+        "parent": "87b468c434af1880811347d5ff0d120fae491aba781514b60abdf0e2ef43f7ec",
+        "child": "153c6f93c2a6850e7b94e2771a00000a4f9c007a3e36162155782fd3287597c7"
+      }
+    },
+    {
+      "parent": "/m/07yv9",
+      "child": "/m/06d_3",
+      "reason": "Rail vehicle subtype of vehicle",
+      "official_definition_sha256": {
+        "parent": "87b468c434af1880811347d5ff0d120fae491aba781514b60abdf0e2ef43f7ec",
+        "child": "dc482ebfc00cde6df429825988ba942fe6a8062011f006fa6b9cb3ec08774ece"
+      }
+    },
+    {
+      "parent": "/m/07yv9",
+      "child": "/m/0k5j",
+      "reason": "Aircraft subtype of vehicle",
+      "official_definition_sha256": {
+        "parent": "87b468c434af1880811347d5ff0d120fae491aba781514b60abdf0e2ef43f7ec",
+        "child": "d242c86538823be8399110123d41d71bd7ecfc7f2ab5cc8d3d9dded753de82e0"
+      }
+    },
+    {
+      "parent": "/m/0838f",
+      "child": "/m/06mb1",
+      "reason": "The parent is moving liquid water; the rain description specifies liquid droplets.",
+      "official_definition_sha256": {
+        "parent": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+        "child": "1645acaba323ba6bc3c1866b1d54dd9adf182708e2282675a45564faa4916d08"
+      }
+    },
+    {
+      "parent": "/m/0838f",
+      "child": "/m/07swgks",
+      "reason": "Use the publisher water-flow definition of gurgling, within environmental scope.",
+      "official_definition_sha256": {
+        "parent": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+        "child": "5e05a705753194e5b9af56d2217769943aa1defbeec901dea6f5279d9ba2b96c"
+      }
+    },
+    {
+      "parent": "/m/0838f",
+      "child": "/m/0j6m2",
+      "reason": "The publisher restricts the stream sound to liquid water flowing.",
+      "official_definition_sha256": {
+        "parent": "c64d7d19c72be67b2a480d12ce10f85266c9a1fcc553f822d11dc5eea8c4fa61",
+        "child": "32721672e2545a55e938857989b1b52ea5612b88839652791503ce862a9d4873"
+      }
+    },
+    {
+      "parent": "/m/0_ksk",
+      "child": "/m/01d380",
+      "reason": "Publisher definition specifies drill as powered tool",
+      "official_definition_sha256": {
+        "parent": "0f448d31d78d9f50c41732f6f472efbedfc8c7e8eb37ef1c4646a5c96510358f",
+        "child": "822c504d66e724947b65434055b151abefc3a133220cbf3632bdc30e62898a39"
+      }
+    },
+    {
+      "parent": "/m/0k4j",
+      "child": "/t/dd00134",
+      "reason": "Explicit car source",
+      "official_definition_sha256": {
+        "parent": "a4b40f0e20950117ee870478b993aa746c40d72abe63d9d81898f3f43faec24a",
+        "child": "480e654fb1c60260dae0faa7e2a3df198aa367e6b1f560e3fd015ffa5c8f2b2d"
+      }
+    },
+    {
+      "parent": "/m/0k5j",
+      "child": "/m/0cmf2",
+      "reason": "Fixed-wing aircraft subtype of aircraft",
+      "official_definition_sha256": {
+        "parent": "d242c86538823be8399110123d41d71bd7ecfc7f2ab5cc8d3d9dded753de82e0",
+        "child": "7325e7745bfd5103e959aa7f7b8567e7fac895ad336be471a785baecfb2ffbcf"
+      }
+    }
+  ],
+  "compared_prior_files": 484,
+  "compared_candidate_files": 350,
+  "audio_fingerprint_count": 17094,
+  "waveform_alignment_checks": 19490,
+  "duplicate_link_counts": {
+    "uploader": 166,
+    "identical_wav": 66,
+    "identical_PCM": 66,
+    "normalized_PCM": 66,
+    "title": 53
+  },
+  "links": [
+    {
+      "a": "179855",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "179860",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "182911",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "182921",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "199492",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199653",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "261847",
+      "b": "261846",
+      "reason": "uploader"
+    },
+    {
+      "a": "340299",
+      "b": "340298",
+      "reason": "uploader"
+    },
+    {
+      "a": "340635",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340640",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340699",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "369834",
+      "b": "218291",
+      "reason": "uploader"
+    },
+    {
+      "a": "386251",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386257",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386355",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386359",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "404087",
+      "b": "404072",
+      "reason": "uploader"
+    },
+    {
+      "a": "406076",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "406270",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "409727",
+      "b": "409643",
+      "reason": "uploader"
+    },
+    {
+      "a": "10422",
+      "b": "10419",
+      "reason": "uploader"
+    },
+    {
+      "a": "112339",
+      "b": "112339",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "112339",
+      "b": "112339",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "112339",
+      "b": "112339",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "112339",
+      "b": "112339",
+      "reason": "uploader"
+    },
+    {
+      "a": "125349",
+      "b": "125349",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "125349",
+      "b": "125349",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "125349",
+      "b": "125349",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "125349",
+      "b": "125349",
+      "reason": "uploader"
+    },
+    {
+      "a": "125349",
+      "b": "125349",
+      "reason": "title"
+    },
+    {
+      "a": "129678",
+      "b": "129678",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "129678",
+      "b": "129678",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "129678",
+      "b": "129678",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "129678",
+      "b": "129678",
+      "reason": "uploader"
+    },
+    {
+      "a": "132861",
+      "b": "132861",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "132861",
+      "b": "132861",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "132861",
+      "b": "132861",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "132861",
+      "b": "132861",
+      "reason": "uploader"
+    },
+    {
+      "a": "132861",
+      "b": "132861",
+      "reason": "title"
+    },
+    {
+      "a": "135584",
+      "b": "201838",
+      "reason": "uploader"
+    },
+    {
+      "a": "151776",
+      "b": "151776",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "151776",
+      "b": "151776",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "151776",
+      "b": "151776",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "151776",
+      "b": "151776",
+      "reason": "uploader"
+    },
+    {
+      "a": "154696",
+      "b": "154725",
+      "reason": "uploader"
+    },
+    {
+      "a": "154725",
+      "b": "154725",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "154725",
+      "b": "154725",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "154725",
+      "b": "154725",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "154725",
+      "b": "154725",
+      "reason": "uploader"
+    },
+    {
+      "a": "170501",
+      "b": "218291",
+      "reason": "uploader"
+    },
+    {
+      "a": "174796",
+      "b": "174796",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "174796",
+      "b": "174796",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "174796",
+      "b": "174796",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "174796",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "174796",
+      "b": "174796",
+      "reason": "title"
+    },
+    {
+      "a": "179855",
+      "b": "179855",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "179855",
+      "b": "179855",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "179855",
+      "b": "179855",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "179855",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "179860",
+      "b": "179860",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "179860",
+      "b": "179860",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "179860",
+      "b": "179860",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "179860",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "179860",
+      "b": "179860",
+      "reason": "title"
+    },
+    {
+      "a": "182911",
+      "b": "182911",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "182911",
+      "b": "182911",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "182911",
+      "b": "182911",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "182911",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "182911",
+      "b": "182911",
+      "reason": "title"
+    },
+    {
+      "a": "182921",
+      "b": "182921",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "182921",
+      "b": "182921",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "182921",
+      "b": "182921",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "182921",
+      "b": "174796",
+      "reason": "uploader"
+    },
+    {
+      "a": "182921",
+      "b": "182921",
+      "reason": "title"
+    },
+    {
+      "a": "184802",
+      "b": "184802",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "184802",
+      "b": "184802",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "184802",
+      "b": "184802",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "184802",
+      "b": "184802",
+      "reason": "uploader"
+    },
+    {
+      "a": "191234",
+      "b": "191234",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "191234",
+      "b": "191234",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "191234",
+      "b": "191234",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "191234",
+      "b": "191234",
+      "reason": "uploader"
+    },
+    {
+      "a": "191234",
+      "b": "191234",
+      "reason": "title"
+    },
+    {
+      "a": "194240",
+      "b": "194240",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "194240",
+      "b": "194240",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "194240",
+      "b": "194240",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "194240",
+      "b": "194240",
+      "reason": "uploader"
+    },
+    {
+      "a": "194240",
+      "b": "194240",
+      "reason": "title"
+    },
+    {
+      "a": "199345",
+      "b": "199345",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "199345",
+      "b": "199345",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "199345",
+      "b": "199345",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "199345",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199345",
+      "b": "199345",
+      "reason": "title"
+    },
+    {
+      "a": "199450",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199486",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199492",
+      "b": "199492",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "199492",
+      "b": "199492",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "199492",
+      "b": "199492",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "199492",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199492",
+      "b": "199492",
+      "reason": "title"
+    },
+    {
+      "a": "199653",
+      "b": "199653",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "199653",
+      "b": "199653",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "199653",
+      "b": "199653",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "199653",
+      "b": "199345",
+      "reason": "uploader"
+    },
+    {
+      "a": "199653",
+      "b": "199653",
+      "reason": "title"
+    },
+    {
+      "a": "201838",
+      "b": "201838",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "201838",
+      "b": "201838",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "201838",
+      "b": "201838",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "201838",
+      "b": "201838",
+      "reason": "uploader"
+    },
+    {
+      "a": "202149",
+      "b": "202149",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "202149",
+      "b": "202149",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "202149",
+      "b": "202149",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "202149",
+      "b": "202149",
+      "reason": "uploader"
+    },
+    {
+      "a": "203232",
+      "b": "203232",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "203232",
+      "b": "203232",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "203232",
+      "b": "203232",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "203232",
+      "b": "203232",
+      "reason": "uploader"
+    },
+    {
+      "a": "203232",
+      "b": "203232",
+      "reason": "title"
+    },
+    {
+      "a": "218291",
+      "b": "218291",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "218291",
+      "b": "218291",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "218291",
+      "b": "218291",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "218291",
+      "b": "218291",
+      "reason": "uploader"
+    },
+    {
+      "a": "218291",
+      "b": "218291",
+      "reason": "title"
+    },
+    {
+      "a": "218298",
+      "b": "218291",
+      "reason": "uploader"
+    },
+    {
+      "a": "219102",
+      "b": "219102",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "219102",
+      "b": "219102",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "219102",
+      "b": "219102",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "219102",
+      "b": "219102",
+      "reason": "uploader"
+    },
+    {
+      "a": "219102",
+      "b": "219102",
+      "reason": "title"
+    },
+    {
+      "a": "219366",
+      "b": "219366",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "219366",
+      "b": "219366",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "219366",
+      "b": "219366",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "219366",
+      "b": "219366",
+      "reason": "uploader"
+    },
+    {
+      "a": "219366",
+      "b": "219366",
+      "reason": "title"
+    },
+    {
+      "a": "232537",
+      "b": "232537",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "232537",
+      "b": "232537",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "232537",
+      "b": "232537",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "232537",
+      "b": "232537",
+      "reason": "uploader"
+    },
+    {
+      "a": "232537",
+      "b": "232537",
+      "reason": "title"
+    },
+    {
+      "a": "238393",
+      "b": "238393",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "238393",
+      "b": "238393",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "238393",
+      "b": "238393",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "238393",
+      "b": "238393",
+      "reason": "uploader"
+    },
+    {
+      "a": "243554",
+      "b": "243554",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "243554",
+      "b": "243554",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "243554",
+      "b": "243554",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "243554",
+      "b": "243554",
+      "reason": "uploader"
+    },
+    {
+      "a": "261846",
+      "b": "261846",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "261846",
+      "b": "261846",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "261846",
+      "b": "261846",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "261846",
+      "b": "261846",
+      "reason": "uploader"
+    },
+    {
+      "a": "261846",
+      "b": "261846",
+      "reason": "title"
+    },
+    {
+      "a": "261847",
+      "b": "261847",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "261847",
+      "b": "261847",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "261847",
+      "b": "261847",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "261847",
+      "b": "261846",
+      "reason": "uploader"
+    },
+    {
+      "a": "261847",
+      "b": "261847",
+      "reason": "title"
+    },
+    {
+      "a": "268869",
+      "b": "268869",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "268869",
+      "b": "268869",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "268869",
+      "b": "268869",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "268869",
+      "b": "268869",
+      "reason": "uploader"
+    },
+    {
+      "a": "268869",
+      "b": "268869",
+      "reason": "title"
+    },
+    {
+      "a": "276001",
+      "b": "276001",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "276001",
+      "b": "276001",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "276001",
+      "b": "276001",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "276001",
+      "b": "276001",
+      "reason": "uploader"
+    },
+    {
+      "a": "276001",
+      "b": "276001",
+      "reason": "title"
+    },
+    {
+      "a": "335502",
+      "b": "335502",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "335502",
+      "b": "335502",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "335502",
+      "b": "335502",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "335502",
+      "b": "335502",
+      "reason": "uploader"
+    },
+    {
+      "a": "335954",
+      "b": "335502",
+      "reason": "uploader"
+    },
+    {
+      "a": "337084",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "340298",
+      "b": "340298",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340298",
+      "b": "340298",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340298",
+      "b": "340298",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340298",
+      "b": "340298",
+      "reason": "uploader"
+    },
+    {
+      "a": "340299",
+      "b": "340299",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340299",
+      "b": "340299",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340299",
+      "b": "340299",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340299",
+      "b": "340298",
+      "reason": "uploader"
+    },
+    {
+      "a": "340628",
+      "b": "340628",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340628",
+      "b": "340628",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340628",
+      "b": "340628",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340628",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340633",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340635",
+      "b": "340635",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340635",
+      "b": "340635",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340635",
+      "b": "340635",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340635",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340640",
+      "b": "340640",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340640",
+      "b": "340640",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340640",
+      "b": "340640",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340640",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "340699",
+      "b": "340699",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "340699",
+      "b": "340699",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "340699",
+      "b": "340699",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "340699",
+      "b": "340628",
+      "reason": "uploader"
+    },
+    {
+      "a": "341874",
+      "b": "341880",
+      "reason": "uploader"
+    },
+    {
+      "a": "341880",
+      "b": "341880",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "341880",
+      "b": "341880",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "341880",
+      "b": "341880",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "341880",
+      "b": "341880",
+      "reason": "uploader"
+    },
+    {
+      "a": "341880",
+      "b": "341880",
+      "reason": "title"
+    },
+    {
+      "a": "343799",
+      "b": "343799",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "343799",
+      "b": "343799",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "343799",
+      "b": "343799",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "343799",
+      "b": "343799",
+      "reason": "uploader"
+    },
+    {
+      "a": "343799",
+      "b": "343799",
+      "reason": "title"
+    },
+    {
+      "a": "364369",
+      "b": "364369",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "364369",
+      "b": "364369",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "364369",
+      "b": "364369",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "364369",
+      "b": "364369",
+      "reason": "uploader"
+    },
+    {
+      "a": "364369",
+      "b": "364369",
+      "reason": "title"
+    },
+    {
+      "a": "369834",
+      "b": "369834",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "369834",
+      "b": "369834",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "369834",
+      "b": "369834",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "369834",
+      "b": "218291",
+      "reason": "uploader"
+    },
+    {
+      "a": "369834",
+      "b": "369834",
+      "reason": "title"
+    },
+    {
+      "a": "370277",
+      "b": "370277",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "370277",
+      "b": "370277",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "370277",
+      "b": "370277",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "370277",
+      "b": "370277",
+      "reason": "uploader"
+    },
+    {
+      "a": "371719",
+      "b": "371719",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "371719",
+      "b": "371719",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "371719",
+      "b": "371719",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "371719",
+      "b": "371719",
+      "reason": "uploader"
+    },
+    {
+      "a": "371719",
+      "b": "371719",
+      "reason": "title"
+    },
+    {
+      "a": "371830",
+      "b": "371719",
+      "reason": "uploader"
+    },
+    {
+      "a": "380685",
+      "b": "380685",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "380685",
+      "b": "380685",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "380685",
+      "b": "380685",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "380685",
+      "b": "380685",
+      "reason": "uploader"
+    },
+    {
+      "a": "380685",
+      "b": "380685",
+      "reason": "title"
+    },
+    {
+      "a": "386244",
+      "b": "386244",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386244",
+      "b": "386244",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386244",
+      "b": "386244",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386244",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386244",
+      "b": "386244",
+      "reason": "title"
+    },
+    {
+      "a": "386251",
+      "b": "386251",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386251",
+      "b": "386251",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386251",
+      "b": "386251",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386251",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386251",
+      "b": "386251",
+      "reason": "title"
+    },
+    {
+      "a": "386257",
+      "b": "386257",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386257",
+      "b": "386257",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386257",
+      "b": "386257",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386257",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386257",
+      "b": "386257",
+      "reason": "title"
+    },
+    {
+      "a": "386355",
+      "b": "386355",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386355",
+      "b": "386355",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386355",
+      "b": "386355",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386355",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386355",
+      "b": "386355",
+      "reason": "title"
+    },
+    {
+      "a": "386359",
+      "b": "386359",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386359",
+      "b": "386359",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386359",
+      "b": "386359",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386359",
+      "b": "386244",
+      "reason": "uploader"
+    },
+    {
+      "a": "386359",
+      "b": "386359",
+      "reason": "title"
+    },
+    {
+      "a": "386434",
+      "b": "386434",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "386434",
+      "b": "386434",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "386434",
+      "b": "386434",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "386434",
+      "b": "386434",
+      "reason": "uploader"
+    },
+    {
+      "a": "386434",
+      "b": "386434",
+      "reason": "title"
+    },
+    {
+      "a": "390583",
+      "b": "390583",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "390583",
+      "b": "390583",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "390583",
+      "b": "390583",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "390583",
+      "b": "390583",
+      "reason": "uploader"
+    },
+    {
+      "a": "398731",
+      "b": "398731",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "398731",
+      "b": "398731",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "398731",
+      "b": "398731",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "398731",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "398731",
+      "b": "398731",
+      "reason": "title"
+    },
+    {
+      "a": "403047",
+      "b": "403047",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "403047",
+      "b": "403047",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "403047",
+      "b": "403047",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "403047",
+      "b": "403047",
+      "reason": "uploader"
+    },
+    {
+      "a": "404071",
+      "b": "404072",
+      "reason": "uploader"
+    },
+    {
+      "a": "404072",
+      "b": "404072",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "404072",
+      "b": "404072",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "404072",
+      "b": "404072",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "404072",
+      "b": "404072",
+      "reason": "uploader"
+    },
+    {
+      "a": "404072",
+      "b": "404072",
+      "reason": "title"
+    },
+    {
+      "a": "404087",
+      "b": "404087",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "404087",
+      "b": "404087",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "404087",
+      "b": "404087",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "404087",
+      "b": "404072",
+      "reason": "uploader"
+    },
+    {
+      "a": "404087",
+      "b": "404087",
+      "reason": "title"
+    },
+    {
+      "a": "404298",
+      "b": "404298",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "404298",
+      "b": "404298",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "404298",
+      "b": "404298",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "404298",
+      "b": "404298",
+      "reason": "uploader"
+    },
+    {
+      "a": "404298",
+      "b": "404298",
+      "reason": "title"
+    },
+    {
+      "a": "405137",
+      "b": "405137",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "405137",
+      "b": "405137",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "405137",
+      "b": "405137",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "405137",
+      "b": "405137",
+      "reason": "uploader"
+    },
+    {
+      "a": "405137",
+      "b": "405137",
+      "reason": "title"
+    },
+    {
+      "a": "405632",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "406076",
+      "b": "406076",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "406076",
+      "b": "406076",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "406076",
+      "b": "406076",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "406076",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "406076",
+      "b": "406076",
+      "reason": "title"
+    },
+    {
+      "a": "406270",
+      "b": "406270",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "406270",
+      "b": "406270",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "406270",
+      "b": "406270",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "406270",
+      "b": "398731",
+      "reason": "uploader"
+    },
+    {
+      "a": "406270",
+      "b": "406270",
+      "reason": "title"
+    },
+    {
+      "a": "409643",
+      "b": "409643",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "409643",
+      "b": "409643",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "409643",
+      "b": "409643",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "409643",
+      "b": "409643",
+      "reason": "uploader"
+    },
+    {
+      "a": "409727",
+      "b": "409727",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "409727",
+      "b": "409727",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "409727",
+      "b": "409727",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "409727",
+      "b": "409643",
+      "reason": "uploader"
+    },
+    {
+      "a": "419932",
+      "b": "419932",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "419932",
+      "b": "419932",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "419932",
+      "b": "419932",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "419932",
+      "b": "419932",
+      "reason": "uploader"
+    },
+    {
+      "a": "419932",
+      "b": "419932",
+      "reason": "title"
+    },
+    {
+      "a": "422863",
+      "b": "422863",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "422863",
+      "b": "422863",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "422863",
+      "b": "422863",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "422863",
+      "b": "422863",
+      "reason": "uploader"
+    },
+    {
+      "a": "426816",
+      "b": "426816",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "426816",
+      "b": "426816",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "426816",
+      "b": "426816",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "426816",
+      "b": "426816",
+      "reason": "uploader"
+    },
+    {
+      "a": "426823",
+      "b": "426816",
+      "reason": "uploader"
+    },
+    {
+      "a": "430173",
+      "b": "430173",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "430173",
+      "b": "430173",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "430173",
+      "b": "430173",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "430173",
+      "b": "430173",
+      "reason": "uploader"
+    },
+    {
+      "a": "89739",
+      "b": "89739",
+      "reason": "identical_wav"
+    },
+    {
+      "a": "89739",
+      "b": "89739",
+      "reason": "identical_PCM"
+    },
+    {
+      "a": "89739",
+      "b": "89739",
+      "reason": "normalized_PCM"
+    },
+    {
+      "a": "89739",
+      "b": "89739",
+      "reason": "uploader"
+    },
+    {
+      "a": "89739",
+      "b": "89739",
+      "reason": "title"
+    },
+    {
+      "a": "107272",
+      "b": "107115",
+      "reason": "uploader"
+    },
+    {
+      "a": "110135",
+      "b": "109192",
+      "reason": "uploader"
+    },
+    {
+      "a": "11573",
+      "b": "11563",
+      "reason": "uploader"
+    },
+    {
+      "a": "131843",
+      "b": "131840",
+      "reason": "uploader"
+    },
+    {
+      "a": "131853",
+      "b": "131840",
+      "reason": "uploader"
+    },
+    {
+      "a": "131866",
+      "b": "131840",
+      "reason": "uploader"
+    },
+    {
+      "a": "157857",
+      "b": "157293",
+      "reason": "uploader"
+    },
+    {
+      "a": "162501",
+      "b": "162500",
+      "reason": "uploader"
+    },
+    {
+      "a": "162526",
+      "b": "162500",
+      "reason": "uploader"
+    },
+    {
+      "a": "164569",
+      "b": "164561",
+      "reason": "uploader"
+    },
+    {
+      "a": "164632",
+      "b": "164561",
+      "reason": "uploader"
+    },
+    {
+      "a": "166302",
+      "b": "166287",
+      "reason": "uploader"
+    },
+    {
+      "a": "166305",
+      "b": "166287",
+      "reason": "uploader"
+    },
+    {
+      "a": "180951",
+      "b": "178738",
+      "reason": "uploader"
+    },
+    {
+      "a": "182474",
+      "b": "179860",
+      "reason": "title"
+    },
+    {
+      "a": "187314",
+      "b": "187305",
+      "reason": "uploader"
+    },
+    {
+      "a": "187734",
+      "b": "187676",
+      "reason": "uploader"
+    },
+    {
+      "a": "197911",
+      "b": "185908",
+      "reason": "title"
+    },
+    {
+      "a": "202019",
+      "b": "202005",
+      "reason": "uploader"
+    },
+    {
+      "a": "213280",
+      "b": "213277",
+      "reason": "uploader"
+    },
+    {
+      "a": "222638",
+      "b": "107115",
+      "reason": "uploader"
+    },
+    {
+      "a": "222640",
+      "b": "107115",
+      "reason": "uploader"
+    },
+    {
+      "a": "232831",
+      "b": "232824",
+      "reason": "uploader"
+    },
+    {
+      "a": "242815",
+      "b": "170575",
+      "reason": "title"
+    },
+    {
+      "a": "251788",
+      "b": "215712",
+      "reason": "uploader"
+    },
+    {
+      "a": "257899",
+      "b": "166510",
+      "reason": "uploader"
+    },
+    {
+      "a": "266151",
+      "b": "265754",
+      "reason": "uploader"
+    },
+    {
+      "a": "272554",
+      "b": "272546",
+      "reason": "uploader"
+    },
+    {
+      "a": "272555",
+      "b": "272546",
+      "reason": "uploader"
+    },
+    {
+      "a": "273111",
+      "b": "272546",
+      "reason": "uploader"
+    },
+    {
+      "a": "273114",
+      "b": "272546",
+      "reason": "uploader"
+    },
+    {
+      "a": "316584",
+      "b": "316575",
+      "reason": "uploader"
+    },
+    {
+      "a": "3191",
+      "b": "3180",
+      "reason": "uploader"
+    },
+    {
+      "a": "323396",
+      "b": "321256",
+      "reason": "uploader"
+    },
+    {
+      "a": "324523",
+      "b": "164561",
+      "reason": "uploader"
+    },
+    {
+      "a": "327518",
+      "b": "327513",
+      "reason": "uploader"
+    },
+    {
+      "a": "329612",
+      "b": "179860",
+      "reason": "title"
+    },
+    {
+      "a": "329623",
+      "b": "329612",
+      "reason": "uploader"
+    },
+    {
+      "a": "332028",
+      "b": "185908",
+      "reason": "title"
+    },
+    {
+      "a": "336544",
+      "b": "336541",
+      "reason": "uploader"
+    },
+    {
+      "a": "336659",
+      "b": "336541",
+      "reason": "uploader"
+    },
+    {
+      "a": "341189",
+      "b": "166510",
+      "reason": "uploader"
+    },
+    {
+      "a": "341198",
+      "b": "166510",
+      "reason": "uploader"
+    },
+    {
+      "a": "344667",
+      "b": "202005",
+      "reason": "title"
+    },
+    {
+      "a": "346275",
+      "b": "262005",
+      "reason": "uploader"
+    },
+    {
+      "a": "349063",
+      "b": "166510",
+      "reason": "uploader"
+    },
+    {
+      "a": "349268",
+      "b": "164561",
+      "reason": "uploader"
+    },
+    {
+      "a": "360481",
+      "b": "336541",
+      "reason": "uploader"
+    },
+    {
+      "a": "363117",
+      "b": "363096",
+      "reason": "uploader"
+    },
+    {
+      "a": "364848",
+      "b": "104103",
+      "reason": "uploader"
+    },
+    {
+      "a": "364850",
+      "b": "104103",
+      "reason": "uploader"
+    },
+    {
+      "a": "364876",
+      "b": "104103",
+      "reason": "uploader"
+    },
+    {
+      "a": "36836",
+      "b": "36830",
+      "reason": "uploader"
+    },
+    {
+      "a": "379100",
+      "b": "379068",
+      "reason": "uploader"
+    },
+    {
+      "a": "382646",
+      "b": "382640",
+      "reason": "uploader"
+    },
+    {
+      "a": "382666",
+      "b": "382640",
+      "reason": "uploader"
+    },
+    {
+      "a": "389702",
+      "b": "389695",
+      "reason": "uploader"
+    },
+    {
+      "a": "389806",
+      "b": "219102",
+      "reason": "title"
+    },
+    {
+      "a": "390864",
+      "b": "390833",
+      "reason": "uploader"
+    },
+    {
+      "a": "397807",
+      "b": "107115",
+      "reason": "uploader"
+    },
+    {
+      "a": "404066",
+      "b": "328966",
+      "reason": "uploader"
+    },
+    {
+      "a": "412856",
+      "b": "399663",
+      "reason": "uploader"
+    },
+    {
+      "a": "413270",
+      "b": "193846",
+      "reason": "title"
+    },
+    {
+      "a": "421478",
+      "b": "265754",
+      "reason": "uploader"
+    },
+    {
+      "a": "423893",
+      "b": "423888",
+      "reason": "uploader"
+    },
+    {
+      "a": "50056",
+      "b": "50053",
+      "reason": "uploader"
+    },
+    {
+      "a": "51163",
+      "b": "104103",
+      "reason": "uploader"
+    },
+    {
+      "a": "60003",
+      "b": "187676",
+      "reason": "uploader"
+    },
+    {
+      "a": "60010",
+      "b": "187676",
+      "reason": "uploader"
+    },
+    {
+      "a": "60015",
+      "b": "187676",
+      "reason": "uploader"
+    },
+    {
+      "a": "82376",
+      "b": "82370",
+      "reason": "uploader"
+    },
+    {
+      "a": "96727",
+      "b": "109192",
+      "reason": "uploader"
+    },
+    {
+      "a": "9886",
+      "b": "3180",
+      "reason": "uploader"
+    },
+    {
+      "a": "244406",
+      "b": "71212",
+      "reason": "title"
+    },
+    {
+      "a": "274448",
+      "b": "378863",
+      "reason": "title"
+    },
+    {
+      "a": "237937",
+      "b": "399663",
+      "reason": "title"
+    },
+    {
+      "a": "235363",
+      "b": "179860",
+      "reason": "title"
+    }
+  ],
+  "excluded": {
+    "dev/prior_or_cross_role_recording": 3,
+    "eval/prior_or_cross_role_recording": 1,
+    "dev/within_role_same_group": 0,
+    "eval/within_role_same_group": 0
+  },
+  "received": {
+    "dev/verified": 130,
+    "eval/verified": 220
+  },
+  "download_failures": [],
+  "fit_available": 127,
+  "fit_selected": 100,
+  "eval_selected": 219,
+  "eval_direct_mids": 27,
+  "eval_positive_cells": 279,
+  "recording_coverage_warning": "unobserved source training media, heavy transforms and very short crops can escape checks",
+  "elapsed_seconds": 44.525893400015775,
+  "private_manifest_sha256": "277a00d48ea1b010db8728020f8d4af435825e6af17f469b81121275ab71c3c0"
+}
