@@ -1,0 +1,30 @@
+{
+  "stage": "NEXT-049, historical exploratory audit only",
+  "units": "image and identical concept; OI labels common and old merged by exact MID only; COCO by node",
+  "primary": "exact minus violation in 10 historical strata jointly; alpha=1, beta=1",
+  "cost_beta": [
+    0.25,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "width_tolerance": [
+    0,
+    0.005,
+    0.01,
+    0.025,
+    0.05
+  ],
+  "all_methods": [
+    "exact",
+    "violation",
+    "lowest",
+    "random50",
+    "uniform24"
+  ],
+  "simulated_fair_coin": "independent fair binary answers, planning convention only. Positive/negative versus tie distinct. Same underlying bits per task across policies and across repeated strata.",
+  "seeds": "49001:50000 inclusive; exact expectation and minimax by component; no real votes",
+  "secondary_evidence": "Captions and broad VQA answers are insufficient to replace direct labels. Only inspect exact verified class questions for direct evidence. No absent mention treated as negative.",
+  "ranking": "progress toward complete sign vector; most expected sign resolutions, width, disagreement, confidence, adaptive criticality and exact Bellman. Re-rank on validated answers only. No A/B answer leakage."
+}

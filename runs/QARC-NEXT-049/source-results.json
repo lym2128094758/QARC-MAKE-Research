@@ -1,0 +1,33 @@
+{
+  "COCO captions": {
+    "records": 25014,
+    "linked": 65,
+    "tasks": 20,
+    "exact_term_tasks": 1
+  },
+  "open_images_validation.jsonl": {
+    "records": 41691,
+    "linked": 7,
+    "tasks": 10,
+    "exact_term_tasks": 0
+  },
+  "coco_val.jsonl": {
+    "records": 8573,
+    "linked": 20,
+    "tasks": 20,
+    "exact_term_tasks": 2
+  },
+  "VQA v2 (linked records only)": {
+    "records": 66,
+    "linked": 66,
+    "tasks": 20,
+    "exact_term_tasks": 5
+  },
+  "input_sha256": {
+    "open_images_validation.jsonl": "01c5eb64af111c546c8b0fec7ea1fee7f74ea9c0449c493e49c0bb749c2d618a",
+    "coco_val.jsonl": "c33b827c5c53dd8555ced3e26b8e628f36fe7d02eed7170eb6e0f7ad3d1e45b0",
+    "Questions.zip": "e71f6c5c3e97a51d050f28243e262b28cd0c48d11a6b4632d769d30d3f93222a",
+    "Annotations.zip": "0caae7c8d1dafd852727f5ac046bc1efca9b72026bd6ffa34fc489f3a7b3291e",
+    "captions_zip": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+  }
+}

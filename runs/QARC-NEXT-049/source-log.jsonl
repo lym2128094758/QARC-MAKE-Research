@@ -1,0 +1,4 @@
+{"source": "https://storage.googleapis.com/localized-narratives/annotations/open_images_validation_captions.jsonl", "seconds": 3.2, "exit": 0, "status": "200", "ok": true, "sha256": "01c5eb64af111c546c8b0fec7ea1fee7f74ea9c0449c493e49c0bb749c2d618a"}
+{"source": "https://storage.googleapis.com/localized-narratives/annotations/coco_val_captions.jsonl", "seconds": 2.45, "exit": 0, "status": "200", "ok": true, "sha256": "c33b827c5c53dd8555ced3e26b8e628f36fe7d02eed7170eb6e0f7ad3d1e45b0"}
+{"source": "https://cvmlp.s3.amazonaws.com/vqa/mscoco/vqa/v2_Questions_Val_mscoco.zip", "seconds": 8.4, "exit": 0, "status": "200", "ok": true, "sha256": "e71f6c5c3e97a51d050f28243e262b28cd0c48d11a6b4632d769d30d3f93222a"}
+{"source": "https://cvmlp.s3.amazonaws.com/vqa/mscoco/vqa/v2_Annotations_Val_mscoco.zip", "seconds": 4.66, "exit": 0, "status": "200", "ok": true, "sha256": "0caae7c8d1dafd852727f5ac046bc1efca9b72026bd6ffa34fc489f3a7b3291e"}

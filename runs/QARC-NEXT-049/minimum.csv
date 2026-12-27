@@ -1,0 +1,76 @@
+﻿scope,beta,max_width,minimum,max_one_row_LB,greedy,proof
+exact_violation,0.25,0,30,30,30,support union
+exact_violation,0.25,0.005,25,15,25,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.25,0.01,20,14,20,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.25,0.025,9,9,9,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.25,0.05,2,2,2,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.5,0,30,30,30,support union
+exact_violation,0.5,0.005,25,15,25,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.5,0.01,20,14,20,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.5,0.025,10,10,10,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,0.5,0.05,4,4,4,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,1,0,30,30,30,support union
+exact_violation,1,0.005,27,16,27,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,1,0.01,23,15,23,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,1,0.025,13,12,13,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,1,0.05,7,7,7,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,2,0,30,30,30,support union
+exact_violation,2,0.005,30,16,30,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,2,0.01,25,15,25,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,2,0.025,17,13,17,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,2,0.05,10,10,10,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,4,0,30,30,30,support union
+exact_violation,4,0.005,30,16,30,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,4,0.01,29,16,29,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,4,0.025,23,15,23,"integer optimum, HiGHS zero gap or trivial"
+exact_violation,4,0.05,17,13,17,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.25,0,734,734,734,support union
+historical4,0.25,0.005,714,394,714,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.25,0.01,696,385,698,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.25,0.025,645,362,647,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.25,0.05,574,328,578,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.5,0,734,734,734,support union
+historical4,0.5,0.005,718,395,718,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.5,0.01,701,388,702,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.5,0.025,659,368,660,"integer optimum, HiGHS zero gap or trivial"
+historical4,0.5,0.05,598,339,600,"integer optimum, HiGHS zero gap or trivial"
+historical4,1,0,734,734,734,support union
+historical4,1,0.005,721,397,721,"integer optimum, HiGHS zero gap or trivial"
+historical4,1,0.01,709,391,710,"integer optimum, HiGHS zero gap or trivial"
+historical4,1,0.025,676,376,677,"integer optimum, HiGHS zero gap or trivial"
+historical4,1,0.05,626,353,628,"integer optimum, HiGHS zero gap or trivial"
+historical4,2,0,734,734,734,support union
+historical4,2,0.005,726,399,728,"integer optimum, HiGHS zero gap or trivial"
+historical4,2,0.01,718,395,718,"integer optimum, HiGHS zero gap or trivial"
+historical4,2,0.025,693,385,693,"integer optimum, HiGHS zero gap or trivial"
+historical4,2,0.05,659,368,660,"integer optimum, HiGHS zero gap or trivial"
+historical4,4,0,734,734,734,support union
+historical4,4,0.005,731,401,731,"integer optimum, HiGHS zero gap or trivial"
+historical4,4,0.01,725,398,725,"integer optimum, HiGHS zero gap or trivial"
+historical4,4,0.025,709,391,710,"integer optimum, HiGHS zero gap or trivial"
+historical4,4,0.05,686,381,688,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.25,0,734,734,734,support union
+expanded5,0.25,0.005,718,396,718,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.25,0.01,700,389,703,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.25,0.025,654,370,656,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.25,0.05,583,338,585,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.5,0,734,734,734,support union
+expanded5,0.5,0.005,720,397,720,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.5,0.01,706,391,707,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.5,0.025,668,375,669,"integer optimum, HiGHS zero gap or trivial"
+expanded5,0.5,0.05,606,348,609,"integer optimum, HiGHS zero gap or trivial"
+expanded5,1,0,734,734,734,support union
+expanded5,1,0.005,724,399,724,"integer optimum, HiGHS zero gap or trivial"
+expanded5,1,0.01,712,394,713,"integer optimum, HiGHS zero gap or trivial"
+expanded5,1,0.025,683,382,685,"integer optimum, HiGHS zero gap or trivial"
+expanded5,1,0.05,636,362,636,"integer optimum, HiGHS zero gap or trivial"
+expanded5,2,0,734,734,734,support union
+expanded5,2,0.005,729,401,729,"integer optimum, HiGHS zero gap or trivial"
+expanded5,2,0.01,720,397,720,"integer optimum, HiGHS zero gap or trivial"
+expanded5,2,0.025,700,389,701,"integer optimum, HiGHS zero gap or trivial"
+expanded5,2,0.05,668,375,669,"integer optimum, HiGHS zero gap or trivial"
+expanded5,4,0,734,734,734,support union
+expanded5,4,0.005,731,402,731,"integer optimum, HiGHS zero gap or trivial"
+expanded5,4,0.01,727,400,727,"integer optimum, HiGHS zero gap or trivial"
+expanded5,4,0.025,712,394,713,"integer optimum, HiGHS zero gap or trivial"
+expanded5,4,0.05,693,386,694,"integer optimum, HiGHS zero gap or trivial"

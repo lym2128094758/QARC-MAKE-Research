@@ -1,0 +1,1 @@
+PASS isolated simulation only: 30 real tasks, all source images verified, Tk zoom/save, resume, no cross-reader schedule leakage, arbitration gating, paired updates, unresolved bounds and export. No live votes generated or opened.
