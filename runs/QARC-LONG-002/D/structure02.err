@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-LONG-002\D\structure.py", line 65, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "<repo>\runs\QARC-LONG-002\D\structure.py", line 50, in run
+    for u,v in reversed(e):lo[:,u]=np.maximum(lo[:,u],lo[:,v]-EPS)
+                                                              ^^^
+NameError: name 'EPS' is not defined
