@@ -1,0 +1,22 @@
+{
+  "source_commit": "e7b391e9ade676eefe8a76041b6eba2ff65e85dd",
+  "archive_sha256": {
+    "runs/QARC-NEXT-008/evidence/old-m5-delta0.jsonl.gz": "7633dda7ea614a0d989c74b52c11bcda0be82eb9b69edcba68463039638016b7",
+    "runs/QARC-NEXT-008/evidence/old-m5-delta1.jsonl.gz": "892ff436b81e6e5ff9a236daa8a94ab2737bdf816b726bf20123810c033ef63d",
+    "runs/QARC-NEXT-008/evidence/coco-m5-delta0.jsonl.gz": "ec4be8629c5b61ad9e937d8b2a02dd5a7b8402c30986c2db4b564a02e4bd55de",
+    "runs/QARC-NEXT-008/evidence/coco-m5-delta1.jsonl.gz": "f595aa41686425ce256b2c699e53d11dde1ee1ac5251dffd8b5c40c2e1e7bd5a",
+    "runs/QARC-NEXT-010/evidence/m5-common.raw.jsonl.gz": "b2aa887cc12209810c931a9db637f358e92d5a5347f3b7048e3d3fd125b3a756",
+    "runs/QARC-LONG-001/evidence/m5.samples.jsonl.gz": "f32064b09f3b4edb66c4c7f1fcd6d9b50bafc10e59308307ea09b540fc5f665a"
+  },
+  "seed_token_scope": "QARC-LONG-001",
+  "expected_contract_rows": 756,
+  "repeats": 50,
+  "comparison": "Uniform subset without replacement of archived draw indices; infeasible output retains nothing. Report prefix separately; original outcome is 50.",
+  "exhaustive_check_draw_counts": [
+    1,
+    2,
+    49,
+    50
+  ],
+  "study_scope": "Retrospective audit of existing real outputs, no new predictions or fitting."
+}

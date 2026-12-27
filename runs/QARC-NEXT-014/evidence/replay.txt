@@ -1,0 +1,7 @@
+环境：Python 3.12.14 与 NEXT-011 Matplotlib 3.11.2。
+输入：五份阶段原始 M5 逐图输出和 LONG-001 逐图公开迹线，全部核验 SHA-256。
+初次执行：遇到 COCO 旧格式中的 ancestor_implied、unannotated 标签，与显式正负不同，解析器停止。
+修复：按原阶段规则将两类标记保持为未知。输出经 LONG-001 对照逐图验证。
+通过：756 个图像×合同、4536 个逐图策略/交集掩码、37800 个单次随机共同已知掩码计数。
+验算：对 756 个图像×合同分别直接枚举 k=1,2,49,50 的随机输出子集。
+重建一致：decomposition.json、survival.csv、per-contract.jsonl.gz、SVG、PNG 逐字节相同。
