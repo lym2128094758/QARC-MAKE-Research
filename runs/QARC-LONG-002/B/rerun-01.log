@@ -1,0 +1,22 @@
+cell25 milp 0 objective 3 realized 3 changed 1
+cell25 milp 1 objective 3 realized 7 changed 33
+cell25 generated artifacts 2 differing files []
+common milp 0 objective 33 realized 33 changed 1
+common milp 1 objective 33 realized 58 changed 23
+common bootstrap 1000 avg loss 29.713
+common holdout 42 test K 242 trained 4 oracle 4 ties 524288
+common holdout 123 test K 245 trained 21 oracle 8 ties 1048576
+common holdout 3407 test K 233 trained 19 oracle 10 ties 5242880
+common holdout 2024 test K 224 trained 12 oracle 3 ties 1572864
+common holdout 2025 test K 220 trained 6 oracle 0 ties 524288
+common generated artifacts 5 differing files []
+old601 milp 0 objective 30 realized 38 changed 4
+old601 milp 1 objective 30 realized 98 changed 26
+old601 bootstrap 1000 avg loss 25.369
+old601 holdout 42 test K 496 trained 15 oracle 4 ties 1048576
+old601 holdout 123 test K 508 trained 16 oracle 4 ties 2097152
+old601 holdout 3407 test K 467 trained 8 oracle 1 ties 65536
+old601 holdout 2024 test K 523 trained 24 oracle 3 ties 2097152
+old601 holdout 2025 test K 452 trained 4 oracle 2 ties 65536
+old601 generated artifacts 5 differing files []
+{"start_time": "2026-12-27T13:46:47.797355+00:00", "git_commit": "9452f107956995a605860431a21273a9bc8a0306", "experiment_id": "B-clean-replay", "run_id": "29ba14a485b0", "dataset": "Open Images old validation", "dataset_version": "same as study", "dataset_hash": {"cell25": "9fc98733de59fe33b2080ded6543b4dcfd01ed91eead17faca32a0633e796dbf", "common": "90f52223ab13a3bfc00ddd3f504c8e2fd024fa193cb002b1014c6b6d8ad0f0f7", "old601": "ab4d5f89dec5ce636614e170ad0d1ab854c849f464ca86e70bb157b14e3739d0"}, "model": "frozen", "model_checkpoint": "see registries", "method": "byte replay in temporary directory", "configuration": "PLAN.json", "seed": [42, 123, 3407, 2024, 2025, 2026, 2027, 7777, 8888, 9999, 731011, 731012, 731013, 731014, 731015, 731016, 731017, 731018, 731019, 731020, 731021, 731022, 731023, 731024, 731025, 731026, 731027, 731028, 731029, 731030, 831001], "split": "same as study", "sample_count": 3000, "metric_definition": "byte-level equivalence to sealed outputs excluding run metadata", "hardware": "AMD64", "environment": {"python": "3.12.14", "numpy": "2.5.5", "scipy": "1.18.1"}, "exit_status": "PASS", "output_path": "stdout", "failure_reason": "", "end_time": "2026-12-27T13:47:01.932439+00:00", "runtime": 13.997525800019503}
