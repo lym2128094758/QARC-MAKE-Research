@@ -1,0 +1,11 @@
+suspended only verified dispatch parent 56888 curl PIDs [47716, 39052]
+public file request labelled.z03
+public file request labelled.z04
+public file request labelled.zip
+result labelled.zip 0 200 302249479 467342  646.84
+promoted after official MD5 labelled.zip
+result labelled.z03 0 200 1048576000 697404  1503.6
+promoted after official MD5 labelled.z03
+result labelled.z04 0 200 1048576000 686380  1527.76
+promoted after official MD5 labelled.z04
+normal dispatch resumed

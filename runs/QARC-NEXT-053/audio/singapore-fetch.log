@@ -1,0 +1,14 @@
+cached Readme.md f9296e5a796daaf5e9452fb9fd8ddae4
+cached labelled_metadata_public.csv c5beb6374e55abfe7cd50f4f498c8376
+cached labels_public.zip 535242cf1094d95d086fc574874e9ddf
+transfer labelled.z02 1 28 200 883415631 588943 curl: (28) Operation timed out after 1500001 milliseconds with 883415631 bytes received
+ 1500.07
+transfer labelled.z01 1 28 200 844558590 563037 curl: (28) Operation timed out after 1500005 milliseconds with 844558590 bytes received
+ 1500.08
+transfer labelled.z01 2 0 206 204017410 435060  1592.56
+transfer labelled.z02 2 0 206 165160369 469364  1592.53
+verified labelled.z02 873b26cfe25bb3084e39e5af0dfebcad
+verified labelled.z01 98477daca861c6950cc8b620cecc286d
+cached labelled.z03 71322a5c3ba33badfdd8e25c9ebf559a
+cached labelled.z04 a6d087babea1f797af99b81cb7c7ea4a
+cached labelled.zip bdd46cc5e9187e97c37989b3b73e786e

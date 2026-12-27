@@ -1,0 +1,14 @@
+{
+ "source": "https://zenodo.org/records/5645825",
+ "eligible_metadata": 6544,
+ "admitted": 6544,
+ "clips": 6547,
+ "drop_no_waveform": 0,
+ "exclusions": {},
+ "folds": 13,
+ "order_hash": "e642ce24adc0d5fc67b6f91310a20b45c0f3dcbf5bc665ceea6e671156d907cf",
+ "feature_sha256": "82a9ee94b6d7dd420c29f85c6b30f5368ef62e422d43507bc8b1e23fb97bad5a",
+ "code": "5756aba57f0b052a68548771fe365204263f7dfadae2eb4e27577e86a476ab69",
+ "plan": "a08e961a63f6731ff58df58dfd2d914e2f111df6e52c30aa0847a8c533bcc7ce",
+ "soundfile": "0.13.1"
+}
