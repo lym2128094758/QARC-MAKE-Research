@@ -1,0 +1,18 @@
+cell25 milp 0 objective 3 realized 3 changed 1
+cell25 milp 1 objective 3 realized 7 changed 33
+common milp 0 objective 33 realized 33 changed 1
+common milp 1 objective 33 realized 58 changed 23
+common bootstrap 1000 avg loss 29.713
+common holdout 42 test K 242 trained 4 oracle 4 ties 524288
+common holdout 123 test K 245 trained 21 oracle 8 ties 1048576
+common holdout 3407 test K 233 trained 19 oracle 10 ties 5242880
+common holdout 2024 test K 224 trained 12 oracle 3 ties 1572864
+common holdout 2025 test K 220 trained 6 oracle 0 ties 524288
+old601 milp 0 objective 30 realized 38 changed 4
+old601 milp 1 objective 30 realized 98 changed 26
+old601 bootstrap 1000 avg loss 25.369
+old601 holdout 42 test K 496 trained 15 oracle 4 ties 1048576
+old601 holdout 123 test K 508 trained 16 oracle 4 ties 2097152
+old601 holdout 3407 test K 467 trained 8 oracle 1 ties 65536
+old601 holdout 2024 test K 523 trained 24 oracle 3 ties 2097152
+old601 holdout 2025 test K 452 trained 4 oracle 2 ties 65536
