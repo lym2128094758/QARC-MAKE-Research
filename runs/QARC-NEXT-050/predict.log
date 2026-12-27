@@ -1,0 +1,4 @@
+oi 13099 11051 46.682512283325195 949239808
+oi Counter({('A', 'admit'): 9978, ('B', 'admit'): 2993, ('pilot', 'admit'): 128, ('A', 'missing'): 12, ('A', 'near'): 10, ('B', 'near'): 7})
+coco 1522 1522 55.32724356651306 949239808
+coco Counter({('A', 'admit'): 992, ('B', 'admit'): 498, ('pilot', 'admit'): 32, ('A', 'missing'): 6, ('A', 'near'): 2, ('B', 'near'): 1, ('B', 'missing'): 1})

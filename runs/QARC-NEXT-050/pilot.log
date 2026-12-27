@@ -1,0 +1,4 @@
+oi 34877 13128 5f5278d523cef1400967783f6d40893d2bd1388292040ea9abee8c9f4eee986a
+coco 30371 1532 528930c4f3880031fb98d425d001f84f3e51ac94955fecc305b1cafa0909ec9e
+pilot 100 Counter({('oi', 0): 83, ('oi', 1): 17}) 10.47
+pilot 160 Counter({('oi', 0): 107, ('coco', 1): 32, ('oi', 1): 21}) 21.62

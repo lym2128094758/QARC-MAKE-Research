@@ -1,0 +1,147 @@
+oi 34877 13128 5f5278d523cef1400967783f6d40893d2bd1388292040ea9abee8c9f4eee986a
+coco 30371 1532 528930c4f3880031fb98d425d001f84f3e51ac94955fecc305b1cafa0909ec9e
+main 100 Counter({('oi', 0): 77, ('oi', 1): 23}) 7.52
+main 200 Counter({('oi', 0): 154, ('oi', 1): 40, ('coco', 1): 6}) 12.69
+main 300 Counter({('oi', 0): 228, ('oi', 1): 56, ('coco', 1): 16}) 17.61
+main 400 Counter({('oi', 0): 307, ('oi', 1): 66, ('coco', 1): 27}) 22.46
+main 500 Counter({('oi', 0): 371, ('oi', 1): 92, ('coco', 1): 37}) 28.46
+main 600 Counter({('oi', 0): 439, ('oi', 1): 113, ('coco', 1): 48}) 34.21
+main 700 Counter({('oi', 0): 505, ('oi', 1): 137, ('coco', 1): 58}) 42.92
+main 800 Counter({('oi', 0): 574, ('oi', 1): 157, ('coco', 1): 69}) 46.23
+main 900 Counter({('oi', 0): 644, ('oi', 1): 175, ('coco', 1): 79, ('oi', 'fail'): 2}) 51.5
+main 1000 Counter({('oi', 0): 716, ('oi', 1): 191, ('coco', 1): 90, ('oi', 'fail'): 3}) 58.01
+main 1100 Counter({('oi', 0): 785, ('oi', 1): 212, ('coco', 1): 100, ('oi', 'fail'): 3}) 63.33
+main 1200 Counter({('oi', 0): 849, ('oi', 1): 237, ('coco', 1): 111, ('oi', 'fail'): 3}) 69.53
+main 1300 Counter({('oi', 0): 920, ('oi', 1): 256, ('coco', 1): 121, ('oi', 'fail'): 3}) 74.91
+main 1400 Counter({('oi', 0): 992, ('oi', 1): 274, ('coco', 1): 131, ('oi', 'fail'): 3}) 82.2
+main 1500 Counter({('oi', 0): 1068, ('oi', 1): 287, ('coco', 1): 142, ('oi', 'fail'): 3}) 87.73
+main 1600 Counter({('oi', 0): 1140, ('oi', 1): 305, ('coco', 1): 152, ('oi', 'fail'): 3}) 91.83
+main 1700 Counter({('oi', 0): 1210, ('oi', 1): 324, ('coco', 1): 163, ('oi', 'fail'): 3}) 96.68
+main 1800 Counter({('oi', 0): 1286, ('oi', 1): 338, ('coco', 1): 173, ('oi', 'fail'): 3}) 101.72
+main 1900 Counter({('oi', 0): 1359, ('oi', 1): 354, ('coco', 1): 184, ('oi', 'fail'): 3}) 109.03
+main 2000 Counter({('oi', 0): 1434, ('oi', 1): 369, ('coco', 1): 194, ('oi', 'fail'): 3}) 112.61
+main 2100 Counter({('oi', 0): 1500, ('oi', 1): 392, ('coco', 1): 205, ('oi', 'fail'): 3}) 119.29
+main 2200 Counter({('oi', 0): 1570, ('oi', 1): 412, ('coco', 1): 215, ('oi', 'fail'): 3}) 123.83
+main 2300 Counter({('oi', 0): 1635, ('oi', 1): 437, ('coco', 1): 225, ('oi', 'fail'): 3}) 130.05
+main 2400 Counter({('oi', 0): 1710, ('oi', 1): 451, ('coco', 1): 236, ('oi', 'fail'): 3}) 135.47
+main 2500 Counter({('oi', 0): 1784, ('oi', 1): 467, ('coco', 1): 246, ('oi', 'fail'): 3}) 140.67
+main 2600 Counter({('oi', 0): 1854, ('oi', 1): 486, ('coco', 1): 257, ('oi', 'fail'): 3}) 147.03
+main 2700 Counter({('oi', 0): 1921, ('oi', 1): 509, ('coco', 1): 267, ('oi', 'fail'): 3}) 152.86
+main 2800 Counter({('oi', 0): 1995, ('oi', 1): 524, ('coco', 1): 278, ('oi', 'fail'): 3}) 158.51
+main 2900 Counter({('oi', 0): 2067, ('oi', 1): 542, ('coco', 1): 288, ('oi', 'fail'): 3}) 165.2
+main 3000 Counter({('oi', 0): 2141, ('oi', 1): 557, ('coco', 1): 299, ('oi', 'fail'): 3}) 171.57
+main 3100 Counter({('oi', 0): 2211, ('oi', 1): 577, ('coco', 1): 309, ('oi', 'fail'): 3}) 175.45
+main 3200 Counter({('oi', 0): 2287, ('oi', 1): 590, ('coco', 1): 320, ('oi', 'fail'): 3}) 179.61
+main 3300 Counter({('oi', 0): 2357, ('oi', 1): 610, ('coco', 1): 330, ('oi', 'fail'): 3}) 188.19
+main 3400 Counter({('oi', 0): 2435, ('oi', 1): 621, ('coco', 1): 340, ('oi', 'fail'): 4}) 191.73
+main 3500 Counter({('oi', 0): 2506, ('oi', 1): 639, ('coco', 1): 351, ('oi', 'fail'): 4}) 196.88
+main 3600 Counter({('oi', 0): 2574, ('oi', 1): 661, ('coco', 1): 361, ('oi', 'fail'): 4}) 202.34
+main 3700 Counter({('oi', 0): 2645, ('oi', 1): 679, ('coco', 1): 372, ('oi', 'fail'): 4}) 207.77
+main 3800 Counter({('oi', 0): 2713, ('oi', 1): 701, ('coco', 1): 382, ('oi', 'fail'): 4}) 213.29
+main 3900 Counter({('oi', 0): 2786, ('oi', 1): 717, ('coco', 1): 393, ('oi', 'fail'): 4}) 219.13
+main 4000 Counter({('oi', 0): 2862, ('oi', 1): 731, ('coco', 1): 403, ('oi', 'fail'): 4}) 224.04
+main 4100 Counter({('oi', 0): 2933, ('oi', 1): 749, ('coco', 1): 414, ('oi', 'fail'): 4}) 229.64
+main 4200 Counter({('oi', 0): 3005, ('oi', 1): 766, ('coco', 1): 424, ('oi', 'fail'): 5}) 237.12
+main 4300 Counter({('oi', 0): 3075, ('oi', 1): 786, ('coco', 1): 434, ('oi', 'fail'): 5}) 241.18
+main 4400 Counter({('oi', 0): 3146, ('oi', 1): 804, ('coco', 1): 445, ('oi', 'fail'): 5}) 246.38
+main 4500 Counter({('oi', 0): 3221, ('oi', 1): 819, ('coco', 1): 455, ('oi', 'fail'): 5}) 252.01
+main 4600 Counter({('oi', 0): 3299, ('oi', 1): 829, ('coco', 1): 466, ('oi', 'fail'): 6}) 257.98
+main 4700 Counter({('oi', 0): 3376, ('oi', 1): 842, ('coco', 1): 476, ('oi', 'fail'): 6}) 263.94
+main 4800 Counter({('oi', 0): 3447, ('oi', 1): 860, ('coco', 1): 487, ('oi', 'fail'): 6}) 266.82
+main 4900 Counter({('oi', 0): 3516, ('oi', 1): 881, ('coco', 1): 497, ('oi', 'fail'): 6}) 272.64
+main 5000 Counter({('oi', 0): 3590, ('oi', 1): 896, ('coco', 1): 508, ('oi', 'fail'): 6}) 278.06
+main 5100 Counter({('oi', 0): 3662, ('oi', 1): 914, ('coco', 1): 518, ('oi', 'fail'): 6}) 285.76
+main 5200 Counter({('oi', 0): 3727, ('oi', 1): 938, ('coco', 1): 529, ('oi', 'fail'): 6}) 289.61
+main 5300 Counter({('oi', 0): 3800, ('oi', 1): 955, ('coco', 1): 539, ('oi', 'fail'): 6}) 295.69
+main 5400 Counter({('oi', 0): 3875, ('oi', 1): 970, ('coco', 1): 549, ('oi', 'fail'): 6}) 300.67
+main 5500 Counter({('oi', 0): 3952, ('oi', 1): 982, ('coco', 1): 560, ('oi', 'fail'): 6}) 306.92
+main 5600 Counter({('oi', 0): 4023, ('oi', 1): 1001, ('coco', 1): 570, ('oi', 'fail'): 6}) 313.0
+main 5700 Counter({('oi', 0): 4095, ('oi', 1): 1018, ('coco', 1): 581, ('oi', 'fail'): 6}) 318.22
+main 5800 Counter({('oi', 0): 4165, ('oi', 1): 1038, ('coco', 1): 591, ('oi', 'fail'): 6}) 325.28
+main 5900 Counter({('oi', 0): 4231, ('oi', 1): 1061, ('coco', 1): 602, ('oi', 'fail'): 6}) 333.04
+main 6000 Counter({('oi', 0): 4311, ('oi', 1): 1071, ('coco', 1): 612, ('oi', 'fail'): 6}) 335.83
+main 6100 Counter({('oi', 0): 4382, ('oi', 1): 1089, ('coco', 1): 623, ('oi', 'fail'): 6}) 347.63
+main 6200 Counter({('oi', 0): 4449, ('oi', 1): 1112, ('coco', 1): 632, ('oi', 'fail'): 6, ('coco', 'fail'): 1}) 348.18
+main 6300 Counter({('oi', 0): 4518, ('oi', 1): 1133, ('coco', 1): 642, ('oi', 'fail'): 6, ('coco', 'fail'): 1}) 353.35
+main 6400 Counter({('oi', 0): 4591, ('oi', 1): 1149, ('coco', 1): 653, ('oi', 'fail'): 6, ('coco', 'fail'): 1}) 359.49
+main 6500 Counter({('oi', 0): 4669, ('oi', 1): 1161, ('coco', 1): 662, ('oi', 'fail'): 6, ('coco', 'fail'): 2}) 363.44
+main 6600 Counter({('oi', 0): 4744, ('oi', 1): 1173, ('coco', 1): 673, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 373.22
+main 6700 Counter({('oi', 0): 4816, ('oi', 1): 1191, ('coco', 1): 683, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 377.94
+main 6800 Counter({('oi', 0): 4887, ('oi', 1): 1209, ('coco', 1): 694, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 385.93
+main 6900 Counter({('oi', 0): 4954, ('oi', 1): 1232, ('coco', 1): 704, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 388.29
+main 7000 Counter({('oi', 0): 5018, ('oi', 1): 1257, ('coco', 1): 715, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 394.73
+main 7100 Counter({('oi', 0): 5093, ('oi', 1): 1272, ('coco', 1): 725, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 400.66
+main 7200 Counter({('oi', 0): 5161, ('oi', 1): 1293, ('coco', 1): 736, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 412.44
+main 7300 Counter({('oi', 0): 5234, ('oi', 1): 1310, ('coco', 1): 746, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 412.44
+main 7400 Counter({('oi', 0): 5309, ('oi', 1): 1325, ('coco', 1): 756, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 419.02
+main 7500 Counter({('oi', 0): 5382, ('oi', 1): 1341, ('coco', 1): 767, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 428.05
+main 7600 Counter({('oi', 0): 5456, ('oi', 1): 1357, ('coco', 1): 777, ('oi', 'fail'): 8, ('coco', 'fail'): 2}) 432.8
+main 7700 Counter({('oi', 0): 5532, ('oi', 1): 1369, ('coco', 1): 787, ('oi', 'fail'): 9, ('coco', 'fail'): 3}) 441.72
+main 7800 Counter({('oi', 0): 5600, ('oi', 1): 1391, ('coco', 1): 797, ('oi', 'fail'): 9, ('coco', 'fail'): 3}) 447.62
+main 7900 Counter({('oi', 0): 5674, ('oi', 1): 1406, ('coco', 1): 808, ('oi', 'fail'): 9, ('coco', 'fail'): 3}) 452.29
+main 8000 Counter({('oi', 0): 5748, ('oi', 1): 1422, ('coco', 1): 818, ('oi', 'fail'): 9, ('coco', 'fail'): 3}) 458.2
+main 8100 Counter({('oi', 0): 5815, ('oi', 1): 1444, ('coco', 1): 828, ('oi', 'fail'): 9, ('coco', 'fail'): 4}) 466.13
+main 8200 Counter({('oi', 0): 5882, ('oi', 1): 1467, ('coco', 1): 838, ('oi', 'fail'): 9, ('coco', 'fail'): 4}) 472.79
+main 8300 Counter({('oi', 0): 5958, ('oi', 1): 1481, ('coco', 1): 847, ('oi', 'fail'): 9, ('coco', 'fail'): 5}) 477.12
+main 8400 Counter({('oi', 0): 6031, ('oi', 1): 1496, ('coco', 1): 858, ('oi', 'fail'): 10, ('coco', 'fail'): 5}) 483.34
+main 8500 Counter({('oi', 0): 6098, ('oi', 1): 1519, ('coco', 1): 868, ('oi', 'fail'): 10, ('coco', 'fail'): 5}) 489.73
+main 8600 Counter({('oi', 0): 6174, ('oi', 1): 1532, ('coco', 1): 879, ('oi', 'fail'): 10, ('coco', 'fail'): 5}) 497.63
+main 8700 Counter({('oi', 0): 6246, ('oi', 1): 1550, ('coco', 1): 889, ('oi', 'fail'): 10, ('coco', 'fail'): 5}) 501.3
+main 8800 Counter({('oi', 0): 6319, ('oi', 1): 1566, ('coco', 1): 900, ('oi', 'fail'): 10, ('coco', 'fail'): 5}) 507.3
+main 8900 Counter({('oi', 0): 6399, ('oi', 1): 1575, ('coco', 1): 910, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 511.82
+main 9000 Counter({('oi', 0): 6467, ('oi', 1): 1596, ('coco', 1): 921, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 518.15
+main 9100 Counter({('oi', 0): 6540, ('oi', 1): 1613, ('coco', 1): 931, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 523.41
+main 9200 Counter({('oi', 0): 6613, ('oi', 1): 1629, ('coco', 1): 942, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 527.66
+main 9300 Counter({('oi', 0): 6684, ('oi', 1): 1648, ('coco', 1): 952, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 536.39
+main 9400 Counter({('oi', 0): 6756, ('oi', 1): 1666, ('coco', 1): 962, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 540.8
+main 9500 Counter({('oi', 0): 6831, ('oi', 1): 1680, ('coco', 1): 973, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 546.36
+main 9600 Counter({('oi', 0): 6901, ('oi', 1): 1700, ('coco', 1): 983, ('oi', 'fail'): 11, ('coco', 'fail'): 5}) 552.7
+main 9700 Counter({('oi', 0): 6973, ('oi', 1): 1717, ('coco', 1): 993, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 559.13
+main 9800 Counter({('oi', 0): 7048, ('oi', 1): 1732, ('coco', 1): 1003, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 563.72
+main 9900 Counter({('oi', 0): 7122, ('oi', 1): 1747, ('coco', 1): 1014, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 575.3
+main 10000 Counter({('oi', 0): 7194, ('oi', 1): 1765, ('coco', 1): 1024, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 577.8
+main 10100 Counter({('oi', 0): 7260, ('oi', 1): 1788, ('coco', 1): 1035, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 582.89
+main 10200 Counter({('oi', 0): 7326, ('oi', 1): 1812, ('coco', 1): 1045, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 589.19
+main 10300 Counter({('oi', 0): 7398, ('oi', 1): 1830, ('coco', 1): 1055, ('oi', 'fail'): 11, ('coco', 'fail'): 6}) 594.26
+main 10400 Counter({('oi', 0): 7467, ('oi', 1): 1849, ('coco', 1): 1066, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 599.31
+main 10500 Counter({('oi', 0): 7535, ('oi', 1): 1871, ('coco', 1): 1076, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 605.24
+main 10600 Counter({('oi', 0): 7607, ('oi', 1): 1888, ('coco', 1): 1087, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 610.18
+main 10700 Counter({('oi', 0): 7683, ('oi', 1): 1902, ('coco', 1): 1097, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 615.84
+main 10800 Counter({('oi', 0): 7760, ('oi', 1): 1914, ('coco', 1): 1108, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 620.28
+main 10900 Counter({('oi', 0): 7833, ('oi', 1): 1931, ('coco', 1): 1118, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 626.11
+main 11000 Counter({('oi', 0): 7900, ('oi', 1): 1953, ('coco', 1): 1129, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 630.9
+main 11100 Counter({('oi', 0): 7970, ('oi', 1): 1973, ('coco', 1): 1139, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 637.96
+main 11200 Counter({('oi', 0): 8045, ('oi', 1): 1987, ('coco', 1): 1150, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 642.63
+main 11300 Counter({('oi', 0): 8117, ('oi', 1): 2005, ('coco', 1): 1160, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 648.45
+main 11400 Counter({('oi', 0): 8192, ('oi', 1): 2020, ('coco', 1): 1170, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 653.36
+main 11500 Counter({('oi', 0): 8263, ('oi', 1): 2038, ('coco', 1): 1181, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 658.37
+main 11600 Counter({('oi', 0): 8343, ('oi', 1): 2048, ('coco', 1): 1191, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 662.05
+main 11700 Counter({('oi', 0): 8421, ('oi', 1): 2059, ('coco', 1): 1202, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 667.28
+main 11800 Counter({('oi', 0): 8500, ('oi', 1): 2070, ('coco', 1): 1212, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 671.7
+main 11900 Counter({('oi', 0): 8567, ('oi', 1): 2092, ('coco', 1): 1223, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 677.72
+main 12000 Counter({('oi', 0): 8636, ('oi', 1): 2113, ('coco', 1): 1233, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 683.32
+main 12100 Counter({('oi', 0): 8707, ('oi', 1): 2131, ('coco', 1): 1244, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 688.9
+main 12200 Counter({('oi', 0): 8778, ('oi', 1): 2150, ('coco', 1): 1254, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 693.49
+main 12300 Counter({('oi', 0): 8853, ('oi', 1): 2165, ('coco', 1): 1264, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 699.12
+main 12400 Counter({('oi', 0): 8925, ('oi', 1): 2182, ('coco', 1): 1275, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 704.63
+main 12500 Counter({('oi', 0): 8996, ('oi', 1): 2201, ('coco', 1): 1285, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 710.03
+main 12600 Counter({('oi', 0): 9072, ('oi', 1): 2214, ('coco', 1): 1296, ('oi', 'fail'): 12, ('coco', 'fail'): 6}) 714.63
+main 12700 Counter({('oi', 0): 9146, ('oi', 1): 2230, ('coco', 1): 1305, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 720.27
+main 12800 Counter({('oi', 0): 9220, ('oi', 1): 2245, ('coco', 1): 1316, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 725.03
+main 12900 Counter({('oi', 0): 9294, ('oi', 1): 2261, ('coco', 1): 1326, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 734.6
+main 13000 Counter({('oi', 0): 9359, ('oi', 1): 2285, ('coco', 1): 1337, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 747.81
+main 13100 Counter({('oi', 0): 9423, ('oi', 1): 2311, ('coco', 1): 1347, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 757.66
+main 13200 Counter({('oi', 0): 9494, ('oi', 1): 2329, ('coco', 1): 1358, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 770.24
+main 13300 Counter({('oi', 0): 9565, ('oi', 1): 2348, ('coco', 1): 1368, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 781.89
+main 13400 Counter({('oi', 0): 9637, ('oi', 1): 2366, ('coco', 1): 1378, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 792.97
+main 13500 Counter({('oi', 0): 9707, ('oi', 1): 2385, ('coco', 1): 1389, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 805.27
+main 13600 Counter({('oi', 0): 9784, ('oi', 1): 2398, ('coco', 1): 1399, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 814.92
+main 13700 Counter({('oi', 0): 9862, ('oi', 1): 2409, ('coco', 1): 1410, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 826.03
+main 13800 Counter({('oi', 0): 9937, ('oi', 1): 2424, ('coco', 1): 1420, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 834.47
+main 13900 Counter({('oi', 0): 10009, ('oi', 1): 2441, ('coco', 1): 1431, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 845.18
+main 14000 Counter({('oi', 0): 10078, ('oi', 1): 2462, ('coco', 1): 1441, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 856.33
+main 14100 Counter({('oi', 0): 10149, ('oi', 1): 2480, ('coco', 1): 1452, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 866.78
+main 14200 Counter({('oi', 0): 10222, ('oi', 1): 2497, ('coco', 1): 1462, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 877.14
+main 14300 Counter({('oi', 0): 10297, ('oi', 1): 2512, ('coco', 1): 1472, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 887.96
+main 14400 Counter({('oi', 0): 10364, ('oi', 1): 2534, ('coco', 1): 1483, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 899.81
+main 14500 Counter({('oi', 0): 10434, ('oi', 1): 2554, ('coco', 1): 1493, ('oi', 'fail'): 12, ('coco', 'fail'): 7}) 914.59

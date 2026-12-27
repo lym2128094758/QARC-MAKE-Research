@@ -1,0 +1,7 @@
+来源,直接来源,许可及范围,标签与结构,独立性及处置
+Open Images V4 validation,https://storage.googleapis.com/openimages/web/download_v4.html,官方元数据 CC BY 2.0 子集仅存本地,601 节点 557 边 verified 明确二值,排除旧分析及拟合 ID 和近重复后使用 预训练重合未知
+COCO train2017,https://cocodataset.org/#termsofuse,仅 license 4/5 对应 CC BY 或 CC BY-SA 本地研究,官方实例正例叠加 007B 发布者层级 174 节点,与旧验证划分分离 预训练重合未知 缺标不当阴
+COCO-Stuff,https://github.com/nightrome/cocostuff,采用既有 007B 审核图及标签映射 不转发图像,沿用 101 条清晰边 不通过语境根补边,复用图 不复用验证图作新样本
+LVIS,https://www.lvisdataset.org/dataset,另需逐图复核 COCO 原图许可,分频类别与负类须单独映射,与 COCO 图像来源重叠 未据此独立计数
+VOC,https://host.robots.ox.ac.uk/pascal/VOC/voc2012/,需逐图核查 Flickr 条款,二十物体类无法直接继承 601 轴及同语义祖先,不另造父边
+ImageNet 和 WordNet,https://www.image-net.org/download.php,访问协议及原图许可需单独确认,单主类无法提供本研究所需全面阴性,历史 WordNet 本体保留 不作新的多标签对照

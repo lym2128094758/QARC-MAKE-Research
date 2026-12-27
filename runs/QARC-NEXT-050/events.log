@@ -1,0 +1,4 @@
+rows 14621 admission Counter({('oi', 'A', 'admit'): 9978, ('oi', 'B', 'admit'): 2993, ('coco', 'A', 'admit'): 992, ('coco', 'B', 'admit'): 498, ('oi', 'pilot', 'admit'): 128, ('coco', 'pilot', 'admit'): 32, ('oi', 'A', 'missing'): 12, ('oi', 'A', 'near'): 10, ('oi', 'B', 'near'): 7, ('coco', 'A', 'missing'): 6, ('coco', 'A', 'near'): 2, ('coco', 'B', 'near'): 1, ('coco', 'B', 'missing'): 1})
+D,K,take [('oi', 'pilot', 121, 5, 5), ('oi', 'A', 9141, 343, 343), ('oi', 'B', 2735, 104, 104), ('coco', 'pilot', 30, 1, 1), ('coco', 'A', 965, 26, 26), ('coco', 'B', 473, 4, 4)]
+verified all 48 raw roles, path boxes, witnesses 483 contracts 966 seconds 4.24513053894043
+[('pilot', 0, '{"1": 6}', 0, 0), ('pilot', 1, '{"2": 5, "3": 1}', 0, 6), ('A', 0, '{"1": 345, "2": 24}', 0, 13), ('A', 1, '{"2": 286, "3": 71, "4": 8, "5": 4}', 0, 312), ('B', 0, '{"1": 103, "2": 5}', 0, 1), ('B', 1, '{"2": 83, "3": 25}', 0, 85)]
