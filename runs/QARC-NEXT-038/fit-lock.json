@@ -1,0 +1,4 @@
+{
+  "reason": "64 A0 validation IDs overlap the prior NEXT-006 FIT pool. Fixed before scoring new cohort. Recompute one shared global mean and population SD from remaining 936 independent NEXT-006 ViT cosine rows after excluding union of old and A0 evaluation IDs. Use no labels. Never evaluate official test.",
+  "model": "OpenAI CLIP ViT-B/32, same preprocessing as NEXT002. batch 64. Evaluate max rank top4 MID ascending ties, epsilon .10 tau .20 budget one, all available IDs and by overlap/byte recovery. Report D and K both; paired overlap by ID only. No claim of historical numerical equivalence. Alternative download for mismatches restricted to direct Flickr original 5 MB and official CVDF, compare to A0 SHA only. Preserve first-pass receipts."
+}

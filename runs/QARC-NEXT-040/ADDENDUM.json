@@ -1,0 +1,11 @@
+{
+  "status": "Post hoc diagnostic only. Results of the original grid already observed. No changes to grid, metrics, models or main evaluation.",
+  "cause": "First evidence extraction in analyze.py sampled only nonempty residual graphs. Seven of ten unit-cost gaps arise even with no remaining pair after mandatory reduction. Keep first extract and independently regenerate every unit/rank and reduced-policy failure.",
+  "checks": [
+    "Exact all prefixes k=3,5,6,7 on same cohorts and radii, no selection.",
+    "All subsets of the original four-to-eight item unit counterexample queries, holding scores and tau fixed. Derived queries cannot estimate frequencies.",
+    "Weighted leaf benchmark with a one-edge shortcut as separate ablation.",
+    "Projection-packing lower bound derived from feasible supports, exact certified integer check.",
+    "Minimal mathematical examples and parametric worst case, kept separate from the empirical sample."
+  ]
+}
