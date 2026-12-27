@@ -4,7 +4,7 @@
 
 ## 当前任务入口
 
-当前入口为 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。从逐样本记录重建了 203 个汇总格，复核了 13 个复用格、三模型共同图分母与 FSD50K 全部 7 个阳性，并生成 Figure 3–5。外部独立审核、共同标注性能和稿件一致性仍是待验收项。NEXT-007 继续冻结，论文合稿暂停。
+当前入口为 [NEXT-012 统一校准与音频分支敏感性](tasks/QARC-NEXT-012.md)。上一轮 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。从逐样本记录重建了 203 个汇总格，复核了 13 个复用格、三模型共同图分母与 FSD50K 全部 7 个阳性，并生成 Figure 3–5。外部独立审核、共同标注性能和稿件一致性仍是待验收项。NEXT-007 继续冻结，论文合稿暂停。
 
 - [QARC-NEXT-011 审计报告](runs/QARC-NEXT-011/README.md) · [验收与缺口](runs/QARC-NEXT-011/A6-release.md) · [主张证据矩阵](runs/QARC-NEXT-011/A4-claim-evidence.csv) · [复现](runs/QARC-NEXT-011/RUN.md)
 
