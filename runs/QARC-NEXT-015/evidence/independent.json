@@ -1,0 +1,9 @@
+{
+  "unique_screened_images": 3907,
+  "model_lanes": 2,
+  "distinct_hidden_images": 189,
+  "hidden_in_both_models": 2,
+  "total_m5_image_model_contracts": 382,
+  "full_m5_cells": 0,
+  "verified_random_masks": 19100
+}

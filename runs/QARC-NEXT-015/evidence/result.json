@@ -1,0 +1,89 @@
+{
+  "freeze": "bda770d13a50f93326144df0dfdd22250b11f7d7",
+  "config_sha256": "28a5138a156fe376a5849363cd91cbacf20690cb0c856131ff119055fb308e75",
+  "screen_sha256": "39eef9056c2bf50e015890ca702e866a6572a09447b1c964d81c7657a0fb41f3",
+  "models": [
+    {
+      "model": "siglip",
+      "N": 3907,
+      "D": 1032,
+      "K": 124,
+      "conditional_Wilson95": [
+        0.10171319254457803,
+        0.14141422495367093
+      ],
+      "contracts": [
+        {
+          "delta": 0,
+          "contracts": 124,
+          "det_cells": 42,
+          "det_nonempty": 29,
+          "full_cells": 0,
+          "full_nonempty": 0,
+          "random_feasible": 6200,
+          "random_empty_output": 3335,
+          "det_output_infeasible": 0,
+          "verified_roles": 1984,
+          "verified_witnesses": 472
+        },
+        {
+          "delta": 1,
+          "contracts": 124,
+          "det_cells": 142,
+          "det_nonempty": 85,
+          "full_cells": 0,
+          "full_nonempty": 0,
+          "random_feasible": 6200,
+          "random_empty_output": 0,
+          "det_output_infeasible": 0,
+          "verified_roles": 5952,
+          "verified_witnesses": 1397
+        }
+      ]
+    },
+    {
+      "model": "rn50",
+      "N": 3907,
+      "D": 3840,
+      "K": 67,
+      "conditional_Wilson95": [
+        0.013762984943673456,
+        0.022097354328223684
+      ],
+      "contracts": [
+        {
+          "delta": 0,
+          "contracts": 67,
+          "det_cells": 26,
+          "det_nonempty": 19,
+          "full_cells": 0,
+          "full_nonempty": 0,
+          "random_feasible": 3350,
+          "random_empty_output": 1736,
+          "det_output_infeasible": 0,
+          "verified_roles": 1072,
+          "verified_witnesses": 261
+        },
+        {
+          "delta": 1,
+          "contracts": 67,
+          "det_cells": 78,
+          "det_nonempty": 42,
+          "full_cells": 0,
+          "full_nonempty": 0,
+          "random_feasible": 3350,
+          "random_empty_output": 0,
+          "det_output_infeasible": 0,
+          "verified_roles": 3216,
+          "verified_witnesses": 772
+        }
+      ]
+    }
+  ],
+  "screen_record_count": 7814,
+  "candidate_label_cells": 0,
+  "excludes_old_M5": 91,
+  "fit_overlap": 0,
+  "accessed_truth": false,
+  "annotation_status": "stop: empty full common masks"
+}
