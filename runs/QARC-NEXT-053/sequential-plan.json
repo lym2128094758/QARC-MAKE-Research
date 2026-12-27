@@ -1,0 +1,5 @@
+{
+  "scope": "Optional author v2 section 4, new operational definition for an exploratory audit. Existing A scores and top-4 results already inspected. No causal, accuracy or primary claims. Not a conversational user model.",
+  "arms": "For each accessible A image both ViT and RN50, select one at a time without replacement from own top 16. Arm 1 descending scores, MID ties. Arm 2 start same maximum; while current fixed displayed prefix is feasible with zero edits, choose the largest positive excess touching a prior selection, then higher score then lexical MID. If no touching excess or prefix needs a repair, choose next highest score. Both see full score matrix, no labels or future responses. No filtering by success.",
+  "test": "epsilon .10, tau .20, delta 1. Audit after 2/4/8 selections. D is all-background feasible. K requires D and failure of every single release. Compare also zero-edit infeasibility. Count prefix reversals, per-source paired discordances at every step and step-4 overlap. Exact raw-edge verification for archived query choices and every K. Save all. No pooling repeated rows."
+}
