@@ -1,0 +1,5 @@
+{'ds': 'oi', 'group': 'A', 'family': 'own', 'n': 9978, 'viD': 9141, 'rnD': 9460, 'viK': 343, 'rnK': 400, 'bothD': 8779, 'viOnly': 209, 'rnOnly': 223, 'bothK': 97, 'p': np.float64(0.5317158253934988)}
+{'ds': 'oi', 'group': 'A', 'family': 'fixed', 'n': 9978, 'viD': 9141, 'rnD': 9460, 'viK': 343, 'rnK': 256, 'bothD': 8779, 'viOnly': 221, 'rnOnly': 113, 'bothK': 85, 'p': np.float64(3.5201992067820146e-09)}
+{'ds': 'coco', 'group': 'A', 'family': 'own', 'n': 992, 'viD': 965, 'rnD': 979, 'viK': 26, 'rnK': 36, 'bothD': 957, 'viOnly': 17, 'rnOnly': 25, 'bothK': 7, 'p': np.float64(0.27995623852893914)}
+{'ds': 'coco', 'group': 'A', 'family': 'fixed', 'n': 992, 'viD': 965, 'rnD': 979, 'viK': 26, 'rnK': 30, 'bothD': 957, 'viOnly': 14, 'rnOnly': 14, 'bothK': 10, 'p': np.float64(1.0)}
+image-query evaluations 29242 K 936 seconds 7.9416258335113525

@@ -1,0 +1,6 @@
+source,group,n,only_externals,single_plus,base_multiple,external_forcing,internal_strong,simple,certificate,all_b_shadow,strict_drop,shadow_excess
+045,historic,378,344,2,32,378,0,378,378,378,0,0
+045,transfer043,81,78,0,3,81,0,81,81,81,0,0
+050,pilot,6,6,0,0,6,0,6,6,6,0,0
+050,A,369,345,0,24,369,0,369,369,369,0,0
+050,B,108,103,0,5,108,0,108,108,108,0,0

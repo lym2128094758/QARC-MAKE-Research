@@ -1,0 +1,1423 @@
+[
+ {
+  "key": "6b50c4aa2031d9d53aa4",
+  "group": "A",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Miniskirt",
+   "Sports uniform",
+   "Shorts",
+   "Volleyball"
+  ],
+  "exact": 2,
+  "new": 4,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "6b50c4aa2031d9d53aa4",
+  "group": "A",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Miniskirt",
+   "Sports uniform",
+   "Shorts",
+   "Volleyball"
+  ],
+  "exact": 2,
+  "new": 4,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "175a4d53d0fe296dccd4",
+  "group": "A",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Goggles",
+   "Swim cap",
+   "Swimming pool",
+   "Swimwear"
+  ],
+  "exact": 10,
+  "new": 9,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "09f8db7754e597d42bf2",
+  "group": "A",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Shellfish",
+   "Snail",
+   "Bowl",
+   "Kitchenware"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "09f8db7754e597d42bf2",
+  "group": "A",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Shellfish",
+   "Snail",
+   "Bowl",
+   "Kitchenware"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8cc7cec9ef5ad92dd9b7",
+  "group": "A",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Computer monitor",
+   "Bicycle helmet"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8cc7cec9ef5ad92dd9b7",
+  "group": "A",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Computer monitor",
+   "Bicycle helmet"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "98fa9b69633ae71bd6b0",
+  "group": "A",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Snowboard",
+   "Ski",
+   "Parachute",
+   "Goggles"
+  ],
+  "exact": 9,
+  "new": 10,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ]
+  }
+ },
+ {
+  "key": "98fa9b69633ae71bd6b0",
+  "group": "A",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Snowboard",
+   "Ski",
+   "Parachute",
+   "Goggles"
+  ],
+  "exact": 9,
+  "new": 10,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8ef0b7127f9c1cd89d75",
+  "group": "A",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Ski",
+   "Hiking equipment",
+   "Snowboard",
+   "Parachute"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "fb3fb13b4a8458289ca5",
+  "group": "B",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Balance beam",
+   "Sports uniform",
+   "Miniskirt",
+   "Shorts"
+  ],
+  "exact": 2,
+  "new": 8,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "fb3fb13b4a8458289ca5",
+  "group": "B",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Balance beam",
+   "Sports uniform",
+   "Miniskirt",
+   "Shorts"
+  ],
+  "exact": 2,
+  "new": 8,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "3017743da1d48b8443ca",
+  "group": "B",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Bicycle helmet",
+   "Sunglasses"
+  ],
+  "exact": 11,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     1,
+     1,
+     -1,
+     1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "3017743da1d48b8443ca",
+  "group": "B",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Bicycle helmet",
+   "Sunglasses"
+  ],
+  "exact": 11,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     1,
+     1,
+     -1,
+     1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "7fd03c16947ce3ae81d5",
+  "group": "B",
+  "family": "own",
+  "method": "score",
+  "labels": [
+   "Volleyball",
+   "Swim cap",
+   "Sports uniform",
+   "Shorts"
+  ],
+  "exact": 7,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     -1,
+     -1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     -1,
+     -1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "7fd03c16947ce3ae81d5",
+  "group": "B",
+  "family": "own",
+  "method": "mean2",
+  "labels": [
+   "Volleyball",
+   "Swim cap",
+   "Sports uniform",
+   "Shorts"
+  ],
+  "exact": 7,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     -1,
+     -1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     -1,
+     -1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "175a4d53d0fe296dccd4",
+  "group": "A",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Swim cap",
+   "Goggles",
+   "Swimwear",
+   "Swimming pool"
+  ],
+  "exact": 5,
+  "new": 6,
+  "versions": {
+   "V4": [
+    [
+     0,
+     1,
+     -1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8cc7cec9ef5ad92dd9b7",
+  "group": "A",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Helmet",
+   "Bicycle helmet",
+   "Goggles",
+   "Football helmet"
+  ],
+  "exact": 1,
+  "new": 4,
+  "versions": {
+   "V4": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8cc7cec9ef5ad92dd9b7",
+  "group": "A",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Helmet",
+   "Bicycle helmet",
+   "Goggles",
+   "Football helmet"
+  ],
+  "exact": 1,
+  "new": 4,
+  "versions": {
+   "V4": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "e39e7518379563409a5e",
+  "group": "A",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Jug",
+   "Flowerpot",
+   "Tableware",
+   "Vase"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     1,
+     -1,
+     1
+    ],
+    0.0,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "e39e7518379563409a5e",
+  "group": "A",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Jug",
+   "Flowerpot",
+   "Tableware",
+   "Vase"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     1,
+     -1,
+     1
+    ],
+    0.0,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "98fa9b69633ae71bd6b0",
+  "group": "A",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Snowboard",
+   "Ski",
+   "Snowmobile",
+   "Goggles"
+  ],
+  "exact": 13,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ]
+  }
+ },
+ {
+  "key": "98fa9b69633ae71bd6b0",
+  "group": "A",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Snowboard",
+   "Ski",
+   "Snowmobile",
+   "Goggles"
+  ],
+  "exact": 13,
+  "new": 14,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     0,
+     -1,
+     -1
+    ],
+    -0.5,
+    0.0,
+    false
+   ]
+  }
+ },
+ {
+  "key": "3b61a095c6734c80197c",
+  "group": "A",
+  "family": "fixed",
+  "method": "gap",
+  "labels": [
+   "Man",
+   "Person",
+   "Sunglasses",
+   "Poster"
+  ],
+  "exact": 2,
+  "new": 8,
+  "versions": {
+   "V4": [
+    [
+     -1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V5": [
+    [
+     -1,
+     1,
+     1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     -1,
+     1,
+     1,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "8ef0b7127f9c1cd89d75",
+  "group": "A",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Hiking equipment",
+   "Ski",
+   "Snowboard",
+   "Stretcher"
+  ],
+  "exact": 10,
+  "new": 9,
+  "versions": {
+   "V4": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     0,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "3017743da1d48b8443ca",
+  "group": "B",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Bicycle helmet",
+   "Football helmet"
+  ],
+  "exact": 3,
+  "new": 6,
+  "versions": {
+   "V4": [
+    [
+     1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "3017743da1d48b8443ca",
+  "group": "B",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Helmet",
+   "Goggles",
+   "Bicycle helmet",
+   "Football helmet"
+  ],
+  "exact": 3,
+  "new": 6,
+  "versions": {
+   "V4": [
+    [
+     1,
+     1,
+     -1,
+     0
+    ],
+    -0.5,
+    0.0,
+    false
+   ],
+   "V5": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ],
+   "V7": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    -0.5,
+    -0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "9a69f89c0c8d1125ee2f",
+  "group": "B",
+  "family": "fixed",
+  "method": "score",
+  "labels": [
+   "Mule",
+   "Horse",
+   "Cattle",
+   "Maracas"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ },
+ {
+  "key": "9a69f89c0c8d1125ee2f",
+  "group": "B",
+  "family": "fixed",
+  "method": "mean2",
+  "labels": [
+   "Mule",
+   "Horse",
+   "Cattle",
+   "Maracas"
+  ],
+  "exact": 1,
+  "new": 2,
+  "versions": {
+   "V4": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V5": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ],
+   "V7": [
+    [
+     0,
+     1,
+     -1,
+     -1
+    ],
+    0.5,
+    0.5,
+    false
+   ]
+  }
+ }
+]

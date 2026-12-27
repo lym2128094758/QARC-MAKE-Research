@@ -1,0 +1,8 @@
+raw rows 29242 OI events 843
+8cc7cec9ef5ad92dd9b7 own score ['Helmet', 'Goggles', 'Computer monitor', 'Bicycle helmet'] 1 2 {'V4': [[1, 0, -1, -1], -0.5, -0.5, False], 'V5': [[1, 0, -1, -1], -0.5, -0.5, False], 'V7': [[1, 0, -1, -1], -0.5, -0.5, False]}
+98fa9b69633ae71bd6b0 own score ['Snowboard', 'Ski', 'Parachute', 'Goggles'] 9 10 {'V4': [[1, 0, -1, -1], -0.5, -0.5, False], 'V5': [[-1, 0, -1, -1], -0.5, 0.0, False], 'V7': [[-1, 0, -1, -1], -0.5, 0.0, False]}
+8ef0b7127f9c1cd89d75 own score ['Ski', 'Hiking equipment', 'Snowboard', 'Parachute'] 1 2 {'V4': [[0, 1, -1, -1], 0.5, 0.5, False], 'V5': [[0, 1, -1, -1], 0.5, 0.5, False], 'V7': [[0, 1, -1, -1], 0.5, 0.5, False]}
+8cc7cec9ef5ad92dd9b7 fixed score ['Helmet', 'Bicycle helmet', 'Goggles', 'Football helmet'] 1 4 {'V4': [[1, -1, 0, -1], -0.5, -0.5, False], 'V5': [[1, -1, 0, -1], -0.5, -0.5, False], 'V7': [[1, -1, 0, -1], -0.5, -0.5, False]}
+98fa9b69633ae71bd6b0 fixed score ['Snowboard', 'Ski', 'Snowmobile', 'Goggles'] 13 14 {'V4': [[1, 0, -1, -1], -0.5, -0.5, False], 'V5': [[-1, 0, -1, -1], -0.5, 0.0, False], 'V7': [[-1, 0, -1, -1], -0.5, 0.0, False]}
+3b61a095c6734c80197c fixed gap ['Man', 'Person', 'Sunglasses', 'Poster'] 2 8 {'V4': [[-1, 1, -1, 0], -0.5, -0.5, False], 'V5': [[-1, 1, 1, 0], -0.5, -0.5, False], 'V7': [[-1, 1, 1, 0], -0.5, -0.5, False]}
+8ef0b7127f9c1cd89d75 fixed score ['Hiking equipment', 'Ski', 'Snowboard', 'Stretcher'] 10 9 {'V4': [[1, 0, -1, -1], 0.5, 0.5, False], 'V5': [[1, 0, -1, -1], 0.5, 0.5, False], 'V7': [[1, 0, -1, -1], 0.5, 0.5, False]}
