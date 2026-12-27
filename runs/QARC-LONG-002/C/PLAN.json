@@ -1,0 +1,27 @@
+{
+  "task": "QARC-NEXT-019 / LONG-002 C",
+  "scope": "exploratory; neither candidate nor settings selected on predictions",
+  "priority": [
+    "Local authorized independent multi-parent vision assets if available (none in QARC inventory); PadChest absent; LVIS overlaps COCO",
+    "Princeton WordNet Gloss Corpus 3.0 noun glosses & manually annotated noun sense tags; official WN 3.0 noun semantic hypernym only (@ not @i). First eligible corpus. No external pretraining, no label negatives.",
+    "MultiEURLEX if no correctly mapped multi-parent labels"
+  ],
+  "selection": "A unit is one gloss. Only source synsets with >=1 manual noun sense key (including multiword) resolving to noun index and >=4 normalized tokens. Exact bag-of-words duplicates and close lexical duplicates with set Jaccard >=.85 grouped, keep one deterministic representative. Stable sha256 ordering by salt QARC019| + offset. First 250 calibration, next 1000 evaluation, next up to 40000 training. No official split. Zero shared text groups. No test-set selection.",
+  "graph": "Train-only counts of distinct annotated glosses containing synset or descendant. Choose 384 most frequent labels, plus up to 48 most frequent multi-parent labels supported by at least 10 training glosses and all their immediate parents; tie by offset. Retain only original direct edges. Require DAG and at least one multi-parent node. No class inference from name. Gold is observed annotation closure, not true absence.",
+  "features": "Gloss text only, lowercase alphabetic tokens, train TF-IDF, binary, l2, at most 12000 most frequent train words. No tag metadata in input. No tuning.",
+  "models": [
+    "deterministic positive centroid cosine per label (local descriptive baseline, train only)",
+    "multinomial linear softmax, target uniform over observed closure in selected vocabulary conditional on at least one observed class. SHA256 token bin %2048 of TFIDF features. Five random initializations N(0,.01), identical train order, full-batch GD 50 steps, learning rate 40, no intercept, l2=.0002. Logits scored independently for each class. No inference on label truth negatives."
+  ],
+  "seeds": [
+    42,
+    123,
+    3407,
+    2024,
+    2025
+  ],
+  "calibration": "pooled mean and population SD over all 250 fit glosses and output labels, logistic z, plus bounded raw cosine or softmax native scale as sensitivity. Require nonzero SD.",
+  "queries": "Top 4 per record, descending score on grid then ascending numeric label, per-model, epsilon=.10, tau=.20 primary, .15/.30 sensitivity; L0 budget 1. Grid 25*2^40; ties feasible. Assess D,K using original edges and independent shortest endpoint verifier, ordered IDs. Verify fit and first 32 analysis items before rest. Record multi-parent query and conflict participation, singleton deletions of incoming multi-parent edges, individual / shared forest retention, negative outcomes. No significance claims.",
+  "forest": "Optimize loss of original positives, holding labels, scores and queries. One incoming original arc per nonroot. Enumerate active parents only using every blocking path, verify chosen assignments by raw edge propagation. Bound with a valid forest plus guaranteed loss of individually impossible records if exact computation exceeds 1000000 active assignments. Distinguish per-cell shared and all conditions.",
+  "limits": "1 CPU thread, no GPU. All existing evaluation data frozen. Archive checksums, no raw redistributed texts or matrices. Fail closed on invalid mapping, fingerprints, leakage or contradictory status."
+}
