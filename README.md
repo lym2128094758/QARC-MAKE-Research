@@ -4,7 +4,7 @@
 
 ## 当前任务入口
 
-**Phase 1、2 仍有缺项。** [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md) 为当前入口。NEXT-007 仅完成单项发生率。第 5、6 节的[阶段性结果摘录](paper/MAKE-sections-5-6-zh.md) 暂缓合稿，不作为 v2 验收依据。
+**Phase 1、2 仍有缺项。** 当前入口为 [NEXT-010 真实数据扩量与第二领域决策](tasks/QARC-NEXT-010.md)，承接 [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md)。配置仍待签核。NEXT-007 仅完成单项发生率。第 5、6 节的[阶段性结果摘录](paper/MAKE-sections-5-6-zh.md) 暂缓合稿，不作为 v2 验收依据。
 
 - [QARC-NEXT-009 执行报告](runs/QARC-NEXT-009/README.md) · [覆盖矩阵](runs/QARC-NEXT-009/evidence/coverage.csv) · [剩余缺口](runs/QARC-NEXT-009/缺口清单.md) — 官方监督多标签模型完成 100 图预检，核查 FSD50K 官方评测元数据并复算表 1–5 的可用证据。第二领域及全套 v2 配置仍待锁定。
 
