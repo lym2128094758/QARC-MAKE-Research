@@ -1,0 +1,3410 @@
+{
+ "summary": [
+  {
+   "graph": "common",
+   "native": false,
+   "N": 126000,
+   "reachable": 796,
+   "events": 1200,
+   "two": 1197,
+   "three": 3
+  },
+  {
+   "graph": "old601",
+   "native": false,
+   "N": 72000,
+   "reachable": 920,
+   "events": 2501,
+   "two": 2488,
+   "three": 13
+  },
+  {
+   "graph": "coco",
+   "native": false,
+   "N": 247876,
+   "reachable": 101,
+   "events": 6706,
+   "two": 6706,
+   "three": 0
+  },
+  {
+   "graph": "common",
+   "native": true,
+   "N": 9000,
+   "reachable": 796,
+   "events": 14,
+   "two": 13,
+   "three": 1
+  }
+ ],
+ "details": [
+  {
+   "cell": 79,
+   "key": "f58756469c02edc1e08a",
+   "graph": "common",
+   "q": [
+    376,
+    517,
+    95,
+    367
+   ],
+   "t": 5497558138880,
+   "reachable": 796,
+   "conflicts": [
+    [
+     [
+      95,
+      517
+     ],
+     541342378360
+    ],
+    [
+     [
+      367,
+      95
+     ],
+     6039464157010
+    ],
+    [
+     [
+      367,
+      95,
+      517
+     ],
+     6580806535370
+    ]
+   ],
+   "sets": [
+    [
+     95,
+     517
+    ],
+    [
+     95,
+     367
+    ],
+    [
+     367,
+     517
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "bfb1a5434aa92dba4e687f9c22e6ca16680435477960aa77b591c9c5c6565a42"
+  },
+  {
+   "cell": 80,
+   "key": "e7a68a2412e9445e6e42",
+   "graph": "common",
+   "q": [
+    517,
+    81,
+    367,
+    95
+   ],
+   "t": 8246337208320,
+   "reachable": 796,
+   "conflicts": [
+    [
+     [
+      95,
+      517
+     ],
+     132304692685
+    ],
+    [
+     [
+      367,
+      95
+     ],
+     1991376704985
+    ],
+    [
+     [
+      367,
+      95,
+      517
+     ],
+     2123681397670
+    ]
+   ],
+   "sets": [
+    [
+     95,
+     517
+    ],
+    [
+     95,
+     367
+    ],
+    [
+     367,
+     517
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "0f842c75fb5558eb5cbaf9e02101d5afb1b2423ff8af91152168e4daa3064abe"
+  },
+  {
+   "cell": 80,
+   "key": "f58756469c02edc1e08a",
+   "graph": "common",
+   "q": [
+    376,
+    517,
+    95,
+    367
+   ],
+   "t": 8246337208320,
+   "reachable": 796,
+   "conflicts": [
+    [
+     [
+      95,
+      517
+     ],
+     541342378360
+    ],
+    [
+     [
+      367,
+      95
+     ],
+     6039464157010
+    ],
+    [
+     [
+      367,
+      95,
+      517
+     ],
+     6580806535370
+    ]
+   ],
+   "sets": [
+    [
+     95,
+     517
+    ],
+    [
+     95,
+     367
+    ],
+    [
+     367,
+     517
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "bfb1a5434aa92dba4e687f9c22e6ca16680435477960aa77b591c9c5c6565a42"
+  },
+  {
+   "cell": 10,
+   "key": "978905b0fee45ab437b7",
+   "graph": "old601",
+   "q": [
+    10,
+    90,
+    297,
+    560
+   ],
+   "t": 5497558138880,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     1229182402560
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     2856972124160
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     4086154526720
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "162cc63471b9fff0dd8272e8ef0b5adb2b8b7c627b618db36e2262d27a06823a"
+  },
+  {
+   "cell": 11,
+   "key": "13797e62f424c56bffc7",
+   "graph": "old601",
+   "q": [
+    31,
+    276,
+    432,
+    336
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      276,
+      31
+     ],
+     2226296258560
+    ],
+    [
+     [
+      432,
+      276
+     ],
+     724007976960
+    ],
+    [
+     [
+      432,
+      276,
+      31
+     ],
+     2950304235520
+    ]
+   ],
+   "sets": [
+    [
+     31,
+     276
+    ],
+    [
+     276,
+     432
+    ],
+    [
+     31,
+     432
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "f4f1993d8267ebc7d99ed6940baf44cf5f039e4c567d19a842b341cb4020a046"
+  },
+  {
+   "cell": 11,
+   "key": "13fd0aed8f4b2f21fedf",
+   "graph": "old601",
+   "q": [
+    31,
+    276,
+    336,
+    432
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      276,
+      31
+     ],
+     8449640693760
+    ],
+    [
+     [
+      432,
+      276
+     ],
+     405288386560
+    ],
+    [
+     [
+      432,
+      276,
+      31
+     ],
+     8854929080320
+    ]
+   ],
+   "sets": [
+    [
+     31,
+     276
+    ],
+    [
+     276,
+     432
+    ],
+    [
+     31,
+     432
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "d1e0970d40cf084d60ad907feac423b3817ed5d04a23f2a5f8071702adcfaeb6"
+  },
+  {
+   "cell": 11,
+   "key": "24b338ad5cad857289c4",
+   "graph": "old601",
+   "q": [
+    90,
+    58,
+    297,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     2605787381760
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     327308738560
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     2933096120320
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "afc6beaed93c06e509bde8023967b3e21d951f8e199d787d950533dc16b1bbbd"
+  },
+  {
+   "cell": 11,
+   "key": "5b70c4ae319fe3d35b38",
+   "graph": "old601",
+   "q": [
+    90,
+    297,
+    58,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     1586653429760
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     1894050037760
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     3480703467520
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "b55c7656703a831ffd148156d845ce6313f6cdf05a46697b1514a54c042aa17b"
+  },
+  {
+   "cell": 11,
+   "key": "7a827305c1b1e78b2009",
+   "graph": "old601",
+   "q": [
+    90,
+    58,
+    297,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     772691394560
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     2367960514560
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     3140651909120
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "538aeecb80b6ede284b4ba121968a10dca82677cd0d6abad3c5638fa026624e2"
+  },
+  {
+   "cell": 11,
+   "key": "7c2b638fadb39f726baa",
+   "graph": "old601",
+   "q": [
+    90,
+    297,
+    58,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     4564959887360
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     682510581760
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     5247470469120
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "4f55c1b73fc59638debc505df0bb6a9762b1708514c35a16d758ddbb9266240d"
+  },
+  {
+   "cell": 11,
+   "key": "7d651ad64af9c4964028",
+   "graph": "old601",
+   "q": [
+    31,
+    276,
+    432,
+    336
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      276,
+      31
+     ],
+     964916674560
+    ],
+    [
+     [
+      432,
+      276
+     ],
+     505304514560
+    ],
+    [
+     [
+      432,
+      276,
+      31
+     ],
+     1470221189120
+    ]
+   ],
+   "sets": [
+    [
+     31,
+     276
+    ],
+    [
+     276,
+     432
+    ],
+    [
+     31,
+     432
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "15d48b9f0e7906ee682fd5821b53a427e8b5ee5c760cca46b1cbc5c7228d6d2f"
+  },
+  {
+   "cell": 11,
+   "key": "890b24b125efcbb52707",
+   "graph": "old601",
+   "q": [
+    10,
+    58,
+    90,
+    297
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      90,
+      58
+     ],
+     3562227138560
+    ],
+    [
+     [
+      297,
+      90
+     ],
+     1601091829760
+    ],
+    [
+     [
+      297,
+      90,
+      58
+     ],
+     5163318968320
+    ]
+   ],
+   "sets": [
+    [
+     58,
+     90
+    ],
+    [
+     90,
+     297
+    ],
+    [
+     58,
+     297
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "0dd95d8c544fa7a3eac7904a44c8f4769e35a9c2c2629d50841891a37779b470"
+  },
+  {
+   "cell": 11,
+   "key": "91341eb6aef0ae75460f",
+   "graph": "old601",
+   "q": [
+    90,
+    58,
+    297,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     1596734504960
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     1956641832960
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     3553376337920
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "7754293e66f0ee33b03e84273dc8a9a6b6f37cef5b58802636c4bba8d193a418"
+  },
+  {
+   "cell": 11,
+   "key": "978905b0fee45ab437b7",
+   "graph": "old601",
+   "q": [
+    10,
+    90,
+    297,
+    560
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      297,
+      90
+     ],
+     1229182402560
+    ],
+    [
+     [
+      560,
+      297
+     ],
+     2856972124160
+    ],
+    [
+     [
+      560,
+      297,
+      90
+     ],
+     4086154526720
+    ]
+   ],
+   "sets": [
+    [
+     90,
+     297
+    ],
+    [
+     297,
+     560
+    ],
+    [
+     90,
+     560
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "162cc63471b9fff0dd8272e8ef0b5adb2b8b7c627b618db36e2262d27a06823a"
+  },
+  {
+   "cell": 11,
+   "key": "cdd2b2e6941d6fc60288",
+   "graph": "old601",
+   "q": [
+    31,
+    276,
+    432,
+    336
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      276,
+      31
+     ],
+     1011062210560
+    ],
+    [
+     [
+      432,
+      276
+     ],
+     1977585500160
+    ],
+    [
+     [
+      432,
+      276,
+      31
+     ],
+     2988647710720
+    ]
+   ],
+   "sets": [
+    [
+     31,
+     276
+    ],
+    [
+     276,
+     432
+    ],
+    [
+     31,
+     432
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "194c26ae9f03bd9645186475efcbde172575073ac5375b5285143196573b5347"
+  },
+  {
+   "cell": 11,
+   "key": "ffc0ced99bd2f1416429",
+   "graph": "old601",
+   "q": [
+    31,
+    276,
+    336,
+    432
+   ],
+   "t": 8246337208320,
+   "reachable": 920,
+   "conflicts": [
+    [
+     [
+      276,
+      31
+     ],
+     1321847029760
+    ],
+    [
+     [
+      432,
+      276
+     ],
+     5105305845760
+    ],
+    [
+     [
+      432,
+      276,
+      31
+     ],
+     6427152875520
+    ]
+   ],
+   "sets": [
+    [
+     31,
+     276
+    ],
+    [
+     276,
+     432
+    ],
+    [
+     31,
+     432
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "c3e6d1d8ffd6cfe016a3a5a42f367af6ccd640ea0231fd280841dfaf92df349b"
+  },
+  {
+   "cell": 118,
+   "key": "8c32968773c51fb5c8b1",
+   "graph": "common",
+   "q": [
+    3,
+    303,
+    32,
+    543
+   ],
+   "t": 8246337208320,
+   "reachable": 796,
+   "conflicts": [
+    [
+     [
+      32,
+      3
+     ],
+     5308847922435
+    ],
+    [
+     [
+      303,
+      32
+     ],
+     5934909499435
+    ],
+    [
+     [
+      303,
+      32,
+      3
+     ],
+     11243757421870
+    ]
+   ],
+   "sets": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     303
+    ],
+    [
+     3,
+     303
+    ]
+   ],
+   "pairs_checked": 3,
+   "triple": [
+    0,
+    1,
+    2
+   ],
+   "score_sha": "541299a36ad1ffc510cf3636c2de93ea0e3ba201e2487aede2425e6be261fcec"
+  }
+ ],
+ "audit": [
+  {
+   "cell": 24,
+   "dataset": "common",
+   "model": "vit",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1787,
+   "K": 105,
+   "digest": "e365273525a1b2f7b43d1661b41656d2adeff6e4f67f3728b551e9554b63ad56",
+   "archive": "e365273525a1b2f7b43d1661b41656d2adeff6e4f67f3728b551e9554b63ad56"
+  },
+  {
+   "cell": 25,
+   "dataset": "common",
+   "model": "vit",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2795,
+   "K": 121,
+   "digest": "ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d",
+   "archive": "ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d"
+  },
+  {
+   "cell": 26,
+   "dataset": "common",
+   "model": "vit",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 43,
+   "digest": "7373b21e477d2b6013acefb3cbfd85b02a84454dcc1d6f1defbd1fb2bcf1c866",
+   "archive": "7373b21e477d2b6013acefb3cbfd85b02a84454dcc1d6f1defbd1fb2bcf1c866"
+  },
+  {
+   "cell": 27,
+   "dataset": "common",
+   "model": "vit",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1787,
+   "K": 105,
+   "digest": "e365273525a1b2f7b43d1661b41656d2adeff6e4f67f3728b551e9554b63ad56",
+   "archive": "e365273525a1b2f7b43d1661b41656d2adeff6e4f67f3728b551e9554b63ad56"
+  },
+  {
+   "cell": 28,
+   "dataset": "common",
+   "model": "vit",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2795,
+   "K": 121,
+   "digest": "ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d",
+   "archive": "ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d"
+  },
+  {
+   "cell": 29,
+   "dataset": "common",
+   "model": "vit",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 43,
+   "digest": "7373b21e477d2b6013acefb3cbfd85b02a84454dcc1d6f1defbd1fb2bcf1c866",
+   "archive": "7373b21e477d2b6013acefb3cbfd85b02a84454dcc1d6f1defbd1fb2bcf1c866"
+  },
+  {
+   "cell": 78,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 9,
+   "K": 1,
+   "digest": "c15b803ba0091a0b192b1c662a5cc9df4be95da23649a90cd7e926fc346bf82c",
+   "archive": "c15b803ba0091a0b192b1c662a5cc9df4be95da23649a90cd7e926fc346bf82c"
+  },
+  {
+   "cell": 79,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 174,
+   "K": 19,
+   "digest": "0d58f01bcb118744d20d1e731b70a0851f326fddb40d2b3d0dee91487427f348",
+   "archive": "0d58f01bcb118744d20d1e731b70a0851f326fddb40d2b3d0dee91487427f348"
+  },
+  {
+   "cell": 80,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2173,
+   "K": 186,
+   "digest": "84d123b280ec0ce2c1a9e0b84a5c3806359a063084c713091e190b6cb86066cc",
+   "archive": "84d123b280ec0ce2c1a9e0b84a5c3806359a063084c713091e190b6cb86066cc"
+  },
+  {
+   "cell": 81,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 9,
+   "K": 0,
+   "digest": "550ed20e8ce626c62840d83c03ce21537983b993493823792d31281c928a2181",
+   "archive": "550ed20e8ce626c62840d83c03ce21537983b993493823792d31281c928a2181"
+  },
+  {
+   "cell": 82,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 174,
+   "K": 28,
+   "digest": "07b979ce8945bbce60eaa71162fb96d7719dddde43efe5bf2e332f286433c019",
+   "archive": "07b979ce8945bbce60eaa71162fb96d7719dddde43efe5bf2e332f286433c019"
+  },
+  {
+   "cell": 83,
+   "dataset": "common",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2173,
+   "K": 266,
+   "digest": "9c17ecef13b03eb20620c0c0528c44bc21335d4f98a34d9456d1167ae27addef",
+   "archive": "9c17ecef13b03eb20620c0c0528c44bc21335d4f98a34d9456d1167ae27addef"
+  },
+  {
+   "cell": 132,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "6ef46494f18feb8f735a094beb5e0a8f3107137614e66501d1281d7bc221a910",
+   "archive": "6ef46494f18feb8f735a094beb5e0a8f3107137614e66501d1281d7bc221a910"
+  },
+  {
+   "cell": 133,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 4,
+   "digest": "4993bebc0628253973510a9a621a3e46fa08c540a56c85005e9a03b5abfefb09",
+   "archive": "4993bebc0628253973510a9a621a3e46fa08c540a56c85005e9a03b5abfefb09"
+  },
+  {
+   "cell": 134,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 10,
+   "digest": "f875f62e67ba7f4dc8731b9d3ecc10de50639e7a6253ecfe162a9dd7c4b8212e",
+   "archive": "f875f62e67ba7f4dc8731b9d3ecc10de50639e7a6253ecfe162a9dd7c4b8212e"
+  },
+  {
+   "cell": 135,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 2,
+   "digest": "225f4d05a0fa5491cc286eca18ede989eeb40153365fa5d66aa7303c279db968",
+   "archive": "225f4d05a0fa5491cc286eca18ede989eeb40153365fa5d66aa7303c279db968"
+  },
+  {
+   "cell": 136,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 3,
+   "digest": "232ea1bedfc2295514668cc0a04aa8d6009522bab38b97e7e73efb9d8a02bdfd",
+   "archive": "232ea1bedfc2295514668cc0a04aa8d6009522bab38b97e7e73efb9d8a02bdfd"
+  },
+  {
+   "cell": 137,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 8,
+   "digest": "2b290358883213f5c0c9a9a4159ef4ed8e2bc6977d979e72613d09979fe7775a",
+   "archive": "2b290358883213f5c0c9a9a4159ef4ed8e2bc6977d979e72613d09979fe7775a"
+  },
+  {
+   "cell": 138,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 0,
+   "digest": "4e5e834f8d9d969cc23bb167a6a2f6465c31b1c55fe2205bc315f14ccc87855c",
+   "archive": "4e5e834f8d9d969cc23bb167a6a2f6465c31b1c55fe2205bc315f14ccc87855c"
+  },
+  {
+   "cell": 139,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 0,
+   "digest": "2d69669d38ae11dd880722ed6ade96b31e0197603d6b4697a1b8d121ab7d5b66",
+   "archive": "2d69669d38ae11dd880722ed6ade96b31e0197603d6b4697a1b8d121ab7d5b66"
+  },
+  {
+   "cell": 140,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 1,
+   "digest": "2d813efab79c6a99f1fe0c882fda016269d18ae5182b0a58e140db5e80ee8521",
+   "archive": "2d813efab79c6a99f1fe0c882fda016269d18ae5182b0a58e140db5e80ee8521"
+  },
+  {
+   "cell": 141,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "a0e6da528f2e3db0fdeda970823c915903f1857701c97742f535dd664a76c333",
+   "archive": "a0e6da528f2e3db0fdeda970823c915903f1857701c97742f535dd664a76c333"
+  },
+  {
+   "cell": 142,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 8,
+   "digest": "dd16d1e960d8d4b01e0a415d4d1dc9c0be9dcc26bc261c9f767fdec530925d19",
+   "archive": "dd16d1e960d8d4b01e0a415d4d1dc9c0be9dcc26bc261c9f767fdec530925d19"
+  },
+  {
+   "cell": 143,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 36,
+   "digest": "439023aeefa14d85c3371b5a402fbac870079c4bc52871e23e8b913c805cb37b",
+   "archive": "439023aeefa14d85c3371b5a402fbac870079c4bc52871e23e8b913c805cb37b"
+  },
+  {
+   "cell": 144,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "5b073118b4be298e6afac884f0f8a7b74b47ea6e3b293ebaaebf7e2e3ae99e85",
+   "archive": "5b073118b4be298e6afac884f0f8a7b74b47ea6e3b293ebaaebf7e2e3ae99e85"
+  },
+  {
+   "cell": 145,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 2,
+   "digest": "c00edf624a7788ce191f1192a0454c425a4b4fb4a0f4f9542790445d6c54063a",
+   "archive": "c00edf624a7788ce191f1192a0454c425a4b4fb4a0f4f9542790445d6c54063a"
+  },
+  {
+   "cell": 146,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 4,
+   "digest": "9a52d9d60b8f9a5a58ef8784d670c96e9814b98c6a2463770c3037b240d75a54",
+   "archive": "9a52d9d60b8f9a5a58ef8784d670c96e9814b98c6a2463770c3037b240d75a54"
+  },
+  {
+   "cell": 147,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "92c5a11ee2e766f17c81c87013c7e1732edb0d41261648dc58f3d78432ac1eac",
+   "archive": "92c5a11ee2e766f17c81c87013c7e1732edb0d41261648dc58f3d78432ac1eac"
+  },
+  {
+   "cell": 148,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 9,
+   "digest": "27c9a3296c5f97b3089fad7352cc25a1a4d25b323e722ba37699da2be06721c3",
+   "archive": "27c9a3296c5f97b3089fad7352cc25a1a4d25b323e722ba37699da2be06721c3"
+  },
+  {
+   "cell": 149,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 23,
+   "digest": "f71f6ae06d044f9671db305aa3f3c24687dd0d506e695df190528d163bc60d0c",
+   "archive": "f71f6ae06d044f9671db305aa3f3c24687dd0d506e695df190528d163bc60d0c"
+  },
+  {
+   "cell": 150,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1865,
+   "K": 0,
+   "digest": "7c9adef95d6bbb264baabd47afd1ccfdeba01c0698ef242eb9ecc58afab34c1a",
+   "archive": "7c9adef95d6bbb264baabd47afd1ccfdeba01c0698ef242eb9ecc58afab34c1a"
+  },
+  {
+   "cell": 151,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2448,
+   "K": 0,
+   "digest": "06a3674a62f0222f296f70cfd9d4e26b630e2880d9f4d28c721edc984cfc3aa9",
+   "archive": "06a3674a62f0222f296f70cfd9d4e26b630e2880d9f4d28c721edc984cfc3aa9"
+  },
+  {
+   "cell": 152,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 0,
+   "digest": "4b1335283bcbba940b3c9f15a3c19d9e0b31c8e2d158dff21e62466aefa29de1",
+   "archive": "4b1335283bcbba940b3c9f15a3c19d9e0b31c8e2d158dff21e62466aefa29de1"
+  },
+  {
+   "cell": 153,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 0,
+   "digest": "5ab9e9089321f38d578b1644bf1880983ec35dcdd3e9562ea483dc6897f3f444",
+   "archive": "5ab9e9089321f38d578b1644bf1880983ec35dcdd3e9562ea483dc6897f3f444"
+  },
+  {
+   "cell": 154,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 1,
+   "digest": "01c7f7151fd7935282555dda93d10520005fd0fd07149ef646be987ea73ce3eb",
+   "archive": "01c7f7151fd7935282555dda93d10520005fd0fd07149ef646be987ea73ce3eb"
+  },
+  {
+   "cell": 155,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 1,
+   "digest": "6fbe4e1ac194a9ae2cbad0d8babe6a8ec510c7613864631df2fcde1ff05bade6",
+   "archive": "6fbe4e1ac194a9ae2cbad0d8babe6a8ec510c7613864631df2fcde1ff05bade6"
+  },
+  {
+   "cell": 156,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "7e7e2254e0d7c92ceb4cc9244820f0722ea7af286dacae79db4bfb6fd28fb45e",
+   "archive": "7e7e2254e0d7c92ceb4cc9244820f0722ea7af286dacae79db4bfb6fd28fb45e"
+  },
+  {
+   "cell": 157,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 4,
+   "digest": "64461eb971774f768accafada2118366218c7ecc6ffa20268ba7005eaf7f980c",
+   "archive": "64461eb971774f768accafada2118366218c7ecc6ffa20268ba7005eaf7f980c"
+  },
+  {
+   "cell": 158,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 8,
+   "digest": "d490fd37e2492a15fc74caf446289c4aa3ba7a2237d3f6fad647ab6a93ef42da",
+   "archive": "d490fd37e2492a15fc74caf446289c4aa3ba7a2237d3f6fad647ab6a93ef42da"
+  },
+  {
+   "cell": 159,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 1847,
+   "K": 1,
+   "digest": "92c5a11ee2e766f17c81c87013c7e1732edb0d41261648dc58f3d78432ac1eac",
+   "archive": "92c5a11ee2e766f17c81c87013c7e1732edb0d41261648dc58f3d78432ac1eac"
+  },
+  {
+   "cell": 160,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2431,
+   "K": 9,
+   "digest": "27c9a3296c5f97b3089fad7352cc25a1a4d25b323e722ba37699da2be06721c3",
+   "archive": "27c9a3296c5f97b3089fad7352cc25a1a4d25b323e722ba37699da2be06721c3"
+  },
+  {
+   "cell": 161,
+   "dataset": "common",
+   "model": "oidv2",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2999,
+   "K": 23,
+   "digest": "f71f6ae06d044f9671db305aa3f3c24687dd0d506e695df190528d163bc60d0c",
+   "archive": "f71f6ae06d044f9671db305aa3f3c24687dd0d506e695df190528d163bc60d0c"
+  },
+  {
+   "cell": 0,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 1,
+   "digest": "7f8900665cb0d110fa3a522f24bb0152b6c465f1f5d1de4a686b8065fbb9cb6b",
+   "archive": "7f8900665cb0d110fa3a522f24bb0152b6c465f1f5d1de4a686b8065fbb9cb6b"
+  },
+  {
+   "cell": 1,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 27,
+   "digest": "d182b145d7037d554d90d0be74118280b3a679338256116d40d1a23d0bf3cce9",
+   "archive": "d182b145d7037d554d90d0be74118280b3a679338256116d40d1a23d0bf3cce9"
+  },
+  {
+   "cell": 2,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 279,
+   "digest": "b48472dfe9a7e274a3034721339763ddb67ecccd1156f69b6e093a0fc43c1dec",
+   "archive": "b48472dfe9a7e274a3034721339763ddb67ecccd1156f69b6e093a0fc43c1dec"
+  },
+  {
+   "cell": 3,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 1,
+   "digest": "48eb69a20723ef41fa0f62d7f66af6914a4c4ec79b78734b7a0d76db95cfdb69",
+   "archive": "48eb69a20723ef41fa0f62d7f66af6914a4c4ec79b78734b7a0d76db95cfdb69"
+  },
+  {
+   "cell": 4,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 3,
+   "digest": "d8cc8b6a2fa66fcd5d396aad905684976cf998e2a6ee4d428fe6baa270e90ab4",
+   "archive": "d8cc8b6a2fa66fcd5d396aad905684976cf998e2a6ee4d428fe6baa270e90ab4"
+  },
+  {
+   "cell": 5,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 33,
+   "digest": "aa4592d80f6e36177d350f1d5231ab3d26d71819a87eeefb24e7b245110769e0",
+   "archive": "aa4592d80f6e36177d350f1d5231ab3d26d71819a87eeefb24e7b245110769e0"
+  },
+  {
+   "cell": 6,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 0,
+   "digest": "3c1142fd0939f94a3fef26a76a4d7aac60ca629a361158b78da40ec2dd1da2cc",
+   "archive": "3c1142fd0939f94a3fef26a76a4d7aac60ca629a361158b78da40ec2dd1da2cc"
+  },
+  {
+   "cell": 7,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 21,
+   "digest": "1648bb722efed69e6f41cdcc1778f9119d8e63c0bd60e9eb8b41c1785a12f274",
+   "archive": "1648bb722efed69e6f41cdcc1778f9119d8e63c0bd60e9eb8b41c1785a12f274"
+  },
+  {
+   "cell": 8,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 233,
+   "digest": "b01572cbb36b6a5babbbdcde92dd872396394d494e42f1bf84648f0c59853548",
+   "archive": "b01572cbb36b6a5babbbdcde92dd872396394d494e42f1bf84648f0c59853548"
+  },
+  {
+   "cell": 9,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 1,
+   "digest": "9203dd6b4fb12a849eb24d88ca0833a71b52101e26ef841ae89f23575984edac",
+   "archive": "9203dd6b4fb12a849eb24d88ca0833a71b52101e26ef841ae89f23575984edac"
+  },
+  {
+   "cell": 10,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 49,
+   "digest": "5baf1dccf789a852533c32925bd9ec94374389929e9b697dee5ae2fe1b2f6907",
+   "archive": "5baf1dccf789a852533c32925bd9ec94374389929e9b697dee5ae2fe1b2f6907"
+  },
+  {
+   "cell": 11,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "shared_descendant",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 508,
+   "digest": "24afdff82c21d72600a100e89c16f516a4fb0cbf0c31cdba5dbbf1b76904fb3f",
+   "archive": "24afdff82c21d72600a100e89c16f516a4fb0cbf0c31cdba5dbbf1b76904fb3f"
+  },
+  {
+   "cell": 12,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 0,
+   "digest": "348b32d93140878096f3fbd5e60c5e62c925d8f7373ac133801d1fb777af505d",
+   "archive": "348b32d93140878096f3fbd5e60c5e62c925d8f7373ac133801d1fb777af505d"
+  },
+  {
+   "cell": 13,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 51,
+   "digest": "35f634ae0b5b7e19bce7d4c1c6ea70de29079c6a3365d14b9521cb41feb24d7d",
+   "archive": "35f634ae0b5b7e19bce7d4c1c6ea70de29079c6a3365d14b9521cb41feb24d7d"
+  },
+  {
+   "cell": 14,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 553,
+   "digest": "6d48490055f0b91b7e48fdda08274749fda39ab6a71b6c13d1c8fd4742562507",
+   "archive": "6d48490055f0b91b7e48fdda08274749fda39ab6a71b6c13d1c8fd4742562507"
+  },
+  {
+   "cell": 15,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 7,
+   "K": 0,
+   "digest": "4186fc5e0d163a0b5a20cbb92383a0d2c5a0b78699ee4e20cfdfdf7e5efc5ade",
+   "archive": "4186fc5e0d163a0b5a20cbb92383a0d2c5a0b78699ee4e20cfdfdf7e5efc5ade"
+  },
+  {
+   "cell": 16,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 175,
+   "K": 0,
+   "digest": "d6bb1e2e30c96813878958548fa185ef241bae434736514fe674f240883bee4a",
+   "archive": "d6bb1e2e30c96813878958548fa185ef241bae434736514fe674f240883bee4a"
+  },
+  {
+   "cell": 17,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2224,
+   "K": 0,
+   "digest": "3f6e387f0bb7fd502b48d8a575c3c1ef98b4444dfa66368e20d5a6c1d7792647",
+   "archive": "3f6e387f0bb7fd502b48d8a575c3c1ef98b4444dfa66368e20d5a6c1d7792647"
+  },
+  {
+   "cell": 18,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 0,
+   "digest": "6d0d94e8148d3567686dfb9b6f55290b580aad2b58ea2f02f232f1fd1c33f330",
+   "archive": "6d0d94e8148d3567686dfb9b6f55290b580aad2b58ea2f02f232f1fd1c33f330"
+  },
+  {
+   "cell": 19,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 11,
+   "digest": "993c8b0c4f1bca0ac379a77b29efed35335a05a0e332b7a79176e8ce69e7d498",
+   "archive": "993c8b0c4f1bca0ac379a77b29efed35335a05a0e332b7a79176e8ce69e7d498"
+  },
+  {
+   "cell": 20,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 126,
+   "digest": "ce72631fff82003907542ca491fd7348145e8c6873aea99f6ea0f5f596a9813f",
+   "archive": "ce72631fff82003907542ca491fd7348145e8c6873aea99f6ea0f5f596a9813f"
+  },
+  {
+   "cell": 21,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 6,
+   "K": 0,
+   "digest": "348b32d93140878096f3fbd5e60c5e62c925d8f7373ac133801d1fb777af505d",
+   "archive": "348b32d93140878096f3fbd5e60c5e62c925d8f7373ac133801d1fb777af505d"
+  },
+  {
+   "cell": 22,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 166,
+   "K": 51,
+   "digest": "35f634ae0b5b7e19bce7d4c1c6ea70de29079c6a3365d14b9521cb41feb24d7d",
+   "archive": "35f634ae0b5b7e19bce7d4c1c6ea70de29079c6a3365d14b9521cb41feb24d7d"
+  },
+  {
+   "cell": 23,
+   "dataset": "old601",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2188,
+   "K": 553,
+   "digest": "6d48490055f0b91b7e48fdda08274749fda39ab6a71b6c13d1c8fd4742562507",
+   "archive": "6d48490055f0b91b7e48fdda08274749fda39ab6a71b6c13d1c8fd4742562507"
+  },
+  {
+   "cell": 192,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3442,
+   "K": 81,
+   "digest": "15c55055b374bf2cf0a73620f9d35c59393a728e02b8c7b738bfc76b65658aa7",
+   "archive": "15c55055b374bf2cf0a73620f9d35c59393a728e02b8c7b738bfc76b65658aa7"
+  },
+  {
+   "cell": 193,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3833,
+   "K": 103,
+   "digest": "c32315917f3eebf1e9f4518d46f3ddc61ae8d933e76b3f665416b4f137fe6494",
+   "archive": "c32315917f3eebf1e9f4518d46f3ddc61ae8d933e76b3f665416b4f137fe6494"
+  },
+  {
+   "cell": 194,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 52,
+   "digest": "eb98e5cb5df4aa4a3de61ff7efafb909edb1d9f74f98a8022f38fc5f59d0b12a",
+   "archive": "eb98e5cb5df4aa4a3de61ff7efafb909edb1d9f74f98a8022f38fc5f59d0b12a"
+  },
+  {
+   "cell": 195,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3442,
+   "K": 4,
+   "digest": "07c0623080d4480b1118b25dd20989992702dd0073b3c19003c51b4b0f39a4a3",
+   "archive": "07c0623080d4480b1118b25dd20989992702dd0073b3c19003c51b4b0f39a4a3"
+  },
+  {
+   "cell": 196,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3833,
+   "K": 2,
+   "digest": "db06dfe3ea3c89b54e9733b587175c85c57d61ee093cd0d39df257a8e9d412ed",
+   "archive": "db06dfe3ea3c89b54e9733b587175c85c57d61ee093cd0d39df257a8e9d412ed"
+  },
+  {
+   "cell": 197,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 0,
+   "digest": "323bd7d1979b2a4aa74eaa0376aa3e6501ca24002a325add47d8352f29f6fb50",
+   "archive": "323bd7d1979b2a4aa74eaa0376aa3e6501ca24002a325add47d8352f29f6fb50"
+  },
+  {
+   "cell": 198,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3442,
+   "K": 45,
+   "digest": "4343798e8c398bf3ef820a53f313c585e8ee5ed1f93edff18ae97703ec245a1a",
+   "archive": "4343798e8c398bf3ef820a53f313c585e8ee5ed1f93edff18ae97703ec245a1a"
+  },
+  {
+   "cell": 199,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3833,
+   "K": 64,
+   "digest": "5c0cc9cd889d9e1f88c46218f9d0be97c1bec66cdef57de8340a0422a3a7f993",
+   "archive": "5c0cc9cd889d9e1f88c46218f9d0be97c1bec66cdef57de8340a0422a3a7f993"
+  },
+  {
+   "cell": 200,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 44,
+   "digest": "8d8a302f2775e4120463290da7ce3a1fd164530171771413c5cfeddf3de180fc",
+   "archive": "8d8a302f2775e4120463290da7ce3a1fd164530171771413c5cfeddf3de180fc"
+  },
+  {
+   "cell": 201,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd",
+   "archive": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd"
+  },
+  {
+   "cell": 202,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 4123168604160,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc",
+   "archive": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc"
+  },
+  {
+   "cell": 203,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 4,
+   "D": 4,
+   "K": 1,
+   "digest": "c2b6b3af73b0a5b1c7d08057835075d4d3017547c785b8783cea762dc206853c",
+   "archive": "c2b6b3af73b0a5b1c7d08057835075d4d3017547c785b8783cea762dc206853c"
+  },
+  {
+   "cell": 204,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 4123168604160,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc",
+   "archive": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc"
+  },
+  {
+   "cell": 205,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 4123168604160,
+   "N": 6,
+   "D": 6,
+   "K": 1,
+   "digest": "8b4d835ee3f58d0065ac2ee3d6205bb4a9be7888c0f4b3358e309bd6f24f27eb",
+   "archive": "8b4d835ee3f58d0065ac2ee3d6205bb4a9be7888c0f4b3358e309bd6f24f27eb"
+  },
+  {
+   "cell": 206,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 4123168604160,
+   "N": 12,
+   "D": 11,
+   "K": 1,
+   "digest": "49282005147e89edcdc457064a9ea879e06b1c19c6aebbe2b3725283f40f2d34",
+   "archive": "49282005147e89edcdc457064a9ea879e06b1c19c6aebbe2b3725283f40f2d34"
+  },
+  {
+   "cell": 207,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3968,
+   "D": 3413,
+   "K": 279,
+   "digest": "56be70791f27263e028e3fc02172b28f18261a0d1b4f5553c1b569cf5c189928",
+   "archive": "56be70791f27263e028e3fc02172b28f18261a0d1b4f5553c1b569cf5c189928"
+  },
+  {
+   "cell": 208,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd",
+   "archive": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd"
+  },
+  {
+   "cell": 209,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 5497558138880,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc",
+   "archive": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc"
+  },
+  {
+   "cell": 210,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 4,
+   "D": 4,
+   "K": 1,
+   "digest": "c2b6b3af73b0a5b1c7d08057835075d4d3017547c785b8783cea762dc206853c",
+   "archive": "c2b6b3af73b0a5b1c7d08057835075d4d3017547c785b8783cea762dc206853c"
+  },
+  {
+   "cell": 211,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 5497558138880,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc",
+   "archive": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc"
+  },
+  {
+   "cell": 212,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 5497558138880,
+   "N": 6,
+   "D": 6,
+   "K": 0,
+   "digest": "6577508f8d5070a839eb9bb29a4d34379358c997bf6cd97aadaa0b9409783af4",
+   "archive": "6577508f8d5070a839eb9bb29a4d34379358c997bf6cd97aadaa0b9409783af4"
+  },
+  {
+   "cell": 213,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 5497558138880,
+   "N": 12,
+   "D": 11,
+   "K": 0,
+   "digest": "83ff4367748145f86a2c68ba25466eb2fe04fcca0360a32de531f9b4a4aafa6e",
+   "archive": "83ff4367748145f86a2c68ba25466eb2fe04fcca0360a32de531f9b4a4aafa6e"
+  },
+  {
+   "cell": 214,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3968,
+   "D": 3804,
+   "K": 298,
+   "digest": "79dd81f13208041bea47a1fda5b45ce96202de808c7f511f79b3f49dfc6058c5",
+   "archive": "79dd81f13208041bea47a1fda5b45ce96202de808c7f511f79b3f49dfc6058c5"
+  },
+  {
+   "cell": 215,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd",
+   "archive": "a56defd2e4228dbc0d4bf727ae7c68f8b7c0b5fa2c8d69c793133a399ba007bd"
+  },
+  {
+   "cell": 216,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 8246337208320,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc",
+   "archive": "28861f31f7e0eeb6e9aabbd8d872f549040d219784da0a975a16e630063a98fc"
+  },
+  {
+   "cell": 217,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 4,
+   "D": 4,
+   "K": 0,
+   "digest": "141949553ba420741320c9eba5088eb70950acbb2e9868c15832ebf94241fa35",
+   "archive": "141949553ba420741320c9eba5088eb70950acbb2e9868c15832ebf94241fa35"
+  },
+  {
+   "cell": 218,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 8246337208320,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc",
+   "archive": "e1064773109787adb19cf0f546fb33079cdf5c25fc0dbdf23c8a8f3f38c8bdcc"
+  },
+  {
+   "cell": 219,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 8246337208320,
+   "N": 6,
+   "D": 6,
+   "K": 0,
+   "digest": "6577508f8d5070a839eb9bb29a4d34379358c997bf6cd97aadaa0b9409783af4",
+   "archive": "6577508f8d5070a839eb9bb29a4d34379358c997bf6cd97aadaa0b9409783af4"
+  },
+  {
+   "cell": 220,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 8246337208320,
+   "N": 12,
+   "D": 12,
+   "K": 1,
+   "digest": "8bb852dcf3dc2a090ab3419657a4ee7e3fbdb48694f50e2ce1eb2ab1a07c825d",
+   "archive": "8bb852dcf3dc2a090ab3419657a4ee7e3fbdb48694f50e2ce1eb2ab1a07c825d"
+  },
+  {
+   "cell": 221,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3968,
+   "D": 3967,
+   "K": 162,
+   "digest": "0b57f91fec74fcec96a31917cc230fcd28393887a99621b5b6a764fb8bdab477",
+   "archive": "0b57f91fec74fcec96a31917cc230fcd28393887a99621b5b6a764fb8bdab477"
+  },
+  {
+   "cell": 222,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3455,
+   "K": 0,
+   "digest": "022e4ee921303883b6590e164854f1a53c03dabd9b5b911c82eb681613e428c2",
+   "archive": "022e4ee921303883b6590e164854f1a53c03dabd9b5b911c82eb681613e428c2"
+  },
+  {
+   "cell": 223,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 0,
+   "digest": "a20854184b938dded1fa51578c4058035d48951cb6f3f6b38f6070287f0b5cf6",
+   "archive": "a20854184b938dded1fa51578c4058035d48951cb6f3f6b38f6070287f0b5cf6"
+  },
+  {
+   "cell": 224,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3442,
+   "K": 20,
+   "digest": "7398f5d142594c2b80d403e3855b7516d62b866a5be2167d97ce77c425708de6",
+   "archive": "7398f5d142594c2b80d403e3855b7516d62b866a5be2167d97ce77c425708de6"
+  },
+  {
+   "cell": 225,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3833,
+   "K": 21,
+   "digest": "5b133bd75d36fbbe29d78bdac5a0c9481f55fefc46f3555ba81a9ef886a8f7db",
+   "archive": "5b133bd75d36fbbe29d78bdac5a0c9481f55fefc46f3555ba81a9ef886a8f7db"
+  },
+  {
+   "cell": 226,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 8,
+   "digest": "c4fc9c696a5635597faaa02dd2b442249d6b6752dbe02fd390d508572e8166be",
+   "archive": "c4fc9c696a5635597faaa02dd2b442249d6b6752dbe02fd390d508572e8166be"
+  },
+  {
+   "cell": 227,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3442,
+   "K": 282,
+   "digest": "894cd870299e8b3d4210792dc2ebd3e67f10afd618752df00cf25ee3d0837ad2",
+   "archive": "894cd870299e8b3d4210792dc2ebd3e67f10afd618752df00cf25ee3d0837ad2"
+  },
+  {
+   "cell": 228,
+   "dataset": "coco",
+   "model": "vit",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3997,
+   "K": 163,
+   "digest": "8b08758b73b03afe4cd64c7f9f83dd75e3b3ce46472cde1b381387942edc9f1a",
+   "archive": "8b08758b73b03afe4cd64c7f9f83dd75e3b3ce46472cde1b381387942edc9f1a"
+  },
+  {
+   "cell": 265,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3501,
+   "K": 98,
+   "digest": "6cb42bb3385e3d6162dea48e2e435f60ca564159ecd421a5a1903cf171700889",
+   "archive": "6cb42bb3385e3d6162dea48e2e435f60ca564159ecd421a5a1903cf171700889"
+  },
+  {
+   "cell": 266,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3925,
+   "K": 100,
+   "digest": "95801ad6dd303497219a4d9c5da7d84c9874ac104ed7542349481c192bcb9711",
+   "archive": "95801ad6dd303497219a4d9c5da7d84c9874ac104ed7542349481c192bcb9711"
+  },
+  {
+   "cell": 267,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 28,
+   "digest": "2039bb2814d880188da58eb28d5a45133742be55d433c2672efa0f46a0e3a85f",
+   "archive": "2039bb2814d880188da58eb28d5a45133742be55d433c2672efa0f46a0e3a85f"
+  },
+  {
+   "cell": 268,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3501,
+   "K": 2,
+   "digest": "d5e0b13c5f5628642227104e3881fc927c6963d47ceef5b589a01241af6d714f",
+   "archive": "d5e0b13c5f5628642227104e3881fc927c6963d47ceef5b589a01241af6d714f"
+  },
+  {
+   "cell": 269,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3925,
+   "K": 2,
+   "digest": "b23887dd68129b27346aadbbdbdb42b2a91e10b6d7112c2f7f2abd0ea0501a51",
+   "archive": "b23887dd68129b27346aadbbdbdb42b2a91e10b6d7112c2f7f2abd0ea0501a51"
+  },
+  {
+   "cell": 270,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 0,
+   "digest": "18da0fd9b6661fd1d8f4ea60d43ab2cac075cdb88487b84d5dc18e5f6c12a33b",
+   "archive": "18da0fd9b6661fd1d8f4ea60d43ab2cac075cdb88487b84d5dc18e5f6c12a33b"
+  },
+  {
+   "cell": 271,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3501,
+   "K": 61,
+   "digest": "e7473d6ba26f6ec899a9be14a5c2e6f6cb999b28317429c725f9ad2691219668",
+   "archive": "e7473d6ba26f6ec899a9be14a5c2e6f6cb999b28317429c725f9ad2691219668"
+  },
+  {
+   "cell": 272,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3925,
+   "K": 56,
+   "digest": "30a2c0df82e3f7fbb6575884db67488c512eab204c0fd5553a367a586646bac8",
+   "archive": "30a2c0df82e3f7fbb6575884db67488c512eab204c0fd5553a367a586646bac8"
+  },
+  {
+   "cell": 273,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 18,
+   "digest": "57a8aba5145745388ea567c0983b07de55c32a7e812ea63c902c13c5f3a02ef5",
+   "archive": "57a8aba5145745388ea567c0983b07de55c32a7e812ea63c902c13c5f3a02ef5"
+  },
+  {
+   "cell": 274,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 1,
+   "D": 1,
+   "K": 0,
+   "digest": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397",
+   "archive": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397"
+  },
+  {
+   "cell": 275,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c",
+   "archive": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c"
+  },
+  {
+   "cell": 276,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 4123168604160,
+   "N": 4,
+   "D": 4,
+   "K": 0,
+   "digest": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0",
+   "archive": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0"
+  },
+  {
+   "cell": 277,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 7,
+   "D": 6,
+   "K": 1,
+   "digest": "ad2f56e9097c4cef36f55a93e100afa1d8724fc0411d9ad16c6286609c60c714",
+   "archive": "ad2f56e9097c4cef36f55a93e100afa1d8724fc0411d9ad16c6286609c60c714"
+  },
+  {
+   "cell": 278,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 4123168604160,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473",
+   "archive": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473"
+  },
+  {
+   "cell": 279,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 4123168604160,
+   "N": 3,
+   "D": 2,
+   "K": 0,
+   "digest": "b3b148e4a6db98cd1384f335a1f12155a988f72ecdf3cdbb9bff5058fd8aa708",
+   "archive": "b3b148e4a6db98cd1384f335a1f12155a988f72ecdf3cdbb9bff5058fd8aa708"
+  },
+  {
+   "cell": 280,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 4123168604160,
+   "N": 7,
+   "D": 6,
+   "K": 0,
+   "digest": "80827d5248ec66314b3e2e00fb84fba99af20ab66fdf7f18270b9104437cfaa1",
+   "archive": "80827d5248ec66314b3e2e00fb84fba99af20ab66fdf7f18270b9104437cfaa1"
+  },
+  {
+   "cell": 281,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3971,
+   "D": 3477,
+   "K": 304,
+   "digest": "b883bc56ea1146631d97c681d52585f82e263a10c767aaab3f8c108e1476fd35",
+   "archive": "b883bc56ea1146631d97c681d52585f82e263a10c767aaab3f8c108e1476fd35"
+  },
+  {
+   "cell": 282,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 1,
+   "tau_grid": 5497558138880,
+   "N": 1,
+   "D": 1,
+   "K": 0,
+   "digest": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397",
+   "archive": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397"
+  },
+  {
+   "cell": 283,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c",
+   "archive": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c"
+  },
+  {
+   "cell": 284,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 5497558138880,
+   "N": 4,
+   "D": 4,
+   "K": 0,
+   "digest": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0",
+   "archive": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0"
+  },
+  {
+   "cell": 285,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 7,
+   "D": 7,
+   "K": 1,
+   "digest": "f053d10bd758112ee1456240658806700b032a06ee1b13eb5e496405860ec3d9",
+   "archive": "f053d10bd758112ee1456240658806700b032a06ee1b13eb5e496405860ec3d9"
+  },
+  {
+   "cell": 286,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 5497558138880,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473",
+   "archive": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473"
+  },
+  {
+   "cell": 287,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 5497558138880,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "2c55ca46c72bd96879af3c1563037eef31b52241f148a908d518600093a3dc45",
+   "archive": "2c55ca46c72bd96879af3c1563037eef31b52241f148a908d518600093a3dc45"
+  },
+  {
+   "cell": 288,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 5497558138880,
+   "N": 7,
+   "D": 7,
+   "K": 1,
+   "digest": "a0dc6c28f873b99216e54a524d8cbea3a0122d05b946005eb367056d7f65890f",
+   "archive": "a0dc6c28f873b99216e54a524d8cbea3a0122d05b946005eb367056d7f65890f"
+  },
+  {
+   "cell": 289,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3971,
+   "D": 3898,
+   "K": 299,
+   "digest": "346ab8c590b1d18438c4a30e0f47144b4d03958c1bae91e96037aa457d3f228c",
+   "archive": "346ab8c590b1d18438c4a30e0f47144b4d03958c1bae91e96037aa457d3f228c"
+  },
+  {
+   "cell": 290,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 1,
+   "D": 1,
+   "K": 0,
+   "digest": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397",
+   "archive": "a374fa89d451e2ae673f2d4b898e24c594bbe32f1898b90a480195883db62397"
+  },
+  {
+   "cell": 291,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 2,
+   "D": 2,
+   "K": 0,
+   "digest": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c",
+   "archive": "177cac251afd9c09383a64573e1871e2130ce13fe50c329de2cbf8118ae8066c"
+  },
+  {
+   "cell": 292,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 3,
+   "tau_grid": 8246337208320,
+   "N": 4,
+   "D": 4,
+   "K": 0,
+   "digest": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0",
+   "archive": "ae7bed957005865bbc4df41fdc4ba4e4a9f6bbd991b64d4136250e0eefbfb9d0"
+  },
+  {
+   "cell": 293,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 7,
+   "D": 7,
+   "K": 0,
+   "digest": "c17ca80dddb289d5321088fd125b5ff21d7c4e84a8f2143514add30f61eee264",
+   "archive": "c17ca80dddb289d5321088fd125b5ff21d7c4e84a8f2143514add30f61eee264"
+  },
+  {
+   "cell": 294,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 5,
+   "tau_grid": 8246337208320,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473",
+   "archive": "83784ea7d1ac1aadc2423780ddf9f7e3d5d79bcc5cbae6d925e1560553757473"
+  },
+  {
+   "cell": 295,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 6,
+   "tau_grid": 8246337208320,
+   "N": 3,
+   "D": 3,
+   "K": 0,
+   "digest": "2c55ca46c72bd96879af3c1563037eef31b52241f148a908d518600093a3dc45",
+   "archive": "2c55ca46c72bd96879af3c1563037eef31b52241f148a908d518600093a3dc45"
+  },
+  {
+   "cell": 296,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 7,
+   "tau_grid": 8246337208320,
+   "N": 7,
+   "D": 7,
+   "K": 0,
+   "digest": "463a04adeee765bd9d15c9b85a9368cebf14624a9a8a3840c79b12b7aaa5be3f",
+   "archive": "463a04adeee765bd9d15c9b85a9368cebf14624a9a8a3840c79b12b7aaa5be3f"
+  },
+  {
+   "cell": 297,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3971,
+   "D": 3971,
+   "K": 101,
+   "digest": "c1c31ca3d0e5344640d2aa4efa50783d8690fbd9a8a97cf27817e78e0bbd4058",
+   "archive": "c1c31ca3d0e5344640d2aa4efa50783d8690fbd9a8a97cf27817e78e0bbd4058"
+  },
+  {
+   "cell": 298,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3527,
+   "K": 0,
+   "digest": "0ac68f99782d058ef2137c8a0581f63dab34081659e8b13ab54654a6811e1e62",
+   "archive": "0ac68f99782d058ef2137c8a0581f63dab34081659e8b13ab54654a6811e1e62"
+  },
+  {
+   "cell": 299,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 0,
+   "digest": "e6e8520c553ca1a23e984225c70a663eb1ee2b2be22f807803ee7a5317386907",
+   "archive": "e6e8520c553ca1a23e984225c70a663eb1ee2b2be22f807803ee7a5317386907"
+  },
+  {
+   "cell": 300,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3501,
+   "K": 42,
+   "digest": "14731b4754d70410e0ec25dd5c39e8a82b00e88d8599bc8f7feac5614d9f1a91",
+   "archive": "14731b4754d70410e0ec25dd5c39e8a82b00e88d8599bc8f7feac5614d9f1a91"
+  },
+  {
+   "cell": 301,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 3925,
+   "K": 34,
+   "digest": "bb74b6b50ed8d1f018266e1d426702d2df91adf9faa6c783acdd3535fa8dc679",
+   "archive": "bb74b6b50ed8d1f018266e1d426702d2df91adf9faa6c783acdd3535fa8dc679"
+  },
+  {
+   "cell": 302,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 6,
+   "digest": "2cec0d0a0d11164b0c9e5042f44adbfd5f9d20575bbfdad0f3237fee30c7d74e",
+   "archive": "2cec0d0a0d11164b0c9e5042f44adbfd5f9d20575bbfdad0f3237fee30c7d74e"
+  },
+  {
+   "cell": 303,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 3501,
+   "K": 310,
+   "digest": "732b961d6ba4d33b38a5031d04b735e7cc5115b02c8f85788b065ab5c1da18bd",
+   "archive": "732b961d6ba4d33b38a5031d04b735e7cc5115b02c8f85788b065ab5c1da18bd"
+  },
+  {
+   "cell": 304,
+   "dataset": "coco",
+   "model": "rn50",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3998,
+   "K": 101,
+   "digest": "c1696680b652b157345c505e483d5380da4b1deb3bf49f1ea4a66758e721f2cd",
+   "archive": "c1696680b652b157345c505e483d5380da4b1deb3bf49f1ea4a66758e721f2cd"
+  },
+  {
+   "cell": 341,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 14,
+   "digest": "cb1ab5495f22c815b9151cdc873d5ec7b70575a9a07293b5a3f9b28f5a8f234c",
+   "archive": "cb1ab5495f22c815b9151cdc873d5ec7b70575a9a07293b5a3f9b28f5a8f234c"
+  },
+  {
+   "cell": 342,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 139,
+   "digest": "d712df97ae12da6b8d89c7170890a52dcfb48cf3516c86b198405c4fa9836e33",
+   "archive": "d712df97ae12da6b8d89c7170890a52dcfb48cf3516c86b198405c4fa9836e33"
+  },
+  {
+   "cell": 343,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "antichain",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 268,
+   "digest": "79fc65f616c93923b5678e8ae7117fac3c72289cf8a68056e0ebf03738c32c30",
+   "archive": "79fc65f616c93923b5678e8ae7117fac3c72289cf8a68056e0ebf03738c32c30"
+  },
+  {
+   "cell": 344,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 2,
+   "digest": "9fda3c7954622bbec25046443d18c1806fdb5bb6a29ac36d68005de92c8c77f4",
+   "archive": "9fda3c7954622bbec25046443d18c1806fdb5bb6a29ac36d68005de92c8c77f4"
+  },
+  {
+   "cell": 345,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 21,
+   "digest": "e7bfa2864e7c2fef8522e3072253a7702c36cb88ec0691d60dc40e3f561f1988",
+   "archive": "e7bfa2864e7c2fef8522e3072253a7702c36cb88ec0691d60dc40e3f561f1988"
+  },
+  {
+   "cell": 346,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "random",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 43,
+   "digest": "3dedab58c701cc42ea1d62e6ef556b7288a6dbce789dc0996adc844dba033f41",
+   "archive": "3dedab58c701cc42ea1d62e6ef556b7288a6dbce789dc0996adc844dba033f41"
+  },
+  {
+   "cell": 347,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 11,
+   "digest": "5d6a06e15e2b5305b3561c9e4054c74f67828fb4fc5534d88e14dd586bf8898a",
+   "archive": "5d6a06e15e2b5305b3561c9e4054c74f67828fb4fc5534d88e14dd586bf8898a"
+  },
+  {
+   "cell": 348,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 111,
+   "digest": "1783f7b7cdaf435df0a12c40ad1f5033bf04290042ff43caafad1b47bbf5989d",
+   "archive": "1783f7b7cdaf435df0a12c40ad1f5033bf04290042ff43caafad1b47bbf5989d"
+  },
+  {
+   "cell": 349,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "shared_ancestor",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 377,
+   "digest": "d03dd49a13aef21b1b0c3e9206e8971bd3c42671bc0e7de3c782a138e4bb5cf5",
+   "archive": "d03dd49a13aef21b1b0c3e9206e8971bd3c42671bc0e7de3c782a138e4bb5cf5"
+  },
+  {
+   "cell": 350,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 28,
+   "digest": "8ac7696a8d8619ce3f2701732e1d20db5f65d79450e7ae685b148de555e61c74",
+   "archive": "8ac7696a8d8619ce3f2701732e1d20db5f65d79450e7ae685b148de555e61c74"
+  },
+  {
+   "cell": 351,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 289,
+   "digest": "271e7ac3ee49d768bcf779b3f3ed4d4d05a2509ca1e8d02c8e8eb1076724763c",
+   "archive": "271e7ac3ee49d768bcf779b3f3ed4d4d05a2509ca1e8d02c8e8eb1076724763c"
+  },
+  {
+   "cell": 352,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "threshold",
+   "design_k": 0,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 676,
+   "digest": "47a451c09a9c6adf7b666c1e5f971ef21610ac3d63c89affaa2b51c77df4e534",
+   "archive": "47a451c09a9c6adf7b666c1e5f971ef21610ac3d63c89affaa2b51c77df4e534"
+  },
+  {
+   "cell": 353,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 201,
+   "K": 0,
+   "digest": "74a83d56f70c34e9091a608d4aaec59799895d157a243c75a76a7f076e58570b",
+   "archive": "74a83d56f70c34e9091a608d4aaec59799895d157a243c75a76a7f076e58570b"
+  },
+  {
+   "cell": 354,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1168,
+   "K": 0,
+   "digest": "444637852506c8bdf7a52a719602f2ea8c0d12789e523b8221e198c87ea1573f",
+   "archive": "444637852506c8bdf7a52a719602f2ea8c0d12789e523b8221e198c87ea1573f"
+  },
+  {
+   "cell": 355,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 1,
+   "actual_k": 1,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3579,
+   "K": 0,
+   "digest": "68d3a35ac7cbfdec15a644e509b4bf896360f21d960e640a904c290e82487c36",
+   "archive": "68d3a35ac7cbfdec15a644e509b4bf896360f21d960e640a904c290e82487c36"
+  },
+  {
+   "cell": 356,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 8,
+   "digest": "362aaf1779144dc026d2bccc106b4362611cac3ddf82e5a2f722141e954886d5",
+   "archive": "362aaf1779144dc026d2bccc106b4362611cac3ddf82e5a2f722141e954886d5"
+  },
+  {
+   "cell": 357,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 44,
+   "digest": "0731ac8237428184d43509f606a035cdd278ebfb976d3235fc193ba396a46539",
+   "archive": "0731ac8237428184d43509f606a035cdd278ebfb976d3235fc193ba396a46539"
+  },
+  {
+   "cell": 358,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 2,
+   "actual_k": 2,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 88,
+   "digest": "18b2e7cc5d4018b98cbfe308c2447a017ad1f7d0aecd5dda1e375fe585d67a10",
+   "archive": "18b2e7cc5d4018b98cbfe308c2447a017ad1f7d0aecd5dda1e375fe585d67a10"
+  },
+  {
+   "cell": 359,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 15,
+   "digest": "65e385effc5f700dbe5932a891d7580c36d44461c00fdd6d0238ed7d9ef87c01",
+   "archive": "65e385effc5f700dbe5932a891d7580c36d44461c00fdd6d0238ed7d9ef87c01"
+  },
+  {
+   "cell": 360,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 129,
+   "digest": "685f7d2e2ba21c6b37a871ab1ff9c81651db7a09c864db5e2187c5fd6dfe3900",
+   "archive": "685f7d2e2ba21c6b37a871ab1ff9c81651db7a09c864db5e2187c5fd6dfe3900"
+  },
+  {
+   "cell": 361,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 252,
+   "digest": "b90355e5e8b6242d382596aeb582b3976f4b372c308cfaa014429fdf7a756dc5",
+   "archive": "b90355e5e8b6242d382596aeb582b3976f4b372c308cfaa014429fdf7a756dc5"
+  },
+  {
+   "cell": 362,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 4123168604160,
+   "N": 3998,
+   "D": 170,
+   "K": 28,
+   "digest": "8ac7696a8d8619ce3f2701732e1d20db5f65d79450e7ae685b148de555e61c74",
+   "archive": "8ac7696a8d8619ce3f2701732e1d20db5f65d79450e7ae685b148de555e61c74"
+  },
+  {
+   "cell": 363,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 5497558138880,
+   "N": 3998,
+   "D": 1053,
+   "K": 289,
+   "digest": "271e7ac3ee49d768bcf779b3f3ed4d4d05a2509ca1e8d02c8e8eb1076724763c",
+   "archive": "271e7ac3ee49d768bcf779b3f3ed4d4d05a2509ca1e8d02c8e8eb1076724763c"
+  },
+  {
+   "cell": 364,
+   "dataset": "coco",
+   "model": "siglip",
+   "family": "top",
+   "design_k": 8,
+   "actual_k": 8,
+   "tau_grid": 8246337208320,
+   "N": 3998,
+   "D": 3463,
+   "K": 676,
+   "digest": "47a451c09a9c6adf7b666c1e5f971ef21610ac3d63c89affaa2b51c77df4e534",
+   "archive": "47a451c09a9c6adf7b666c1e5f971ef21610ac3d63c89affaa2b51c77df4e534"
+  },
+  {
+   "cell": 89,
+   "dataset": "common",
+   "model": "native",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 5497558138880,
+   "N": 3000,
+   "D": 2912,
+   "K": 4,
+   "digest": "834b227b3dcebbccb3e69df29b4c78dd1ffa4c0ee3faa4f7f2ba187fada827e8",
+   "archive": "834b227b3dcebbccb3e69df29b4c78dd1ffa4c0ee3faa4f7f2ba187fada827e8"
+  },
+  {
+   "cell": 117,
+   "dataset": "common",
+   "model": "native",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 4123168604160,
+   "N": 3000,
+   "D": 2874,
+   "K": 5,
+   "digest": "aee3fc1b466e7413509a7da822bb6be0101591e7ab3457f0ffcff7c8bdb48a56",
+   "archive": "aee3fc1b466e7413509a7da822bb6be0101591e7ab3457f0ffcff7c8bdb48a56"
+  },
+  {
+   "cell": 118,
+   "dataset": "common",
+   "model": "native",
+   "family": "fixed_vit",
+   "design_k": 4,
+   "actual_k": 4,
+   "tau_grid": 8246337208320,
+   "N": 3000,
+   "D": 2958,
+   "K": 5,
+   "digest": "bae97fc6239d3886aa336f5ff047656ea2f7a6b3b0ea4ba8a388dbd98085a1eb",
+   "archive": "bae97fc6239d3886aa336f5ff047656ea2f7a6b3b0ea4ba8a388dbd98085a1eb"
+  }
+ ]
+}

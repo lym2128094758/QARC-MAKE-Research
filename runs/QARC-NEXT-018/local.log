@@ -1,0 +1,13 @@
+cell25 0 lower 0 upper 18 variables 0 assignments covered 1 terminal branches 1
+cell25 1 lower 0 upper 5 variables 8 assignments covered 256 terminal branches 1
+cell25 2 lower 3 upper 3 variables 8 assignments covered 256 terminal branches 6
+common 0 lower 0 upper 127 variables 0 assignments covered 1 terminal branches 1
+common 1 lower 0 upper 127 variables 17 assignments covered 196608 terminal branches 1
+common 2 lower 30 upper 34 variables 18 assignments covered 393216 terminal branches 27
+common 3 lower 33 upper 33 variables 18 assignments covered 393216 terminal branches 27
+old601 0 lower 0 upper 164 variables 0 assignments covered 1 terminal branches 1
+old601 1 lower 0 upper 44 variables 22 assignments covered 6291456 terminal branches 1
+old601 2 lower 26 upper 30 variables 24 assignments covered 25165824 terminal branches 65
+old601 3 lower 30 upper 30 variables 24 assignments covered 25165824 terminal branches 84
+certificate lengths {2: 10404, 3: 17} triple pair comparisons 51
+PASS including score boxes, forest replay and complete conflict search

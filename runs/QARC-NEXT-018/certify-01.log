@@ -1,0 +1,5 @@
+{'graph': 'common', 'native': False, 'N': 126000, 'reachable': 796, 'events': 1200, 'two': 1197, 'three': 3}
+{'graph': 'old601', 'native': False, 'N': 72000, 'reachable': 920, 'events': 2501, 'two': 2488, 'three': 13}
+{'graph': 'coco', 'native': False, 'N': 247876, 'reachable': 101, 'events': 6706, 'two': 6706, 'three': 0}
+{'graph': 'common', 'native': True, 'N': 9000, 'reachable': 796, 'events': 14, 'two': 13, 'three': 1}
+total 10421 triple 17 cells/strata 170
