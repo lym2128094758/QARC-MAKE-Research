@@ -1,0 +1,51 @@
+{
+  "scope": "Exploratory NEXT-040. Only historic validation, no official test. Ex ante extension of observed earlier conditions.",
+  "base": "2357fc7eda65dc6e92902561d2cb762f5f9c3fbb",
+  "datasets": {
+    "old601": [
+      "vit",
+      "siglip"
+    ],
+    "common": [
+      "vit",
+      "siglip",
+      "oidv2"
+    ],
+    "coco": [
+      "vit",
+      "rn50",
+      "siglip"
+    ]
+  },
+  "samples": {
+    "old601": 3000,
+    "common": 3000,
+    "coco": 3998
+  },
+  "scoring": "NEXT-018 inputs.py, use archived scores column also for old601 ViT. Own descending integer scores, ties by MID. Fixed ViT overlap as diagnostic only.",
+  "k": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "eps": 0.1,
+  "tau": [
+    0.15,
+    0.2,
+    0.3
+  ],
+  "value_scale": "25*2^40",
+  "action": "release allowed on [0,1], fixed query otherwise. Background clipped around initial. Joint infeasible separate. Report budget 0,1,2,3,4,8,16,32 and entire costs.",
+  "costs": {
+    "unit": "all one",
+    "rank": "first half (ceil) weight two, others one",
+    "branch": "nonleaf weight three, leaf one"
+  },
+  "greedy": "NEXT-003 maximum uncovered gap, oriented edge MID tuple tie, choose largest uncovered degree then low score then MID. Report charged released vs actual high-envelope changed. Weighted diagnostics use same releases plus variant degree/weight and force obvious singletons before remaining; reverse-delete redundant choices. Compare optimal cost.",
+  "algorithm": "Mandatory reduction followed by exact residual weighted cover. Verify using independent weighted antichain matching, original edges and direct subset checks for counterexamples. No approximate classification of unresolved. Stratify by graph/depth/multiparent participation, query overlap with ViT, violation count and parity of outcome. Record observed minima and separate mathematical worst-case construction.",
+  "forest": "NEXT018 archived positives and LONG002/C original positives. All violating paths, including nonshortest. Build per-record disjunctions over selected parent variables. Exact min-sum elimination or bounded search with full witnesses. Check original edges, compare incumbent and lower bound, no assumption that positive loss occurs. Benchmark same factor inputs.",
+  "outputs": "Disaggregated anonymized evaluations, time, counterexamples, agreement, mathematical notes. Deterministic, no seed choice. Hash every input. No label truth or quality claim."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "exploratory admission and feasibility only. Independent future confirmation gated; no official test use.",
+  "source": "SONYC-UST v2.3. Zenodo 3966543, taxonomy and annotations, audio-0.tar.gz verified by published checksum; additional numbered shards only in ascending order as capacity permits. Never select by event outcome.",
+  "data": "official train and validate only; exclude test; require both pools, at least 100 train, 25 validation and at least two train labels per fitted output; keep seen branches and list missing. Deduplicate by filename, raw and PCM and FSD overlap. Use clips with direct crowd judgments, consensus verification where available.",
+  "method": "CPU log-band spectral statistics; train-only feature standardization and multi-output ridge fit to aggregated observed presence labels, missing ignored, unpenalized intercept, lambda=1. Clip predictions to [0,1]; official coarse to specific fine only, no X, no duplicate names. Top-four own order; only authors' hierarchy. epsilon .1 tau .15/.2/.3. Analyze connected graph and frozen FSD separately.",
+  "future": "Independent confirmation before scoring unseen cohorts only, primary tau .20 own top4 epsilon .10 one allowed edit; independent collection and held-out recording/recorder blocked, no sample overlap, training/fitting disjoint, require preregistered output head model hashes, taxonomy and lexical review. At 1% prevalence target Wilson 95% halfwidth <=0.5 percentage points, count independent eligible groups. No replacement source chosen on K. No claim from pilots."
+}

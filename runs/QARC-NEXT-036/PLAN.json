@@ -1,0 +1,42 @@
+{
+  "type": "exploratory, previously seen FSD50K group cache only",
+  "inherit": "QARC-NEXT-010/audio-freeze.json",
+  "axis": "36 reviewed AudioSet nodes and 27 edges",
+  "epsilon": 0.1,
+  "tau": [
+    0.15,
+    0.2,
+    0.3
+  ],
+  "edits": 1,
+  "fit": 100,
+  "evaluation": 219,
+  "models": [
+    "archived AST",
+    "PANNs Cnn6_mAP=0.343, Zenodo 3987831, md5 e25e26b84585b14c7754c91e48efc9be, first 10 s or zero pad, 32 kHz mono; if unavailable fit log filterbank label-prototype classifier using only training positives on fit pool, exploratory restricted axis"
+  ],
+  "mapping": [
+    "global fit-only pooled z sigmoid",
+    "raw sigmoid"
+  ],
+  "query": [
+    "own highest k=1,2,4,8,16",
+    "fixed AST k=4",
+    "uniform k=4 independent of scores, shared across models"
+  ],
+  "seeds": [
+    36001,
+    36002,
+    36003,
+    36004,
+    36005,
+    36006,
+    36007,
+    36008,
+    36009,
+    36010
+  ],
+  "ties": "descending score then MID",
+  "branch": "on primary AST analyze rooted components intersecting queries, comparable iff query contains endpoints of reachable pair in component; remove each component edges, all single-edge deletions, both rain edges. Report overlaps and all new events. Check all edit sets and raw-edge witnesses per 7 previously known records.",
+  "outcomes": "N,D,K,K/D,K/N by condition, no seed selection or cross-condition independence; fixed queries, matched group switch counts. No score/branch chosen by outcomes."
+}
