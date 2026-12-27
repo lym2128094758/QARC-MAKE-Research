@@ -1,0 +1,1655 @@
+{
+ "snapshot": "b95e70bdaabea621d26fab2b5148456cb98bb3e3",
+ "note": "Git blobs excluding delivery copies, not a new preregistration. See per-run receipts for production commits.",
+ "official_endpoint": "E01 public aggregate only",
+ "record_scope": {
+  "independent_proofs": [
+   3,
+   33,
+   30
+  ],
+  "triple_events": 17,
+  "distinct_triple_images": 15,
+  "A": {
+   "shards": 487,
+   "cells": 1839,
+   "new_cells": 1800,
+   "evaluations": 5466159,
+   "new_evaluations": 5348520,
+   "units": {
+    "OI": 3000,
+    "COCO": 3998,
+    "FSD": 219
+   },
+   "primary_contrasts": 34,
+   "seed_intervals": 4230,
+   "paired_assignment_blocks": 720,
+   "largest_delta": 0.03927777777777777,
+   "primary_Holm_below_05": 7,
+   "primary_both_signs": 7,
+   "primary_invariant_counts": 6
+  },
+  "B": "cluster-summary.csv and splits.csv",
+  "C": "36,000 observations in 1,000 units; 143 events from 86 glosses, shared loss 0",
+  "D": "562 score conditions, 70 graph stress conditions, 39,980 pixel forwards, 108 scale trials",
+  "F": "6998 images, 10800 permutation-contract traces",
+  "replica": "11 identical files"
+ },
+ "files": [
+  {
+   "path": "paper/internal-v2/.gitattributes",
+   "bytes": 57,
+   "sha256": "a8461cd7960959aa7264bfc16744008db96c014da777e24dff855b13100e53b1"
+  },
+  {
+   "path": "paper/internal-v2/QARC-018-zh.docx",
+   "bytes": 1111507,
+   "sha256": "38a4bb56e7e21af7f8d2f5db24dab154a67b0f7f226fa15eecf14d7388cc104e"
+  },
+  {
+   "path": "paper/internal-v2/QARC-018-zh.pdf",
+   "bytes": 874573,
+   "sha256": "bf8a6c99d77e15c0dcfdffa8408a43c6f3d5b0a42def33d07884f5a956a03f90"
+  },
+  {
+   "path": "paper/internal-v2/README.md",
+   "bytes": 53313,
+   "sha256": "efafd397add1e66a546a7629720ae84ec07437a89a19760aee9ea448aaf1cba2"
+  },
+  {
+   "path": "paper/internal-v2/appendix.md",
+   "bytes": 13717,
+   "sha256": "000a5cb7b8443c2de7f85b33bd8f26369604c1cb19fb86eff9786605f7df8c49"
+  },
+  {
+   "path": "paper/internal-v2/figures/bounds.pdf",
+   "bytes": 50370,
+   "sha256": "90471123e81f5d2c2a01fdee2032a62fc121f52047a580e15e4d1b0d0039de52"
+  },
+  {
+   "path": "paper/internal-v2/figures/bounds.png",
+   "bytes": 100416,
+   "sha256": "d90443d2a5953f486fd0f1f8df82428398e64081216d065492568891c5ef6cb3"
+  },
+  {
+   "path": "paper/internal-v2/figures/bounds.svg",
+   "bytes": 13577,
+   "sha256": "b9645f3600ed64cf64d2971a32b1dbb5aa6ef2915c78a936427d05c9958d280b"
+  },
+  {
+   "path": "paper/internal-v2/figures/eligibility.pdf",
+   "bytes": 82159,
+   "sha256": "746547030141f35cee78b21ded7564fe267ed4a9b6ba7869c63ae219920f5a53"
+  },
+  {
+   "path": "paper/internal-v2/figures/eligibility.png",
+   "bytes": 99710,
+   "sha256": "188e2aeb99df0cb8aa0926f1f93dc9b80e32820a9260f8c26343e87eb557abc3"
+  },
+  {
+   "path": "paper/internal-v2/figures/eligibility.svg",
+   "bytes": 14579,
+   "sha256": "3fb5838680179ee4a1a5e629d738700530989914be05b1abeb920ca1e49b15d3"
+  },
+  {
+   "path": "paper/internal-v2/figures/forest.pdf",
+   "bytes": 68447,
+   "sha256": "c6e1fa125bdf205f83ea916dd4ad7d51654138a0e28d193e4ba1a210fed9593a"
+  },
+  {
+   "path": "paper/internal-v2/figures/forest.png",
+   "bytes": 71601,
+   "sha256": "42ab73bf46a35f76bcbcfceb5be7707edf32036979f9ed13925eaa7d92a58fab"
+  },
+  {
+   "path": "paper/internal-v2/figures/forest.svg",
+   "bytes": 157819,
+   "sha256": "17519a372af6e7060e68d084e45686505c534feb836c7d10bf064fafc7dcbf1c"
+  },
+  {
+   "path": "paper/internal-v2/figures/parents.pdf",
+   "bytes": 54713,
+   "sha256": "674e38f76cd9364f05ad8bb78985ef4118574ada0120ab7c2d6a49bd3528687a"
+  },
+  {
+   "path": "paper/internal-v2/figures/parents.png",
+   "bytes": 102227,
+   "sha256": "975f8aa9dcdc4ec15c12253f09ff716e72b8d00a8284702dc1c963e09c7e2d16"
+  },
+  {
+   "path": "paper/internal-v2/figures/parents.svg",
+   "bytes": 10004,
+   "sha256": "5da20d699884e520fbe0c3ae786568611b0a286b3f84142b7cb3a70ce71ad7b0"
+  },
+  {
+   "path": "paper/internal-v2/figures/seedrates.pdf",
+   "bytes": 44546,
+   "sha256": "d711c364c300ce32c7a1a8e6d4d542f5c4ae662817328057310d53aa331deb7e"
+  },
+  {
+   "path": "paper/internal-v2/figures/seedrates.png",
+   "bytes": 121500,
+   "sha256": "e7e5593dd7660d8afd74e74ecca3cad79f953538605e03c4e703e4b75a15e36c"
+  },
+  {
+   "path": "paper/internal-v2/figures/seedrates.svg",
+   "bytes": 48900,
+   "sha256": "f48eae62400741877d0cf98f507b676077a00dd3b0ec708c6e57ec06577bed16"
+  },
+  {
+   "path": "paper/internal-v2/figures/speed.pdf",
+   "bytes": 40081,
+   "sha256": "76c62ab97a2f29aa9a3073dbe1c16ffd6553607761c7b25ae7a1ed66d0d5fb10"
+  },
+  {
+   "path": "paper/internal-v2/figures/speed.png",
+   "bytes": 105149,
+   "sha256": "c6065f6c0d1c051e3c09153661b8d8f33cffd6c15dce09c838c688917e4081b3"
+  },
+  {
+   "path": "paper/internal-v2/figures/speed.svg",
+   "bytes": 51944,
+   "sha256": "5c25261aebd9e259117719c08fd2b8e607f0711708362361528b3ebc11a945d0"
+  },
+  {
+   "path": "paper/internal-v2/figures/stability.pdf",
+   "bytes": 61654,
+   "sha256": "a3039ffb891a9bcae80b732d58522c95a6187673099c634925d31753ca7dfb6f"
+  },
+  {
+   "path": "paper/internal-v2/figures/stability.png",
+   "bytes": 107686,
+   "sha256": "83f92d271fac4105c870640afc5ded3dfcafeb60d306c758b9107faac7b06d7f"
+  },
+  {
+   "path": "paper/internal-v2/figures/stability.svg",
+   "bytes": 26442,
+   "sha256": "51d26f6b83c912fea74f8f37f68006a0aa58332c71e92488e48ac8c450f27ecc"
+  },
+  {
+   "path": "paper/internal-v2/figures/stress.pdf",
+   "bytes": 43682,
+   "sha256": "218457bd9fd5fac4c8ff4739620e90e6e02f9964dbc16b46b26808cca2203e48"
+  },
+  {
+   "path": "paper/internal-v2/figures/stress.png",
+   "bytes": 259414,
+   "sha256": "46c210bba36cbe438e716021d6e61d86f648e4112541de25d83c12733e90ed17"
+  },
+  {
+   "path": "paper/internal-v2/figures/stress.svg",
+   "bytes": 77160,
+   "sha256": "da6d76e56ee4b9d455dfab2a7d86de46c973f5cc09593675e1636ba19564e98b"
+  },
+  {
+   "path": "paper/internal-v2/figures/wordnet.pdf",
+   "bytes": 79013,
+   "sha256": "14b8c343a8543343f1aa06a2b9b7ab8af66fe37cb59302a435de8079d759cf22"
+  },
+  {
+   "path": "paper/internal-v2/figures/wordnet.png",
+   "bytes": 146888,
+   "sha256": "8684c8510d89bb21239acd5b5cf2f736f83b18df51ea60967f52a52a23e0cc72"
+  },
+  {
+   "path": "paper/internal-v2/figures/wordnet.svg",
+   "bytes": 12413,
+   "sha256": "e726abfcd4c4838e5e1350106928e3880af466808859c5f9c9ef63306d74dff1"
+  },
+  {
+   "path": "paper/internal-v2/main.tex",
+   "bytes": 74873,
+   "sha256": "bf1f0c7ee0be6cd4bf6e89d36b74d082d1f2bd329adb715d8fa41a0f195abcdb"
+  },
+  {
+   "path": "paper/internal-v2/references.bib",
+   "bytes": 5831,
+   "sha256": "db18d45042ae03978fa4346666cf4fb7a491bc62df83301ef6054c1ef9bc6501"
+  },
+  {
+   "path": "runs/QARC-LONG-002/.gitattributes",
+   "bytes": 84,
+   "sha256": "48e1f81d181cf1a09c3552c0c89850ee692224d9668637e43000a57f8d9cadf7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/.gitignore",
+   "bytes": 23,
+   "sha256": "0062d02f6e78c9d35a5a13d205a06a895afad5a71c987957f76fdd8d6558f9e5"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/.gitattributes",
+   "bytes": 57,
+   "sha256": "2dac56341661d6dad99dbb113904d3efb642e6124d78eb210dbe5e41e043f943"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/.gitignore",
+   "bytes": 43,
+   "sha256": "044779996c5dd9aa6129c8071d74053c5af5d92925009e97cb97ba4c66da6808"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/05_多随机种子实验报告.md",
+   "bytes": 7485,
+   "sha256": "8d89fb8f1a73099d8f2bc4441b40c5e49da8d7f8bee5ab27dcff14c1f9bd242b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/06_多随机种子原始结果.csv",
+   "bytes": 933003,
+   "sha256": "a06066444e701a9c31b5c6aa06d741afc98de1be04b7991ab4d577b55b2a829c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/16_统计显著性分析.md",
+   "bytes": 4137,
+   "sha256": "c1366faf420e66fc33cf23ce752aa1e3c13751cf53e92f3be08c40392df15b39"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/PLAN.json",
+   "bytes": 3472,
+   "sha256": "86499941cc06e096ee25726cc176ae0d9b6ba9c3ce554a8762eedd72bb7461b6"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/README.md",
+   "bytes": 3511,
+   "sha256": "ebb38690c655609c11b3ef4b66e9c344c7cada2b0f380dfb4ab390164e4a94a7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/anchors.log",
+   "bytes": 425,
+   "sha256": "fa63b095bc763a0f03487cd92e50148bc2dff131350b8945e5ecc49992cd24f1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/anchors02.log",
+   "bytes": 319,
+   "sha256": "c36ef7290aa5c5982aac3dcbb1a9f1d02acb04fea33372c785cf014e203cc099"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/audit.json",
+   "bytes": 616,
+   "sha256": "f16de61fe1eb6fc9e0841225480e1810611f8c32925f69dbe4b96476e1a5a6c6"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/audit.py",
+   "bytes": 4924,
+   "sha256": "2b1c51ebf7c252717fdaebdc2dd01e37d5dee9103c839dc1c33d19fec4d68640"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/audit01.log",
+   "bytes": 942,
+   "sha256": "7e0b01477dbaf5df2d7e2c2845c7bd47a4c8ecfe02bc43ba12ff5f69535f4d45"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/bundle.py",
+   "bytes": 1598,
+   "sha256": "ffa28ad62adc9c4e648bd348b243a15b94f8442e6bc83f5326a48f11bea40ee9"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/engine.py",
+   "bytes": 6501,
+   "sha256": "0622a987cfb0b053a7a46c34c7314522bb069c20e65209ce5893e9d532a49112"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/failures/OI-oidv2-1798378850916290200.json",
+   "bytes": 965,
+   "sha256": "8a74a43554ac770477a4fc4d3e3bad17159a9ccd81755ec5a663bf0e55c27150"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/failures/OI-siglip-1798378845429217400.json",
+   "bytes": 966,
+   "sha256": "933f05dd3eb46c907040dba5023e4eeea55c5cfad5245c0b9b296968915ac1f2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/failures/OI-vit-1798378840929001800.json",
+   "bytes": 963,
+   "sha256": "d3bc83f43c118c6495a9e1f6d3f5f3cc84f9ac8b529dc529ec27069901d1a600"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/full01.log",
+   "bytes": 36846,
+   "sha256": "1ab029b5e25991b98cc6ebfcff09cfae32fa8c80b48aef37c4b31654730eea6b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/paired-cluster.pdf",
+   "bytes": 47944,
+   "sha256": "7fa7a4e66ecdf2a7bef87d884235df8a3a1ba537ced1bbc87e5ee81f20654f3f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/paired-cluster.png",
+   "bytes": 115564,
+   "sha256": "1090afa1b08185b64f10f7b08d48cf38120fd7dfb4d4b17d9784e7b8fa13d700"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/paired-cluster.svg",
+   "bytes": 29603,
+   "sha256": "feb39d1ead102c6e16797ca6915a6f7d589c2728dc45e2d4af5a82f660a22e78"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/paired.csv",
+   "bytes": 8255,
+   "sha256": "2f0a39fd9efb30b66add1420e702993a91d83c36c9096829706e475fce53ff14"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/plots.py",
+   "bytes": 4047,
+   "sha256": "597b56dffb12cb62a5278e4b683cb817d7d555f382d6e08771bc2530b9cc62e0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/registry.csv",
+   "bytes": 658827,
+   "sha256": "0192666fcb15e2cf0c510f6eb97fe16c8b8785a302a2b34657ed858617142c61"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/run.py",
+   "bytes": 7418,
+   "sha256": "793568f5cd7823a4f174d4201ca62d8e7ca56ff8cae5baa7a72752f9384848d2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-prefix.pdf",
+   "bytes": 41907,
+   "sha256": "b79f019a810173d330910e4e9187e8593cf9a5fde5082a3dbea903e68592076e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-prefix.png",
+   "bytes": 130071,
+   "sha256": "174acfc6874609561c1e0ad3c365f46bdf5ae91c5ab33dedecd11611e264548c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-prefix.svg",
+   "bytes": 35100,
+   "sha256": "4ba5dcd3c27ab7c30185d318caf685d6e606500a5bf1c88041804d214cc47f5e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-rates.pdf",
+   "bytes": 44546,
+   "sha256": "d711c364c300ce32c7a1a8e6d4d542f5c4ae662817328057310d53aa331deb7e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-rates.png",
+   "bytes": 121500,
+   "sha256": "e7e5593dd7660d8afd74e74ecca3cad79f953538605e03c4e703e4b75a15e36c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seed-rates.svg",
+   "bytes": 48900,
+   "sha256": "f48eae62400741877d0cf98f507b676077a00dd3b0ec708c6e57ec06577bed16"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/seeds.csv",
+   "bytes": 691267,
+   "sha256": "8c2ac21d0acd8813047505d9bf274958f08e7475f6d8ee00b397825b9cb29990"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/shards.zip",
+   "bytes": 1938730,
+   "sha256": "c7bd9af52ed80ced6575fcd62d1fd0d53b1e7548eb2c4df5a221a832d1d24626"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/statistics01.log",
+   "bytes": 367,
+   "sha256": "eaccc48975517d29204d4c23f9678d3943aa7d308c0f39911dfcea489d130942"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/statistics_a.py",
+   "bytes": 7356,
+   "sha256": "089443cd3cd4ac65e1a4d93f3dd672966c74281814792aca20bd2939e57832d0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/A/summary.json",
+   "bytes": 399,
+   "sha256": "38e06eca29ed62e451331553c6cd318e2dd009754ba124ef0731cdddc392b6d1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/.gitattributes",
+   "bytes": 57,
+   "sha256": "d66ee03cb2865c557d0fece72b67c815ac2b994fac77b6104a2c8fea8bba6548"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/10_独立最优性验证报告.md",
+   "bytes": 11508,
+   "sha256": "cb860d67af95d3990b3fc6e892c3f46d71639f2812becf72a2e40a0508ef263a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/PLAN.json",
+   "bytes": 2540,
+   "sha256": "e49c22921ca7a36d8351c1283c097636ed74f2a64f34d2cb84c119bda104c056"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/README.md",
+   "bytes": 2979,
+   "sha256": "2674f0e18c93f536aeb0d0298284dcfb0530a79db47c76156e8623a888b8e84e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/analysis-run-01.json",
+   "bytes": 893,
+   "sha256": "8e05270f13c8c6e338a24716c58646d46bff7db2ef257543dfb9c2143c736a84"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/analysis-run.json",
+   "bytes": 894,
+   "sha256": "9a4029a26cfe2a697222fd6012ced8500eea6db120c5e2312f3c8385444449bf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/cluster-summary.csv",
+   "bytes": 1841,
+   "sha256": "7a2a2561c2c556ee058db75686b0bf4ced46ccc37a1d0d456b1de7bd9ddc2e7a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/cell25-230b8905f478/milp.json",
+   "bytes": 3825,
+   "sha256": "354b6c44c026d9286d8da3e3eb2f329a86901e0bde94d27cdae1942a8eb20287"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/cell25-230b8905f478/registry.json",
+   "bytes": 2360,
+   "sha256": "f93c3985bc1d829372758d3443afdcfe6abad183b7466697bbb48fe9ed7f86a7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/cell25-230b8905f478/ties.json",
+   "bytes": 3512,
+   "sha256": "7f73b0c905875eb7747a292ca74f107368024824c6cc2b0034617e6a4e3f8c96"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/assignments.json",
+   "bytes": 179502,
+   "sha256": "4d09193f0479149a1d48ae9f71f50a2a9bd733a868b83d591013193210bc071a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/bootstrap.csv",
+   "bytes": 166772,
+   "sha256": "4a37681bd049b535954d9653cdb630a9451bdaf6de671d959b30beb20f9831c5"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/holdout.csv",
+   "bytes": 21136,
+   "sha256": "5ba772200a7e0c62140993e01c762164b4093c33091752e41b4c00b2276c386e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/milp.json",
+   "bytes": 4485,
+   "sha256": "f4c06ba55adabbbfee35101d3dacb05710fe6111c6a2876589ce79e306e03050"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/registry.json",
+   "bytes": 2849,
+   "sha256": "97f229d0a68fd60cd7f8bceb2fd6c6ab15356497613b8caac391712212e6a36e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/common-6c8ce6e78340/ties.json",
+   "bytes": 3749,
+   "sha256": "d20b850090edf541947286c6488a94aeb379f35e17b909821a4584f503d5cf81"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/fixtures.json",
+   "bytes": 483,
+   "sha256": "d5e9a88a6b81b2a7bea6925f0ad57447c548bb8c4188921dea6e0454ae37ffb8"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/assignments.json",
+   "bytes": 187908,
+   "sha256": "cb6a604b0766db6895889d0885bc5aeefbe9834f34369cd95b91b21b6b992d71"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/bootstrap.csv",
+   "bytes": 168664,
+   "sha256": "2545da28b07245cee2e45bc1b355d473517d5b7ef10f86d5334ba97f1ed71e0c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/holdout.csv",
+   "bytes": 21404,
+   "sha256": "859a6b3238c72b244eecebf5d31716ee0b55643393a18438c0ff8689d19ea33c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/milp.json",
+   "bytes": 5484,
+   "sha256": "46545cf376563cf9192655d7c0e9e36345278ecddca70a4989e8ea7819f93d76"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/registry.json",
+   "bytes": 2605,
+   "sha256": "41c12bc8f305f9324aa4cfad34cf66a096e54727869821dea12190b5f3e78c81"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/old601-2e7b42631e5b/ties.json",
+   "bytes": 4238,
+   "sha256": "ad90e80da16a0d5d98c45299302c380d0fe306990246a974baf03f020cfd2abb"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/supplement.json",
+   "bytes": 1107,
+   "sha256": "9206f7d9496bc52e15ad5f22c7066a453c558d16d626e433a8575511f9a97a56"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/evidence/tightened.json",
+   "bytes": 50084,
+   "sha256": "d0f39db23ed352499b52c0a58dc956569105d613288f5f96716f95c25c2abd38"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/forest-stability.pdf",
+   "bytes": 61654,
+   "sha256": "a3039ffb891a9bcae80b732d58522c95a6187673099c634925d31753ca7dfb6f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/forest-stability.png",
+   "bytes": 107686,
+   "sha256": "83f92d271fac4105c870640afc5ded3dfcafeb60d306c758b9107faac7b06d7f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/forest-stability.svg",
+   "bytes": 26442,
+   "sha256": "51d26f6b83c912fea74f8f37f68006a0aa58332c71e92488e48ac8c450f27ecc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/independent-01.log",
+   "bytes": 178,
+   "sha256": "9091bab08b9fe22d2dc90588f00998c111194b3664f8ff743547ebf72f7078cf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/independent.py",
+   "bytes": 5122,
+   "sha256": "c0e76b617f30939d86292e4d743fc54e4d210290df28137914dbd70872f7ef75"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/paired.csv",
+   "bytes": 723,
+   "sha256": "628ddce77613ecee4c9514a17a1cd2c7c685f117de293196b05b7c6b4824758f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/report-01.log",
+   "bytes": 1372,
+   "sha256": "9a974072d29a55ea58b5aa0b916986f1dc20297f16e9a9e7dec81f1202243c3f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/report-02.log",
+   "bytes": 1372,
+   "sha256": "9a974072d29a55ea58b5aa0b916986f1dc20297f16e9a9e7dec81f1202243c3f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/report.py",
+   "bytes": 7579,
+   "sha256": "76f9d59603c7c63f6170e6dca75de04c9017ef04ec81e8f7e2148c73336dad76"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/rerun-01.log",
+   "bytes": 2388,
+   "sha256": "8362b5e8da7982666e2b41420d0d2530015d4026e1a2a2644d2b80e6b92d840b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/rerun.py",
+   "bytes": 1900,
+   "sha256": "29ba14a485b0ad6e8ade58a84eac21f67e6e4c697ac734a711e0222b68dbb915"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/splits.csv",
+   "bytes": 763,
+   "sha256": "9153f9c055c87188b7593d23231514e0a7710477088b6e9e3cc3e55b779546dc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/stats-plan.json",
+   "bytes": 905,
+   "sha256": "aa8348f238d8a7d2a917428790e7b6e11480a8b5e352ba93e04e0240e7cf9da8"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/study-01.log",
+   "bytes": 994,
+   "sha256": "8266212b3c4e41f0a853bd29643227a3212eefc4ce3881d75275c16124e0d653"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/study.py",
+   "bytes": 15836,
+   "sha256": "5c4dc18b8ae3fb8799298481cfdf17496956be4956b3e3c994372623d44ec1f7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/tighten-01.log",
+   "bytes": 809,
+   "sha256": "1d38f96c3a8f68917131070134570e559e7d668c1ed86eb905864b9c86b1f866"
+  },
+  {
+   "path": "runs/QARC-LONG-002/B/tighten.py",
+   "bytes": 6976,
+   "sha256": "eeacef7834e01eb74342d21e36222300b87b237b26c4564fffb7198771779697"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/07_独立新数据集研究报告.md",
+   "bytes": 12768,
+   "sha256": "78f3db3aa948380d2bf8e87df1fce04642620969519e2a223d4d5a72c7af33bf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/08_数据集结构统计.csv",
+   "bytes": 1265,
+   "sha256": "0ffefd67c59e6f81d47da08583fbc398cf6fa6f0784cd19ddbb6a0d942f8b2a1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/PLAN.json",
+   "bytes": 3560,
+   "sha256": "da8dff57e0f72a89aa2b7970080e1e751b6d3269f8dc71335562fb1c7dee38e8"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/README.md",
+   "bytes": 2158,
+   "sha256": "87a5dfae7194dd02f1838dee0edd4ff769f2dfd5d8955d92d65a9f257fbb39c2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/WORDNET-LICENSE.txt",
+   "bytes": 1546,
+   "sha256": "a1d9f9278816e5d55c7d35f356f5a86974408858f1d9cf4b7160ff827f93fc85"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/audit.json",
+   "bytes": 60177,
+   "sha256": "35c03c861018852271b79e855598dd1642b1123f3fe76ddd705d898ac77ef411"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/centroid.json",
+   "bytes": 1267,
+   "sha256": "1ea4d3eb01bbb20387942a7c9975676e3fa11ee3d662ea36cd98c56e421eebb1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/coverage.log",
+   "bytes": 167,
+   "sha256": "c333b21989e8b487f57216e22f7456f7eacb76d3ed93778c654fa8496f4e03c7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/coverage.py",
+   "bytes": 2604,
+   "sha256": "97035dc2f2bd02a96e6e8f795947582b5f63eab08e685bae0e723f7ccd65bfab"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/dbpedia-01.log",
+   "bytes": 283,
+   "sha256": "1ee3d8991f2cb5f3745dc5cd302c3f0c61308c911d3b0b103b70a1263fa6a1f1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/dbpedia.json",
+   "bytes": 396,
+   "sha256": "8647adb96bd0d11a2139fc2c11843a05ae4721d0081fceba7da9be59ad7b919c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/eval-01.log",
+   "bytes": 1491,
+   "sha256": "2f73c012d75c0ee4fcf8305cfb94aa437b9f71b52b426081bea6395d27796766"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/evaluate.py",
+   "bytes": 8960,
+   "sha256": "723fb749e42eb504a1f0fd96e3fc014e3435da45a6a22417be1f3a45d7c737a9"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/fetch-01.log",
+   "bytes": 342,
+   "sha256": "e47f7e52abd13e842fb8627dfd096869e35222f75677bddb1014147c8a958b04"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/fetch.py",
+   "bytes": 1342,
+   "sha256": "874f46f016eb9a739a313a3e57fe80db106eb6c3152e61d9b1c8dbd50db863d0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/figures.py",
+   "bytes": 3252,
+   "sha256": "71c6f21f3ac998aeef09c82e905af4bcf410632ec008dd932b79c42e56a7584f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/graph.json",
+   "bytes": 21433,
+   "sha256": "903a03fb262718a46a5d96ea6107c4c0781cd5a6113ed0a448d6d04fbb6f2897"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/linear-123.json",
+   "bytes": 1403,
+   "sha256": "62059cea1382f86dc16e992aa59c6dd3b01ed920620f6caad724b2a4fbca4d18"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/linear-2024.json",
+   "bytes": 1406,
+   "sha256": "414f2d245884af56bd14e80b7a4fbfd59a87a3711e2498a56a1b5a246d979fa3"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/linear-2025.json",
+   "bytes": 1406,
+   "sha256": "9026877a2a3a5c891d6d07d04ebc85138617925493b9c3cf97fc3934482c04c6"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/linear-3407.json",
+   "bytes": 1406,
+   "sha256": "a1e1de2c3cd532199b1058b22b1682a3190eab55350838cef77aa692867b5b08"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/linear-42.json",
+   "bytes": 1400,
+   "sha256": "2e4628e6afdb4474c81d9bad4f37a4ae2a211d5c7c62a94cbf4e25b65d825283"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/local.log",
+   "bytes": 129,
+   "sha256": "ff9b91a342951a5c140f1454c42625e93f8556b1b03eb56f6150868f5990caaf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/paths.jsonl.gz",
+   "bytes": 6892,
+   "sha256": "32e93261c1ae7e93ffbf437d5e24b156d856f7ef932873ae01d6a74163084159"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/prepare-01.log",
+   "bytes": 721,
+   "sha256": "3cb63708ea86c3d3c083be03e823cf4218bfd812ea8052686ec5805bcc01a70f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/prepare.py",
+   "bytes": 5592,
+   "sha256": "5069639702befabdbadaa8df56916573ae03a315941f65f5d5a175edad0ec56a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/provenance.json",
+   "bytes": 734,
+   "sha256": "af09266657f255aee520960319d43c43d2eecd6e55f6370b40795d931ee6cc38"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/public.log",
+   "bytes": 139,
+   "sha256": "54de76b9feea10e1c84ef555c64f26e5b12b6e89cb5d4a8f80f06d5e7788bfb9"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/samples.jsonl.gz",
+   "bytes": 525878,
+   "sha256": "3452b873d33101b91870dae1acc162f310b20a339139c3105cbdd23a6db5b4da"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/screen.py",
+   "bytes": 1076,
+   "sha256": "a7857107dd528f3f68cc6958c5c5388937102dd3fce47fe756b32d371e438748"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/sources.json",
+   "bytes": 367,
+   "sha256": "d8d41ee8689f449ac03b1c072e772738dd7f2390d1fc5e1b3b8d732d7a692a11"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/summary.csv",
+   "bytes": 10639,
+   "sha256": "b9a034e219eb4bd4e6014fafd5a0d01d5857d56ccd8f5a2fc28bacf870aec68f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/summary.log",
+   "bytes": 192,
+   "sha256": "326cf855a56997d9220e8817f45682bc270fdcb5add5d3fcc4afb55ff676e977"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/summary.py",
+   "bytes": 1784,
+   "sha256": "0cca854ae45850a2064ff4036f37191e5bafb9ba49b6d7b6863d3dd8a10c026e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/text-forest.pdf",
+   "bytes": 79013,
+   "sha256": "14b8c343a8543343f1aa06a2b9b7ab8af66fe37cb59302a435de8079d759cf22"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/text-forest.png",
+   "bytes": 146888,
+   "sha256": "8684c8510d89bb21239acd5b5cf2f736f83b18df51ea60967f52a52a23e0cc72"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/text-forest.svg",
+   "bytes": 12413,
+   "sha256": "e726abfcd4c4838e5e1350106928e3880af466808859c5f9c9ef63306d74dff1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/train-01.log",
+   "bytes": 864,
+   "sha256": "7dc81f88d257bcc96c8895623292713818d079724f93a4ce9b1a83822fb0e14d"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/train.py",
+   "bytes": 4801,
+   "sha256": "085262fd5b6e1934ab516a3a92f6e353f6651cbf7db821df2c39d7a36b41b7fc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/C/verify.py",
+   "bytes": 4245,
+   "sha256": "9ea3c52b614b59f9b60fcb4fea025d874ef124adb14084891653f85f90286ad9"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/.gitignore",
+   "bytes": 26,
+   "sha256": "7b2aedd716c5c1ccf5b7ef554fd05510b1c9e70edc3388a7ce5caa9853ea70bb"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/PLAN.json",
+   "bytes": 619,
+   "sha256": "92d93eacafac35df12ca6721fe2aa5f702737ccd5774aa0b74272720d0127ebc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/analysis.log",
+   "bytes": 1741,
+   "sha256": "4fea7f58707d9a49cfa00ca293c62a80bc6fb49cf4065bb51e505ea05a7d31ed"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/analyze.py",
+   "bytes": 6626,
+   "sha256": "cf044e9f665af57f380a5dcd9a46c0505b061486d7920c67be8f803de1514652"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/audit.py",
+   "bytes": 2004,
+   "sha256": "0ff81b80865355588132c6f7525dc4c2c07946dc5f82c2a32e2150955949b981"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/gpu01.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/gpu01.log",
+   "bytes": 6754,
+   "sha256": "b640fb872886d730ee1141764a141a08bd2f6f0b97b93f9401563b56abdb8038"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/grid-plan.json",
+   "bytes": 18231,
+   "sha256": "e39bbca691e5d54597f34e7ce6e202177b63f5f549bb5f936ca02c0074b88dd4"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/grid.csv",
+   "bytes": 490005,
+   "sha256": "cedb259c0e9ef5b430eebffa6d2eff125507398365744c6d3eca155c01ca909b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/grid.zip",
+   "bytes": 918967,
+   "sha256": "f858799c38c97b475bf518e004cb9e4f6ebc807466c6da2dab1e5a71fd0fb543"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/math-index.csv",
+   "bytes": 5680,
+   "sha256": "f5f0804c3a864fb015139a84383d4f90c69bae1ca932443e4a01cd2c9fd1586f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel.csv",
+   "bytes": 1407,
+   "sha256": "924a1ad8797b018da7f5b1442079c5a7c4444875e1a2bbfdd25eae0aff5fac6d"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel.py",
+   "bytes": 6529,
+   "sha256": "b3c4d722c6e606554d904a6416568dc69d89f2e6a5a531e9a1cbd82bc670d2e1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/123.json",
+   "bytes": 1655,
+   "sha256": "df4821b047474ca975eb1c1a235b0a9d4d65b8fd82943889a1adcee4384fd73d"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/123.jsonl.gz",
+   "bytes": 152953,
+   "sha256": "db18ecbf1f55107634a00ec32fbff9f296bb21dc661e1099e4e3e30cd176978c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2024.json",
+   "bytes": 1659,
+   "sha256": "cdcbb7a440accf89eec5b5d60c3cb71da9937e3ea43376adf4fb8ee8be7868ae"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2024.jsonl.gz",
+   "bytes": 152919,
+   "sha256": "51d62a2ddea2265c202264dd639ee36b423a97df49a2e10d7e96736f9f8e4846"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2025.json",
+   "bytes": 1659,
+   "sha256": "c768af0ff09d79fda5a5883cd38f9d2fbebd73a16e8e608e3ce48d74c547ae16"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2025.jsonl.gz",
+   "bytes": 152919,
+   "sha256": "2ea76b18ff5f7fc35acb903b8a4d80fe3306e7969cfe2f2b131da942cda2a99f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2026.json",
+   "bytes": 1659,
+   "sha256": "79fd9efe41837fb0c58e1ca54697ba37abe555f123b420c4078ad04a55f0932e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2026.jsonl.gz",
+   "bytes": 152901,
+   "sha256": "ab8435afb327a67e3ffd887e918688ce9ae83dbf1e19516e36c3688c2583a4c2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2027.json",
+   "bytes": 1658,
+   "sha256": "7529da5dc94ca67d5a8dca7c09fefe2bf6af8cc1bf2426a88b42e7808e544833"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/2027.jsonl.gz",
+   "bytes": 152883,
+   "sha256": "c6301491b5ff482b6f60e068bfa6accee9e78bb2a629e73015dd8e640cdcfcf8"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/3407.json",
+   "bytes": 1659,
+   "sha256": "cee901557687ef81fb38140ab467286e242fa47806259aa2f4a3a0085da65f94"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/3407.jsonl.gz",
+   "bytes": 152957,
+   "sha256": "96f7afa274031ce58febf337661d5327b7af6b7fe52f74126f95744208144c61"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/42.json",
+   "bytes": 1652,
+   "sha256": "9bf3bc01c4d062aebb3739d0725151f1e95dc43e07b6a52fefc464959fa88610"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/42.jsonl.gz",
+   "bytes": 152920,
+   "sha256": "9878ad64b5eed87fbd26894508eaf2d29c3007c224cebd23ed82ab8db131dca3"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/7777.json",
+   "bytes": 1658,
+   "sha256": "6afeb1d30bf73f0583d73fb61225dd0dca503263ee9f0ea4be071e3025c7fdce"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/7777.jsonl.gz",
+   "bytes": 152834,
+   "sha256": "182fa9d4f47445006f39413cdf03de18c7a5651ba8c5e18e6ef2bae4331b4d3b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/8888.json",
+   "bytes": 1659,
+   "sha256": "ce3ff3fe1c6064b466bb600e3c4054d4d93e13a04e2186c834612a881edb100b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/8888.jsonl.gz",
+   "bytes": 152940,
+   "sha256": "8dca84e979bc42878965ca005a3d84cdbb6ef94cbd8db47d83b5cbbfc9a1fdbe"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/9999.json",
+   "bytes": 1660,
+   "sha256": "25c28ef5674243c4d4af769c6c11e2772ec504148f9883fa710fe26465739e07"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/pixel/9999.jsonl.gz",
+   "bytes": 152918,
+   "sha256": "59accfe09cc3e47cbcdc9c92752b2e45760165b661d59f2b27d7968db3eb123f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/randomness.csv",
+   "bytes": 21009,
+   "sha256": "f06662bb2aa735548c1f9cbb08aed1b873addcdce5e595a1718c7e026892346d"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/real.csv.gz",
+   "bytes": 132177,
+   "sha256": "d98bc1741851db33d6698d38dd9f9bc1e47fb871ccd35e0962051fa23c3b5810"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/real.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/real.log",
+   "bytes": 126,
+   "sha256": "d34dfef4c67e3e6674344b901f4f88a9f5ef17a0168fd48bc23eecbb56e66ef5"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/real.py",
+   "bytes": 2369,
+   "sha256": "764a0414fa2f24e108c8be5ba1d301a9fa6ea2d70c7b99f8578301733c53aec7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/scale-failed.csv",
+   "bytes": 141,
+   "sha256": "9ea6e8fe9ba0b27161c08e3ed6fbc3806a6247d574e2f4a6d0d55d6ad32274b3"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/scale.csv",
+   "bytes": 46128,
+   "sha256": "bf6bdebfa82701f1d96d46dc728b3a091eb613e87d3987896da9ca44ed5f8fef"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.err",
+   "bytes": 836,
+   "sha256": "cebd085681ed2b43e218e1fca88cb08fe2da08569175f3be0b405e5a29cbcc8c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.log",
+   "bytes": 53,
+   "sha256": "8c909577ce3a7f7051b7350ab0dde135ccdce35f9dcf5d55cb50ac4c92ba7da6"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.pdf",
+   "bytes": 40081,
+   "sha256": "76c62ab97a2f29aa9a3073dbe1c16ffd6553607761c7b25ae7a1ed66d0d5fb10"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.png",
+   "bytes": 105149,
+   "sha256": "c6065f6c0d1c051e3c09153661b8d8f33cffd6c15dce09c838c688917e4081b3"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.py",
+   "bytes": 5037,
+   "sha256": "f0fb7fe407dc7c728220ec439df919071229b68f855a46ef69ece130aa663259"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed.svg",
+   "bytes": 51944,
+   "sha256": "5c25261aebd9e259117719c08fd2b8e607f0711708362361528b3ebc11a945d0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed02.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/speed02.log",
+   "bytes": 402,
+   "sha256": "03a42a3a13e1a04043fe7ab32d1597877199e92d0172e18695a0f5aa633c0ace"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/stages.csv",
+   "bytes": 2072,
+   "sha256": "399effd0719b17e4d87781ae228e49c1e2ed9ce897dd09b02053932cbb3e9906"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/stress.csv",
+   "bytes": 6846,
+   "sha256": "a599c466652fb9f0f72fa417130857cbd9d9fbcd8c163065c72ebaca174b3f09"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/stress.pdf",
+   "bytes": 43682,
+   "sha256": "218457bd9fd5fac4c8ff4739620e90e6e02f9964dbc16b46b26808cca2203e48"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/stress.png",
+   "bytes": 259414,
+   "sha256": "46c210bba36cbe438e716021d6e61d86f648e4112541de25d83c12733e90ed17"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/stress.svg",
+   "bytes": 77160,
+   "sha256": "da6d76e56ee4b9d455dfab2a7d86de46c973f5cc09593675e1636ba19564e98b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure.csv",
+   "bytes": 31066,
+   "sha256": "78a40da7fbdad14f37b0d8f7000cfd8fdcd6c80bf76315726b2650318b88f15c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure.err",
+   "bytes": 1105,
+   "sha256": "adf713d7a9377198bdf18b9be34da303208732c23c70337a694193f102b80f15"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure.jsonl.gz",
+   "bytes": 29296,
+   "sha256": "d1da244df1155498c7a35aecb6cfc516dc750a1e1083979152de805745f68e97"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure.py",
+   "bytes": 4792,
+   "sha256": "f1c8bdb7092d01af6985742da0f65007847c7b7c29281aa9b9b3082b42962422"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure02.err",
+   "bytes": 412,
+   "sha256": "bcd09c84d55032ba039f4ec193bc1cf950b475db0662b820953bd72349dccfb0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure02.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure03.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/structure03.log",
+   "bytes": 375,
+   "sha256": "c7a0a550e8bf0afd6cbe725f0a9d08cb048ca264b00af09ca25b94ef2df507db"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/sweep.py",
+   "bytes": 7685,
+   "sha256": "ab4d1f583eaf81b25a752ecb1fb443d00b46fbce9b71c76dfa521fad0c32aac1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/sweep01.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/QARC-LONG-002/D/sweep01.log",
+   "bytes": 429,
+   "sha256": "8a53f621b771b33e7b90e837223d3ca71cc213467612b765b2c77deea3e6707a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/EXPERIMENT_QUEUE.json",
+   "bytes": 394,
+   "sha256": "87a30505ee2f71ecfede8dac0e63adb2ffea313a7846a09b6f54442a32aedb97"
+  },
+  {
+   "path": "runs/QARC-LONG-002/EXPERIMENT_REGISTRY.csv",
+   "bytes": 983702,
+   "sha256": "dad80765c84160bd7d4a05b2ff9ac135105b0308e7664650eb19906e69e90bdc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/.gitattributes",
+   "bytes": 31,
+   "sha256": "af3bc1614b0ae4f848105f7c947f09fad9829052b28e88f6e7d3eb477c57ab95"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/11_强基线对比报告.md",
+   "bytes": 8454,
+   "sha256": "f63f91ed3bceac1962f7ef8e6a4b348f4915ddc0f273d699a0e48d728c628e89"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/PLAN.json",
+   "bytes": 1446,
+   "sha256": "ebb0c1ca243b7b150f2e410b87693fe742912e49d9e5704d8304653d94bd89ea"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/coco-decisions.jsonl.gz",
+   "bytes": 117354,
+   "sha256": "d81b200c12539414a8b64c83dc9ee11926b8b32ba3a836a935806bf65d95df79"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/coco-summary.json",
+   "bytes": 5382,
+   "sha256": "06f79404d81a153f1c3251f08a78e33258abe9a4cb84cbd41e2680da35829265"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/coco-withdraw.jsonl.gz",
+   "bytes": 2894,
+   "sha256": "29ede4e9be01c0ff7c3945a2c5a20ea2909ae2c26ee8831713f4848b3c9491b6"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/compare.py",
+   "bytes": 9788,
+   "sha256": "a1ec363e4b1289ac23cd2ad8a649a4425384952075116520f96cbc044cc0c7d2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/old-decisions.jsonl.gz",
+   "bytes": 88306,
+   "sha256": "e1ab196f988498e8dc41f36d1c7ce7696e0c7dc4ef895cd11b4c3aab74ad615c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/old-summary.json",
+   "bytes": 5349,
+   "sha256": "ee5f3fb9b091dd923a729ea33f435cd16ee38058d78017f87b112bf3ceb2bce5"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/old-withdraw.jsonl.gz",
+   "bytes": 4054,
+   "sha256": "0323131eee99d78641d9d43087741ae2e215260b321b7bd96d6f49873433f152"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/public.log",
+   "bytes": 136,
+   "sha256": "6ba8f8f0bd46509f1472452bd26e5bee4063236fb6a108da1e70b8456e38ee70"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/run01.log",
+   "bytes": 1680,
+   "sha256": "44701546479e87ab22c35c1b05ed9e700cacd6db9dc35b3d2813751bdbffa081"
+  },
+  {
+   "path": "runs/QARC-LONG-002/F/verify.py",
+   "bytes": 2448,
+   "sha256": "ad2ca74362cc3503ef677bbd40b8608c7da0af37694eb76bb021858addd01b60"
+  },
+  {
+   "path": "runs/QARC-LONG-002/FAILED_EXPERIMENTS.md",
+   "bytes": 1181,
+   "sha256": "2c6210f01f18eea398274d297964c9d1d1ff5032ad02193aa65aea939689b7fd"
+  },
+  {
+   "path": "runs/QARC-LONG-002/NEXT_RESUME.md",
+   "bytes": 2396,
+   "sha256": "fdeee248755ba6cae17570349e365a1ef41884f3f85060120a0682047f961503"
+  },
+  {
+   "path": "runs/QARC-LONG-002/PLAN.json",
+   "bytes": 853,
+   "sha256": "aa6dfb024991e4c97d883fc61b12ca565520983fd7943d606c1c8b5e53e9aca7"
+  },
+  {
+   "path": "runs/QARC-LONG-002/README.md",
+   "bytes": 825,
+   "sha256": "2264a460be4a9d1c6a6c780dcf436bdbb21682ee09612f60cbf1ff11233dba1a"
+  },
+  {
+   "path": "runs/QARC-LONG-002/RESEARCH_DECISIONS.md",
+   "bytes": 958,
+   "sha256": "943b2eaaffe98c9262cf9dce2e058dbb7830a4be3d7ac444c42f0fdd747d154c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/RESEARCH_PROGRESS.md",
+   "bytes": 1109,
+   "sha256": "c71e9de2ef686884f7f6681259813240786ca2a22991dbc82b85e2213e7473b1"
+  },
+  {
+   "path": "runs/QARC-LONG-002/STATUS.json",
+   "bytes": 3908,
+   "sha256": "dee915baf8ea72b234c2bff2260801e24fbefa3098874eb5a0f0bd98eb3010cf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/queue_long.py",
+   "bytes": 7026,
+   "sha256": "3502c1c2cc5841228ac8f5721714c3ed9a0b24fb9c3cf8eca5d910bd216de428"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/.gitattributes",
+   "bytes": 19,
+   "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/19_独立复现实验报告.md",
+   "bytes": 5152,
+   "sha256": "31638ff66732c8c3dd82be6d78fab6d514f1b1a613743580e5c97bf370ae5c29"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/download.log",
+   "bytes": 542,
+   "sha256": "5585b8b1bf11c0bb829e2b406e32b8fe2f56c90cbdaaf24ede6a5a517025543b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/driver.log",
+   "bytes": 693,
+   "sha256": "3a8f0a34d35ca4b84a991c3d40cad295afc2c444446924e8cef345bc8eacc445"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/environment.json",
+   "bytes": 390,
+   "sha256": "f9faff51d17c5664d47e15a75d88394ed80dc5cd1cccbdee5d6ee67e13ff30a2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/install.log",
+   "bytes": 390,
+   "sha256": "47d53c0428147c163a6b0b99cb7a0cefe459483eadc4d78f579847b43b069fba"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/01-solve.log",
+   "bytes": 1096,
+   "sha256": "8950d929e0eb9637959ebbabb51c9f8c00e9697e26d01a379733ed354b12b82d"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/02-certify.log",
+   "bytes": 466,
+   "sha256": "7b1328a47e16f54dcd2bd3e8987f32686089a2ff6e0fc657ea8f3d7d4b68de88"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/03-verify.log",
+   "bytes": 1070,
+   "sha256": "46d3b673182df10e3fc6c465a130a5891312140d34ec9b80e951f04ef3b3eff5"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/04-pairs.log",
+   "bytes": 293,
+   "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/05-pairs.log",
+   "bytes": 293,
+   "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/06-independent.log",
+   "bytes": 178,
+   "sha256": "9091bab08b9fe22d2dc90588f00998c111194b3664f8ff743547ebf72f7078cf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/byte-check.csv",
+   "bytes": 1859,
+   "sha256": "61e1ac9cfe03ed3432d0b0477ede73b31d4c656106a4236fc961094b3c27812b"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/endpoint-summary.json",
+   "bytes": 162,
+   "sha256": "e17eb4b1a6e66bdbc8b09769db4eba717a80036234532f2422801b8d5998f6c0"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/forest-table.csv",
+   "bytes": 209,
+   "sha256": "c5ae43e7b62b53ecb23c34b8666684f93c9fdd8c96518ae637c975a483db35fe"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/inputs.json",
+   "bytes": 6535,
+   "sha256": "e01e7f35090500798c2c5fdd5ed0e3a9cc0b399715d46cd499c78ee6fa9dfc04"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/receipt-01/registry.json",
+   "bytes": 7808,
+   "sha256": "4a92a91435bac37d01ed429fb9973b1832ffce1e60e810465b4dddfa020a874e"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/replicate.py",
+   "bytes": 6998,
+   "sha256": "ec43b13bd57c2f7cd99ddbe1aba6224cdd9d04a10523fa0bbd4ab087a4f576a2"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/reproduce.ps1",
+   "bytes": 2058,
+   "sha256": "7458771e4eb0899f782aee06b516f94fa3057cc38fffe4fe57bec618208447af"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/requirements-win312.lock",
+   "bytes": 185,
+   "sha256": "b1b787ff155ef2c1dc8bbed409c1354eb3b333e03b0c6f833159d256579c1e3f"
+  },
+  {
+   "path": "runs/QARC-LONG-002/replica/sparse.txt",
+   "bytes": 669,
+   "sha256": "91e7935840265a1bd470789f071d66781440dbdb04e3453796cf6962089ad744"
+  },
+  {
+   "path": "runs/QARC-LONG-002/run.ps1",
+   "bytes": 362,
+   "sha256": "add1f07092ed4148a297b396b9ae7b928876e59a89f1ea0baaa5b366a3ca4700"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/A-1798380282987137300.log",
+   "bytes": 91,
+   "sha256": "461c038a923fef7b8dee7e2314c59a7ce52bd28875a24b0c8c49369bc5783e39"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/B-1798380284372079400.log",
+   "bytes": 178,
+   "sha256": "9091bab08b9fe22d2dc90588f00998c111194b3664f8ff743547ebf72f7078cf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/C-1798380288761266200.log",
+   "bytes": 139,
+   "sha256": "54de76b9feea10e1c84ef555c64f26e5b12b6e89cb5d4a8f80f06d5e7788bfb9"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/D-1798380289163401900.log",
+   "bytes": 76,
+   "sha256": "82662253489316dd8456c1cf6cabb02d13842601434700a62dcfb863c83343fc"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/F-1798380289695925800.log",
+   "bytes": 136,
+   "sha256": "6ba8f8f0bd46509f1472452bd26e5bee4063236fb6a108da1e70b8456e38ee70"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/edges-1798380289979060400.log",
+   "bytes": 1080,
+   "sha256": "4aeb862fff2ff94348e30cf4b3808b005f31b7621eaffde4b3f3a874fbcc9ccf"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/matching-1798380290332391800.log",
+   "bytes": 293,
+   "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
+  },
+  {
+   "path": "runs/QARC-LONG-002/verification/paper-1798380290576082600.log",
+   "bytes": 356,
+   "sha256": "ec1163f30062dbbaf27d85a747a80a440955500dc5fbe4fa60393b23d1bbd023"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/.gitattributes",
+   "bytes": 57,
+   "sha256": "a8461cd7960959aa7264bfc16744008db96c014da777e24dff855b13100e53b1"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/.gitignore",
+   "bytes": 21,
+   "sha256": "8ea9dc183728254cdee4726ea7aac6721691e114cdddeec87811027f006ba337"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/README.md",
+   "bytes": 3944,
+   "sha256": "712b64a6cae3ae0585c3e672ec396ddf159f81096b05e7fb4a58c65a2e2dccec"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/SHA256SUMS",
+   "bytes": 8506,
+   "sha256": "5a879cb1f27fcfddebe4cf9a1db5d37e63d7634afdcc630975ef0ffa11d22588"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/bibliography.py",
+   "bytes": 1937,
+   "sha256": "1f1fba0b58c16187473d5e1550b47a4bb3ee1dee2f7b87a1a43e346dda7871a7"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/build.log",
+   "bytes": 151,
+   "sha256": "ae852cb1a97a6c43b40c4cefe2cd8fc0836559f726f5bd0729dce63bc971fdf4"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/build.py",
+   "bytes": 4812,
+   "sha256": "e2f36964c79ee267fdf08d34e339b3ee8c9cc4b0ca65e4256d0a509ff2982f3d"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/cases.json",
+   "bytes": 4139,
+   "sha256": "08bcee6c1c1d650a289c3cba5c808ae407c9e865c6a5564d68063f0761cc81ef"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/certify-01.log",
+   "bytes": 466,
+   "sha256": "7b1328a47e16f54dcd2bd3e8987f32686089a2ff6e0fc657ea8f3d7d4b68de88"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/certify.py",
+   "bytes": 3391,
+   "sha256": "61dabd67f2e8356848d9ef28f4b98f3534f9cdc2d337ec5a4732298c43d52128"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/check.log",
+   "bytes": 356,
+   "sha256": "ec1163f30062dbbaf27d85a747a80a440955500dc5fbe4fa60393b23d1bbd023"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/check.py",
+   "bytes": 12375,
+   "sha256": "c51876d116f3027359dfe30290d6dc5f87344e15805d423c5da5a96831894349"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/claim-evidence.csv",
+   "bytes": 18371,
+   "sha256": "f4f5eca24817645eebba8069c9930408fa123596d2ad8b0b004a179b06f17a61"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/compare.py",
+   "bytes": 1309,
+   "sha256": "ab44b28ae4bad4a0ec3d6114b4ef3c84cdea28aa76664803fdfc4e3090174ba6"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/comparison.log",
+   "bytes": 334,
+   "sha256": "93f9389bbcddd0c34a6e09bb2457c223dd0b0ea8073610f1a9bf500a5a328b5c"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/cell25-cuts.jsonl.gz",
+   "bytes": 81916,
+   "sha256": "c53e1e6b18c4fa40fd98065f26c8be0533bcec853ab7ab8e89b64dea025f38c6"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/cell25-pairs.json",
+   "bytes": 76,
+   "sha256": "1665fd2822114db6ca393c7fc474aa6b044fa5165481fae6313b91ccc3083967"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/cell25.json",
+   "bytes": 55159,
+   "sha256": "37d85bfd7d923264ddd1b9b9216dae8a1f5a1c70e93ee37146bfc8e8a29d7887"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/common-cuts.jsonl.gz",
+   "bytes": 888588,
+   "sha256": "467f129c81cceaaf6924fb92039ee4ad9d18762e7353b620ebfd5dca74b78c63"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/common-pairs.json",
+   "bytes": 859,
+   "sha256": "b4546890d68b95936ae63ec4bbfb4214e4d6272a8d49cd9f3069e0a3d1a4caa6"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/common.json",
+   "bytes": 271385,
+   "sha256": "1ab3559233645b55a5a5723a5aa740a8b3a97545be3598390060559142672085"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/conflicts.jsonl.gz",
+   "bytes": 462791,
+   "sha256": "d4e5e7a844a65b6fac1fecd1c492e84a5647dc9dca871bfa05e60280595c4990"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/old601-cuts.jsonl.gz",
+   "bytes": 628122,
+   "sha256": "211dc31f706608f5cfa5435fd24f4d3922040c92b5aea9d481045c4926873a6e"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/old601-pairs.json",
+   "bytes": 813,
+   "sha256": "6b95f7abf1b83bdc324c63f41e780b996447b42b2f9ef99059e341a50cbdae47"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/old601.json",
+   "bytes": 535272,
+   "sha256": "2ff9264810974b109c55a8c40a26fbe1c1aabbf25fa7b966eab131cb92219fc8"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/evidence/three.json",
+   "bytes": 72924,
+   "sha256": "a57989ad2cd79457e187a8eb86f7c6a22033667ff81b3b8780cd9627d5c680da"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/figures.py",
+   "bytes": 7297,
+   "sha256": "a2f4e5d36156bec3d0d309fbe3ea425a87e561d23d4e4479fcb56cae3d52bacb"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/inputs.py",
+   "bytes": 9161,
+   "sha256": "b5c0d7638a2471757001a17ed7cd3e83d74504e003e971e3375d2174756ad7a3"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/links-01.log",
+   "bytes": 22,
+   "sha256": "f79040fd7d04e6e80a47f1e12f9850e32b81ab8831d8881271e2eea9441a05df"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/links-02.log",
+   "bytes": 22,
+   "sha256": "333f9122809a4d305cd49b3b4e66405c8ab553fe3c17aa43a396e368bafe5efd"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/links.csv",
+   "bytes": 1292,
+   "sha256": "1dee358915d7b3d2857a2f8dd8badb345f62512c8b53bfa3654eee512d7ddd4f"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/links.py",
+   "bytes": 1133,
+   "sha256": "1243d2a4530b2aca3bf3688a82bfe39a7928a74d1f8a9de0dbcd3d4b08ba3151"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/local.log",
+   "bytes": 1070,
+   "sha256": "46d3b673182df10e3fc6c465a130a5891312140d34ec9b80e951f04ef3b3eff5"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/manifest.py",
+   "bytes": 589,
+   "sha256": "7302e1dc7a50e80751e0e00396acc2d64c19a8e81bf490a91afd7af2bbfff458"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/pairs.log",
+   "bytes": 293,
+   "sha256": "ba9dc2c0df62dc897499e2505f8b818c2541f93ebd01744b6e8fda0a863c952c"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/pairs.py",
+   "bytes": 1612,
+   "sha256": "bfb5617597cb8ff3b6e22ce170e6fc42a0ed1204f34da0e7207dda5fc41cf9c3"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/pilot.log",
+   "bytes": 325,
+   "sha256": "0965c905bf0a19a134d2f5aaacced1f4d4170e84e23ac5cf5bfd44f91ac93630"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/public.log",
+   "bytes": 1080,
+   "sha256": "4aeb862fff2ff94348e30cf4b3808b005f31b7621eaffde4b3f3a874fbcc9ccf"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/scope.md",
+   "bytes": 1250,
+   "sha256": "4fc8da18da20345490d19e81328973ce840ad9d0527f64902c3dc71a4d832ae7"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/solve-01.log",
+   "bytes": 1097,
+   "sha256": "032a5880f21709efeb8a3d7b9a8b6729b215c322fdce2e3b61a13d2ae63db641"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/solve.py",
+   "bytes": 4782,
+   "sha256": "006bafe8b54bd52f864e75856bab2d8ed6b452fdd42dbf6b4b3db97f074ff273"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/source-blobs.csv",
+   "bytes": 22536,
+   "sha256": "3aabdac2712bab27082a0d5de448d15a11bb69236afbf6f20981ee95f0afc6f9"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/trace.py",
+   "bytes": 10536,
+   "sha256": "77c1a249bca8234c469b07e8580e1f4354ea23f8295daeedd20a167a684e5201"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/verify.py",
+   "bytes": 7682,
+   "sha256": "10214d1fd8bc0e35c19586029f76f0c26423d394accda5f32971bfa217257586"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/verify_package.py",
+   "bytes": 1192,
+   "sha256": "c64772549c27c00e8f055200463e7252c7cb2311578e3718d2507e0ae74b754f"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/word.log",
+   "bytes": 37,
+   "sha256": "9c170f263cf44aa8f2563a6bb23c526d445f2fc2a188203cc40e45c06c238c76"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/word.py",
+   "bytes": 3880,
+   "sha256": "c9bede8c208975ad8d0217c5a8a25441dd2a8dd79864578abba673e30c836037"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/修订对照.md",
+   "bytes": 2182,
+   "sha256": "24cd38414cf8add215a10ac85c2405742fa2cee286571298cdfd40540786b86d"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/内部模拟审稿.md",
+   "bytes": 2725,
+   "sha256": "bf1c0e738e4785798446036348b9ee0f1c3b0eae6f38d36bc5ed654b994e13c6"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/版面与文献核验.md",
+   "bytes": 2611,
+   "sha256": "edb4fc5ad6662b50262712643185d5097f6620100478fd7596cabda563690100"
+  },
+  {
+   "path": "runs/QARC-NEXT-018/简报.md",
+   "bytes": 1107,
+   "sha256": "75fd22dcd952850a35c3ee6359d01cd0ed3044fa41c18a3ad0b0a817e7a44366"
+  }
+ ]
+}
