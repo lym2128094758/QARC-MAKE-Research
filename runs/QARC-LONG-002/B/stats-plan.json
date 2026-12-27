@@ -1,0 +1,8 @@
+{
+  "reason": "Post hoc descriptive uncertainty requested by task. Aggregate five splits descriptively; paired inferential summaries condition on the first split alone. Results of all five were already known when this addendum was written.",
+  "seed": 831002,
+  "unit": "600 held-out images from seed 42, fitted training assignments held fixed, preserve zero-event images",
+  "comparisons": "trained minus fixed first and fixed last per graph; Holm over four; two-sided exact sign randomization by independent sign of each image-level loss difference, valid only under within-image exchangeability. No p-value comparing the held-out oracle.",
+  "bootstrap": 10000,
+  "statistic": "paired difference in lost original positive record rate, on resampled original positives; exclude empty denominators and count them; ordinary percentile interval conditional on training. No claim of confirmatory testing."
+}
