@@ -1,0 +1,21 @@
+{
+  "stage": "NEXT-053 pilot. Exploratory, no conditioning on event success, not confirmatory.",
+  "source": "https://zenodo.org/records/5645825",
+  "license": "Ooi et al. SINGA:PURA v1.0a. Author Readme.md says CC BY-SA 4.0. No media, filenames, locations or sensor identifiers redistributed. Release derived aggregates and anonymous scores with attribution under CC BY-SA 4.0.",
+  "prior": "SONYC/FSD previously inspected; metadata, taxonomy and archive inventory seen. Singapore waveforms and model outputs not seen. SONYC-compatible extension is not an independent ontology.",
+  "md5": {
+    "Readme.md": "f9296e5a796daaf5e9452fb9fd8ddae4",
+    "labelled_metadata_public.csv": "c5beb6374e55abfe7cd50f4f498c8376",
+    "labels_public.zip": "535242cf1094d95d086fc574874e9ddf",
+    "labelled.z01": "98477daca861c6950cc8b620cecc286d",
+    "labelled.z02": "873b26cfe25bb3084e39e5af0dfebcad",
+    "labelled.z03": "71322a5c3ba33badfdd8e25c9ebf559a",
+    "labelled.z04": "a6d087babea1f797af99b81cb7c7ea4a",
+    "labelled.zip": "bdd46cc5e9187e97c37989b3b73e786e"
+  },
+  "cohort": "All 6547 public strongly labelled candidates; require unique exact filename stem match to metadata, valid labels, waveforms, and at least 2 devices. Exclude all duplicated raw bytes, decoded PCM or mono 8k quantized matches within cohort or vs earlier released SONYC train/validate and FSD admitted; no official test decoding. Report dropped records and residual near-duplicate risk. No replacement. If incomplete download: report metadata only, no outcome-selected subset.",
+  "axis": "Use official numeric coarse-fine IDs except coarse 0 Others and fine 0 unknown. Coarse occurrence OR all children including unspecified; if unspecified under that coarse, unobserved fine labels in branch marked missing. Remaining fine outputs model event presence in published annotations, not proven absence. Train-only support per fold >=2 positive and >=2 negative observations per retained head, both endpoints required. Report fold axes. No label synthesis.",
+  "method": "All eligible clips once by leave-one-sensor-out. Mean channels, 8 kHz resample, reuse 037 20-band log statistics and train-only centered standardized multioutput ridge (lambda=1, unpenalized intercept), clip to [0,1], nearest even 2^-40 grid, own top 4 descending, ties lexical taxonomy code. Require ≥4 selected nodes with edges. No use of original SONYC weights. No hyperparameter changes.",
+  "primary": "tau=.20 epsilon=.10 delta=1, N D K and K/N, K/D, fixed original edges, sensor-level concentration, count raw eligible paths and exact independent raw-edge replay. Additional prespecified tau=.15,.30; no selection. Zero retained. No prevalence inference beyond collection.",
+  "stopping": "Use full archive if all parts accessible and storage permits, retry up to 3 per part with resume, >=8 GiB free space protection. No partial convenience cohort. Preserve metadata-only analysis if blocked."
+}
