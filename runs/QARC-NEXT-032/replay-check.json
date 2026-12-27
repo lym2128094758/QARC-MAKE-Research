@@ -1,0 +1,28 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "sha": "69c4302c5a6feed5779a1a93f2cd205c732e06e0b040e3441cf1e8c630072a38",
+  "upstream": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "crlf": 3105,
+  "F.log": [
+    0.304,
+    "b62bbcdaa74e97824581ab54794d513c855181c04d35e39724b501619aa345e5",
+    2
+  ],
+  "private/blind.csv": [
+    0.3415,
+    "b641d9f965c678039ad3ef5ca67410956d1ae2293449ed2de5cc3d8147d9925b",
+    39
+  ],
+  "replay.json": [
+    0.792,
+    "2c5d1b51fdcb38f346142c2779c9ce1811dca2901732d7482ab0feed98a2b8fe",
+    2408
+  ],
+  "fields": 1055,
+  "exact_fields": 1055,
+  "differences": {},
+  "byte_equal": true,
+  "normalized_equal": true,
+  "F": "PASS old images 3000 events 134 both contracts x all orderings 6432\nPASS coco images 3998 events 91 both contracts x all orderings 4368\n"
+}
