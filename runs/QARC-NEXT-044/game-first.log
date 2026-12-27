@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "game.py", line 68, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "game.py", line 45, in main
+    det,uni,v,w,du=solve(f,k)
+                   ^^^^^^^^^^
+  File "game.py", line 31, in solve
+    assert min(w+dual)>=0 and sum(w)==sum(dual)==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
