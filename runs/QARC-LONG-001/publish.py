@@ -99,7 +99,11 @@ def publish(label, local):
         check(p) if p!='README.md' else None
     if paths:
         git('add','--',*paths)
-        git('diff','--cached','--check')
+        try:
+            git('diff','--cached','--check')
+        except subprocess.CalledProcessError:
+            git('restore','--staged','--',*paths)
+            raise
         git('commit','-m',label)
     head=git('rev-parse','HEAD').decode().strip()
     receipt=dict(local_commit=head,sync='pending',retry='git push origin HEAD:refs/heads/main')

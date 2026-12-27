@@ -66,6 +66,12 @@ def jobs(smoke=False):
     return items
 
 
+def supplemental():
+    return [('audio-branches','extended.py',['branches'],'FSD',420),
+        *[(f'full-{ds}-{m}','extended.py',['visual','--dataset',ds,'--model',m],ds,2400)
+          for ds in ('OI','COCO') for m in MODELS[ds]]]
+
+
 def fingerprint(args,inventory,ref=None):
     local=inventory.get(args[3],{})
     if ref:
@@ -73,7 +79,8 @@ def fingerprint(args,inventory,ref=None):
         from publish import git
         def committed(path):
             return sha256(git('show',f'{ref}:{path.relative_to(REPO).as_posix()}')).hexdigest()
-        source={p.name:committed(p) for p in HERE.glob('*.py')}
+        entries=git('ls-tree','-z','--name-only',f'{ref}:{HERE.relative_to(REPO).as_posix()}').decode().split('\0')
+        source={name:committed(HERE/name) for name in entries if name.endswith('.py')}
         protocol=committed(HERE/'PLAN.json')
     else:
         source={p.name:digest(p) for p in HERE.glob('*.py')}
@@ -90,8 +97,8 @@ def accept_prior(queue,inventory,receipts,ref):
     from publish import git
     import ast
     from protocol import TARGET
-    if not ref.startswith('20f0695'):
-        raise ValueError('prior receipt migration is only registered for revision 2')
+    if not ref.startswith(('20f0695','7a4b49c')):
+        raise ValueError('prior receipt migration is only registered for revisions 2 and 3')
     old_plan=json.loads(git('show',f'{ref}:{TARGET}/PLAN.json'))
     new_plan=read(HERE/'PLAN.json')
     for obj in (old_plan,new_plan):
@@ -110,7 +117,7 @@ def accept_prior(queue,inventory,receipts,ref):
     for job in queue:
         key=job[0]
         prior=receipts.get(key)
-        if key!='audio' and pass_receipt(prior,fingerprint(job,inventory,ref)):
+        if (key!='audio' or ref.startswith('7a4b49c')) and pass_receipt(prior,fingerprint(job,inventory,ref)):
             prior['retained_worker_signature']=prior['signature']
             prior['signature']=fingerprint(job,inventory)
             print('Retained unchanged scientific worker receipt',key,flush=True)
@@ -136,6 +143,10 @@ def validate_worker(name,path):
         raise ValueError('audio acceptance dimensions')
     elif name=='m5' and not obj.get('groups'):
         raise ValueError('empty M5 groups')
+    elif name.startswith('full-') and (not obj.get('cells') or obj.get('verified',0)<=0):
+        raise ValueError('empty full visual verification')
+    elif name=='audio-branches' and len(obj.get('rows',[]))!=27:
+        raise ValueError('missing acoustic branches or budgets')
 
 
 def worker(job,assets,local,deadline,signature):
@@ -151,6 +162,8 @@ def worker(job,assets,local,deadline,signature):
         command=[sys.executable,'-E','-s','-B','-X','utf8',str(HERE/script),*args,'--out',str(path)]
         if ds:
             command+=['--assets',str(assets)]
+        if script=='extended.py':
+            command+=['--local',str(local)]
         if shutil.disk_usage(local).free<8*1024**3:
             return dict(status='BLOCKED',signature=signature,reason='可用磁盘低于8 GiB',path=str(path),seconds=0)
         remaining=deadline-time.time()
@@ -266,7 +279,7 @@ def export(local,receipts,final):
         dump(evidence/f'{name}.receipt.json',public)
     result=rebuild(local,receipts,HERE/'figures' if final else None)
     public={'elapsed_seconds':read(local/'STATUS.json')['elapsed_seconds'],
-            'phase':'final' if final else 'P0',
+                'phase':'final' if final else 'P0',
             'counts':dict(Counter(x['status'] for x in receipts.values())),
             'tasks':{k:{x:v for x,v in r.items() if x in ('status','seconds','attempt')} for k,r in receipts.items()}}
     dump(HERE/'STATUS.json',public)
@@ -321,12 +334,13 @@ def main():
             rebuild(local,receipts,local/'redraw')
             return
         if a.action=='verify':
-            subset=[j for j in queue if j[0]==a.task]
+            subset=[j for j in queue+supplemental() if j[0]==a.task]
             if len(subset)!=1:
                 raise ValueError('use a registered --task')
             freeze_check(a.freeze)
             isolated=local/'reverify'/str(time.time_ns())
             isolated.mkdir(parents=True)
+            dump(isolated/'receipts.json',receipts)
             stage(subset,assets,isolated,min(time.time()+subset[0][-1],started+TIME_LIMIT),inventory,{},started,True)
             return
         freeze_ok=False
@@ -341,13 +355,16 @@ def main():
             accept_prior(queue,inventory,receipts,a.reuse_freeze)
         main_stage=[j for j in queue if j[0] in ('archive','audio') or j[0].endswith('-primary')]
         next_stage=[j for j in queue if j not in main_stage]
-        for subset,final in ((main_stage,False),(next_stage,True)):
+        for i,subset in enumerate((main_stage,next_stage,supplemental())):
+            final=i==2
             if not freeze_ok:
                 for j in subset:
                     if j[3]:
                         receipts[j[0]]=dict(status='BLOCKED',reason='待远端冻结配置回读')
                 subset=[j for j in subset if not j[3]]
             stage(subset,assets,local,deadline,inventory,receipts,started,False)
+            if i==1:
+                continue
             try:
                 export(local,receipts,final)
             except Exception as err:

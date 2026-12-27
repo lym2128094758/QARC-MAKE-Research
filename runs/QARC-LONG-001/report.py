@@ -168,25 +168,48 @@ def rebuild(work,receipts, figures_root=None):
         p=Path(receipts['m5']['path'])
         m5=read(p/'statistics.json')
         count=Counter()
+        known=Counter()
+        coverage=Counter()
+        historical=read(HERE.parent/'QARC-NEXT-011/evidence/tables-rebuilt.json')['M5']
         for r in rows(p/'samples.jsonl.gz'):
             if r['mask']!='random_repeats':
-                count[r['dataset'],r['model'],r['delta'],r['mask']]+=sum(x[1] for x in r['cells'])
+                idx=r['dataset'],r['model'],r['delta'],r['mask']
+                count[idx]+=sum(x[1] for x in r['cells'])
+                observed=sum(x[1] and x[2] in (0,1) for x in r['cells'])
+                known[idx]+=observed
+                coverage[idx]+=observed>0
         for r in m5['groups']:
-            if any(v['cells']!=count[r['dataset'],r['model'],r['delta'],m] for m,v in r['masks'].items()):
-                raise ValueError('M5 potential-mask totals do not replay')
+            group=r['dataset'],r['model'],r['delta']
+            for name,v in r['masks'].items():
+                idx=(*group,name)
+                if v['cells']!=count[idx] or known[idx]!=sum(x['known_positive']+x['known_negative'] for x in v['classes']):
+                    raise ValueError('M5 potential/known-mask totals do not replay')
+                v.update(known_cells=known[idx],known_bundle_coverage=coverage[idx]/r['images'])
+            r['deterministic_common_F1_NEXT011']={h['method']:h['deterministic_common_f1'] for h in historical
+                if (h['dataset'],h['model'],h['delta'])==group and h['method']!='random'}
+            r['full_strategy_common_F1']=None if known[(*group,'full')]==0 else 'see per-case audit'
     result=dict(cells=master,unique_bundles=merged_unique,paired=paired,reasons=paths,
                 audio=audio,m5=m5,independent_checks=checks,
                 methods='Exploratory; D=0 rates null; draw columns share pseudonymous unit order across budgets. Wilson within cells. Paired bootstrap is unadjusted.')
-    dump(evidence/'results.json',result)
     write_csv(evidence/'calibration.csv',master)
     write_csv(evidence/'bundle-counts.csv',merged_unique)
     write_csv(evidence/'siglip-paths.csv',paths)
     if audio:
         write_csv(evidence/'audio-conditions.csv',audio['variants'])
+    if receipts.get('audio-branches',{}).get('status')=='PASS':
+        supplement=read(Path(receipts['audio-branches']['path'])/'statistics.json')
+        write_csv(evidence/'audio-branches.csv',supplement['rows'])
+        if audio:
+            audio['branch_opportunities']=supplement
     if m5:
         write_csv(evidence/'m5-masks.csv',[dict(dataset=r['dataset'],model=r['model'],delta=r['delta'],mask=m,
-               cells=x['cells'],actual_AP_classes=x['actual_AP_classes'],attainable_AP_classes=x['attainable_AP_classes'])
+               cells=x['cells'],known_cells=x['known_cells'],known_bundle_coverage=x['known_bundle_coverage'],
+               actual_AP_classes=x['actual_AP_classes'],attainable_AP_classes=x['attainable_AP_classes'])
                for r in m5['groups'] for m,x in r['masks'].items()])
+    reviewed=[read(Path(row['path'])/'statistics.json') for name,row in receipts.items()
+              if row['status']=='PASS' and name.startswith('full-')]
+    result['full_visual_verification']=reviewed
+    dump(evidence/'results.json',result)
     if figures_root:
         from plot_long import render,checks as visual_checks
         render(result,figures_root)

@@ -34,7 +34,7 @@ def plan():
             source,domain,method=RECIPES[recipe]
             grid.append(dict(dataset=ds,model=model,recipe=recipe,track=track,tau=tau,source=source,
                  domain=domain,method=method,reason=why,allocated={'OI':3000,'COCO':3998,'FSD':219}[ds]))
-    return dict(mode='exploratory-after-observation',runner_revision=3,epsilon=.10,delta_L0=1,primary_tau=.20,
+    return dict(mode='exploratory-after-observation',runner_revision=4,epsilon=.10,delta_L0=1,primary_tau=.20,
          primary_query='fixed ViT cosine top-4 on each visual graph; locked AST top-4 on FSD',
          tie='descending score then original MID',unique='unit plus sorted query; budgets not independent',
          bootstrap=dict(seed=SEED,repeats=2000,unit='image or admitted recording group, shared draw across budgets'),

@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-from io_long import digest,read
+from io_long import atomic,digest,read
 
 NAMES=('calibration','siglip-transitions','audio-edges','m5-estimability')
 COLORS={'vit':'#166c72','siglip':'#ba5a24','oidv2':'#284e8c'}
@@ -82,7 +82,9 @@ def render(r,path):
 
 
 def save(fig,path,name):
-    fig.savefig(path/f'{name}.svg',metadata={'Date':None})
+    vector=path/f'{name}.svg'
+    fig.savefig(vector,metadata={'Date':None})
+    atomic(vector,b'\n'.join(line.rstrip() for line in vector.read_bytes().splitlines())+b'\n')
     fig.savefig(path/f'{name}.png',dpi=160,metadata={'Software':'QARC LONG-001'})
     plt.close(fig)
 

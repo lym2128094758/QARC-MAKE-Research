@@ -42,16 +42,20 @@ def reports(result,receipts,status,final):
         empty=sum(x['masks']['full']['cells']==0 for x in groups)
         attainable=sum(x['masks']['full']['attainable_AP_classes'] for x in groups)
         observed=sum(x['masks']['full']['actual_AP_classes'] for x in groups)
+        possible=sum(x['masks']['full']['cells'] for x in groups)
+        known=sum(x['masks']['full']['known_cells'] for x in groups)
         m=(f"审查 {len(groups)} 组合同，四策略交集完全为空 {empty} 组。"
+           f"四策略共同掩码共有 {possible} 个潜在单元，其中明确标注 {known} 个。"
            f"在其余交集内，当前可估同类正负支持累计 {observed} 个类×合同，理想补标上界为 {attainable}。"
            "成本下界为每类缺失的符号数；标注结果可能提高成本。空交集单靠补标无法解决。"
            "50 次随机与确定性比较先按束求均值再按样本计算区间。")
     put('M5可估性.md',f"# M5 可估性\n\n{m}\n\n[共同掩码与支持上界](evidence/m5-masks.csv) · [逐类最小补标候选](evidence/results.json)")
     checks=sum(x['independent_checks'] for x in result['independent_checks'])
+    complete=sum(x['verified'] for x in result['full_visual_verification'])
     failures=[f"- {k} · {v['status']}" for k,v in sorted(receipts.items()) if v['status']!='PASS']
     put('审计与剩余.md',f"""# 独立验证与剩余工作
 
-- 新格原始边独立核验 {checks} 个视觉或校准束条件。统计从脱敏逐样本重建，涉及独立计算 K、D、N、Wilson 区间、联合最优状态、去重查询束和配对。
+- 新格按阳性及固定抽样用原始边核验 {checks} 个束条件。补充全量独立原始边核验 {complete} 个视觉束条件，覆盖 16 个释放子集、最优值和并列集合。统计从脱敏逐样本重建，涉及独立计算 K、D、N、Wilson 区间、联合最优状态、去重查询束和配对。
 - 区间以图像或录音组为单位。相同队列同预算行保持相同配对单位。任务完成后使用程序检查图形缺图、尺寸和裁切，未以外部人工审核代签。
 - COCO 与 FSD 未具备明确负标注，监督校准结论仍需有独立来源的真负标签。AST 无原生余弦。上游 v1 原始逐样本包未在批准资产中。
 - M5 性能若面临空掩码，需先定义有合法共同保留的评估队列。出现潜在正负单元的合同再依证据进行盲标注。

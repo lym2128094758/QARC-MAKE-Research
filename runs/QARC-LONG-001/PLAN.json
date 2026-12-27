@@ -1,6 +1,6 @@
 {
   "mode": "exploratory-after-observation",
-  "runner_revision": 3,
+  "runner_revision": 4,
   "epsilon": 0.1,
   "delta_L0": 1,
   "primary_tau": 0.2,
