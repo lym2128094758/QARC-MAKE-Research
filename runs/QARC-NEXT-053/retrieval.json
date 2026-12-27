@@ -1,0 +1,1266 @@
+{
+ "attempts": [
+  {
+   "key": "496a720d063276af74cb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "248720c5a4364ecc6e1e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "73091b3eea0eeb0cb17e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "51f9f09cfaf7f20c908a",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "c3e0a57682898d89a0e3",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "0f0277012df731bef8af",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "e4e318b7756d161800e7",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "866dec8288754f17252a",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c7538be3323731150f50",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "6395c7b2da2fe4e468af",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c0b0bd14ea8364e16140",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "eddbb7d3f699e8e8a3c8",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "2f6405cecdd5cca65021",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "6f3494d21a8235ec1ac0",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "8d7c00944f7cd40218bf",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "b5f804042eb4947cee13",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "b4bb11596b9dbdde207d",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "54166878136a307f3b64",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "d43f5e0a169271d06863",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "f247225af4b6416cdfb2",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "1aa5c68c831d7c36a832",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "8ccae6afbbf242d97939",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "91e4275a5eb85009527a",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "d8905ddbf38c175018af",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "6826e149e68d8696cc5b",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "78449c61a1a647955077",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "0be735ce9e1b7390c67e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "5413c881c0488a76d438",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a37ef37a4dc897175981",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "575d573e3c397c3a4a26",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "0d29d3d6834ca0244fb1",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "188ec3c2fe0772a43f01",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "66b9d66980499c4b0983",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "fbf387fa696968eb44a0",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "c9fd5869775da53d80cc",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "f555ecb98d5aad9c7bdb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "155831a91fa838c78b4f",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a8b6a212277cf78e2ee0",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "827fb2d8a6cd018dda1d",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "846d115e5620dd6f952b",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "2b4311e6af5c697ee8b1",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c9ff18456cbc44e15a05",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "7042c01a0e3e9646d726",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "b3799841de8667463d78",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "f07e51fc1f49ad74ebc7",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "5b118d099cf8f6bb64cb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "57d80989deaa332e4359",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "8655ac4cb2ff6f155a44",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "03240e0662b252ab8316",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "d1c56bf18744820a4517",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "f9323b9aa0d5aebe527e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "4d62c71011d4c100312f",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "6f1320a08043fd473963",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "07d578272cccb70ea6a6",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "35c18acad9f95ea33cfb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "7b4265c29d8b1d7ad916",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "ea69816888d228b01a61",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "4d6441df23fa3cc96eec",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "c54e366d02c32646d54a",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "2b3bf76f6851db314575",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c8966c1860a927abda29",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "e69896f36c9a98012c23",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "4884a5c353f78512d14c",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "276ec990b8f9addb4f95",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "5b40a0ead8943c154197",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "85ab3bb271f2f8eaeb7c",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "d63d45774f4f1e335a4f",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "ba5e262de26a97095239",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "2b881a49cac0e50d0ca6",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "6aae2604560368110e2e",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "40233ba0ee38ef1ad108",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "13ea6e4b3ff88ad634ac",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "512035981cf8487284aa",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "606c18806d5bae8c73e8",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "fbc373c5a90073420b06",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c4367154e3b9b6f9a43d",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "efcae97f3dc8d79813ab",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "90d164daf04dae96433f",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "7105adc979fb769310b1",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "b057e006db6d38e15bb2",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "fcea81b7feebf70648f5",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a670a6cbc8857c1b54fd",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "94f518fe50bdc50a97f3",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "101321d86c17b2ecfbbc",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "31b537b501af52580724",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "1ec8fd022dfcdc8d1fba",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "0b7a05af969eab5ed7fe",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "fdb0d5b54a5c2bc71b4e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "fa297647d3342335f5ce",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "cdcc536dd354d76bdfcc",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "6219eab648138efaa872",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "5d1f33572a768fbfb68f",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "bcbee3f36a7c3cf6b938",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "af9dee235b9f2c3f01e9",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "3e2ec37455ede292ce26",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a839157632b6aced4381",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "2ec74536460453404f23",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "586335a8fb43ac48cb01",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a52f0f8e575e53d8ce34",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "a277318a27a47b00c281",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "91c3160cba8c5dcf4164",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "f10b2931936fc876a650",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "293cd9335d6e808fd3d6",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "e8795ef158730c7e7870",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "17e43a7f6fe83a023a49",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "9dcbe45d2abc47fa9fdf",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "1bb0961ff398a9bfc1b6",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "b5c90b7187adb99b53cd",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "381685bf3e6b4dc4e7a0",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "d7d9ea2bc632a3d7b7e8",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "68b4ab8e076d8a869d40",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "f4ff422ed30bb82f6f56",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "0bbaec65c98145dbaae5",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "2a128a91f8d622863759",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "4ced073776d6b6c06676",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "8f51f91eebfcf1dd3fb2",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "56397dcd028ba16ec5f3",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "136ab550bd24cf5f79ef",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "071739b9d23e4084d4f7",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "0c86d33ce4141517912e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "20d9a084e4758d2b6a82",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "bd93985a7ae7410cecbb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "e950e413e1880781e59f",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "156ea9687e319a4b20f3",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "51be78698e6f5bdedf1c",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "bd2256143b6cf415f242",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "e4749ef4969e92208ba2",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "d6727a1af6209f79ad12",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "f4edcb4639c2a1ba8363",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a2db729e7ae7480684fe",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "42ff1993e266a815e442",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "56b8d9c85712e117bef2",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "676b0fc392fd13c05a0d",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "b4239eeab55c5e4818aa",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "821e4a99602edfc345a7",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "428f2604889d43813379",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a9252fa093e4de3190cc",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "d44dd407fa1907c95802",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "8c180464ef69cf2ba2e9",
+   "same_size": false,
+   "prior": "cvdf",
+   "exact": false,
+   "result": "no metadata thumbnail"
+  },
+  {
+   "key": "ee195ee697bad0e87dcd",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "8737ccb3e43b73f6c878",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "094d49e69a13a757b709",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "25f324cb159fcfdfb16b",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "23e22bd498cfaa0d803c",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "24aedd2b1644b941b03e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "60a67a80edc679f7d5c7",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a8f0d5d079933a6a84b2",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "2af6415044b75356d6f6",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "ea7beebf2defe75a5cd5",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "21b2e77b56bd240a7075",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "639d59b2600cf3b8ea1b",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "a8a073e0f4958b71fbeb",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "a1e5ea93194149b8798e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "89015c7d3258e851c7e3",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "81323a5145c17cd67af3",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "aae8b3bca11b6ef76683",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "97058405c3d0a3c1e313",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "d0b2dc4805f246374cfa",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "177bfe11d7e9fe3f8046",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "5f8460048f42341fb1ec",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "4af74809e6c964eb7d9c",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "408264916d8930ca3b17",
+   "same_size": true,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "00d9d4c7e7b1337eea9e",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "4814b79c38399674a04f",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "517c276b56c4c16f7426",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "35a142d7ade052122b92",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "c144ec35563ebb7f4ba1",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "prior_bytes"
+  },
+  {
+   "key": "2de92303d036d085e9ae",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "cc4077c16204188696c5",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "2fa78b395b07a05ba94a",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "f11a08a1b11cc1fe05f4",
+   "same_size": false,
+   "prior": "local",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "229c9dfd42752fe39c85",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "f471258bb1e9c692a7fb",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "da77e0e692aac35891c0",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  },
+  {
+   "key": "7ea7f2f8d0a399bdf729",
+   "same_size": false,
+   "prior": "thumb",
+   "exact": false,
+   "result": "new_bytes"
+  }
+ ],
+ "exact": 0,
+ "scans": [
+  {
+   "rev": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+   "examined": 26920,
+   "matches": []
+  },
+  {
+   "rev": "cc1088da2d56e5521a8d6bfce3fcb795cfb865e5",
+   "examined": 27006,
+   "matches": []
+  },
+  {
+   "rev": "7481ca8ae1d7c83771994ef5d2a788eedff77649",
+   "examined": 1854,
+   "matches": []
+  }
+ ],
+ "missing": [
+  "calibration_metadata.json",
+  "download_manifest.csv",
+  "l0_hidden_split.json",
+  "m4_l1_certificates.json",
+  "m4_m5_l0_results.json",
+  "m5_eval_results.json",
+  "m6_extended_results.json",
+  "m6_jpeg_crossfit.npz",
+  "m6_noise_blur_crossfit.npz",
+  "rn50_eval_results.json",
+  "scores601_crossfit_1000.npz",
+  "scores601_crossfit_1000.npz.calibration.json",
+  "scores601_rn50_crossfit_1020.npz",
+  "scores601_rn50_crossfit_1020.npz.calibration.json",
+  "selected_3000.csv",
+  "step0_confirm_results.json",
+  "validation-images-with-rotation.csv"
+ ]
+}

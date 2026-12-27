@@ -1,0 +1,298 @@
+{
+ "raw_violations": 51,
+ "raw_clips": 28,
+ "clip_violations": 11,
+ "clip_clips": 9,
+ "after_clip_max_gap": 0.13589667927838808,
+ "after_clip_second_max": 0.04333311245760876,
+ "classes": [
+  {
+   "parent": "1",
+   "child": "1-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    10
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    3
+   ],
+   "clip_corr": 0.20610444966743952,
+   "raw_gap": 4,
+   "clip_gap": 1,
+   "touched": 2
+  },
+  {
+   "parent": "1",
+   "child": "1-2",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    49
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    19
+   ],
+   "clip_corr": 0.8178801714868216,
+   "raw_gap": 0,
+   "clip_gap": 0,
+   "touched": 75
+  },
+  {
+   "parent": "1",
+   "child": "1-3",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    63
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    30
+   ],
+   "clip_corr": 0.8808751244597092,
+   "raw_gap": 4,
+   "clip_gap": 1,
+   "touched": 74
+  },
+  {
+   "parent": "2",
+   "child": "2-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    2
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    0
+   ],
+   "clip_corr": 0.6860636246330921,
+   "raw_gap": 4,
+   "clip_gap": 0,
+   "touched": 0
+  },
+  {
+   "parent": "2",
+   "child": "2-2",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    15
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    6
+   ],
+   "clip_corr": 0.8606304694949364,
+   "raw_gap": 3,
+   "clip_gap": 0,
+   "touched": 7
+  },
+  {
+   "parent": "2",
+   "child": "2-3",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    2
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    0
+   ],
+   "clip_corr": 0.712861448051789,
+   "raw_gap": 3,
+   "clip_gap": 0,
+   "touched": 0
+  },
+  {
+   "parent": "4",
+   "child": "4-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    5
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    2
+   ],
+   "clip_corr": 0.7948780263733557,
+   "raw_gap": 2,
+   "clip_gap": 0,
+   "touched": 3
+  },
+  {
+   "parent": "4",
+   "child": "4-2",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    3
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    1
+   ],
+   "clip_corr": 0.6869353621158756,
+   "raw_gap": 1,
+   "clip_gap": 0,
+   "touched": 2
+  },
+  {
+   "parent": "5",
+   "child": "5-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    56
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    18
+   ],
+   "clip_corr": 0.37502195766311874,
+   "raw_gap": 9,
+   "clip_gap": 3,
+   "touched": 21
+  },
+  {
+   "parent": "5",
+   "child": "5-3",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    27
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    13
+   ],
+   "clip_corr": 0.7557665627799245,
+   "raw_gap": 4,
+   "clip_gap": 2,
+   "touched": 10
+  },
+  {
+   "parent": "5",
+   "child": "5-4",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    23
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    7
+   ],
+   "clip_corr": 0.5276334248854202,
+   "raw_gap": 5,
+   "clip_gap": 3,
+   "touched": 10
+  },
+  {
+   "parent": "6",
+   "child": "6-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    7
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    2
+   ],
+   "clip_corr": 0.6963744058839533,
+   "raw_gap": 2,
+   "clip_gap": 1,
+   "touched": 0
+  },
+  {
+   "parent": "7",
+   "child": "7-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    139
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    73
+   ],
+   "clip_corr": 0.9836258405688164,
+   "raw_gap": 2,
+   "clip_gap": 0,
+   "touched": 176
+  },
+  {
+   "parent": "7",
+   "child": "7-2",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    10
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    7
+   ],
+   "clip_corr": 0.6672553998647441,
+   "raw_gap": 8,
+   "clip_gap": 0,
+   "touched": 1
+  },
+  {
+   "parent": "8",
+   "child": "8-1",
+   "fit_known_reverse_positive": [
+    704,
+    0,
+    38
+   ],
+   "val_known_reverse_positive": [
+    259,
+    0,
+    0
+   ],
+   "clip_corr": 1.0,
+   "raw_gap": 0,
+   "clip_gap": 0,
+   "touched": 10
+  }
+ ],
+ "counts": {
+  "train": {
+   "median_positive": 2.0,
+   "mean_positive": 1.5014204545454546,
+   "mean_observed": 22.0,
+   "empty": 205
+  },
+  "validation": {
+   "median_positive": 2.0,
+   "mean_positive": 1.640926640926641,
+   "mean_observed": 22.0,
+   "empty": 52
+  }
+ },
+ "source": "SONYC, 037 split",
+ "shared_train_validation_sensors": 0,
+ "two_violation_sensors": 2,
+ "verified_two_violation": 1
+}

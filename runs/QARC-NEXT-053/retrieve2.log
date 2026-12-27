@@ -1,0 +1,8 @@
+25 Counter({'prior_bytes': 13, 'new_bytes': 12})
+50 Counter({'new_bytes': 28, 'prior_bytes': 20, 'no metadata thumbnail': 2})
+75 Counter({'new_bytes': 41, 'prior_bytes': 30, 'no metadata thumbnail': 4})
+100 Counter({'new_bytes': 54, 'prior_bytes': 42, 'no metadata thumbnail': 4})
+125 Counter({'new_bytes': 68, 'prior_bytes': 53, 'no metadata thumbnail': 4})
+150 Counter({'new_bytes': 82, 'prior_bytes': 62, 'no metadata thumbnail': 6})
+175 Counter({'new_bytes': 101, 'prior_bytes': 68, 'no metadata thumbnail': 6})
+0 [{'rev': 'dfa52ae267cc1b1599f05e4836398f72c62e552c', 'examined': 26920, 'matches': []}, {'rev': 'cc1088da2d56e5521a8d6bfce3fcb795cfb865e5', 'examined': 27006, 'matches': []}, {'rev': '7481ca8ae1d7c83771994ef5d2a788eedff77649', 'examined': 1854, 'matches': []}]
