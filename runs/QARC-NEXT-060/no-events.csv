@@ -1,0 +1,11 @@
+cell,eligible,alerts,mask
+51/A/coco/siglip/native/own/1,973,0,NO_EVENT
+51/A/coco/siglip/native/fixed/1,973,0,NO_EVENT
+audio/SONYC/0.15,259,0,NO_EVENT
+audio/SONYC/0.2,259,0,NO_EVENT
+audio/SONYC/0.3,259,0,NO_EVENT
+audio/AST_fit/0.15,209,0,NO_EVENT
+audio/PANNs_fit/0.2,217,0,NO_EVENT
+audio/PANNs_native/0.2,213,0,NO_EVENT
+audio/PANNs_fit/0.3,219,0,NO_EVENT
+audio/PANNs_native/0.3,214,0,NO_EVENT

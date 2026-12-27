@@ -1,0 +1,104 @@
+[
+ {
+  "tau": 0.15,
+  "N": 6544,
+  "D": 6487,
+  "K": 4,
+  "rate": 0.000616617851086789,
+  "devices_with_event": 3,
+  "device_CP": [
+   0.05038107349115152,
+   0.538131539234041
+  ],
+  "macro_device": 0.003151755931383948,
+  "device_bootstrap": [
+   0.0,
+   0.0017482804206508534
+  ],
+  "zero_resamples": 630,
+  "sensor_days": 154,
+  "positive_sensor_days": 4,
+  "max_events_in_sensor_day": 1,
+  "exclusion_range": [
+   0.00031118717908822156,
+   0.0007375991148810622
+  ],
+  "chain_counts_seconds": {
+   "10": 4,
+   "60": 4,
+   "300": 4,
+   "1800": 4,
+   "3600": 4,
+   "21600": 4,
+   "86400": 4
+  }
+ },
+ {
+  "tau": 0.2,
+  "N": 6544,
+  "D": 6524,
+  "K": 8,
+  "rate": 0.001226241569589209,
+  "devices_with_event": 3,
+  "device_CP": [
+   0.05038107349115152,
+   0.538131539234041
+  ],
+  "macro_device": 0.005432186105856661,
+  "device_bootstrap": [
+   0.0,
+   0.003278269812752455
+  ],
+  "zero_resamples": 630,
+  "sensor_days": 154,
+  "positive_sensor_days": 5,
+  "max_events_in_sensor_day": 2,
+  "exclusion_range": [
+   0.0006192909119058678,
+   0.0014652014652014652
+  ],
+  "chain_counts_seconds": {
+   "10": 7,
+   "60": 7,
+   "300": 7,
+   "1800": 5,
+   "3600": 5,
+   "21600": 5,
+   "86400": 5
+  }
+ },
+ {
+  "tau": 0.3,
+  "N": 6544,
+  "D": 6542,
+  "K": 8,
+  "rate": 0.0012228676245796392,
+  "devices_with_event": 2,
+  "device_CP": [
+   0.019206671982528473,
+   0.45447105567655766
+  ],
+  "macro_device": 0.0009176078885293293,
+  "device_bootstrap": [
+   0.0,
+   0.0029150476558265593
+  ],
+  "zero_resamples": 2175,
+  "sensor_days": 154,
+  "positive_sensor_days": 4,
+  "max_events_in_sensor_day": 4,
+  "exclusion_range": [
+   0.00019413706076490002,
+   0.0014603870025556773
+  ],
+  "chain_counts_seconds": {
+   "10": 6,
+   "60": 5,
+   "300": 5,
+   "1800": 5,
+   "3600": 5,
+   "21600": 5,
+   "86400": 4
+  }
+ }
+]

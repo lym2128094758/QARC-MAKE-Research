@@ -1,0 +1,30 @@
+{
+ "record": "10895837",
+ "source": "https://zenodo.org/records/10895837",
+ "version": "1_5",
+ "md5": {
+  "acoustic_files.tsv": "md5:a86ade9b105d897b3389fa7ae1df23d3",
+  "acoustic_annotations.tsv": "md5:ce2ec49cedf38c8cec63f613f28ff948",
+  "annotation_metadata.tsv": "md5:a476060d06c3682c6d7fa68696f7245f",
+  "annotated_recordings.zip": "md5:e74ff21f756f0f5deca64133fcc0e021"
+ },
+ "sameMedia": true,
+ "files": [
+  141,
+  141,
+  141
+ ],
+ "old_dictionary_only": 0,
+ "new_dictionary_only": 0,
+ "num_windows": [
+  21150,
+  21150,
+  21150
+ ],
+ "different_annotation_sets": 0,
+ "active_child_set_diff": 0,
+ "active_parent_set_diff": 0,
+ "missing_active_edges": [],
+ "active_edges": 90,
+ "dictionary_differences": []
+}

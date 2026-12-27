@@ -1,0 +1,9 @@
+selected 53 141
+prior done 16.92
+1000 31.67
+2000 42.03
+3000 52.17
+4000 61.61
+5000 79.91
+6000 121.25
+PASS {'source_counts': {'F': 319, 'N': 973, 'S': 6544}, 'two_second_digests': 39551, 'multiple_record_digests': {'F': 1, 'N': 25}, 'total_unique_file': 7831, 'total_unique_pcm': 7831, 'total_unique_mono': 7831, 'prior_hash': '82819ec56cbd88d56ffb66f637cc6a3c02cf2bab98a350faa2600b8789f69346', 'pairs': 141, 'origins': 15, 'waveforms': 53, 'max_corr': 0.2408309, 'above_095': 0} 143.95

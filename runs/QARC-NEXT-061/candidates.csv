@@ -1,0 +1,12 @@
+来源,实际筛选依据,是否进入新增打分,理由,来源网址
+Weldy美西黎明声景,公开字典同时提供物种ID与物种专属声型ID且每2秒窗可多标签,是,独立生态采集且可依发布者关系生成层级和按站划分,https://zenodo.org/records/8047850
+同一声景的新版,媒体摘要一致且相同窗集合公开,否,仅交叉核查不得作为新数据集,https://zenodo.org/records/10895837
+MAVD-traffic,作者提供车辆类型和部件分类及动作,否,有价值备选但须把层级包含与车辆组件及动作属性分开核对。未启动第二批选优,https://urban-noise-monitoring.pages.fing.edu.uy/mosmo/resources/
+UrbanSound8K,城市声音十类片段来自更大本体,否,目前未确认完整并发声音标签和与Freesound去重,https://urbansounddataset.weebly.com/urbansound8k.html
+ESC-50,五个大类与50个子类的单目标片段,否,旧037发现与已用FSD原录音共享6个ID且不适合直接估并发标注,https://github.com/karolpiczak/ESC-50
+DCASE 2024工业异常,目标为单台机器正常或异常,否,不能将机器属性和异常标签当作真实多标签上下位类,https://dcase.community/challenge2024/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring
+NIPS4Bplus,带时间标注的野外多物种声源,否,需要额外核准声型到物种的版本和采集分组。本轮只运行具备公开双列及站点约束的候选,https://pmc.ncbi.nlm.nih.gov/articles/PMC7924541/
+XCDC,多物种重叠且按至少十物种筛选,否,物种富集并非整段逐窗手工标注。不得合并估计发生率,https://zenodo.org/records/15420487
+FSD50K,原本体来自AudioSet,旧证据,不能作另一套独立于AudioSet的音频本体,https://zenodo.org/records/4060432
+SONYC-UST,纽约城市噪声直接父子类,旧证据,只使用已准入首分片,https://zenodo.org/records/3966543
+SINGA-PURA,发布者声明改编自纽约体系,仅复查,独立采集已验证而本体不独立,https://zenodo.org/records/5645825

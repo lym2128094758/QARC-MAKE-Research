@@ -1,0 +1,30 @@
+{
+ "md5": "md5:e74ff21f756f0f5deca64133fcc0e021",
+ "archive_wavs": 141,
+ "sites": 141,
+ "windows": 21150,
+ "within_site_repeated_windows": 0,
+ "silent_windows": 0,
+ "unique_digest_counts": {
+  "raw": 141,
+  "pcm": 141,
+  "mono": 141,
+  "windows": 21150
+ },
+ "prior_digest_counts": {
+  "raw": 7831,
+  "pcm": 7831,
+  "mono": 7831,
+  "windows": 39551
+ },
+ "prior_matches": 0,
+ "between_site_matches": 0,
+ "sample_rates": {
+  "32000:trailing8k=0": 141
+ },
+ "features_sha": "3986f41cc6c7d1ecb145074f67ff3163c8376320c2346cca241abd9d691345b5",
+ "soundfile": "0.13.1",
+ "numpy": "2.5.5",
+ "code": "650702465ffad4bafff2b60d30c6ea415cd7e1aca7fa32c59ae7827f19e1090f",
+ "lock": "bfcb71b7692966d6d573f124509219e749fa257fd038c114393e462bc973ecbf"
+}

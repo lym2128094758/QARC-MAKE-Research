@@ -1,0 +1,3 @@
+A_complete 580 strata with F1 19 mAP 7
+all_four_known 66 strata with F1 11 mAP 4
+Counter({('empty', 'none'): 1071, ('all_unknown', 'none'): 949, ('complete', 'positive_only'): 496, ('partial', 'positive_only'): 466, ('complete', 'negative_only'): 55, ('partial', 'negative_only'): 46, ('complete', 'both'): 29, ('partial', 'both'): 15})

@@ -1,0 +1,8 @@
+{
+  "base": "381c800d5007c5180ad9a91659ca18d4fcda0e78",
+  "status": "Retrospective legacy audit. No new dataset, tuning, or confirmation. Prior results known.",
+  "scope": "034 and 043 original archived masks joined to 045 by exact query and score or token. All 050 and 051 stored top-four alerts. 053 original top-four audio alerts only as auxiliary mechanics; no audio semantics inferred. No pooled occurrence rate.",
+  "rule": "Original requires exact, lowest, violation and ALL 50 draws. Existing 50 preserved. Where unavailable, 50 uniform order draws using NumPy PCG64 with first 8 bytes SHA256(060:20261226:<dataset>:<anonymous key>), same rank permutations shared across budgets. Permute lexical concepts. Check all 24 orders separately. No replacement of original 50 by 24.",
+  "metrics": "A deterministic intersection, B pairs, C full action universe, D one uniform order vs each deterministic, E all orders, F/G matched equal display count/removed budget, H sharp unknown bounds, I defer vs keep (false keep and true drop cost one), J final score >=0.5. F1 direct known micro; require observed both signs for reported comparisons, AP tie-grouped macro over concepts with both signs. No imputation. Report strict complete variants separately. Same observation can recur across strata. Bootstrap by contract within each unique-key cell, 2000 draws, seed 60001.",
+  "selection": "Within recorded model, axis, family, scale, split, budget only. Every available event in fixed tables. No selecting methods by quality. Include structural zeros by separate cohort table. No new paper."
+}

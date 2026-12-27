@@ -1,0 +1,23 @@
+pair,code,A,B,literal_equal
+NY-SG,1,engine,Engine,1
+NY-SG,1-1,small-sounding-engine,Small engine,0
+NY-SG,1-2,medium-sounding-engine,Medium engine,0
+NY-SG,1-3,large-sounding-engine,Large engine,0
+NY-SG,2,machinery-impact,Machinery impact,1
+NY-SG,2-1,rock-drill,Rock drill,1
+NY-SG,2-2,jackhammer,Jackhammer,1
+NY-SG,2-3,hoe-ram,Hoe ram,1
+NY-SG,4,powered-saw,Powered saw,1
+NY-SG,4-1,chainsaw,Chainsaw,1
+NY-SG,4-2,small-medium-rotating-saw,Small/medium rotating saw,1
+NY-SG,5,alert-signal,Alert signal,1
+NY-SG,5-1,car-horn,Car horn,1
+NY-SG,5-3,siren,Siren,1
+NY-SG,5-4,reverse-beeper,Reverse beeper,1
+NY-SG,6,music,Music,1
+NY-SG,6-1,stationary-music,Stationary music,1
+NY-SG,7,human-voice,Human voice,1
+NY-SG,7-1,person-or-small-group-talking,Talking,0
+NY-SG,7-2,person-or-small-group-shouting,Shouting,0
+NY-SG,8,dog,Human movement,0
+NY-SG,8-1,dog-barking-whining,Footsteps,0

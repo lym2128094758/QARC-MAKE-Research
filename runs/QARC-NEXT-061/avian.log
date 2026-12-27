@@ -1,0 +1,16 @@
+verified media and prior fingerprints
+wav members 141 eligible 141
+0 2.98
+20 9.7
+40 15.89
+60 22.02
+80 28.12
+100 34.62
+120 40.34
+140 45.5
+0 {'fold': 0, 'svd_error': 1.249306214035073e-12, 'clipped': 199892, 'total': 600300, 'mean_squared_error': 0.01424134365259506, 'constant_mse': 0.014277337174666636, 'train_sites': 112, 'evaluation_sites': 29} 45.66
+1 {'fold': 1, 'svd_error': 4.1011638529653283e-13, 'clipped': 152066, 'total': 541800, 'mean_squared_error': 0.012691130924998935, 'constant_mse': 0.013308382517055411, 'train_sites': 113, 'evaluation_sites': 28} 45.78
+2 {'fold': 2, 'svd_error': 3.164135620181696e-13, 'clipped': 196947, 'total': 579600, 'mean_squared_error': 0.009317550976056584, 'constant_mse': 0.00969966758693158, 'train_sites': 113, 'evaluation_sites': 28} 45.94
+3 {'fold': 3, 'svd_error': 1.9262369477246466e-13, 'clipped': 190010, 'total': 583800, 'mean_squared_error': 0.012615907261151086, 'constant_mse': 0.012569397298021421, 'train_sites': 113, 'evaluation_sites': 28} 46.08
+4 {'fold': 4, 'svd_error': 2.795541576006144e-13, 'clipped': 163916, 'total': 546000, 'mean_squared_error': 0.015856201531267048, 'constant_mse': 0.016916361904035174, 'train_sites': 113, 'evaluation_sites': 28} 46.2
+PASS score 46.92

@@ -1,0 +1,76 @@
+{
+ "summary": {
+  "N": 21150,
+  "D": 21150,
+  "K": 0,
+  "need": 11,
+  "positive_edge": 436,
+  "multi_conflicts": 132,
+  "some_query_pair": 11
+ },
+ "positive_sites": 0,
+ "site_Wilson": [
+  0.0,
+  0.026521818075925633
+ ],
+ "by_fold": [
+  {
+   "fold": 0,
+   "sites": 29,
+   "N": 4350,
+   "D": 4350,
+   "K": 0,
+   "need": 3,
+   "positive_edge": 189,
+   "multi_conflicts": 110,
+   "some_query_pair": 3
+  },
+  {
+   "fold": 1,
+   "sites": 28,
+   "N": 4200,
+   "D": 4200,
+   "K": 0,
+   "need": 0,
+   "positive_edge": 71,
+   "multi_conflicts": 0,
+   "some_query_pair": 0
+  },
+  {
+   "fold": 2,
+   "sites": 28,
+   "N": 4200,
+   "D": 4200,
+   "K": 0,
+   "need": 0,
+   "positive_edge": 29,
+   "multi_conflicts": 17,
+   "some_query_pair": 0
+  },
+  {
+   "fold": 3,
+   "sites": 28,
+   "N": 4200,
+   "D": 4200,
+   "K": 0,
+   "need": 1,
+   "positive_edge": 40,
+   "multi_conflicts": 5,
+   "some_query_pair": 1
+  },
+  {
+   "fold": 4,
+   "sites": 28,
+   "N": 4200,
+   "D": 4200,
+   "K": 0,
+   "need": 7,
+   "positive_edge": 107,
+   "multi_conflicts": 0,
+   "some_query_pair": 7
+  }
+ ],
+ "cases": [],
+ "input_sha": "d73a7c036b6581b51537f1cb75fe19374b9af6515fd96dc3cce7e5f83ada71c0",
+ "lock": "bfcb71b7692966d6d573f124509219e749fa257fd038c114393e462bc973ecbf"
+}

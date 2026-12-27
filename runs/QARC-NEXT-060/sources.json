@@ -1,0 +1,12 @@
+{
+ "QARC-NEXT-034/positions.jsonl.gz": "0ada5a1ae2abaef968d6448d0df09c5e185e1657c40a70b63e00340d7897098e",
+ "QARC-NEXT-043/positions.jsonl.gz": "1155b0132f4ce7441917f89c6710c6228ce4fa8a27aa6bb459c4a6d11e9f3a9e",
+ "QARC-NEXT-045/graphs.json": "816ee8060fc7afa456ddeac0a8b05ef16d5c2399362195b2b743d3d51bcd5aa7",
+ "QARC-NEXT-045/decisions.gz": "50101feb7c75c7fbf333d8f666fb388fba5ff3c8e1eaa653a163076e96b32807",
+ "QARC-NEXT-050/decisions.gz": "65e5d4d0618c9631a4ca6627b3c3357351f9b1ab3008f1b0e3a604221000fb5e",
+ "QARC-NEXT-050/graphs.json": "816ee8060fc7afa456ddeac0a8b05ef16d5c2399362195b2b743d3d51bcd5aa7",
+ "QARC-NEXT-051/rn-events.gz": "7812725c2481eea5e08677c77b4488fe573232c609ad37b1576fbeaa588a478e",
+ "QARC-NEXT-051/siglip-events.gz": "9db4faba5296796b72938d1384e9ad71d1780e6e9a8a7b91f82d74cb10f22d8c",
+ "QARC-NEXT-051/oidv2-events.gz": "29a1852dbeb21c197cb6a83f36dd4c77e67797065e3edb424c959ccc869f3e36",
+ "QARC-NEXT-060/plan.json": "4505b16a41d76a19c99b40dab7f87d331f09c456b92e568fceae88c12dbf9fd3"
+}

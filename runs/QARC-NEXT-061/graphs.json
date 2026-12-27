@@ -1,0 +1,41 @@
+{
+ "graphs": {
+  "FSD": {
+   "n": 36,
+   "edges": 27,
+   "roots": 9,
+   "multiple": 0,
+   "DAG": true
+  },
+  "NY": {
+   "n": 22,
+   "edges": 15,
+   "roots": 7,
+   "multiple": 0,
+   "DAG": true
+  },
+  "SG": {
+   "n": 48,
+   "edges": 35,
+   "roots": 13,
+   "multiple": 0,
+   "DAG": true
+  },
+  "WA": {
+   "n": 144,
+   "edges": 90,
+   "roots": 54,
+   "multiple": 0,
+   "DAG": true
+  }
+ },
+ "NY_prior_record_years": {
+  "2017": 500,
+  "2019": 63,
+  "2018": 372,
+  "2016": 38
+ },
+ "NY_prior_sensor_count": 44,
+ "sg_ny_literal_device_token_intersection": 0,
+ "NY_train_val_sensor_intersection": 0
+}

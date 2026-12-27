@@ -1,0 +1,39 @@
+check actions
+visual rows 3127 cells 46 Counter({'060_generated': 2209, 'archived': 918})
+verified 315fa2e232df8046f0e92043e3f97062cc08b2e5b5b127a41f2bacc354020b6a 1.2947771549224854
+check metrics
+original historic [756, 0, 0, 0, 0, 0]
+original transfer043 [162, 0, 0, 0, 0, 0]
+original 50/ [966, 0, 0, 0, 0, 0]
+original 51/ [1243, 0, 0, 0, 0, 0]
+A historic [756, 734, 273, 21, 440, 243]
+A transfer043 [162, 166, 50, 6, 110, 44]
+A 50/ [966, 1034, 342, 51, 641, 322]
+A 51/ [1243, 1584, 585, 74, 925, 498]
+E_all24 historic [756, 0, 0, 0, 0, 0]
+E_all24 transfer043 [162, 0, 0, 0, 0, 0]
+E_all24 50/ [966, 0, 0, 0, 0, 0]
+E_all24 51/ [1243, 0, 0, 0, 0, 0]
+rows 230 cells 46 quality 1472 seconds 4.563524961471558
+check conditional
+A_complete 580 strata with F1 19 mAP 7
+all_four_known 66 strata with F1 11 mAP 4
+Counter({('empty', 'none'): 1071, ('all_unknown', 'none'): 949, ('complete', 'positive_only'): 496, ('partial', 'positive_only'): 466, ('complete', 'negative_only'): 55, ('partial', 'negative_only'): 46, ('complete', 'both'): 29, ('partial', 'both'): 15})
+check draw
+PASS 184 conditional expectation checks, 184 enumeration subchecks, 9200 empirical pairs
+check survival
+1 1402.0833333333333 2034.5833333333333 0.75
+2 954.2430555555555 1238.8125 0.75
+5 300.1234366962448 329.6847069508745 0.75
+10 43.89308382247909 44.737276436830385 0.75
+20 1.1110831591129584 1.11189496337674 0.75
+50 9.320850145568761e-05 9.320850221152744e-05 0.75
+check audio
+FSD 16 12 0 16
+SINGA 20 15 0 39
+check consistency
+PASS 010,034,043,051 and zero cells 24 10
+check verify
+PASS 3127 visual contracts 2056 positive deterministic support rows 230 action cells 184 paired bounds 100 nonempty A/B macro AP comparisons
+PASS 36 supplementary audio conditions. Seconds 0.8875110149383545
+PASS 3.12.14 AMD64

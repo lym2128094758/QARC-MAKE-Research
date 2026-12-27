@@ -1,0 +1,7 @@
+source1,source2,shared_raw_tokens,shared_normalized_names,shared_normalized_names_list,same_raw_edge_tokens,same_normalized_edges,both_token_and_name_nodes,both_token_and_name_edges
+FSD,NY,0,2,dog|engine,0,0,0,0
+FSD,SG,0,4,engine|rain|train|water,0,0,0,0
+FSD,WA,0,0,,0,0,0,0
+NY,SG,22,15,alertsignal|carhorn|chainsaw|engine|hoeram|humanvoice|jackhammer|machineryimpact|music|poweredsaw|reversebeeper|rockdrill|siren|smallmediumrotatingsaw|stationarymusic,15,9,15,9
+NY,WA,0,0,,0,0,0,0
+SG,WA,0,0,,0,0,0,0

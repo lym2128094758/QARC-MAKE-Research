@@ -1,0 +1,4 @@
+acoustic_files.tsv 148328 site	replicate	recording_date	annotated	file	zip_file
+annotation_metadata.tsv 30355 label	eBird_2021	sound	common_name	scientific_name	taxonomic_authority	description	n_files	n_annotations
+acoustic_annotations.tsv 2380053 file	start	end	eBird_2021	label
+{'record': '10895837', 'source': 'https://zenodo.org/records/10895837', 'version': '1_5', 'sameMedia': True, 'files': [141, 141, 141], 'old_dictionary_only': 0, 'new_dictionary_only': 0, 'num_windows': [21150, 21150, 21150], 'different_annotation_sets': 0, 'active_child_set_diff': 0, 'active_parent_set_diff': 0, 'missing_active_edges': [], 'active_edges': 90}

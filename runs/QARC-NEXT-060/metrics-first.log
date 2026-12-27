@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-060\metrics.py", line 143, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-060\metrics.py", line 131, in main
+    for z in compare(g,by,ys):compare_rows.append(dict(**intro,**z))
+                                                  ^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'n'

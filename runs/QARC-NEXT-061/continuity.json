@@ -1,0 +1,57 @@
+{
+ "metadata_minus_filename_sgt_seconds": {
+  "0": 6544
+ },
+ "aggregates": [
+  {
+   "tau": 0.15,
+   "overlapping_start_intervals": 0,
+   "adjacent_pairs": 271,
+   "with_boundary_match": 120,
+   "some_alarm_and_match": 0,
+   "both_alarms_and_match": 0
+  },
+  {
+   "tau": 0.2,
+   "overlapping_start_intervals": 0,
+   "adjacent_pairs": 271,
+   "with_boundary_match": 120,
+   "some_alarm_and_match": 1,
+   "both_alarms_and_match": 1
+  },
+  {
+   "tau": 0.3,
+   "overlapping_start_intervals": 0,
+   "adjacent_pairs": 271,
+   "with_boundary_match": 120,
+   "some_alarm_and_match": 1,
+   "both_alarms_and_match": 1
+  }
+ ],
+ "contiguous_positive_pairs": [
+  {
+   "tau": 0.2,
+   "fold": 8,
+   "left": 1265,
+   "right": 863,
+   "shared_nonunknown_end_start": "1-2",
+   "shared_nonunknown_count": 1
+  },
+  {
+   "tau": 0.3,
+   "fold": 8,
+   "left": 1265,
+   "right": 863,
+   "shared_nonunknown_end_start": "1-2",
+   "shared_nonunknown_count": 1
+  },
+  {
+   "tau": 0.3,
+   "fold": 8,
+   "left": 167,
+   "right": 500,
+   "shared_nonunknown_end_start": "",
+   "shared_nonunknown_count": 0
+  }
+ ]
+}
