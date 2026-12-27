@@ -1,0 +1,5 @@
+sealed proof 1e350f81b08322d9d8934695e2a6036cc6c2256c python 3.12.14 numpy 2.5.5 scipy 1.18.1
+identity, ordered queries and length agree 10421 triple keys 17 distinct triple images 15
+child 121 records 15 785 parents [103, 134] [284]
+child 121 records 284 809 parents [103, 134] [284]
+lower bound contributions Counter({2: 31, 3: 2})

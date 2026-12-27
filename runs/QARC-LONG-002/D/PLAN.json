@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    42,
+    123,
+    3407,
+    2024,
+    2025,
+    2026,
+    2027,
+    7777,
+    8888,
+    9999
+  ],
+  "cohort": "COCO official validation 3998, no refit. RGB noise sigma 8, per key PCG64 via SHA256 first 8 bytes big endian pixel|seed|id",
+  "method": "frozen ViT fp32, 8 per batch, independent fixed and reselected top4",
+  "eps": 0.1,
+  "tau": 0.2,
+  "primary": "exploratory paired K difference in joint D vs clean per image, no selection. No significance claim from seeds.",
+  "failure": "isolate seed and retain log. cache only under local assets",
+  "limit": "1 GPU process, 2 decode threads, 6h"
+}
