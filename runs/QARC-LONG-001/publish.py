@@ -91,9 +91,8 @@ def publish(label, local):
     if any(git('status','--porcelain','--',p).strip() for p in FROZEN):
         raise ValueError('protected worktree path changed')
     manifest()
-    changes=[*git('diff','--name-only').decode().splitlines(),
-             *git('ls-files','--others','--exclude-standard').decode().splitlines()]
-    paths=sorted(set(changes))
+    changes=git('diff','--name-only','-z')+git('ls-files','--others','--exclude-standard','-z')
+    paths=sorted(set(changes.decode('utf8').rstrip('\0').split('\0'))) if changes else []
     for p in paths:
         if not (p== 'README.md' or p.startswith(TARGET+'/')):
             raise ValueError(f'unrelated worktree change: {p}')

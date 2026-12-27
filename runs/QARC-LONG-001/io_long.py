@@ -9,7 +9,7 @@ import sys
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
 sys.path.insert(0,str(REPO/'runs/QARC-NEXT-011'))
-from io11 import digest, e, interval, read, rows, table, csv_out, git, bound
+from io11 import EPS, SCALE, digest, e, interval, read, rows, table, csv_out, git, bound
 
 
 def serial(obj):

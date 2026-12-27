@@ -159,7 +159,7 @@ def snapshot(local,receipts,pending,active,started):
     counts=Counter(x['status'] for x in receipts.values())
     obj=dict(first_started_utc=datetime.fromtimestamp(started,timezone.utc).isoformat(),pid=os.getpid(),
         heartbeat_utc=datetime.now(timezone.utc).isoformat(),elapsed_seconds=round(time.time()-started,1),
-        counts=dict(counts),pending=list(pending),active=list(active),log=str(local/'queue.log'),receipts=receipts)
+        counts=dict(counts),pending=list(pending),active=list(active),log=os.environ.get('QARC_LONG_LOG',str(local/'queue.log')),receipts=receipts)
     dump(local/'STATUS.json',obj)
     return obj
 

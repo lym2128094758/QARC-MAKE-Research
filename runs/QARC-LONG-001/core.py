@@ -2,7 +2,7 @@
 from itertools import combinations
 import numpy as np
 
-from io11 import SCALE, EPS
+from io_long import SCALE, EPS
 
 
 RELEASE=np.array(sorted(range(16),key=lambda b:(b.bit_count(),b)))
