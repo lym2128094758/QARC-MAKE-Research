@@ -4,7 +4,7 @@
 
 ## 当前任务入口
 
-当前入口为 [NEXT-010 真实数据扩量与第二领域决策](tasks/QARC-NEXT-010.md)，承接 [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md)。已完成 113/113 个候选视觉格，以及 FSD50K 100 组独立拟合、219 组正式机制评测。NEXT-007 继续冻结，论文合稿暂停。
+当前入口为 [NEXT-011 独立复现与发布前审计](tasks/QARC-NEXT-011.md)。上一轮 [NEXT-010 真实数据扩量与第二领域决策](tasks/QARC-NEXT-010.md)，承接 [NEXT-009 主线差距与大实验任务](tasks/QARC-NEXT-009.md)。已完成 113/113 个候选视觉格，以及 FSD50K 100 组独立拟合、219 组正式机制评测。NEXT-007 继续冻结，论文合稿暂停。
 
 - [QARC-NEXT-010 执行报告](runs/QARC-NEXT-010/README.md) · [交付校验](runs/QARC-NEXT-010/evidence/delivery.json) · [复现](runs/QARC-NEXT-010/RUN.md)
 
