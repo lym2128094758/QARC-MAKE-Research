@@ -19,7 +19,7 @@ README.md,82,D_r=1\quad\Longleftrightarrow\quad M\le2\tau\ \text{且}\ I_Q\le\ta
 README.md,85,**证明。** 先固定一次单查，再固定一个端点对。单查节点在端点外时，两端均有半径 $\tau$。单查节点落在端点上时，一端半径为 $r$，另一端为 $\tau$。对全部单查和全部端点对取交，
 README.md,95,## 4　从单次编辑到共享森林
 README.md,97,### 4.1　固定分数与最少编辑
-README.md,99,**命题 1（固定展示边界）。** 记 $\kappa_Q$ 为两端都在 $Q$ 内的最大冲突正部。若 $\kappa_Q>0$，则 $a_Q=+\infty$。若 $\kappa_Q=0$ 
+README.md,99,**命题 1（固定展示边界）。** 记 $\kappa_Q$ 为两端都在 $Q$ 内的最大冲突正部。若 $\kappa_Q>0$，则 $a_Q=+\infty$。若 $\kappa_Q=0$
 README.md,101,**证明。** 把式（3）的端点分成双展示、单展示和双后台三类。第一类需要两展示读数相容。第二类的正缺口由唯一后台端承担，第三类由两个后台端均分。每个单展示缺口在单查该点时出现，双后台缺口在每
 README.md,103,**命题 2（释放集判据）。** 先把展示点全固定，令其半径 $w_i=0$，后台半径 $w_i=\tau$。对每条从 $u$ 到 $v$ 的路径 $p$，若
 README.md,106,"C_v-C_u>\sum_{e\in p}\varepsilon_e+w_u+w_v, \tag{5}"

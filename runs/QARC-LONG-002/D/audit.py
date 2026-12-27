@@ -21,7 +21,7 @@ for name in sorted(R.glob('QARC-*')):
                 seeds.append([path,i+1,line.strip()[:180]])
 for name in ['README.md','appendix.md']:
     for i,line in enumerate((R.parent/'paper/internal-v1'/name).read_text('utf8').splitlines()):
-        if re.search(r'^(?:#|\*\*(?:命题|引理|定理|证明|固定|允许))|\\tag\{',line):math.append([name,i+1,line[:96]])
+        if re.search(r'^(?:#|\*\*(?:命题|引理|定理|证明|固定|允许))|\\tag\{',line):math.append([name,i+1,line[:96].rstrip()])
 write('stages.csv',['stage','files','bytes','tree','last_commit'],stages)
 write('randomness.csv',['source','line','context_not_proof_of_execution'],seeds)
 write('math-index.csv',['v1','line','location'],math)
