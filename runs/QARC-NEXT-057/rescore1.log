@@ -1,0 +1,126 @@
+matched IDs 3000 bytes 2825 torch 2.9.1+cu128 0.24.1+cu128 13.0.0 2.32.0 2.5.5 NVIDIA GeForce RTX 4070 Laptop GPU
+qarc_paths 12d4ac91bd8e1e03dc51cb5d3db1e6d866e646a582f0d66cabef39576d9982a8
+score_vit 38cb71c1441869639780459e4dcd49d6bb1c0903de1ba74ddd88aad3105a351f
+score_rn50 ed03e45fe4a2250955760f8c6b1223a7c5189ae311ef490edae1a459936d692e
+score_m6_jpeg 634f9a137a8a828e8ceee851b83259f1928c7f258b280b0fa4f3fb86c796712c
+score_m6_noise_blur 28a197567f917543f30ef2c5c38c1d672b510627d16e3d47710838dc0b385b14
+ViT-B-32.pt 40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af
+RN50.pt afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762
+start score_vit Mon Dec 28 03:01:44 2026
+classes 601 images 3000
+saved (3000, 601) cos mean/std 0.1846 0.0274 scores mean/std 0.499 0.205
+completed score_vit 7efc5326a6f6d0c39945eb043b4c5751ec706f3f5c84a8ad3d7676a4e7fc9f41 22.66
+start score_rn50 Mon Dec 28 03:02:07 2026
+done 32
+done 64
+done 96
+done 128
+done 160
+done 192
+done 224
+done 256
+done 288
+done 320
+done 352
+done 384
+done 416
+done 448
+done 480
+done 512
+done 544
+done 576
+done 608
+done 640
+done 672
+done 704
+done 736
+done 768
+done 800
+done 832
+done 864
+done 896
+done 928
+done 960
+done 992
+done 1024
+done 1056
+done 1088
+done 1120
+done 1152
+done 1184
+done 1216
+done 1248
+done 1280
+done 1312
+done 1344
+done 1376
+done 1408
+done 1440
+done 1472
+done 1504
+done 1536
+done 1568
+done 1600
+done 1632
+done 1664
+done 1696
+done 1728
+done 1760
+done 1792
+done 1824
+done 1856
+done 1888
+done 1920
+done 1952
+done 1984
+done 2016
+done 2048
+done 2080
+done 2112
+done 2144
+done 2176
+done 2208
+done 2240
+done 2272
+done 2304
+done 2336
+done 2368
+done 2400
+done 2432
+done 2464
+done 2496
+done 2528
+done 2560
+done 2592
+done 2624
+done 2656
+done 2688
+done 2720
+done 2752
+done 2784
+done 2816
+done 2848
+done 2880
+done 2912
+done 2944
+done 2976
+done 3000
+saved (3000, 601) cos mean/std 0.1339 0.0279
+completed score_rn50 7746ace533d864fae444ffc5979262acf439c1443a84b64ec0187cb93fa27ace 22.28
+start score_m6_jpeg Mon Dec 28 03:02:29 2026
+done qf 90
+done qf 70
+done qf 50
+done qf 30
+done qf 15
+saved (5, 3000, 601)
+completed score_m6_jpeg 9c50eb0170dd8098beed66e3c33bbde9bf5726f120458928495850d39a61cfe7 106.43
+start score_m6_noise_blur Mon Dec 28 03:04:15 2026
+done noise0.05
+done noise0.10
+done noise0.15
+done blur0.5
+done blur1.0
+done blur2.0
+saved (6, 3000, 601)
+completed score_m6_noise_blur bee7d51d54ba92307ae4453cbaaa8af22b0e73538cdc4a212a4fb065bb53c3aa 274.31

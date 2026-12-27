@@ -1,0 +1,28 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting numpy==2.3.5 (from -r runs/QARC-NEXT-062/requirements.txt (line 1))
+  Downloading numpy-2.3.5-cp314-cp314-win_amd64.whl (12.9 MB)
+     ---------------------------------------- 12.9/12.9 MB 12.3 MB/s  0:00:01
+Collecting scipy==1.16.3 (from -r runs/QARC-NEXT-062/requirements.txt (line 2))
+  Downloading scipy-1.16.3-cp314-cp314-win_amd64.whl (39.4 MB)
+     ---------------------------------------- 39.4/39.4 MB 12.4 MB/s  0:00:03
+Collecting networkx==3.5 (from -r runs/QARC-NEXT-062/requirements.txt (line 3))
+  Downloading networkx-3.5-py3-none-any.whl (2.0 MB)
+     ---------------------------------------- 2.0/2.0 MB 14.7 MB/s  0:00:00
+Installing collected packages: numpy, networkx, scipy
+
+Successfully installed networkx-3.5 numpy-2.3.5 scipy-1.16.3
+Traceback (most recent call last):
+  File "E:\QARC-Research-Assets\QARC-056-065\clean\f0a7a2e0-5f91-494a-8b84-ebcfc0acb3e9\runs\QARC-NEXT-062\replay.py", line 65, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "E:\QARC-Research-Assets\QARC-056-065\clean\f0a7a2e0-5f91-494a-8b84-ebcfc0acb3e9\runs\QARC-NEXT-062\replay.py", line 32, in main
+    assert sys.version_info[:2]==(3,12)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+replay failed, inspect receipts
+At E:\QARC-Research-Assets\QARC-056-065\clean\f0a7a2e0-5f91-494a-8b84-ebcfc0acb3e9\run.ps1:28 char:20
++  if($LASTEXITCODE){throw 'replay failed, inspect receipts'}
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (replay failed, inspect receipts:String) [], RuntimeException
+    + FullyQualifiedErrorId : replay failed, inspect receipts
+ 

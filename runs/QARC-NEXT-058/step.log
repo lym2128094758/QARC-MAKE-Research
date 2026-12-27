@@ -1,0 +1,34 @@
+elapsed 321.1 images 3000
+top4 0.15 n 3000 denH 0.454 Hcond 0.009 A 0.01 struct 108 struct|fin 0.061 HE15 38 / 1776 HE3 1 / 1776
+top4 0.2 n 3000 denH 0.757 Hcond 0.009 A 0.01 struct 123 struct|fin 0.044 HE15 33 / 2724 HE3 9 / 2770
+top4 0.3 n 3000 denH 0.926 Hcond 0.009 A 0.01 struct 65 struct|fin 0.022 HE15 16 / 2977 HE3 2 / 2997
+top4 0.5 n 3000 denH 0.997 Hcond 0.01 A 0.01 struct 29 struct|fin 0.01 HE15 1 / 3000 HE3 0 / 3000
+anti4 0.15 n 3000 denH 0.554 Hcond 0.0 A 0.0 struct 1 struct|fin 0.001 HE15 0 / 1776 HE3 0 / 1776
+anti4 0.2 n 3000 denH 0.887 Hcond 0.0 A 0.0 struct 2 struct|fin 0.001 HE15 1 / 2764 HE3 0 / 2770
+anti4 0.3 n 3000 denH 0.993 Hcond 0.0 A 0.0 struct 0 struct|fin 0.0 HE15 0 / 2994 HE3 0 / 2997
+anti4 0.5 n 3000 denH 1.0 Hcond 0.0 A 0.0 struct 0 struct|fin 0.0 HE15 0 / 3000 HE3 0 / 3000
+anti_shared 0.15 n 3000 denH 0.547 Hcond 0.0 A 0.0 struct 7 struct|fin 0.004 HE15 1 / 1776 HE3 0 / 1776
+anti_shared 0.2 n 3000 denH 0.879 Hcond 0.0 A 0.0 struct 5 struct|fin 0.002 HE15 2 / 2764 HE3 0 / 2770
+anti_shared 0.3 n 3000 denH 0.988 Hcond 0.0 A 0.0 struct 2 struct|fin 0.001 HE15 0 / 2997 HE3 0 / 2997
+anti_shared 0.5 n 3000 denH 1.0 Hcond 0.0 A 0.0 struct 0 struct|fin 0.0 HE15 0 / 3000 HE3 0 / 3000
+L0 0.15 96 / 1776 rate 0.054 CI (0.04446717665388937, 0.06556598584776246)
+  topo anti_shared struct 47 / 687
+  topo anti_noshared struct 23 / 355
+  topo comp_shared struct 27 / 1040
+  topo comp_noshared struct 11 / 918
+L0 0.2 102 / 2770 rate 0.037 CI (0.03042672668744282, 0.04450242571981793)
+  topo anti_shared struct 38 / 687
+  topo anti_noshared struct 28 / 355
+  topo comp_shared struct 37 / 1040
+  topo comp_noshared struct 20 / 918
+L0 0.3 40 / 2997 rate 0.013 CI (0.009816831013952964, 0.01812253106367219)
+  topo anti_shared struct 21 / 687
+  topo anti_noshared struct 4 / 355
+  topo comp_shared struct 19 / 1040
+  topo comp_noshared struct 21 / 918
+L0 0.5 0 / 3000 rate 0.0 CI (1.0842021724855044e-19, 0.0012788956648046956)
+  topo anti_shared struct 0 / 687
+  topo anti_noshared struct 0 / 355
+  topo comp_shared struct 13 / 1040
+  topo comp_noshared struct 16 / 918
+EQ {'tested': 10543, 'max_s': np.float64(5.551115123125783e-17), 'mis_s': 0, 'max_b': np.float64(5.551115123125783e-17), 'mis_b': 0, 'tp': 3, 'fp': 0, 'fn': 0, 'tn': 10540}

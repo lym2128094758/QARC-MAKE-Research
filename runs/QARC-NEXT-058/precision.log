@@ -1,0 +1,4 @@
+anti4 10543 3 0
+m4 238 changes 1 [(2713, 0.15, [433, 354, 44, 432], [9], [1, 8])]
+legacy recompute, exact gap, residual, input drift, over threshold 0 2.7755575615628914e-16 2.7755575615628914e-17 1.4305114737211966e-07 [(1466, 0.15), (1812, 0.15), (2671, 0.15)]
+l1 87 highs-ipm lower 0.15159042477607726 maxerr 0 gap 2.7755575615628914e-16 primal residual 2.7755575615628914e-17 seconds 4.209

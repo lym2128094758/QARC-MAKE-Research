@@ -1,0 +1,2 @@
+EXACT_BYTES 8172130 840dbb86041e8a52d655147632c5743e70aba39d6f418c7ca62b8d3d2cd3d624 final newline False final fields 3
+175 Counter({'different': 73, 'HTTPError429': 55, 'exact': 47}) 47

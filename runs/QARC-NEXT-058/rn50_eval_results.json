@@ -1,0 +1,29 @@
+{
+  "0.15": {
+    "den": 2126,
+    "hid": 100,
+    "anti_shared": 49,
+    "anti_noshared": 21,
+    "comp_shared": 23,
+    "comp_noshared": 7,
+    "rate": 0.047036688617121354
+  },
+  "0.2": {
+    "den": 2841,
+    "hid": 119,
+    "anti_shared": 74,
+    "anti_noshared": 18,
+    "comp_shared": 24,
+    "comp_noshared": 3,
+    "rate": 0.04188665962689194
+  },
+  "0.3": {
+    "den": 3000,
+    "hid": 38,
+    "anti_shared": 20,
+    "anti_noshared": 7,
+    "comp_shared": 9,
+    "comp_noshared": 2,
+    "rate": 0.012666666666666666
+  }
+}

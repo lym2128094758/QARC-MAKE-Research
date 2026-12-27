@@ -1,0 +1,341 @@
+{
+  "0.15": {
+    "n_events": 96,
+    "withdrawal_mean": {
+      "our": 1.25,
+      "low": 1.9479166666666667,
+      "rand": 1.838125
+    },
+    "remaining_label_precision": {
+      "our": {
+        "tp": 37,
+        "fp": 9,
+        "precision": 0.8043478260869565,
+        "ci": [
+          0.668284622588308,
+          0.893495095558782
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.375,
+        "n_bundles": 96
+      },
+      "low": {
+        "tp": 32,
+        "fp": 7,
+        "precision": 0.8205128205128205,
+        "ci": [
+          0.6733164837555724,
+          0.9102284818853
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.3333333333333333,
+        "n_bundles": 96
+      },
+      "rand": {
+        "tp": 1236,
+        "fp": 290,
+        "precision": 0.8099606815203145,
+        "ci": [
+          0.7137573964497042,
+          0.9029850746268657
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.2633333333333333,
+        "n_bundles": 4800
+      }
+    },
+    "remaining_label_precision_common": {
+      "our": {
+        "tp": 37,
+        "fp": 9,
+        "precision": 0.8043478260869565,
+        "ci": [
+          0.668284622588308,
+          0.893495095558782
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.9,
+        "n_bundles": 40
+      },
+      "low": {
+        "tp": 32,
+        "fp": 7,
+        "precision": 0.8205128205128205,
+        "ci": [
+          0.6733164837555724,
+          0.9102284818853
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.8,
+        "n_bundles": 40
+      },
+      "rand": {
+        "tp": 1236,
+        "fp": 290,
+        "precision": 0.8099606815203145,
+        "ci": [
+          0.714765100671141,
+          0.9026490066225166
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.632,
+        "n_bundles": 2000
+      }
+    },
+    "f1": {
+      "no_withdrawal": 0.5263794145583284,
+      "our": 0.5258792015899075,
+      "low": 0.5253328722116549,
+      "rand": 0.5244584298365106
+    },
+    "map": {
+      "no_withdrawal": 0.8451006891804423,
+      "our": 0.846625890008438,
+      "low": 0.8466194901426065,
+      "rand": 0.846081866746306
+    },
+    "micro_counts": {
+      "no_withdrawal": [
+        3048,
+        373,
+        5112
+      ],
+      "our": [
+        3043,
+        370,
+        5117
+      ],
+      "low": [
+        3038,
+        368,
+        5122
+      ]
+    }
+  },
+  "0.2": {
+    "n_events": 102,
+    "withdrawal_mean": {
+      "our": 1.1568627450980393,
+      "low": 1.9215686274509804,
+      "rand": 1.77
+    },
+    "remaining_label_precision": {
+      "our": {
+        "tp": 63,
+        "fp": 8,
+        "precision": 0.8873239436619719,
+        "ci": [
+          0.7930974330875985,
+          0.941787978234447
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.5098039215686274,
+        "n_bundles": 102
+      },
+      "low": {
+        "tp": 52,
+        "fp": 5,
+        "precision": 0.9122807017543859,
+        "ci": [
+          0.8105488754539574,
+          0.9619488892333616
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.4117647058823529,
+        "n_bundles": 102
+      },
+      "rand": {
+        "tp": 2032,
+        "fp": 298,
+        "precision": 0.8721030042918455,
+        "ci": [
+          0.7975434138077085,
+          0.9406332453825857
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.36196078431372547,
+        "n_bundles": 5100
+      }
+    },
+    "remaining_label_precision_common": {
+      "our": {
+        "tp": 63,
+        "fp": 8,
+        "precision": 0.8873239436619719,
+        "ci": [
+          0.7930974330875985,
+          0.941787978234447
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.9629629629629629,
+        "n_bundles": 54
+      },
+      "low": {
+        "tp": 52,
+        "fp": 5,
+        "precision": 0.9122807017543859,
+        "ci": [
+          0.8105488754539574,
+          0.9619488892333616
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.7777777777777778,
+        "n_bundles": 54
+      },
+      "rand": {
+        "tp": 2032,
+        "fp": 298,
+        "precision": 0.8721030042918455,
+        "ci": [
+          0.7992091388400703,
+          0.9442653155228006
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.6837037037037037,
+        "n_bundles": 2700
+      }
+    },
+    "f1": {
+      "no_withdrawal": 0.5263794145583284,
+      "our": 0.5256609642301712,
+      "low": 0.52439446366782,
+      "rand": 0.5228993010875965
+    },
+    "map": {
+      "no_withdrawal": 0.8451006891804423,
+      "our": 0.8439401214298048,
+      "low": 0.8439405166103157,
+      "rand": 0.843785852932347
+    },
+    "micro_counts": {
+      "no_withdrawal": [
+        3048,
+        373,
+        5112
+      ],
+      "our": [
+        3042,
+        372,
+        5118
+      ],
+      "low": [
+        3031,
+        369,
+        5129
+      ]
+    }
+  },
+  "0.3": {
+    "n_events": 40,
+    "withdrawal_mean": {
+      "our": 1.175,
+      "low": 1.85,
+      "rand": 1.784
+    },
+    "remaining_label_precision": {
+      "our": {
+        "tp": 24,
+        "fp": 1,
+        "precision": 0.96,
+        "ci": [
+          0.8045552759497747,
+          0.9929039496133008
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.45,
+        "n_bundles": 40
+      },
+      "low": {
+        "tp": 19,
+        "fp": 0,
+        "precision": 1.0,
+        "ci": [
+          0.8318156346315496,
+          1.0
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.325,
+        "n_bundles": 40
+      },
+      "rand": {
+        "tp": 898,
+        "fp": 62,
+        "precision": 0.9354166666666667,
+        "ci": [
+          0.8301886792452831,
+          1.0
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.3645,
+        "n_bundles": 2000
+      }
+    },
+    "remaining_label_precision_common": {
+      "our": {
+        "tp": 24,
+        "fp": 1,
+        "precision": 0.96,
+        "ci": [
+          0.8045552759497747,
+          0.9929039496133008
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.8571428571428571,
+        "n_bundles": 21
+      },
+      "low": {
+        "tp": 19,
+        "fp": 0,
+        "precision": 1.0,
+        "ci": [
+          0.8318156346315496,
+          1.0
+        ],
+        "ci_method": "Wilson 95%",
+        "bundle_coverage": 0.6190476190476191,
+        "n_bundles": 21
+      },
+      "rand": {
+        "tp": 898,
+        "fp": 62,
+        "precision": 0.9354166666666667,
+        "ci": [
+          0.8287752675386445,
+          1.0
+        ],
+        "ci_method": "bundle-cluster bootstrap 95% (B=2000)",
+        "bundle_coverage": 0.6942857142857143,
+        "n_bundles": 1050
+      }
+    },
+    "f1": {
+      "no_withdrawal": 0.5263794145583284,
+      "our": 0.5255335695152511,
+      "low": 0.5249416443330163,
+      "rand": 0.5247526825560845
+    },
+    "map": {
+      "no_withdrawal": 0.8451006891804423,
+      "our": 0.843902141760194,
+      "low": 0.843852644088167,
+      "rand": 0.8443276595729494
+    },
+    "micro_counts": {
+      "no_withdrawal": [
+        3048,
+        373,
+        5112
+      ],
+      "our": [
+        3041,
+        372,
+        5119
+      ],
+      "low": [
+        3036,
+        371,
+        5124
+      ]
+    }
+  }
+}

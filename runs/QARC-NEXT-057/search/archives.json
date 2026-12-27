@@ -1,0 +1,247 @@
+[
+ {
+  "type": "zip",
+  "size": 871452,
+  "index": "a43778ddb49760e2ec091aee079ad4856ae239e97712a6baf7e40268e339c1ea",
+  "members": 51,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 46303,
+  "index": "4020318b4673a3342f85bbf91897b464ea1c58922fcd66a1a79c6529b6c75b4b",
+  "members": 26,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 1938730,
+  "index": "5fca20821bb2d768dd4639dd614a5fd8c03a6aea7f3a272e81a32d2c55196c41",
+  "members": 974,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 918967,
+  "index": "88adaa62060439bc18a540ebd4a662846e1c9ff6d0bc1a5b4f42d76c63d3bee7",
+  "members": 562,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 45924,
+  "index": "8733513f00efc85712ee555b253bc72f8c15e11e3b4d4931fd253ac1fccd2acb",
+  "members": 15,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 507630,
+  "index": "c7d1e05c6b827ddf3135732e1b9d96b63a230a6ebf8f727d9a7df82cf95ef5f3",
+  "members": 13,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 1614879,
+  "index": "84f39465b03c1dccb81f7f21e2a24b2103e5ac241d842668d2a88f6f6902c917",
+  "members": 36,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 142783,
+  "index": "4cc9e1c0cf19e6887846de7c825b2b40da9d3e1e35dd2076c2c2b6d1ea04f320",
+  "members": 65,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 17735252,
+  "index": "f0973f9853c53af17e1f4b0407c2e5ae7ee2bedf389b531cf445948385283228",
+  "members": 371,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 11129647,
+  "index": "2498ed4161e8ba352261daa63c0292854b63520855845b3b513b8e3af5e2f7c1",
+  "members": 256,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 5222971,
+  "index": "fa9d45fd6563e2a1dbbce53fa9f0fac6600a22c0119edbc1db7bd07982ac26cb",
+  "members": 106,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 8961610,
+  "index": "0e14935de0dc03120412512a7d7e9bad0451d5e6779c065f1480e5fe9a4fe856",
+  "members": 258,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 13436169,
+  "index": "c2d63ab2eac21367cbeab2b51ebc5510a039ba1911a06a4f02d666b1c0bd2482",
+  "members": 145,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 17504049,
+  "index": "567c1929b4fe61fd6d7997e3b9096dbe0032d438d76af4337ac14186bc5f8eb6",
+  "members": 388,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 721618074,
+  "index": "102263b8285783ed682ca4553a7cd7d0c014b941336302dcaf9e69cec11368f3",
+  "members": 1001,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 64026968,
+  "index": "777a15e5d9a2323155c1ed4bac64fb599153e3e2608e4a3b8da393d0d65c7fb9",
+  "members": 1,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 10518930,
+  "index": "1a15f0acbeb28868850e4ead6fedbe617441caacfc15dff091b5956dc00a3995",
+  "members": 1,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 3494929,
+  "index": "78e1be1ccde28063ff8749f830d9c9d5795eb363968396f43c25aabfaea62152",
+  "members": 1,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 3404815,
+  "index": "01d3b23ba6cc842f01afc08f4903a30a8542c0d207ca1a4bf0043b363102b755",
+  "members": 6548,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 10518425,
+  "index": "34f8797bcb3c8804e5f505a3346ff695a0024f89f3a1bc5b0fc24465d8e48b61",
+  "members": 9,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 57291600,
+  "index": "98253a5b70cbda78b39789200bf70d8bf75bf1963676090391146cab6a0d3f92",
+  "members": 8387,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 9797665,
+  "index": "cafe934b2d600392cbe04f67350b15f59c06a4e3169cbe2b85381e64b5d711fa",
+  "members": 1,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 252907541,
+  "index": "b827b256b8810b9733770d02c37bda968b154a3e76bfd4d45c788a68c9a77db3",
+  "members": 6,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 659008564,
+  "index": "f77ce3cfd54d6c6cfa78c776c9441d725523f140b0899890d3ee9bfa8fe6d973",
+  "members": 123289,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 815585330,
+  "index": "df8f636bf7c4d2cb6211d6aedd8188e7c3e5b9527c55bc7c2c582789c9bb8dd6",
+  "members": 5001,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 1038132176,
+  "index": "ef9214ab0f3eeefd8475aca13dd9e551bd82fc62064ee6c054dad014f4f01566",
+  "members": 3,
+  "depth": 0
+ },
+ {
+  "type": "tar",
+  "size": 193630334,
+  "index": "b2a00527a044c90bf0eed75bad779b8d9027cb6dc3466034915f09cb14bc8f58",
+  "members": 4,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 13536565,
+  "index": "2df97f6eae3fe13010f50e28bb4db6cc442b9aaca3cbd43123f705d61d22ec6d",
+  "members": 223,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 12713956,
+  "index": "976f5b0942df4c956b75e8ebcaed33f1b97c302af933981a17923de721bab559",
+  "members": 166,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 16527851,
+  "index": "206126c4172ef71069128e555c2c9ae9ec4d8b2cacc971cd613d45bbb1cc97ee",
+  "members": 214,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 1397598,
+  "index": "417e773e0bb3efef2f67b39ebcc295079281c60edeed8b35e5fff16e76ccf890",
+  "members": 51,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 1929962,
+  "index": "8886bb742f8804eae86f22d6042fa1dfc346060635b63f33724719847cfcee12",
+  "members": 75,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 33972,
+  "index": "8ea76b56a7126a53cec63b3c35df8bcb1ef1ebb1477845c01d6500d517495409",
+  "members": 20,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 17729517,
+  "index": "64b2adc5f83706995e60e48ee96f248983190656ac6508eda17c76d863f4000c",
+  "members": 363,
+  "depth": 0
+ },
+ {
+  "type": "zip",
+  "size": 11127637,
+  "index": "d01fefb37212353b66a659a64ff401b0e3c28b2712505d9efc9e819cf37a9c4b",
+  "members": 256,
+  "depth": 0
+ }
+]

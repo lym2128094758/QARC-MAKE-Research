@@ -1,0 +1,28 @@
+scripts [('export_calibration_metadata.py', '1d3dd660465234eafaf00c515b96875ef425298f06271bb046a03ac13162b62a'), ('m4_l1_cert.py', 'a92ede352856a8e5f96cfe747f2c22060457e87ade1ee1a76dfd454d3f533dab'), ('m4_m5_l0.py', '17858ab51b327241abfc25ab0fc7260b00231f48ac1a90a019af7aebb78b7cd3'), ('m5_eval.py', '6b307472b825c05ca15af2e2bd7758b7868fa441f6523f59e531285d89501180'), ('m6_extended.py', '62fae97acf0d52178ba2151f1b4ae4346c995e10f09aaf58a0c8b6abf7c752bc'), ('qarc_paths.py', '12d4ac91bd8e1e03dc51cb5d3db1e6d866e646a582f0d66cabef39576d9982a8'), ('score_m6_jpeg.py', '634f9a137a8a828e8ceee851b83259f1928c7f258b280b0fa4f3fb86c796712c'), ('score_m6_noise_blur.py', '28a197567f917543f30ef2c5c38c1d672b510627d16e3d47710838dc0b385b14'), ('score_rn50.py', 'ed03e45fe4a2250955760f8c6b1223a7c5189ae311ef490edae1a459936d692e'), ('score_vit.py', '38cb71c1441869639780459e4dcd49d6bb1c0903de1ba74ddd88aad3105a351f'), ('step0_confirm.py', '6bf51f797fb6ed18680b4dd05638c8cc644181a3e6f6b5b066607c5fdfa0a27b'), ('step0_l0_split.py', 'd67fb3b15fc0d88ebba3427720be1f68bdcf726df4c04aa4a5cf2ed0347c918d'), ('verify_l0.py', '2cfb13bd23ad353271f80dd54d584d1771fbba959f8f14adc0a60cfb33c9ae9f'), ('verify_l1_cert.py', '8cb70c32502a726767d537f9ebab907a5a607f17ce089db8ec58076b36dfe758')]
+start step0_l0_split
+tau 0.15 L0 96 anti 70 0.729 anti_shared 47 anti_noshared 23 comp_shared 21 comp_noshared 5
+tau 0.2 L0 102 anti 66 0.647 anti_shared 38 anti_noshared 28 comp_shared 26 comp_noshared 10
+tau 0.3 L0 40 anti 25 0.625 anti_shared 21 anti_noshared 4 comp_shared 7 comp_noshared 8
+tau 0.5 L0 0 anti 0 0.0 anti_shared 0 anti_noshared 0 comp_shared 0 comp_noshared 0
+anti L0 events with n_positive_gaps>=2: 161 / 161
+saved events 238
+completed step0_l0_split 72e83dbb1e9d75c391adbef6d2568655124401333500abd3965fc776f0836327 47.76685309410095
+start m4_m5_l0
+events 238
+tau 0.15 n 96 l0_min {'2': 73, '3': 22, '4': 1} min_withdrawal {'1': 73, '2': 22, '3': 1} anti_frac 0.729
+tau 0.2 n 102 l0_min {'2': 87, '3': 14, '4': 1} min_withdrawal {'1': 87, '2': 14, '3': 1} anti_frac 0.647
+tau 0.3 n 40 l0_min {'2': 33, '3': 7, '4': 0} min_withdrawal {'1': 33, '2': 7, '3': 0} anti_frac 0.625
+saved 238
+completed m4_m5_l0 12a81a371951108c414cc36e0f1a336931e6c3dc079d43e4c2eeb8035072acf9 52.51923108100891
+start m5_eval
+tau 0.15 events 96 withdrawal_mean our/low/rand [1.25, 1.948, 1.838] remain_prec our/low/rand [0.804, 0.821, 0.81] F1 no/our/low/rand [0.5264, 0.5259, 0.5253, 0.5245] mAP no/our/low/rand [0.8451, 0.8466, 0.8466, 0.8461]
+tau 0.2 events 102 withdrawal_mean our/low/rand [1.157, 1.922, 1.77] remain_prec our/low/rand [0.887, 0.912, 0.872] F1 no/our/low/rand [0.5264, 0.5257, 0.5244, 0.5229] mAP no/our/low/rand [0.8451, 0.8439, 0.8439, 0.8438]
+tau 0.3 events 40 withdrawal_mean our/low/rand [1.175, 1.85, 1.784] remain_prec our/low/rand [0.96, 1.0, 0.935] F1 no/our/low/rand [0.5264, 0.5255, 0.5249, 0.5248] mAP no/our/low/rand [0.8451, 0.8439, 0.8439, 0.8443]
+saved
+completed m5_eval 3835fd9d176cdefb7b560d2996c9bbe566d9520a1cd58c4bb9e93e621416b62b 90.25589370727539
+start m4_l1_cert
+tau 0.15 L1 events 38 dual_min_lambda_min 0.0 max_feas_res 0.0 max_gap 4.440892098500626e-16
+tau 0.2 L1 events 33 dual_min_lambda_min 0.0 max_feas_res 0.0 max_gap 4.440892098500626e-16
+tau 0.3 L1 events 16 dual_min_lambda_min 0.0 max_feas_res 0.0 max_gap 4.440892098500626e-16
+saved 87
+completed m4_l1_cert 56a6e28b9643a7a97e697261ec363f12e8ce320db1944340bdc21e5c9b9797e9 106.10061383247375

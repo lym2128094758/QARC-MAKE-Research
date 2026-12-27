@@ -1,0 +1,96 @@
+{
+ "first_attachment_sha256": "f4cacac00ed5c0b3faf73a85faa61abb7de61b0e1acfd910d68d3df5c1c5d888",
+ "first_attachment_members": 5,
+ "split_types": {
+  ".flac": 6547
+ },
+ "git": [
+  {
+   "head": "488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e",
+   "refs": 6,
+   "promisor": false,
+   "lfs_local_files": 0,
+   "db_headers": 27226,
+   "db_same_size": 3,
+   "unmapped_same_size": 0,
+   "public_ref_match": [
+    {
+     "ref": "refs/heads/main",
+     "oid": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+     "available": true
+    },
+    {
+     "ref": "refs/heads/research/qarc-mechanism-validation-20261225",
+     "oid": "cc1088da2d56e5521a8d6bfce3fcb795cfb865e5",
+     "available": true
+    },
+    {
+     "ref": "refs/tags/backup-2026-11-13",
+     "oid": "9bbe252f4b3c0b3a019d3d607339add4efeca718",
+     "available": true
+    },
+    {
+     "ref": "refs/tags/backup-2026-12-06",
+     "oid": "9d4c5cf18a060c01ac3e98af870714e55b0d2fcc",
+     "available": true
+    },
+    {
+     "ref": "refs/tags/backup-2026-12-06-code",
+     "oid": "fb6ce61b636d90b637659e969baba1d195309d70",
+     "available": true
+    }
+   ],
+   "upstream_source_count": 18,
+   "known_external_mirror_links": 0,
+   "refs_in_full": [
+    "488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e",
+    "9bbe252f4b3c0b3a019d3d607339add4efeca718",
+    "9d4c5cf18a060c01ac3e98af870714e55b0d2fcc",
+    "cc1088da2d56e5521a8d6bfce3fcb795cfb865e5",
+    "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "fb6ce61b636d90b637659e969baba1d195309d70"
+   ]
+  },
+  {
+   "head": "2400e1ebef031c567986ebd845c41916a69b54ef",
+   "refs": 8,
+   "promisor": false,
+   "lfs_local_files": 0,
+   "db_headers": 3094,
+   "db_same_size": 0,
+   "unmapped_same_size": 0
+  },
+  {
+   "head": "cc775f87b6bf689416d479cf9d218ccc686f260e",
+   "refs": 1,
+   "promisor": false,
+   "lfs_local_files": 0,
+   "db_headers": 123,
+   "db_same_size": 0,
+   "unmapped_same_size": 0
+  },
+  {
+   "head": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+   "refs": 1,
+   "promisor": true,
+   "lfs_local_files": 0,
+   "covered_by_full_repo": true
+  },
+  {
+   "head": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+   "refs": 1,
+   "promisor": true,
+   "lfs_local_files": 0,
+   "covered_by_full_repo": true
+  }
+ ],
+ "extras": {
+  "archive_inspected": 5,
+  "split_inspected": 6547,
+  "split_size_hit": 6,
+  "split_hashed": 6
+ },
+ "errors": {},
+ "events": [],
+ "seconds": 8.516
+}

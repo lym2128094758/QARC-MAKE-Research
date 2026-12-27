@@ -1,0 +1,2 @@
+asset scope, status Counter({('image', 'EXACT_BYTES'): 2889, ('image', 'ID_MATCHED_RECONSTRUCTION'): 111, ('other', 'ID_MATCHED_RECONSTRUCTION'): 14, ('other', 'EXACT_BYTES'): 8, ('other', 'MISSING'): 1, ('other', 'PARTIAL_RECOVERY'): 1})
+verified regenerated NPZ 4 max error 0.0

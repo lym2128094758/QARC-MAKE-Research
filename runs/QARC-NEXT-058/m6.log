@@ -1,0 +1,52 @@
+clean F1 0.5264 mAP 0.8451 L0 {'0.15': (96, 1776, 0.0541), '0.2': (102, 2770, 0.0368), '0.3': (40, 2997, 0.0133)} fixedQ {'0.15': (96, 1776, 0.0541), '0.2': (102, 2770, 0.0368), '0.3': (40, 2997, 0.0133)} top4_unchanged 3000/3000
+JPEG QF=90 F1 0.5279 mAP 0.8446 L0 {'0.15': (77, 1772, 0.0435), '0.2': (86, 2768, 0.0311), '0.3': (36, 2997, 0.012)} fixedQ {'0.15': (80, 1772, 0.0451), '0.2': (90, 2768, 0.0325), '0.3': (35, 2997, 0.0117)} top4_unchanged 2334/3000
+JPEG QF=70 F1 0.5244 mAP 0.8485 L0 {'0.15': (114, 1623, 0.0702), '0.2': (168, 2718, 0.0618), '0.3': (54, 2997, 0.018)} fixedQ {'0.15': (124, 1623, 0.0764), '0.2': (168, 2718, 0.0618), '0.3': (64, 2997, 0.0214)} top4_unchanged 1754/3000
+JPEG QF=50 F1 0.5285 mAP 0.8455 L0 {'0.15': (118, 1683, 0.0701), '0.2': (145, 2735, 0.053), '0.3': (54, 2997, 0.018)} fixedQ {'0.15': (117, 1683, 0.0695), '0.2': (144, 2735, 0.0527), '0.3': (55, 2997, 0.0184)} top4_unchanged 1512/3000
+JPEG QF=30 F1 0.5217 mAP 0.8479 L0 {'0.15': (124, 1682, 0.0737), '0.2': (138, 2747, 0.0502), '0.3': (54, 2998, 0.018)} fixedQ {'0.15': (116, 1682, 0.069), '0.2': (134, 2747, 0.0488), '0.3': (55, 2998, 0.0183)} top4_unchanged 1293/3000
+JPEG QF=15 F1 0.5067 mAP 0.8376 L0 {'0.15': (177, 1576, 0.1123), '0.2': (220, 2715, 0.081), '0.3': (77, 2998, 0.0257)} fixedQ {'0.15': (159, 1576, 0.1009), '0.2': (211, 2715, 0.0777), '0.3': (80, 2998, 0.0267)} top4_unchanged 963/3000
+noise0.05 F1 0.5236 mAP 0.8446 L0 {'0.15': (80, 1803, 0.0444), '0.2': (107, 2774, 0.0386), '0.3': (43, 2998, 0.0143)} fixedQ {'0.15': (76, 1803, 0.0422), '0.2': (97, 2774, 0.035), '0.3': (39, 2998, 0.013)} top4_unchanged 1478/3000
+noise0.10 F1 0.5259 mAP 0.8309 L0 {'0.15': (93, 1804, 0.0516), '0.2': (98, 2798, 0.035), '0.3': (35, 2998, 0.0117)} fixedQ {'0.15': (80, 1804, 0.0443), '0.2': (89, 2798, 0.0318), '0.3': (34, 2998, 0.0113)} top4_unchanged 1106/3000
+noise0.15 F1 0.5261 mAP 0.8229 L0 {'0.15': (63, 1859, 0.0339), '0.2': (76, 2815, 0.027), '0.3': (32, 2999, 0.0107)} fixedQ {'0.15': (53, 1859, 0.0285), '0.2': (72, 2815, 0.0256), '0.3': (26, 2999, 0.0087)} top4_unchanged 876/3000
+blur0.5 F1 0.5291 mAP 0.8441 L0 {'0.15': (94, 1819, 0.0517), '0.2': (101, 2788, 0.0362), '0.3': (36, 2997, 0.012)} fixedQ {'0.15': (95, 1819, 0.0522), '0.2': (99, 2788, 0.0355), '0.3': (34, 2997, 0.0113)} top4_unchanged 2593/3000
+blur1.0 F1 0.5341 mAP 0.8471 L0 {'0.15': (106, 1967, 0.0539), '0.2': (102, 2827, 0.0361), '0.3': (32, 2998, 0.0107)} fixedQ {'0.15': (98, 1967, 0.0498), '0.2': (102, 2827, 0.0361), '0.3': (30, 2998, 0.01)} top4_unchanged 1886/3000
+blur2.0 F1 0.5354 mAP 0.8458 L0 {'0.15': (100, 2210, 0.0452), '0.2': (73, 2904, 0.0251), '0.3': (16, 2999, 0.0053)} fixedQ {'0.15': (102, 2210, 0.0462), '0.2': (82, 2904, 0.0282), '0.3': (19, 2999, 0.0063)} top4_unchanged 1054/3000
+=== fixed clean den set tau 0.15 size 1776
+  clean hid 96 den_in 1776 fixed_rate 0.0541 cov 1.0 common_rate 0.0541
+  JPEG QF=90 hid 71 den_in 1671 fixed_rate 0.04 cov 0.941 common_rate 0.0425
+  JPEG QF=70 hid 98 den_in 1460 fixed_rate 0.0552 cov 0.822 common_rate 0.0671
+  JPEG QF=50 hid 88 den_in 1464 fixed_rate 0.0495 cov 0.824 common_rate 0.0601
+  JPEG QF=30 hid 93 den_in 1426 fixed_rate 0.0524 cov 0.803 common_rate 0.0652
+  JPEG QF=15 hid 132 den_in 1288 fixed_rate 0.0743 cov 0.725 common_rate 0.1025
+  noise0.05 hid 61 den_in 1551 fixed_rate 0.0343 cov 0.873 common_rate 0.0393
+  noise0.10 hid 77 den_in 1514 fixed_rate 0.0434 cov 0.852 common_rate 0.0509
+  noise0.15 hid 45 den_in 1487 fixed_rate 0.0253 cov 0.837 common_rate 0.0303
+  blur0.5 hid 87 den_in 1750 fixed_rate 0.049 cov 0.985 common_rate 0.0497
+  blur1.0 hid 83 den_in 1713 fixed_rate 0.0467 cov 0.965 common_rate 0.0485
+  blur2.0 hid 67 den_in 1675 fixed_rate 0.0377 cov 0.943 common_rate 0.04
+=== fixed clean den set tau 0.2 size 2770
+  clean hid 102 den_in 2770 fixed_rate 0.0368 cov 1.0 common_rate 0.0368
+  JPEG QF=90 hid 82 den_in 2740 fixed_rate 0.0296 cov 0.989 common_rate 0.0299
+  JPEG QF=70 hid 164 den_in 2663 fixed_rate 0.0592 cov 0.961 common_rate 0.0616
+  JPEG QF=50 hid 138 den_in 2669 fixed_rate 0.0498 cov 0.964 common_rate 0.0517
+  JPEG QF=30 hid 128 den_in 2672 fixed_rate 0.0462 cov 0.965 common_rate 0.0479
+  JPEG QF=15 hid 202 den_in 2624 fixed_rate 0.0729 cov 0.947 common_rate 0.077
+  noise0.05 hid 96 den_in 2694 fixed_rate 0.0347 cov 0.973 common_rate 0.0356
+  noise0.10 hid 87 den_in 2700 fixed_rate 0.0314 cov 0.975 common_rate 0.0322
+  noise0.15 hid 67 den_in 2698 fixed_rate 0.0242 cov 0.974 common_rate 0.0248
+  blur0.5 hid 95 den_in 2761 fixed_rate 0.0343 cov 0.997 common_rate 0.0344
+  blur1.0 hid 87 den_in 2748 fixed_rate 0.0314 cov 0.992 common_rate 0.0317
+  blur2.0 hid 58 den_in 2748 fixed_rate 0.0209 cov 0.992 common_rate 0.0211
+=== fixed clean den set tau 0.3 size 2997
+  clean hid 40 den_in 2997 fixed_rate 0.0133 cov 1.0 common_rate 0.0133
+  JPEG QF=90 hid 36 den_in 2997 fixed_rate 0.012 cov 1.0 common_rate 0.012
+  JPEG QF=70 hid 54 den_in 2997 fixed_rate 0.018 cov 1.0 common_rate 0.018
+  JPEG QF=50 hid 54 den_in 2997 fixed_rate 0.018 cov 1.0 common_rate 0.018
+  JPEG QF=30 hid 53 den_in 2997 fixed_rate 0.0177 cov 1.0 common_rate 0.0177
+  JPEG QF=15 hid 77 den_in 2997 fixed_rate 0.0257 cov 1.0 common_rate 0.0257
+  noise0.05 hid 42 den_in 2997 fixed_rate 0.014 cov 1.0 common_rate 0.014
+  noise0.10 hid 34 den_in 2997 fixed_rate 0.0113 cov 1.0 common_rate 0.0113
+  noise0.15 hid 30 den_in 2997 fixed_rate 0.01 cov 1.0 common_rate 0.01
+  blur0.5 hid 36 den_in 2997 fixed_rate 0.012 cov 1.0 common_rate 0.012
+  blur1.0 hid 31 den_in 2997 fixed_rate 0.0103 cov 1.0 common_rate 0.0103
+  blur2.0 hid 15 den_in 2997 fixed_rate 0.005 cov 1.0 common_rate 0.005
+saved

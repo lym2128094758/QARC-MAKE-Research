@@ -1,0 +1,17 @@
+42 0 2.23 601 records, local choices, projection lower, feasible upper 2501 4207 30 30
+wordnet records, local choices, projection lower, feasible upper 143 238 0 0
+PASS conditional on released masks, blockers and support lists. Private input replay is separate.
+PASS disjoint events 81 contracts 162 paired rows 30 different masks 1 conditional point loss 0.006172839506172839 without discordant image 0
+PASS receipt checks, graph witnesses, held-out M5 and feature-level replay. No media training or original-source access.
+ 
+55 0 52.28 ive_sensors': 2, 'K_N': 0.0012224938875305623, 'K_D': 0.0012228676245796392}]
+runtime 0.11372869997285306
+PASS audio/casecheck.py 51.11 {(30, '1'): 8, (30, '7'): 7, (20, '11'): 5, (20, '1'): 4, (20, '9'): 4, (15, '11'): 3, (20, '7'): 3, (15, '1'): 2, (15, '9'): 2, (30, '11'): 1, (15, '7'): 1})
+rn 936 3 3 0.2185652256011963
+PASS rn recomputed structure
+siglip 205 24 17 0.051781415939331055
+PASS siglip recomputed structure
+oidv2 102 29 27 0.022442102432250977
+PASS oidv2 recomputed structure
+PASS all 52.06
+ 

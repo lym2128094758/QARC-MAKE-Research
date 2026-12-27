@@ -1,0 +1,64 @@
+{
+ "requests": [
+  {
+   "url": "https://api.github.com/repos/Deep-FlowQuiet/CASM/releases?per_page=100",
+   "error": "HTTPError",
+   "code": 404
+  },
+  {
+   "url": "https://api.github.com/repos/Deep-FlowQuiet/CASM/forks?per_page=100",
+   "error": "HTTPError",
+   "code": 404
+  },
+  {
+   "url": "https://github.com/Deep-FlowQuiet/CASM/releases",
+   "error": "HTTPError",
+   "code": 404
+  },
+  {
+   "url": "https://github.com/Deep-FlowQuiet/CASM/forks",
+   "error": "HTTPError",
+   "code": 404
+  },
+  {
+   "url": "https://api.github.com/repos/lym2128094758/QARC-MAKE-Research/releases?per_page=100",
+   "code": 200,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "n": 2,
+   "entries": 0,
+   "assets": []
+  },
+  {
+   "url": "https://api.github.com/repos/lym2128094758/QARC-MAKE-Research/forks?per_page=100",
+   "code": 200,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "n": 2,
+   "entries": 0,
+   "forks": []
+  },
+  {
+   "url": "https://github.com/lym2128094758/QARC-MAKE-Research/releases",
+   "code": 200,
+   "sha256": "8866da1a12ff2fcc8ed73df8ef8ccf77ba4df4a396addf069d71c032cae6d17f",
+   "n": 143453,
+   "no_releases": true,
+   "tags": 0,
+   "no_forks": false
+  },
+  {
+   "url": "https://github.com/lym2128094758/QARC-MAKE-Research/forks",
+   "code": 200,
+   "sha256": "2c205f147106e7db896b3e23e87ca0795290b7f566be54df25bac348d26e5ea5",
+   "n": 150482,
+   "no_releases": false,
+   "tags": 0,
+   "no_forks": false
+  }
+ ],
+ "web_search": {
+  "file_query": "\"scores601_crossfit_1000.npz\" OR \"m4_m5_l0_results.json\" OR \"candidate_rankings_41620.csv\"",
+  "mirror_query": "\"Deep-FlowQuiet/CASM\" MAKE QARC experiment openimages archive Zenodo",
+  "returned": 0,
+  "limitation": "No indexed result returned; public endpoints only. CLI has no authenticated account."
+ }
+}

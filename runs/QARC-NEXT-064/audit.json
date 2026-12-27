@@ -1,0 +1,26 @@
+{
+ "matrix": {
+  "PARTIAL": 5,
+  "PASS": 29,
+  "NOT_APPLICABLE": 4,
+  "BLOCKED": 3
+ },
+ "visual_cells": 128,
+ "visual_evaluations": 445876,
+ "L1_reference": 576,
+ "anti_control": 7292,
+ "supervised": [
+  3,
+  2431
+ ],
+ "models_cal": 23,
+ "m5_groups": 10,
+ "sequential_cells": 24,
+ "paired_cells": 8,
+ "blind": 373,
+ "empty_53": 3127,
+ "same_id": 10543,
+ "archive": 10547,
+ "claims": 25,
+ "primary_rate_from_aggregate": 0.04289349327517267
+}

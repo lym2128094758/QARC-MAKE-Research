@@ -1,0 +1,5 @@
+PASS M6 paired 66 rates 12
+support known,positive,negative,classes 12104 8160 3944 295
+M5 0.15 96 max abs error 1.1102230246251565e-16
+M5 0.2 102 max abs error 3.3306690738754696e-16
+M5 0.3 40 max abs error 1.1102230246251565e-16

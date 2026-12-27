@@ -1,0 +1,27 @@
+root upstream-mainline {'disk_inspected': 145, 'archive_inspected': 76, 'excluded_members': 1} 0.03
+root research-deliveries {'disk_inspected': 370, 'archive_identical_ends': 2} 0.12
+root research {'disk_inspected': 3874, 'archive_inspected': 3182, 'excluded_members': 7, 'archive_identical_ends': 7} 0.72
+root assets {'disk_inspected': 88735, 'archive_inspected': 143320, 'excluded_members': 792, 'archive_identical_ends': 7, 'disk_size_hit': 246, 'disk_hashed': 246, 'archive_size_hit': 71, 'archive_hashed': 71} 34.53
+root cloud-desktop {'disk_inspected': 1} 34.53
+root cloud-desktop {'disk_inspected': 12, 'archive_identical_ends': 2} 34.55
+root cloud-desktop {'disk_inspected': 14, 'archive_inspected': 728, 'excluded_members': 1, 'archive_identical_ends': 2} 34.58
+root projects {'disk_inspected': 95} 34.61
+root outputs {'disk_inspected': 1} 34.61
+root upstream-copies {'disk_inspected': 1} 34.61
+root upstream-copies {'disk_inspected': 1} 34.61
+root upstream-copies {'disk_inspected': 1} 34.61
+root upstream-copies {} 34.61
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.62
+root upstream-copies {'disk_inspected': 1} 34.64
+root upstream-copies {'disk_inspected': 1} 34.64
+root upstream-copies {'disk_inspected': 1} 34.64
+git {'repo': 'upstream', 'key': 0, 'head': '488ab1fe0ce36d8c166e9cfcaa0a7dde0e21459e', 'refs': 8, 'mapped': 290, 'blobs': 225, 'eligible': 0, 'missing_promisor': 0, 'lfs_metadata': 0, 'lfs_on_disk': 0, 'lfs_exact_name': 0}
+git {'repo': 'research', 'key': 1, 'head': '2400e1ebef031c567986ebd845c41916a69b54ef', 'refs': 14, 'mapped': 2557, 'blobs': 2136, 'eligible': 1, 'missing_promisor': 0, 'lfs_metadata': 0, 'lfs_on_disk': 0, 'lfs_exact_name': 0}
+git {'repo': 'research', 'key': 4, 'head': 'cc775f87b6bf689416d479cf9d218ccc686f260e', 'refs': 3, 'mapped': 117, 'blobs': 96, 'eligible': 0, 'missing_promisor': 0, 'lfs_metadata': 0, 'lfs_on_disk': 0, 'lfs_exact_name': 0}
+final {'disk_inspected': 93260, 'archive_inspected': 147941, 'excluded_members': 805, 'archive_identical_ends': 40, 'disk_size_hit': 246, 'disk_hashed': 246, 'archive_size_hit': 71, 'archive_hashed': 71, 'git_inspected': 2477, 'git_size_hit': 1, 'git_hashed': 1} Counter({'git/CalledProcessError': 2, 'archive/BadZipFile': 1}) 0

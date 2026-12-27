@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-058\verify.py", line 99, in <module>
+    main(sys.argv[1] if len(sys.argv)>1 else 'highs-ipm')
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-058\verify.py", line 95, in main
+    assert max(maxerr,maxgap,maxres)<1e-7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

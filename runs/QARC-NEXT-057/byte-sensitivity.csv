@@ -1,0 +1,7 @@
+﻿file,t,initialD,updatedD,initialK,updatedK,changed_images,entered,left,gain,lost,indirect_flips,updated_free,prior_free
+scores601_crossfit_1000.npz,15,1776,1778,96,96,64,3,1,0,0,0,95,95
+scores601_crossfit_1000.npz,20,2770,2768,102,103,64,0,2,1,0,1,103,102
+scores601_crossfit_1000.npz,30,2997,2997,40,41,64,0,0,1,0,0,41,40
+scores601_rn50_crossfit_1020.npz,15,2126,2130,100,99,64,6,2,1,2,2,99,100
+scores601_rn50_crossfit_1020.npz,20,2841,2840,119,118,64,1,2,1,2,1,118,119
+scores601_rn50_crossfit_1020.npz,30,3000,3000,38,39,64,0,0,2,1,1,39,38

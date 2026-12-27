@@ -1,0 +1,8 @@
+https://api.github.com/repos/Deep-FlowQuiet/CASM/releases?per_page=100 404 None None None None
+https://api.github.com/repos/Deep-FlowQuiet/CASM/forks?per_page=100 404 None None None None
+https://github.com/Deep-FlowQuiet/CASM/releases 404 None None None None
+https://github.com/Deep-FlowQuiet/CASM/forks 404 None None None None
+https://api.github.com/repos/lym2128094758/QARC-MAKE-Research/releases?per_page=100 200 0 None None None
+https://api.github.com/repos/lym2128094758/QARC-MAKE-Research/forks?per_page=100 200 0 None None None
+https://github.com/lym2128094758/QARC-MAKE-Research/releases 200 None True 0 False
+https://github.com/lym2128094758/QARC-MAKE-Research/forks 200 None False 0 False

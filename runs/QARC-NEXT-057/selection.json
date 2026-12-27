@@ -1,0 +1,48 @@
+{
+ "rows": 3000,
+ "trials": [
+  [
+   "ok",
+   "original",
+   121342,
+   "efee4fe7568a341137544762303355e15cc89e2a052dbb56b0b52a527b51ba5d",
+   false
+  ],
+  [
+   "ok",
+   "reserve",
+   121342,
+   "3b60247d13b31963d1c97c13303d658fab8b83b07322ab21e01f4d19de0deb5d",
+   false
+  ],
+  [
+   "exists",
+   "original",
+   133342,
+   "83b2dfc6d6804efaad1fcb87b990d2c58f6ff77b8c2caeac9586948201b997d1",
+   false
+  ],
+  [
+   "exists",
+   "reserve",
+   133342,
+   "c0e2e1006ed1eae18bc5e61e92988d7daa59fb6e2e9a1a86121798991d5b7872",
+   false
+  ],
+  [
+   "reused_old",
+   "original",
+   145342,
+   "30fd0a0e07c8a2679f4cbc47650f569860e3a4cf7bee9f551718391670d5359e",
+   false
+  ],
+  [
+   "reused_old",
+   "reserve",
+   145342,
+   "81f583bc8b01c7e186018ad4b0128b6b8ff3cbe41d214012ab5ff46c54b3e215",
+   false
+  ]
+ ],
+ "order": "a8adca5566e7ba8b7b42bb8eac22ab106ada518e10a4726f27354ced7dac02cf"
+}
