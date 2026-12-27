@@ -1,0 +1,10 @@
+Verified all release MD5 digests
+Extracted 200 seconds 2.12
+Extracted 400 seconds 4.3
+Extracted 600 seconds 6.44
+Extracted 800 seconds 8.64
+pools 1000 {'test_never_decoded': 27, 'SONYC_match': 10} 704 259 nodes 22 edges 15
+[{'tau': 0.15, 'N': 259, 'D': 259, 'K': 0, 'K_D': 0.0, 'K_N': 0.0, 'comparable': 257, 'comparable_D': 257, 'positive_sensors': 0, 'pinned_violations': 1}, {'tau': 0.2, 'N': 259, 'D': 259, 'K': 0, 'K_D': 0.0, 'K_N': 0.0, 'comparable': 257, 'comparable_D': 257, 'positive_sensors': 0, 'pinned_violations': 1}, {'tau': 0.3, 'N': 259, 'D': 259, 'K': 0, 'K_D': 0.0, 'K_N': 0.0, 'comparable': 257, 'comparable_D': 257, 'positive_sensors': 0, 'pinned_violations': 1}]
+clipped scores 1147 of 5698
+first N independent eligible for 1% rate and <=0.5 pp Wilson halfwidth 1606
+wall_s 15.199999799981015

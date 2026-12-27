@@ -1,0 +1,11 @@
+类型,对象,官方依据,访问及许可,本体及语义,录音重合证据,多标签与人工覆盖,可用模型与预训练风险,准入判断
+数据,SONYC-UST 2.3.0,https://zenodo.org/records/3966543,公开 CC BY 4.0,独立城市声音粗细类目 8/23 需排除同义重复和含义过宽的分支,首分片 973 条训练验证候选与 FSD 319 条比较文件字节和 PCM 与 8k PCM 未命中 内部重复 10 条,多标签 正号志愿者和 0 号共识 验证 31 条有官方共识,从零训练 22 输出岭回归 无预训练素材,准入探索 9 台验证传感器
+数据,FSD50K,https://zenodo.org/records/4060432,按条目核对 本次仅 CC0,与 AudioSet 共用 MID 仅既审 27 边,沿用原 100+219 上传者与波形筛查 非新增独立集,多标签 直接阳性 不把空白视作负例,AST 和 PANNs 可用 训练重合未知,复用 9 根 无雨声对照仅指查询
+数据,AudioSet,https://research.google.com/audioset/dataset/index.html,公开标签及视频时间段 媒体权利须另核,与 FSD 共享 527 输出轴及发布本体 严格语义需筛,未取得媒体做跨源波形比对,多标签人工核验 非穷尽 事件类别多,AST 与 PANNs 等本身使用其训练数据,不作独立本体或无预训练重合证据
+数据,ESC-50,https://github.com/karolpiczak/ESC-50,官方代码库媒体 CC BY-NC 3.0 此处仅取得元数据,50 个单类标签 五个大组无独立父预测,1524 个原始 Freesound ID 中与 FSD 拟合重合 2 与评测重合 4,主分类人工单目标 不能当层级多标签真值,可用单标签网络 类别和训练来源未独立,拒绝直接准入
+数据,UrbanSound8K,https://urbansounddataset.weebly.com/urbansound8k.html,官网研究访问 CC BY-NC 3.0,原城市分类树下 10 类片段 未标注多级输出,共享 Freesound 需按 fsID 和起止位置去重 实际重合未核,8732 个片段 10 类单目标 缺父级同时观测,需重新训练多输出头 不能用共享训练媒体证明外部性,历史层级可追踪 当前任务不直接准入
+数据,Freesound,https://freesound.org/help/faq/,逐条授权 非统一数据许可,用户标签无统一可用严格层级,与 FSD 同源须按上传者与原始录音分组,用户标签不可直接转为穷尽负例,需另建合法输出及评测轴 预训练泄漏未知,不以社区标签自行拼造父边
+模型,AST,https://github.com/YuanGongND/ast,沿用冻结核验权重,AudioSet 527 标签 选审定 36 轴,与 FSD 实际同音频未知,多标签,读取既有缓存,已复核
+模型,PANNs Cnn6,https://zenodo.org/records/3987831,公开 CC BY 4.0,AudioSet 527 标签 原发布索引同哈希,与 FSD 实际同音频未知,多标签 复用官方 frontend 矩阵,32kHz 每段前十秒,已实跑
+模型,HTS-AT,https://github.com/RetroCirce/HTS-Audio-Transformer,公开代码及作者权重链接,须选 AudioSet 多标签头 非 ESC-50 单分类头,与 FSD 来源重合须核,多标签头候选,AudioSet 已用于训练,仅审查 未运行
+模型,BEATs,https://github.com/microsoft/unilm/blob/master/beats/README.md,公开模型表 权重条款需逐项核对,需明确 AudioSet 微调版及标签顺序,与 FSD 来源重合须核,基础版特征不是类别真值,AudioSet 微调会引入相同来源,仅审查 未运行

@@ -1,0 +1,32 @@
+{
+ "history_matched": 19053,
+ "independent_graph_checks": 42048,
+ "fit": [
+  {
+   "name": "AST",
+   "mu": -7.728987150009877,
+   "sd": 2.4784751719230687,
+   "min": -13.399185180664062,
+   "max": 2.845146894454956
+  },
+  {
+   "name": "PANNs",
+   "mu": -6.418441609446373,
+   "sd": 2.140059778204748,
+   "min": -15.560945510864258,
+   "max": 3.3395869731903076
+  }
+ ],
+ "shape": "axis.json order. records.npz: model-map-query-tauIndex arrays D K comparable noRain; drop-variant-tauIndex D K comparable. 0/1/2 = .15/.2/.3.",
+ "files": {
+  "PLAN.json": "23fedd71bd4b04aa81b2c5085598809bca0dc9afa61529b25da718f0b43a904e",
+  "axis.json": "0f9f8011d555bffd2d54574bccda33c2b7b4b9a47d657e0b910c567c41d228c7",
+  "logits.npz": "31c60736ee0be652380258759999393c9b3a83d6b76d63004d59b9cf141daa0b",
+  "conditions.csv": "c3b1c22a074f541cebe6c1d00691da4596b049bec830b90eb55676ab15de4b8a",
+  "branches.csv": "990aed74b9b124964b0a83029f479f3c0e64d65878cb4b8493a5510e9d43f35b",
+  "paired.csv": "89036c124cee5ed2c26cdee9e9f389ffbf961b5b6411b1210e66aef1dece16ca",
+  "events.json": "0b58b51221518f65b665ee547fbce98849821f8b3a43a35699745aad74684f85",
+  "positive_nonrandom.csv": "78375c4e55c8803c5f2ca21f5adaa2455008620caf25cdede192c8838024aa8e",
+  "records.npz": "1e136d8d58a0aedc297ca460106b59e800e434c376c5d9d843f0cce290530184"
+ }
+}
