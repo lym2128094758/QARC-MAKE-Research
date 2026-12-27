@@ -1,0 +1,15 @@
+{
+  "scope": "Prospective internal replication on held-out public validation/train IDs only. Independent of selected earlier images, not of model training. Never inspect NEXT-007. Original line unchanged.",
+  "base": "fb230d057b95dfe29b300013123472d702dcaca5",
+  "hypothesis": "Minimizing score sum of removed labels over R* reduces fixed-position action loss vs original tie. Primary paired identification interval on natural OI D & K, delta=1, per image. Require upper endpoint and paired 95% upper limit <0 for support, else inconclusive. Also report unconditional event frequencies/total admitted. No inference on enrichment or pilot.",
+  "sampling": "SHA256('044-055-v1:'+dataset+':'+id) ascending. OI V4 validation metadata CC-BY2 exclude 002, 038, 006 IDs. pilot128 then A10000 then B3000 attempts. COCO train2017 license 4/5 pilot32 then A1000 B500 attempts, transfer only. B retain K and (multiple R or multi-parent query or max gap>=0.30), no truth selection. Preserve flow and failures. Dedup order pilot,A,B by SHA or grayscale 9x8 dHash Hamming<=3 vs history & preceding. No backfill. Retrieval failure can bias estimates. Stop after fixed attempts, under 5GiB free disk pause, no outcome-based increase.",
+  "precision": "1 discordance/2807 suggests 3.56 discordances in 10000, 0.00037 nominal half-width for rate (design only). ~28070 needed even for 10 expected; 10000 feasibility estimation not powered superiority. Pilot for software and throughput, excluded. B separate.",
+  "models": "OpenAI CLIP ViT-B/32, official preprocessing, a photo of a + lowercase, frozen 038 mu/sigma on OI and 007B on COCO. 2^40 rounding. Official hierarchy 601/174. Own top4, MID ascending ties. eps .10 tau .20 D=all background; K=D and infeasible with one release. Label V4 verified +/- only, COCO train instances positive only, others unknown. Do not use known truths for decisions.",
+  "choices": "All exact minimize |R|. Original: edits, displacement, sorted R then sorted E by MID. Alternatives insert before those ties: sum score removed (primary), negative sum of max incident positive path gap, minimax regret max |R minus T| for T optimal. Uniform costs minimax absolute loss ties. Also all-candidates defer, lowest prefix, max violation prefix, uniform over all permutations. Fixed-position alpha=1 beta=1 primary plus .25,.5,2,4; secondary all exploratory including delta0. Oracle diagnostic only. Report unknown joint bounds; 4000 paired bootstrap by image seed 52044. Exact paired signs on identified discordances descriptive only. No optional stopping.",
+  "sources": [
+    "https://storage.googleapis.com/openimages/web/download_v4.html",
+    "https://cocodataset.org/#termsofuse",
+    "https://github.com/nightrome/cocostuff",
+    "https://github.com/openai/CLIP"
+  ]
+}
