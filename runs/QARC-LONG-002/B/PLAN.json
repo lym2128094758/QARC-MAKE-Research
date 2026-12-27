@@ -1,0 +1,73 @@
+{
+  "id": "LONG-002/B",
+  "design_version": 1,
+  "base": "1e350f81b08322d9d8934695e2a6036cc6c2256c",
+  "cohort": "Open Images V4 old validation, sorted 3000 salted image IDs, no NEXT-007 individual data",
+  "scope": [
+    "common",
+    "old601"
+  ],
+  "fixed": "original positives weighted once per model/query/tau cell; diagnose copies, do not deduplicate",
+  "bootstrap": {
+    "unit": "image",
+    "count": 1000,
+    "draws": 3000,
+    "seed": 831001,
+    "stream": "PCG64 seed, draw 1000 by 3000 int64, common indices to both graphs",
+    "estimate": "reoptimize shared, per cell and their difference, proportions by draw-specific original positives; descriptive percentile 2.5 and 97.5, no extrapolation"
+  },
+  "holdout": {
+    "seeds": [
+      42,
+      123,
+      3407,
+      2024,
+      2025
+    ],
+    "stream": "PCG64(seed).permutation(3000), first 2400 train, rest evaluate, same image allocation in both graphs",
+    "tie": "ascending child axis index, then lowest lexicographic parent MID. Unseen variables choose first. Last-train-optimal also evaluated diagnostically. No held-out outcomes select a model.",
+    "baselines": [
+      "first",
+      "last",
+      "random_uniform_30",
+      "training optimum",
+      "last training optimum",
+      "heldout oracle descriptive only"
+    ],
+    "random_seeds": [
+      42,
+      123,
+      3407,
+      2024,
+      2025,
+      2026,
+      2027,
+      7777,
+      8888,
+      9999,
+      731011,
+      731012,
+      731013,
+      731014,
+      731015,
+      731016,
+      731017,
+      731018,
+      731019,
+      731020,
+      731021,
+      731022,
+      731023,
+      731024,
+      731025,
+      731026,
+      731027,
+      731028,
+      731029,
+      731030
+    ],
+    "random_stream": "PCG64(SeedSequence([seed,2])), one draw per multiparent child in ascending index order. Random forests are fixed per graph across splits."
+  },
+  "checks": "Recompute historical truth masks from assigned parent combinations, compare selected forests to all original positive records via local reverse edge feasibility. Independently maximize released cut MILP with HiGHS, round only after gap and integrality checks. Distinct solutions and achieved loss separate. Small exhaustive enumerations on inputs used as logic fixtures only.",
+  "limits": "Single CPU thread per computation, no time truncation of failed draws, no fallback to stale results; failed states stop and preserve logs, no test tuning; prior information of graph and original positive events shared with earlier stages."
+}
