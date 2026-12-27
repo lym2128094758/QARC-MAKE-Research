@@ -1,0 +1,1 @@
+{"scope": "mathematical counterexample, no empirical observation", "trials": 2707, "n": 3, "edges": [[0, 1, 1], [0, 2, 1], [1, 2, 1]], "scores": [0, 2, 4], "scale": 6, "tau": 2, "query": [0, 1, 2], "b": 0, "before": [[0, 2]], "shadow": [[0], [2]], "after": [[0], [1], [2]]}
