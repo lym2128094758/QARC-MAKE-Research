@@ -1,0 +1,49 @@
+{
+  "status": "approved_visual_lane_only",
+  "upstream": "Deep-FlowQuiet/CASM@dfa52ae267cc1b1599f05e4836398f72c62e552c: unique handoff section 5",
+  "task": "tasks/QARC-NEXT-010.md",
+  "authorization": "authorization.json",
+  "datasets": {
+    "open_images": {"split": "public V4 historical validation 3000; separate public validation fit 1000, use only allowed local paths",
+      "source": "official labels and Subcategory DAG, assets bound to NEXT-002/NEXT-005/NEXT-006 receipts",
+      "sampling": "previously frozen caches; old analysis folds from frozen seed 2027",
+      "graph": "induced 545 published common MIDs, 491 uncontracted direct edges, 95 roots, depth four, 40 multi-parent, acyclic, 83 weak components including 67 isolated; common reachability 803 to 796",
+      "annotation": "full old 601-axis 10,213 positive, 4,968 negative, 1,787,819 unknown; report induced mask from pinned label assets",
+      "independence": "V2 train exact ID, original MD5, URL and Flickr checks found no match, visual near duplicates against training media unknown"},
+    "coco_stuff": {"split": "NEXT-007B published 1000 fit / 3998 analysis official 2017 val",
+      "source": "COCO official JPEG and publisher taxonomy; 174 nodes, 101 direct edges, 73 roots, depth one, no multiparent, acyclic",
+      "annotation": "NEXT-007B masks, 171 observed official labels, analysis void 4.13%; no explicit negative supervision",
+      "sampling": "reuse published seed, group split and two excluded near duplicates from NEXT-007B protocol; no edits"},
+    "fsd50k": {"domain": "Freesound environmental audio, public Zenodo 4060432 plus AudioSet ontology, separate modality and collection",
+      "status": "candidate scope approved; simultaneous admission lane, conditional on separate final data lock",
+      "candidate_graph": "NEXT-009 followup public edge audit; 36 nodes, 27 edges, 9 roots, depth three, acyclic no multiparent before final semantic/data lock",
+      "pending": "licensed media, content grouping and final cohort SHA; no effect claims in this visual lane"}
+  },
+  "models": {
+    "vit": "OpenAI CLIP ViT-B/32 weights/preprocessing pinned by NEXT-006",
+    "rn50": "OpenAI CLIP RN50 weights/preprocessing pinned by NEXT-006; reference where already on approved candidate universe",
+    "siglip": "google/siglip-base-patch16-224, immutable 7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed, official preprocessing/scale/bias, NEXT-006",
+    "oidv2": "official Open Images V2 ResNet 101 MetaGraph, 5000 official MID indices, archive SHA d8496199868a778c274c9e5246f1833a38e2dc9f22805c555f855cf351dafba1; TensorFlow CPU 2.20.0, unchanged graph"
+  },
+  "calibration": {
+    "common": "fresh model-specific pooled raw-logits standardization on other four old clean folds, float64 ddof=0, sigmoid, explicit 2^-40 score grid",
+    "old_siglip_601": "cached, SHA-checked NEXT-003/004 fivefold clean cosine standardization, do not substitute common-grid lane",
+    "coco": "retain NEXT-007B clean 1000 fit independent cosine standardization for the 62 gaps and SigLIP; preserve prior parameters; fivefold sensitivity separate",
+    "independent_oi": "separate frozen 1000 clean fit, common graph native logits, considered engineering bridge unless activated separately",
+    "calibration_check": "float64 independent scalar fsum on each training fold, reconstruct all held-out rows and retain moments/fold keys"
+  },
+  "query": {
+    "main": "own top-4",
+    "fixed": "same-image ViT raw cosine rank top-4, separately on induced axis",
+    "sensitivity": "top-1/2/8; q>=.50 cap8; rank-prioritized antichain; hash random seed 20261226; shared strict ancestry and descendancy",
+    "order": "descending score then ascending original MID; distinguish empty and topologically unmatched",
+    "unsupported": "COCO shared descendant k4 does not exist, 9 cells"
+  },
+  "budgets": {"epsilon":"0.10","tau":["0.15","0.20","0.30"],"delta_L0":1,"delta_L1":["0.15","0.30"]},
+  "units": "each image within its lane, sorted MID set for unique bundle, budgets repeated within unit; threshold eligibility and accuracy grouping stay separate",
+  "primary": "corrected exact E L0 inclusive K/D; report joint infeasible, finite-only, singleton infeasible, unresolved, Wilson rates",
+  "ties": "score ties by exact original MID; for repairs verify any optimal release set and exact witnesses; report varying withdrawal definitions separately",
+  "resume": "100-image oracle gate, independently check fixed queries and a deterministic L1 subset; 200-image output batches, payload and config SHA per batch, do not rerun archived accepted rows",
+  "resources": "E:/QARC-Research-Assets targets and upstream read-only paper topology; portable --assets; Python 3.12, TensorFlow CPU 2.20, Torch 2.9.1/cu128 on RTX 4070; report deviations rather than regenerate frozen v1",
+  "scope": "113 previously identified candidate cells plus 18 common own ViT/SigLIP top-4 parity and 9 fixed common comparators; do not call this cross-domain confirmation. Frozen NEXT-007 not opened"
+}

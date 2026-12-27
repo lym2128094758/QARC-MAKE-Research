@@ -1,0 +1,13 @@
+{
+  "status": "authorized_acquisition_and_admission_only",
+  "source": "official Zenodo 4060432 ranged WAV members; no entire volumes or other providers",
+  "inputs": "NEXT-009-followup eligible 444 eval and fixed one-per-uploader reserve 220; dev official split and labelled clips never previously accessed for experiments",
+  "candidate_filter": "CC0 with uploader, directly annotated environmental category on reviewed axis; scoped environmental keywords and anti-music exclusions from NEXT-005; reject uncertain metadata and explicit music, speech, remixes or samples",
+  "fit_exclusion": "exclude all known prior dev recordings and their uploaders (including failed or first-attempt acquisitions), prior eval media/source groups, normalized duplicates and all official evaluation uploaders",
+  "fit_target": 100,
+  "eval_target": 220,
+  "sampling": "one metadata candidate per uploader; existing deterministic eval order; for fit hash(qarc-next-010-fit-v1:clipid) and choose first per uploader; no model-based filtering",
+  "near_duplicate": "file SHA-256 and normalized PCM hashes; acoustic coarse log spectral fingerprint plus time alignment, conservative cluster handling; no unverified near-duplicates counted independent",
+  "artifact": "cache allowed source WAV locally or digests, rate receipts and refusal reasons; no labels, scores or audio mixture selected by outcomes",
+  "limits": "source independence approved under stated restricted scope; YouTube training crosswalk unknown for almost all examples; formal AST inference needs separate committed admitted-cohort lock"
+}

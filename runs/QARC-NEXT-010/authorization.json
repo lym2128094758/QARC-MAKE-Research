@@ -1,0 +1,19 @@
+{
+  "task": "QARC-NEXT-010",
+  "base": "b6d23d5",
+  "upstream_pin": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+  "approver_role": "project experiment lead, explicit authorization in this conversation",
+  "authorized": [
+    "real visual full expansion; common graph and fivefold protocol",
+    "report own and fixed separately",
+    "FSD50K distinct collection for scoped cross-modal mechanism validation",
+    "audit licensed non-music recordings, duplicates, official semantics, independent clean fit",
+    "separate dependency gates; run locked experiments without further approval",
+    "push only to independent repository main and verify"
+  ],
+  "limits": [
+    "unknown training-asset overlap must remain disclosed",
+    "no NEXT-007 official test data access or edits; source CASM stays read-only",
+    "no synthetic substitutes or manuscript edits"
+  ]
+}
