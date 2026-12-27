@@ -1,0 +1,11 @@
+pandoc 3.10.2 XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)
+diagnostics
+2
+Missing character: There is no 可 (U+53EF) in font TeX Gyre Termes/OT:script=lat
+Missing character: There is no 行 (U+884C) in font TeX Gyre Termes/OT:script=lat
+tables 5 figures 3 tags 7
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-NEXT-017\build.py", line 65, in <module>
+    if issues: raise ValueError('see TeX diagnostics')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: see TeX diagnostics

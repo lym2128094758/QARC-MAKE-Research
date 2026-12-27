@@ -1,0 +1,6 @@
+PASS: six paper tables, individual ratios, Wilson bounds, three witness pairs, archived secondary endpoints
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-NEXT-017\check.py", line 119, in <module>
+    assert {int(i) for z in re.findall(r'\[([0-9,]+)\]',head) for i in z.split(',') if i.isdigit()}==set(range(1,20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,116 @@
+[
+  {
+    "file": "README.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "6aa50049821d99fb3978a4e05f705355e768928c570f3d8b2b93198f6685a8c6",
+    "lines": 64
+  },
+  {
+    "file": "tasks/NEXT_TASK.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "c80dda8dc482e123ebec909e05ff51c2ce2d9e536ab4ff4317b98054a3861217",
+    "lines": 26
+  },
+  {
+    "file": "tasks/QARC-NEXT-017.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "9ddb54497e7534a414fd2dd6c1e791d816c0d419ec63c7e7b9450b508fce3ba9",
+    "lines": 9
+  },
+  {
+    "file": "paper/QARC-core-017-zh.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "3644eb0f1a6d0453a065e9ef65003acdc2138890c5633f95b0cdf6abb6ffa02c",
+    "lines": 66
+  },
+  {
+    "file": "runs/QARC-NEXT-016/README.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "d2e0735033094d8fee2331d2cc43606e74d691e807eefcd9e8535a7373442414",
+    "lines": 44
+  },
+  {
+    "file": "runs/QARC-NEXT-016/followup/README.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "22254d2e8cb8767fb432a4e3a2c5de94c41ff3a1fd963183188b7826073abbf2",
+    "lines": 79
+  },
+  {
+    "file": "runs/QARC-NEXT-016/followup/RUN.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "6dc0cd0c7cc5c65223c82948674487df6acde0cdc48dce3c539c29140aa3ddf6",
+    "lines": 54
+  },
+  {
+    "file": "runs/QARC-NEXT-016/数学核验.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "1f238e124e35ea449eff249ad6adad001a840860146fcee0900fffb2b9a273c1",
+    "lines": 79
+  },
+  {
+    "file": "runs/QARC-NEXT-016/正文勘误.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "1554710ff11839a0c9e041922732929f575c3d5b4c4234e48b892570afef1718",
+    "lines": 75
+  },
+  {
+    "file": "runs/QARC-NEXT-016/创新性对照.md",
+    "commit": "001f612d04ec4c0b98c6782a808d144809da1e25",
+    "sha256": "f0de9dbd770c8414ddb6e88142f73b97bf1ae9ec1eeccd46dbf2dd6bf161faa0",
+    "lines": 53
+  },
+  {
+    "file": "paper-MAKE-E-L0/NEXT_AUTHOR_HANDOFF_20261223.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "a3939c21f5b90b7be4dd9005bd0cb34e8979272ded9a6d3b0ff891d135b1b1ba",
+    "lines": 224
+  },
+  {
+    "file": "paper-MAKE-E-L0/Manuscript-MAKE-E-L0-zh.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "ca5c5a59d748e8196e23bd4f0f76b8cade08dfa335a2ac1d00b17c4b7dbd319b",
+    "lines": 469
+  },
+  {
+    "file": "paper-MAKE-E-L0/Positioning-Comparison-zh.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "ea7d2ffd8df1d044ff4454bfd24c42512028c2ce7b418c5b15aab6e17f9933e3",
+    "lines": 262
+  },
+  {
+    "file": "paper-MAKE-E-L0/working-v2/Experiment-Plan-v2.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "c4d05e66f2ce9a27ac3dc854cc2379684caf90d5dba3960a2691f4a36d611834",
+    "lines": 163
+  },
+  {
+    "file": "paper-MAKE-E-L0/working-v2/Formula-Audit-zh.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "3c0c09f438950f92ed45776e7378f286424bc49927a0b3b63b07e703e2a09fba",
+    "lines": 90
+  },
+  {
+    "file": "paper-MAKE-E-L0/experiments/README.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "4ff99525aaf7e96f2fb306eb536a2b535e9f0bd15a4f19baeafd2d94c40bf5f0",
+    "lines": 54
+  },
+  {
+    "file": "paper-MAKE-E-L0/Paper-Scope.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "3c7d36acd252f366087f132ddb0935a6a5328d9cfd5d81ee8cb315fe74d9fb62",
+    "lines": 26
+  },
+  {
+    "file": "paper-MAKE-E-L0/Revision-Risk-Audit-zh.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "12163d5f552017c6b6a75c2bfa7a6c6211c30e157c6eb1dc1c1cf09854fb25bd",
+    "lines": 310
+  },
+  {
+    "file": "paper-MAKE-E-L0/sections/04_theory_and_certificates.md",
+    "commit": "dfa52ae267cc1b1599f05e4836398f72c62e552c",
+    "sha256": "d54e2a2d9eee0fe84a4387cc702e254eb5bd63890c96d8a90b745d64d2ee3f5b",
+    "lines": 154
+  }
+]

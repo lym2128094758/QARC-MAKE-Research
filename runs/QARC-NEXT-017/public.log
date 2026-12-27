@@ -1,0 +1,22 @@
+SHA-256 verified
+{
+  "rows": 1278655,
+  "k2_posthoc": 6002,
+  "minimum_paths_2": 10404,
+  "minimum_paths_3": 17,
+  "event_keys": 10421,
+  "loss_keys": 489,
+  "switches": 7613,
+  "contract_pairs": 378,
+  "strict_empty": 9
+}
+PASS: exact boundary, cap, zero budget, duplicate, weighted paths, components, contracts, forest and dual examples
+hash OK QARC-NEXT-016 61
+hash OK followup 27
+radius records 163278 false inclusions 1343
+old601 primary 2501 2471 30 max assignments per block 512
+common primary 1200 1167 33 max assignments per block 32
+common plus-native 1214 1181 33 max assignments per block 32
+old601 dedup 1894 1872 22 max assignments per block 512
+common dedup 875 855 20 max assignments per block 32
+OK: exact optima 74 path records 3715 pair certificates 173 transitions 11751

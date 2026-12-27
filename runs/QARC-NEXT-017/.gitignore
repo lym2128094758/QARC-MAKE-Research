@@ -1,0 +1,3 @@
+_build/
+check-*.png
+__pycache__/

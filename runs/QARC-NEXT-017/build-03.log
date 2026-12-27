@@ -1,0 +1,87 @@
+pandoc 3.10.2 XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)
+st/tex/generic/gettitlestring/gettitlestring.sty
+
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hxetex.def
+
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+
+
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKrmdefault'
+
+(xeCJK)                (FandolSong-Regular(0)).
+
+
+
+
+
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-NEXT-017\build.py", line 60, in <module>
+    s=run(['xelatex','-no-shell-escape','-interaction=nonstopmode','-halt-on-error','-output-directory='+str(B),str(B/'main.tex')])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\runs\QARC-NEXT-017\build.py", line 12, in run
+    raise RuntimeError(args[0])
+Package xeCJK Warning: Redefining CJKfamily `\CJKsfdefault'
+
+(xeCJK)                (FandolHei-Regular).
+
+
+
+(<repo>\runs\QARC-NEXT-017\_build/main.aux)
+
+*geometry* driver: auto-detecting
+
+*geometry* detected driver: xetex
+
+(<repo>\runs\QARC-NEXT-017\_build/main.out)
+
+(<repo>\runs\QARC-NEXT-017\_build/main.out) [1]
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd) [2] [3] [4] [5]
+
+[6] [7] [8] [9] [10] [11] [12] [13] [14]
+
+! Missing $ inserted.
+
+<inserted text>
+
+                $
+
+l.427 \$ W\_b=\min
+
+                  \_\{T\in\mathcal T\_b\}(k-\textbar T\textbar-\alpha\_T). \$\$
+
+
+
+Output written on <repo>\runs\QARC-NEXT-017\_build/main.pdf (14
+
+pages).
+
+Transcript written on <repo>\runs\QARC-NEXT-017\_build/main.log.
+
+
+
+
+RuntimeError: xelatex

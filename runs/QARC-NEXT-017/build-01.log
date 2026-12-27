@@ -1,0 +1,63 @@
+pandoc 3.10.2 XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex)
+
+entering extended mode
+
+(<repo>/runs/QARC-NEXT-017/_build/main.tex
+
+LaTeX2e <2025-11-01>
+
+L3 programming layer <2026-01-19>
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexart.cls
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg)
+
+(e:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+
+Document Class: ctexart 2022/07/14 v2.5.10 Chinese adapter for class article (C
+
+TEX)
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty)
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty)
+
+(e:/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
+
+(e:/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def))
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg)
+
+
+
+! LaTeX Error: Key 'ctex/option/zihao' accepts only a fixed set of choices.
+
+
+
+For immediate help type H <return>.
+
+ ...
+
+
+
+l.336   }
+
+
+
+No pages of output.
+
+Transcript written on <repo>\runs\QARC-NEXT-017\_build/main.log.
+
+
+
+
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-NEXT-017\build.py", line 60, in <module>
+    s=run(['xelatex','-no-shell-escape','-interaction=nonstopmode','-halt-on-error','-output-directory='+str(B),str(B/'main.tex')])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\runs\QARC-NEXT-017\build.py", line 12, in run
+    raise RuntimeError(args[0])
+RuntimeError: xelatex
