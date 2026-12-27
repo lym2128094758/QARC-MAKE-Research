@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<repo>\runs\QARC-LONG-002\D\structure.py", line 65, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "<repo>\runs\QARC-LONG-002\D\structure.py", line 21, in run
+    ref=bytes.fromhex(read(H/'grid'/f'{ds}-budget-10-20-0-4.json')['bits'])
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\runs\QARC-NEXT-018\inputs.py", line 19, in read
+    def read(p):return json.loads(p.read_bytes())
+                                  ^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<repo>\\runs\\QARC-NEXT-018\\grid\\common-budget-10-20-0-4.json'

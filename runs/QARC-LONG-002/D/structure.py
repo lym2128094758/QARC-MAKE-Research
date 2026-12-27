@@ -3,7 +3,7 @@ import time,datetime,sys,hashlib,json,subprocess,csv,random,platform
 from pathlib import Path
 H=Path(__file__).resolve().parent
 sys.path.insert(0,str(H.parents[1]/'QARC-NEXT-018'))
-from inputs import *
+from inputs import graph,scores,queries,read,replay,S,pack,sha256,np,gzip
 from collections import Counter
 from graphlib import TopologicalSorter,CycleError
 def run():
