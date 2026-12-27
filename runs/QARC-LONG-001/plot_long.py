@@ -37,7 +37,7 @@ def render(r,path):
     save(fig,path,NAMES[0])
     fig,axes=plt.subplots(1,3,figsize=(11,3.8),layout='constrained')
     for ax,t in zip(axes,(.15,.2,.30),strict=True):
-        rec=next((x for x in r['paired'] if x['label']=='SigLIP_transition' and x['left'][-1]==t),None)
+        rec=next((x for x in r['paired'] if x['label']=='SigLIP_transition' and x['left_key'][-1]==t),None)
         if rec:
             data=np.asarray(rec['states_3x3'])
             ax.imshow(np.log1p(data),cmap='Blues')

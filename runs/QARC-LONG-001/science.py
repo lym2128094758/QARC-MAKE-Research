@@ -116,6 +116,7 @@ def calibration(assets,out,ds,model,tier):
 
 def audio_edges(assets,out):
     ids,axis,links,_,_,meta=audio(assets)
+    links=[tuple(edge) for edge in links]
     base=Dag(axis,links)
     s=meta['grid']
     q=top(s,axis)

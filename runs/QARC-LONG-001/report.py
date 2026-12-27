@@ -119,7 +119,7 @@ def rebuild(work,receipts, figures_root=None):
         n=len(ids)
         if n not in draws:
             draws[n]=np.random.default_rng(20261228).integers(n,size=(2000,n),dtype=np.int32)
-        paired.append(dict(label=label,left=left,right=right,**compare(l,r,draws[n])))
+        paired.append(dict(label=label,left_key=left,right_key=right,**compare(l,r,draws[n])))
     for ds,m,recipe,track,t in sorted(matrices):
         if recipe=='fivefold':
             con((ds,m,recipe,track,t),(ds,m,'independent',track,t),'fold_to_independent')

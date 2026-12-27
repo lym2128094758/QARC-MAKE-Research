@@ -15,7 +15,7 @@ def reports(result,receipts,status,final):
     for key,r in sorted(receipts.items()):
         task_lines.append(f"| {key} | {r['status']} | {r.get('seconds','—')} |")
     put('进度.md','\n'.join(['# 实验进度','',*task_lines,'','已完成格、NA 和待办均按计划逐格计。']))
-    focal=next((x for x in result['paired'] if x['label']=='SigLIP_transition' and x['left'][-1]==.2),None)
+    focal=next((x for x in result['paired'] if x['label']=='SigLIP_transition' and x['left_key'][-1]==.2),None)
     sig='SigLIP 转移证据尚无可验收产物。'
     if focal:
         left,right=focal['left'],focal['right']

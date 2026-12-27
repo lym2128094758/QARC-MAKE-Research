@@ -66,10 +66,54 @@ def jobs(smoke=False):
     return items
 
 
-def fingerprint(args,inventory):
+def fingerprint(args,inventory,ref=None):
     local=inventory.get(args[3],{})
-    source={p.name:digest(p) for p in HERE.glob('*.py')}
-    return abbreviated([args,source,digest(HERE/'PLAN.json'),inventory['archives'],local])
+    if ref:
+        from hashlib import sha256
+        from publish import git
+        def committed(path):
+            return sha256(git('show',f'{ref}:{path.relative_to(REPO).as_posix()}')).hexdigest()
+        source={p.name:committed(p) for p in HERE.glob('*.py')}
+        protocol=committed(HERE/'PLAN.json')
+    else:
+        source={p.name:digest(p) for p in HERE.glob('*.py')}
+        protocol=digest(HERE/'PLAN.json')
+    return abbreviated([args,source,protocol,inventory['archives'],local])
+
+
+def accept_prior(queue,inventory,receipts,ref):
+    """Reuse revision-2 research receipts after repairing packaging and audio CLI.
+
+    Scores and results stay tied to their original successful worker executable.
+    This bridge is specific to revisions recorded in the recovery notes.
+    """
+    from publish import git
+    import ast
+    from protocol import TARGET
+    if not ref.startswith('20f0695'):
+        raise ValueError('prior receipt migration is only registered for revision 2')
+    old_plan=json.loads(git('show',f'{ref}:{TARGET}/PLAN.json'))
+    new_plan=read(HERE/'PLAN.json')
+    for obj in (old_plan,new_plan):
+        obj.pop('runner_revision')
+    if old_plan!=new_plan:
+        raise ValueError('scientific plan changed')
+    for name in ('core.py','datasets.py','io_long.py','controls.py'):
+        if (HERE/name).read_bytes()!=git('show',f'{ref}:{TARGET}/{name}'):
+            raise ValueError(f'worker dependency changed: {name}')
+    def calibration_ast(text):
+        tree=ast.parse(text)
+        tree.body=[n for n in tree.body if not isinstance(n,ast.FunctionDef) or n.name!='audio_edges']
+        return ast.dump(tree)
+    if calibration_ast((HERE/'science.py').read_bytes())!=calibration_ast(git('show',f'{ref}:{TARGET}/science.py')):
+        raise ValueError('visual calibration worker changed')
+    for job in queue:
+        key=job[0]
+        prior=receipts.get(key)
+        if key!='audio' and pass_receipt(prior,fingerprint(job,inventory,ref)):
+            prior['retained_worker_signature']=prior['signature']
+            prior['signature']=fingerprint(job,inventory)
+            print('Retained unchanged scientific worker receipt',key,flush=True)
 
 
 def pass_receipt(receipt,signature):
@@ -237,6 +281,7 @@ def main():
     p.add_argument('--local',type=Path,required=True)
     p.add_argument('--freeze',default='')
     p.add_argument('--task')
+    p.add_argument('--reuse-freeze')
     a=p.parse_args()
     assets,local=a.assets.resolve(),a.local.resolve()
     if a.action=='prepare':
@@ -292,6 +337,8 @@ def main():
         except (ValueError,subprocess.SubprocessError) as err:
             dump(local/'freeze-blocked.json',dict(reason=type(err).__name__))
             print('Remote freeze gate blocked; only archival tasks run',flush=True)
+        if a.reuse_freeze and freeze_ok:
+            accept_prior(queue,inventory,receipts,a.reuse_freeze)
         main_stage=[j for j in queue if j[0] in ('archive','audio') or j[0].endswith('-primary')]
         next_stage=[j for j in queue if j not in main_stage]
         for subset,final in ((main_stage,False),(next_stage,True)):

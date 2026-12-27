@@ -5,7 +5,8 @@ param(
   [string]$Local = 'E:/QARC-Research-Assets/QARC-LONG-001/state',
   [string]$Python = 'E:/QARC-Research-Assets/QARC-NEXT-011/venv/Scripts/python.exe',
   [string]$Freeze,
-  [string]$Task
+  [string]$Task,
+  [string]$ReuseFreeze
 )
 $ErrorActionPreference = 'Stop'
 if ($Action -eq 'Status') {
@@ -27,6 +28,7 @@ if ($Action -in @('Start','Resume','Verify') -and -not $Freeze) {
 $opts = @('-E','-s','-B','-X','utf8',$script,$Action.ToLowerInvariant(),'--assets',$Assets,'--local',$Local)
 if ($Freeze) { $opts += @('--freeze',$Freeze) }
 if ($Task) { $opts += @('--task',$Task) }
+if ($ReuseFreeze) { $opts += @('--reuse-freeze',$ReuseFreeze) }
 if ($Action -in @('Start','Resume')) {
     New-Item -ItemType Directory -Force -Path $Local | Out-Null
     $stamp = Get-Date -Format 'yyyyMMdd-HHmmss-fff'
