@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<clean>/runs\QARC-NEXT-032\replay.py", line 26, in <module>
+    assert all(isinstance(v,float) and abs(v-w)<1e-12 for v,w in diff.values()),diff
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'/sha256/NEXT-001/evidence/asset-preflight.json': ['d1fd65ee5fa238161b32cdc8360c851bb0676540386234ebc7644dc8d67a8050', '553c08b7619a029ee86a28be454a26023ce696848f1212d6ef3dc487a48452c2'], '/sha256/NEXT-010/evidence/audio-cells.csv': ['07cd696b2f6274c3151e695e12b075ff0a817a88404c89bd06b37b70231e771b', '2e9c6815e1025987d423c421b8ad7ad3637ffa5d1ac38996c2f3cb5ee73de98b']}

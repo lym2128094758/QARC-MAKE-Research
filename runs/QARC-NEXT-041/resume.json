@@ -1,0 +1,60 @@
+{
+ "line_endings_staged": [
+  "runs/QARC-NEXT-001/evidence/asset-preflight.json",
+  "runs/QARC-NEXT-010/evidence/audio-cells.csv",
+  "runs/QARC-NEXT-010/evidence/l1-cells.csv",
+  "runs/QARC-NEXT-010/evidence/visual-cells.csv",
+  "runs/QARC-NEXT-032/replay.py",
+  "runs/QARC-NEXT-032/second.py"
+ ],
+ "passed": true,
+ "full": true,
+ "python": "3.12.14",
+ "numpy": "2.3.5",
+ "scipy": "1.16.3",
+ "input_files": 120,
+ "pin": "74e488b730956bef8dc8f6f9e8623b30176dbee078b79e583d22b3c753758436",
+ "jobs": {
+  "audio": {
+   "status": "PASS",
+   "seconds": 0.6774924999917857,
+   "stdout": "PASS conditions 576 top4_budget_records 16 nonrain_distinct_groups 3 release_subsets 256\n"
+  },
+  "sonyc": {
+   "status": "PASS",
+   "seconds": 0.3412231999973301,
+   "stdout": "PASS augmented-lstsq max discrepancy 5.2638449155040234e-14 replayed rows 777 unique queried nodes 20 need at least one edit {0.15: 1, 0.2: 1, 0.3: 1}\nSensor-disjoint. Validation verified 31 of 259\n"
+  },
+  "algorithm": {
+   "status": "PASS",
+   "seconds": 0.7002058000070974,
+   "stdout": "cost cells, budgets, rows, finite, unit unique, gaps 432 3456 485892 346343 3 {'unit': 10, 'rank': 38, 'branch': 39083}\ncommon records, local choices, projection lower, feasible upper 1200 1927 33 33\nold601 records, local choices, projection lower, feasible upper 2501 4207 30 30\nwordnet records, local choices, projection lower, feasible upper 143 238 0 0\nPASS conditional on released masks, blockers and support lists. Private input replay is separate.\n"
+  },
+  "statistics": {
+   "status": "PASS",
+   "seconds": 1.1042083000065759,
+   "stdout": "{\"python\": \"3.12.14\", \"numpy\": \"2.3.5\", \"threads\": \"1\", \"wilson007\": [0.03593793706991986, 0.05112386391058616], \"wilson_anti\": [0.6001898158986972, 0.7334189900050258], \"L1\": [2.7755575615628914e-17, 0.0, 0.0], \"M5\": 90, \"supplement\": {\"cross\": 75, \"touch\": 3, \"zero\": 12}, \"trajectories\": 35700, \"mappings\": 23, \"matched_ci\": [-0.025540975520069634, -0.005137661922273816], \"jpeg\": [[3800, -13], [3800, -12], [3775, 1], [3775, 7], [3755, 28], [3755, 49]]}\n"
+  },
+  "statistics4": {
+   "status": "PASS",
+   "seconds": 1.1101405999797862,
+   "stdout": "{\"python\": \"3.12.14\", \"numpy\": \"2.3.5\", \"threads\": \"4\", \"wilson007\": [0.03593793706991986, 0.05112386391058616], \"wilson_anti\": [0.6001898158986972, 0.7334189900050258], \"L1\": [2.7755575615628914e-17, 0.0, 0.0], \"M5\": 90, \"supplement\": {\"cross\": 75, \"touch\": 3, \"zero\": 12}, \"trajectories\": 35700, \"mappings\": 23, \"matched_ci\": [-0.025540975520069634, -0.005137661922273816], \"jpeg\": [[3800, -13], [3800, -12], [3775, 1], [3775, 7], [3755, 28], [3755, 49]]}\n"
+  },
+  "F": {
+   "status": "PASS",
+   "seconds": 0.25853920000372455,
+   "stdout": "PASS old images 3000 events 134 both contracts x all orderings 6432\nPASS coco images 3998 events 91 both contracts x all orderings 4368\n"
+  },
+  "original": {
+   "status": "PASS",
+   "seconds": 1.6040655000251718,
+   "stdout": "{'python': '3.12.14', 'numpy': '2.3.5', 'sha': '69c4302c5a6feed5779a1a93f2cd205c732e06e0b040e3441cf1e8c630072a38', 'upstream': 'dfa52ae267cc1b1599f05e4836398f72c62e552c', 'crlf': 3105, 'F.log': [0.2645, 'b62bbcdaa74e97824581ab54794d513c855181c04d35e39724b501619aa345e5', 2], 'private/blind.csv': [0.2799, 'b641d9f965c678039ad3ef5ca67410956d1ae2293449ed2de5cc3d8147d9925b', 39], 'replay.json': [0.7841, '2c5d1b51fdcb38f346142c2779c9ce1811dca2901732d7482ab0feed98a2b8fe', 2408], 'fields': 1055, 'exact_fields': 1055, 'differences': {}, 'byte_equal': True, 'normalized_equal': True, 'F': 'PASS old images 3000 events 134 both contracts x all orderings 6432\\nPASS coco images 3998 events 91 both contracts x all orderings 4368\\n'}\n"
+  },
+  "independent": {
+   "status": "PASS",
+   "seconds": 1.1116007000091486,
+   "stdout": "{'contracts': 756, 'images': 271, 'axis_images': 376, 'changed_order': 720, 'wrong_decodings_without_sort': 22677, 'common': 0, 'source_label_codes': {'direct_positive': 526, 'unknown': 876, 'explicit_negative': 14, 'ancestor_implied': 124, 'unannotated': 260, '1': 242, '-1': 950, '0': 32}, 'groups': 10, 'comparisons': Counter({'cross': 78, 'zero': 12}), 'max_error': 4.440892098500626e-16, 'queue': {'all': 1104, 'lowest': 749, 'random50': 1104, 'violation': 38}, 'axis_blind_images': 22, 'blind_by_axis': {'coco': 22, 'common': 11, 'old': 5}, 'old_same': 193, 'old_exact': 2, 'audio': 7, 'outside': 151, 'audio_rows': 19053}\n"
+  }
+ },
+ "elapsed": 0.33408451080322266
+}

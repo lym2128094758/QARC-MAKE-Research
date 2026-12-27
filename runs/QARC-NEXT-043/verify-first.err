@@ -1,0 +1,3 @@
+verify.py line 37, additional source verification after 30 paired rows passed
+ValueError: invalid literal for int() with base 10: '0.0'
+Only 0.0 and 1.0 are accepted as alternative encodings of exact binary values.

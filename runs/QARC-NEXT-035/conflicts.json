@@ -1,0 +1,78 @@
+[
+ {
+  "key": "957fdcdac7e695153e5e",
+  "path": [
+   "Clothing",
+   "Footwear"
+  ],
+  "groups": [
+   [
+    "old",
+    "vit",
+    0
+   ],
+   [
+    "old",
+    "vit",
+    1
+   ],
+   [
+    "common",
+    "vit",
+    0
+   ],
+   [
+    "common",
+    "vit",
+    1
+   ]
+  ],
+  "direct": {
+   "validation-annotations-human-imagelabels-boxable.csv": [
+    0.0,
+    1.0
+   ],
+   "oi5human.csv": [
+    1.0,
+    1.0
+   ],
+   "oi7human.csv": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "f8f3e5dff5a33b9b8873",
+  "path": [
+   "Sports equipment",
+   "Balance beam"
+  ],
+  "groups": [
+   [
+    "common",
+    "vit",
+    0
+   ],
+   [
+    "common",
+    "vit",
+    1
+   ]
+  ],
+  "direct": {
+   "validation-annotations-human-imagelabels-boxable.csv": [
+    0.0,
+    1.0
+   ],
+   "oi5human.csv": [
+    1.0,
+    1.0
+   ],
+   "oi7human.csv": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+]
