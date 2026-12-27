@@ -1,0 +1,7 @@
+solve.py exit 0 seconds 16.888 total seconds 15.502
+certify.py exit 0 seconds 20.625 total 10421 triple 17 cells/strata 170
+verify.py --local exit 0 seconds 13.386 PASS including score boxes, forest replay and complete conflict search
+pairs.py --make exit 0 seconds 1.737 old601 valid disjoint pairs 30 by child {87: 1, 160: 3, 166: 2, 175: 3, 238: 2, 285: 8, 343: 2, 414: 6, 600: 3}
+pairs.py exit 0 seconds 0.174 old601 valid disjoint pairs 30 by child {87: 1, 160: 3, 166: 2, 175: 3, 238: 2, 285: 8, 343: 2, 414: 6, 600: 3}
+independent.py exit 0 seconds 3.819 old601 bootstrap 1000 cell reoptimizations 24000 forests 47 holdout rows 175 all matched
+byte-identical 11 artifacts 2997905 bytes

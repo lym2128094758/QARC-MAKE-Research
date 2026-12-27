@@ -1,0 +1,16 @@
+{
+ "python": "3.12.14",
+ "os": "Windows-11-10.0.26200-SP0",
+ "architecture": "AMD64",
+ "venv": true,
+ "packages": [
+  "numpy==2.5.5",
+  "pip==25.0.1",
+  "scipy==1.18.1"
+ ],
+ "pip_check": "No broken requirements found.",
+ "driver": "784b493",
+ "reference": "fafbebd69e88e73e1c84b187c8e1f527c7c0f5b4",
+ "official_tree_materialized": false,
+ "tracked_018_evidence_in_sparse_patterns": false
+}

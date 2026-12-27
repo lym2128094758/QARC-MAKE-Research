@@ -1,0 +1,10 @@
+Collecting numpy==2.5.5
+  Using cached numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting scipy==1.18.1
+  Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Using cached numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+   ---------------------------------------- 36.7/36.7 MB 10.6 MB/s eta 0:00:00
+Saved <wheelhouse>/numpy-2.5.5-cp312-cp312-win_amd64.whl
+Saved <wheelhouse>/scipy-1.18.1-cp312-cp312-win_amd64.whl
+Successfully downloaded numpy scipy

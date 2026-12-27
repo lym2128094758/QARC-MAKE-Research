@@ -1,0 +1,5 @@
+Looking in links: <wheelhouse>
+Processing <wheelhouse>\numpy-2.5.5-cp312-cp312-win_amd64.whl (from -r runs/QARC-LONG-002/replica/requirements-win312.lock (line 1))
+Processing <wheelhouse>\scipy-1.18.1-cp312-cp312-win_amd64.whl (from -r runs/QARC-LONG-002/replica/requirements-win312.lock (line 2))
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.5.5 scipy-1.18.1

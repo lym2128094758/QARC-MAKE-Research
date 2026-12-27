@@ -1,0 +1,18 @@
+cell25 cells 1 replayed 3000 positive 121
+cell25 0 U 121 R 103 bounds 0 18 cuts 18 block peak 1
+cell25 1 U 121 R 116 bounds 0 5 cuts 5 block peak 2
+cell25 2 U 118 R 118 bounds 3 3 cuts 0 block peak 2
+cell25 verified raw keys 121 9fc98733de59fe33b2080ded6543b4dcfd01ed91eead17faca32a0633e796dbf seconds 0.06
+common cells 42 replayed 126000 positive 1200
+common 0 U 1200 R 1073 bounds 0 127 cuts 127 block peak 1
+common 1 U 1200 R 1062 bounds 0 127 cuts 138 block peak 4
+common 2 U 1170 R 1166 bounds 30 34 cuts 4 block peak 16
+common 3 U 1167 R 1167 bounds 33 33 cuts 0 block peak 16
+common verified raw keys 1200 90f52223ab13a3bfc00ddd3f504c8e2fd024fa193cb002b1014c6b6d8ad0f0f7 seconds 0.757
+old601 cells 24 replayed 72000 positive 2501
+old601 0 U 2501 R 2337 bounds 0 164 cuts 164 block peak 1
+old601 1 U 2501 R 2457 bounds 0 44 cuts 44 block peak 12
+old601 2 U 2475 R 2471 bounds 26 30 cuts 4 block peak 16
+old601 3 U 2471 R 2471 bounds 30 30 cuts 0 block peak 16
+old601 verified raw keys 2501 ab4d5f89dec5ce636614e170ad0d1ab854c849f464ca86e70bb157b14e3739d0 seconds 1.111
+total seconds 15.502
