@@ -1,0 +1,1 @@
+121 [{'cell': 25, 'dataset': 'common', 'model': 'vit', 'family': 'fixed_vit', 'design_k': 4, 'actual_k': 4, 'tau_grid': 5497558138880, 'N': 3000, 'D': 2795, 'K': 121, 'digest': 'ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d', 'archive': 'ae3d80663595bb9c201fd6aec1b2c8a8b7eb898d45c97f927e72d808b8e7eb7d'}]
