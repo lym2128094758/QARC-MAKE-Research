@@ -1,0 +1,7 @@
+{
+  "time": "specified before analysis of recordings, based on taxonomy and file metadata",
+  "sample": "first complete release shard (audio-0); other shards reserved for future frozen confirmation, given transfer and effective sensor count. Exclude test and any missing consensus/crowd, remove same bytes or same PCM and canonical 8k PCM equals across FSD and either SONYC pool from both sides.",
+  "labels": "annotator 0 when present, else mean of all positive-ID valid 0/1 responses; ignore -1 unknown. Include fine outputs with >=2 positive and >=2 negative training rows at 0.5 and structurally informative published parent. Skip 'X', duplicated 3-1, 6-3 (unspecified music), 7-3 (crowd potentially non-voice). Keep all parents incident to retained edges. Context labels not used.",
+  "features": "mono PCM to 8k polyphase, Hann 256 hop 128, 20 equally spaced spectral bands excluding DC, means and SD of log(1+band power*1e4). Standardize train only, ridge lambda 1. Stable top4 by published axis codes; no missing value as negative. No score tuning.",
+  "unit": "recordings nested within validation sensor. conditional counts only, report sensor count; repeated clip rows, budgets and human annotations not independent."
+}
