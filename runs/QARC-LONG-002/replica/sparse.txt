@@ -1,0 +1,16 @@
+/runs/QARC-NEXT-018/*.py
+/runs/QARC-NEXT-018/.gitattributes
+/runs/QARC-NEXT-002/evidence/mid-order.txt
+/runs/QARC-NEXT-007B/evidence/graph.json
+/runs/QARC-NEXT-009/evidence/supervised-assets.json
+/runs/QARC-NEXT-010/evidence/visual-run-index.json
+/runs/QARC-NEXT-010/evidence/*-l0.raw.jsonl.gz
+/runs/QARC-NEXT-013/evidence/query-order.zip
+/runs/QARC-NEXT-016/inputs.json
+/runs/QARC-NEXT-016/evidence/confusion.csv
+/runs/QARC-NEXT-016/evidence/members.jsonl.gz
+/runs/QARC-NEXT-016/followup/factors.jsonl.gz
+/runs/QARC-LONG-001/evidence/cal-OI-siglip-*.samples.jsonl.gz
+/runs/QARC-LONG-002/B/independent.py
+/runs/QARC-LONG-002/B/PLAN.json
+/runs/QARC-LONG-002/B/evidence/
