@@ -1,0 +1,1 @@
+PASS Counter({'severe': 81, 'b1_M0': 81, 'exact_shadow': 81, 'b0_ties1': 78, 'b0_M2': 64, 'b1_ties2': 64, 'b1_ties3': 15, 'b0_M3': 12, 'b0_ties2': 3, 'b0_M1': 3, 'b0_M4': 2, 'b1_ties4': 2}) contracts 162 elapsed 0.9983047999849077

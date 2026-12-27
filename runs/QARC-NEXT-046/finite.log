@@ -1,0 +1,1 @@
+PASS Counter({'contracts': 303012, 'feasible': 278442, 'tree_dp': 116772, 'infeasible': 24570, 'tied': 6147}) fixtures only 14 runtime 20.173766000021715
