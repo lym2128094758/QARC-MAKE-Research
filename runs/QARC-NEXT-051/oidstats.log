@@ -1,0 +1,5 @@
+{'ds': 'oi', 'model': 'oidv2', 'cal': 'native', 'family': 'own', 'N': 9978, 'D': 8725, 'K': 76, 'multi': 60}
+{'ds': 'oi', 'model': 'oidv2', 'cal': 'native', 'family': 'fixed', 'N': 9978, 'D': 8725, 'K': 7, 'multi': 5}
+{'ds': 'oi', 'model': 'oidv2', 'cal': 'z', 'family': 'own', 'N': 9978, 'D': 8059, 'K': 12, 'multi': 12}
+{'ds': 'oi', 'model': 'oidv2', 'cal': 'z', 'family': 'fixed', 'N': 9978, 'D': 8059, 'K': 7, 'multi': 6}
+elapsed 5.054946184158325

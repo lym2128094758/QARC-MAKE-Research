@@ -1,0 +1,9 @@
+{'ds': 'oi', 'model': 'siglip', 'cal': 'native', 'family': 'own', 'N': 9978, 'D': 9672, 'K': 13, 'multi': 12}
+{'ds': 'oi', 'model': 'siglip', 'cal': 'native', 'family': 'fixed', 'N': 9978, 'D': 9672, 'K': 15, 'multi': 13}
+{'ds': 'oi', 'model': 'siglip', 'cal': 'z', 'family': 'own', 'N': 9978, 'D': 572, 'K': 75, 'multi': 75}
+{'ds': 'oi', 'model': 'siglip', 'cal': 'z', 'family': 'fixed', 'N': 9978, 'D': 572, 'K': 50, 'multi': 48}
+{'ds': 'coco', 'model': 'siglip', 'cal': 'native', 'family': 'own', 'N': 992, 'D': 973, 'K': 0, 'multi': 0}
+{'ds': 'coco', 'model': 'siglip', 'cal': 'native', 'family': 'fixed', 'N': 992, 'D': 973, 'K': 0, 'multi': 0}
+{'ds': 'coco', 'model': 'siglip', 'cal': 'z', 'family': 'own', 'N': 992, 'D': 245, 'K': 36, 'multi': 36}
+{'ds': 'coco', 'model': 'siglip', 'cal': 'z', 'family': 'fixed', 'N': 992, 'D': 245, 'K': 16, 'multi': 12}
+elapsed 7.094149351119995

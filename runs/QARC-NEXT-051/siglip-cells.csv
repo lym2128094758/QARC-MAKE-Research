@@ -1,0 +1,9 @@
+ds,model,cal,family,N,D,K,multi
+oi,siglip,native,own,9978,9672,13,12
+oi,siglip,native,fixed,9978,9672,15,13
+oi,siglip,z,own,9978,572,75,75
+oi,siglip,z,fixed,9978,572,50,48
+coco,siglip,native,own,992,973,0,0
+coco,siglip,native,fixed,992,973,0,0
+coco,siglip,z,own,992,245,36,36
+coco,siglip,z,fixed,992,245,16,12

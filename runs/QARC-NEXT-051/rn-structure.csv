@@ -1,0 +1,5 @@
+ds,cal,query,total,cert,strict_drop,extra,shadow,unique,internal
+oi,standardized,own,514,514,0,0,514,0,0
+oi,standardized,fixed,329,327,2,2,327,2,2
+coco,standardized,own,50,50,0,0,50,0,0
+coco,standardized,fixed,43,42,1,1,42,1,1
