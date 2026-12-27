@@ -1,0 +1,9 @@
+{
+  "status": "pre-model admission rules",
+  "time_format": "decode verified mono PCM16, resample to 8 kHz for acoustic checks",
+  "exact": "original byte digest and PCM digest; peak-normalized 8 kHz PCM fingerprint also screens re-encodes/gain-only variants, exclude silent or sub-.3 sec",
+  "acoustic": "one second active-window spectral fingerprints at 0.5-second stride; cosine >= .985 shortlist; independent same or shifted waveform confirmation abs correlation >= .975 on at least .75 seconds with admissible amplitude",
+  "ties_and_clusters": "merge acoustically confirmed links, metadata uploader and informative normalized title links, plus prior exposure; exclude any cluster touching cached prior evaluated/development audio or crossing fit/eval; one recording retained per group in original blind order",
+  "minimum_for_inference": "100 effective new clean fit groups and at least 100 admissible eval groups; strictly separate fits and call scores without model-based sample selection; throughput tranche at most 100 eval groups",
+  "scope": "near-duplicate screen for detectable copies, level shifts, polarity shifts and crops; time-stretch, highly transformed copies and unobserved training recordings remain unknown and must be reported"
+}
