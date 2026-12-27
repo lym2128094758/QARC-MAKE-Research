@@ -36,8 +36,12 @@
         "analysis": "522e53aa1c741ba294f4c892ff2984439d971ff0725185799d1fddc5f3e8d0a7",
         "fit": "6c69ec58138d634115268151bc345521178411e6d0fb857cd63a0c790852c1ee"
       },
-      "archived_l0": "coco-siglip-l0.raw.jsonl.gz",
-      "archived_l0_sha256": "bd17e9baef2a0c7170f5557029ca309e02c90d9a972f6def04442e5dbfe154c4"
+      "archived_l0": "runs/QARC-NEXT-010/evidence/coco-siglip-l0.raw.jsonl.gz",
+      "archived_l0_sha256": "bd17e9baef2a0c7170f5557029ca309e02c90d9a972f6def04442e5dbfe154c4",
+      "l0_field": "joint",
+      "reference_selector": {
+        "f": "top"
+      }
     },
     "rn50": {
       "score_files": {
@@ -48,14 +52,19 @@
         "analysis": "cb0ccb9e78de91853357f3db8b39cf142ef0a460772a0c7f57aceb6a783299f9",
         "fit": "b7dca77bc640505c54bc5d0aeee75861836a8c6c8b86dd88eaadebe33d5f7ee5"
       },
-      "archived_l0": "coco-rn50-l0.raw.jsonl.gz",
-      "archived_l0_sha256": "33502414c86f12ded222b87c9c2f992f46cfed8b939c01e7a114291643fa4bd1"
+      "archived_l0": "runs/QARC-NEXT-007B/evidence/rn50-per-image.jsonl.gz",
+      "archived_l0_sha256": "3fcb8f8249697abce568c071afba48ebcc27b49ee6a31925325d35c08648db78",
+      "l0_field": "l0",
+      "reference_selector": {
+        "mapping": "standardized"
+      }
     }
   },
   "repository_inputs": {
     "runs/QARC-NEXT-007B/protocol.json": "af9d84ee2159f69e4a5a16fa4827960c6a30a108a9f6f25c5fc67a92b5022de6",
     "runs/QARC-NEXT-007B/evidence/cohort.jsonl.gz": "656c6f655a4e504b679436e590bce24e64e89237308a0f06cb9716f30fc458e3",
     "runs/QARC-NEXT-007B/evidence/graph.json": "c28f5f33c4b1625857be706ac3aba63f5e97f6501f4844c8a02bb2a11d3ea94f",
+    "runs/QARC-NEXT-007B/evidence/artifact-index.json": "c16cd8207b3d378e3fa318fb5d5b6834b0bdf305d79cf05689b88d1e8575eb6f",
     "runs/QARC-NEXT-008/evidence/coco-m5-summary.json": "4d65c93ec15164b61cb6afa62234ab42d7ac036d8500a9509058788fad7bb6b3",
     "runs/QARC-NEXT-008/withdrawal.py": "754802187b0e7e9fb8b27432bc451a85779d1cbc6ec09369cc9aa3f4c0c3557d",
     "runs/QARC-NEXT-008/protocol.py": "f9e297dbec931e15dfda4eb29a5d42aa6b07cab8109d5a4888694db026ccc5c4",

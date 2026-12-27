@@ -20,7 +20,6 @@ from solve import ExternalGraph
 from diagnose import Scores
 from withdrawal import evaluate_case,RANDOM_SEED
 
-STATS=('N','D','K','past_m5_overlap')
 MODELS=('siglip','rn50')
 ROLE='validation-only COCO previously unused for M5; separate 1000 fit groups; inputs previously used for L0'
 BASE='325d30fca0611f8ec3d5eae184f35f55c13755bb'
@@ -64,15 +63,27 @@ def inputs():
         lane=next(x for x in idx['runs'] if (x['dataset'],x['model'])==('coco',model))
         locations={r:(f'QARC-NEXT-010/coco-siglip-{r}/scores.npz' if model=='siglip'
                       else f'QARC-NEXT-007B/rn50-{r}/scores.npz') for r in ('fit','analysis')}
+        if model=='rn50':
+            ref=e(REPO,'007B')/'rn50-per-image.jsonl.gz'
+            receipt=read(e(REPO,'007B')/'artifact-index.json')
+            archive_sha=next(d['sha256'] for v in receipt.values() if isinstance(v,dict)
+                             for k,d in v.items() if k=='evidence/rn50-per-image.jsonl.gz')
+            selector={'mapping':'standardized'}
+        else:
+            ref=e(REPO,'010')/lane['raw']
+            archive_sha=lane['raw_sha256']
+            selector={'f':'top'}
         result[model]=dict(score_files=locations, score_sha256=lane['calibration']['sources'],
-                           archived_l0=lane['raw'],archived_l0_sha256=lane['raw_sha256'])
+                           archived_l0=ref.relative_to(REPO).as_posix(),archived_l0_sha256=archive_sha,
+                           l0_field='l0' if model=='rn50' else 'joint',reference_selector=selector)
     return result
 
 
 def prepare(assets):
     ids,old,test,fit=load_identity()
     files=('runs/QARC-NEXT-007B/protocol.json','runs/QARC-NEXT-007B/evidence/cohort.jsonl.gz',
-           'runs/QARC-NEXT-007B/evidence/graph.json','runs/QARC-NEXT-008/evidence/coco-m5-summary.json',
+           'runs/QARC-NEXT-007B/evidence/graph.json','runs/QARC-NEXT-007B/evidence/artifact-index.json',
+           'runs/QARC-NEXT-008/evidence/coco-m5-summary.json',
            'runs/QARC-NEXT-008/withdrawal.py','runs/QARC-NEXT-008/protocol.py',
            'runs/QARC-NEXT-003/diagnose.py','runs/QARC-NEXT-003/repair.py','runs/QARC-NEXT-007B/solve.py',
            'runs/QARC-NEXT-011/models.py','runs/QARC-NEXT-011/oracle.py','runs/QARC-NEXT-010/evidence/visual-run-index.json')
@@ -136,8 +147,13 @@ def process(assets,out,ref,online):
             raise ValueError('COCO graph or analysis identity differs')
         if set(admitted)&(fit|old):
             raise ValueError('retained cohort touches fit or old M5')
-        declared={r['id']:r for r in rows(bound(e(REPO,'010')/spec['archived_l0'],spec['archived_l0_sha256']))
-                  if r['f']=='top' and r['k']==4 and r['t']==1}
+        declared={}
+        for r in rows(bound(REPO/spec['archived_l0'],spec['archived_l0_sha256'])):
+            if (r['k'],r['t'])!=(4,1) or any(r.get(k)!=v for k,v in spec['reference_selector'].items()):
+                continue
+            if r['id'] in declared or r['status']!='evaluated':
+                raise ValueError('archived L0 lane duplicates or unresolved rows')
+            declared[r['id']]=r
         if set(declared)!=test:
             raise ValueError('archived L0 lane incomplete')
         idx={key:i for i,key in enumerate(ids)}
@@ -153,7 +169,7 @@ def process(assets,out,ref,online):
             previous=declared[key]
             v,_=raw.enum(score,q,TAU[1])
             singly=[raw.enum(score,[a],TAU[1])[0] for a in q]
-            if (q,v,singly)!=(previous['q'],previous['joint'],previous['single']):
+            if (q,v,singly)!=(previous['q'],previous[spec['l0_field']],previous['single']):
                 save(out/'first-discrepancy.json',dict(model=model,u=short('image',key),q=q,joint=v,single=singly,field='L0'))
                 raise ValueError('new direct-edge screen and cached L0 history differ')
             d=all(x in (0,1) for x in singly)
