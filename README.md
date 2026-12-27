@@ -4,7 +4,9 @@
 
 ## 当前任务入口
 
-[中文核心工作稿](paper/QARC-core-017-zh.md) · [NEXT-017 内部初稿整合与证据核验](tasks/QARC-NEXT-017.md)。尚未完成全稿整合与外部签核。
+[中文核心工作稿](paper/QARC-core-017-zh.md) · [NEXT-017 内部初稿整合与证据核验](tasks/QARC-NEXT-017.md)。已整合[中文初稿](paper/internal-v1/README.md)及 [PDF](paper/internal-v1/QARC-017-zh.pdf)，尚未外部签核。
+
+[初稿二读意见](reviews/NEXT-017-second-read.md) · [NEXT-018 原边验证与修订任务](tasks/QARC-NEXT-018.md)
 
 [投稿前内部评审](reviews/QARC-pre-submission-016.md) · [NEXT-016 关键核验](tasks/QARC-NEXT-016.md)。[NEXT-016 中文总报告](runs/QARC-NEXT-016/README.md) · [数学推导](runs/QARC-NEXT-016/数学核验.md) · [实证与图表](runs/QARC-NEXT-016/实验结果.md) · [勘误](runs/QARC-NEXT-016/正文勘误.md) · [文献对照](runs/QARC-NEXT-016/创新性对照.md)。
 
