@@ -1,0 +1,17 @@
+{
+  "n": 3000,
+  "exact": 2825,
+  "same193": 176,
+  "sources": {
+    "thumb": 2975,
+    "local": 19,
+    "cvdf": 6
+  },
+  "failures": {
+    "['original', 'HTTPError', '429']": 175,
+    "['cvdf', 'digest_mismatch', '']": 150,
+    "['thumb', 'UnidentifiedImageError', '']": 6,
+    "['cvdf', 'URLError', '']": 2
+  },
+  "seconds": 75.19331336021423
+}

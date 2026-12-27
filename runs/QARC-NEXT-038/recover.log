@@ -1,0 +1,61 @@
+50 Counter({'thumb': 47, 'local': 3}) 48 7.68
+100 Counter({'thumb': 89, 'local': 11}) 90 14.82
+150 Counter({'thumb': 134, 'local': 16}) 136 21.48
+200 Counter({'thumb': 181, 'local': 19}) 181 28.12
+250 Counter({'thumb': 231, 'local': 19}) 228 35.53
+300 Counter({'thumb': 281, 'local': 19}) 277 43.63
+350 Counter({'thumb': 331, 'local': 19}) 322 50.26
+400 Counter({'thumb': 381, 'local': 19}) 371 57.52
+450 Counter({'thumb': 431, 'local': 19}) 417 63.7
+500 Counter({'thumb': 481, 'local': 19}) 462 71.03
+550 Counter({'thumb': 531, 'local': 19}) 508 78.36
+600 Counter({'thumb': 581, 'local': 19}) 555 85.45
+650 Counter({'thumb': 629, 'local': 19, 'cvdf': 2}) 601 93.13
+700 Counter({'thumb': 679, 'local': 19, 'cvdf': 2}) 646 99.76
+750 Counter({'thumb': 729, 'local': 19, 'cvdf': 2}) 692 106.15
+800 Counter({'thumb': 779, 'local': 19, 'cvdf': 2}) 739 112.54
+850 Counter({'thumb': 829, 'local': 19, 'cvdf': 2}) 786 118.97
+900 Counter({'thumb': 879, 'local': 19, 'cvdf': 2}) 834 126.54
+950 Counter({'thumb': 929, 'local': 19, 'cvdf': 2}) 882 133.55
+1000 Counter({'thumb': 979, 'local': 19, 'cvdf': 2}) 929 141.54
+1050 Counter({'thumb': 1028, 'local': 19, 'cvdf': 3}) 977 150.73
+1100 Counter({'thumb': 1078, 'local': 19, 'cvdf': 3}) 1023 156.49
+1150 Counter({'thumb': 1128, 'local': 19, 'cvdf': 3}) 1071 163.3
+1200 Counter({'thumb': 1177, 'local': 19, 'cvdf': 4}) 1118 170.84
+1250 Counter({'thumb': 1227, 'local': 19, 'cvdf': 4}) 1163 175.9
+1300 Counter({'thumb': 1277, 'local': 19, 'cvdf': 4}) 1209 183.37
+1350 Counter({'thumb': 1327, 'local': 19, 'cvdf': 4}) 1254 193.32
+1400 Counter({'thumb': 1377, 'local': 19, 'cvdf': 4}) 1301 198.89
+1450 Counter({'thumb': 1427, 'local': 19, 'cvdf': 4}) 1346 207.41
+1500 Counter({'thumb': 1477, 'local': 19, 'cvdf': 4}) 1393 216.43
+1550 Counter({'thumb': 1527, 'local': 19, 'cvdf': 4}) 1441 225.12
+1600 Counter({'thumb': 1577, 'local': 19, 'cvdf': 4}) 1487 236.64
+1650 Counter({'thumb': 1627, 'local': 19, 'cvdf': 4}) 1534 246.04
+1700 Counter({'thumb': 1677, 'local': 19, 'cvdf': 4}) 1580 252.18
+1750 Counter({'thumb': 1727, 'local': 19, 'cvdf': 4}) 1627 266.63
+1800 Counter({'thumb': 1777, 'local': 19, 'cvdf': 4}) 1673 272.45
+1850 Counter({'thumb': 1827, 'local': 19, 'cvdf': 4}) 1721 279.66
+1900 Counter({'thumb': 1877, 'local': 19, 'cvdf': 4}) 1769 288.31
+1950 Counter({'thumb': 1927, 'local': 19, 'cvdf': 4}) 1816 295.55
+2000 Counter({'thumb': 1976, 'local': 19, 'cvdf': 5}) 1863 305.31
+2050 Counter({'thumb': 2026, 'local': 19, 'cvdf': 5}) 1911 311.96
+2100 Counter({'thumb': 2076, 'local': 19, 'cvdf': 5}) 1961 319.46
+2150 Counter({'thumb': 2126, 'local': 19, 'cvdf': 5}) 2009 327.04
+2200 Counter({'thumb': 2175, 'local': 19, 'cvdf': 6}) 2058 333.72
+2250 Counter({'thumb': 2225, 'local': 19, 'cvdf': 6}) 2105 340.58
+2300 Counter({'thumb': 2275, 'local': 19, 'cvdf': 6}) 2150 347.09
+2350 Counter({'thumb': 2325, 'local': 19, 'cvdf': 6}) 2197 353.48
+2400 Counter({'thumb': 2375, 'local': 19, 'cvdf': 6}) 2245 360.27
+2450 Counter({'thumb': 2425, 'local': 19, 'cvdf': 6}) 2288 367.03
+2500 Counter({'thumb': 2475, 'local': 19, 'cvdf': 6}) 2338 373.97
+2550 Counter({'thumb': 2525, 'local': 19, 'cvdf': 6}) 2386 380.95
+2600 Counter({'thumb': 2575, 'local': 19, 'cvdf': 6}) 2435 389.17
+2650 Counter({'thumb': 2625, 'local': 19, 'cvdf': 6}) 2482 397.37
+2700 Counter({'thumb': 2675, 'local': 19, 'cvdf': 6}) 2531 404.85
+2750 Counter({'thumb': 2725, 'local': 19, 'cvdf': 6}) 2579 411.18
+2800 Counter({'thumb': 2775, 'local': 19, 'cvdf': 6}) 2629 417.45
+2850 Counter({'thumb': 2825, 'local': 19, 'cvdf': 6}) 2676 423.99
+2900 Counter({'thumb': 2875, 'local': 19, 'cvdf': 6}) 2726 430.25
+2950 Counter({'thumb': 2925, 'local': 19, 'cvdf': 6}) 2775 438.37
+3000 Counter({'thumb': 2975, 'local': 19, 'cvdf': 6}) 2825 443.63
+{'version': 'ID-matched reconstruction v1', 'seconds': 443.62758135795593, 'all': {'n': 3000, 'recovered': 3000, 'sources': {'thumb': 2975, 'local': 19, 'cvdf': 6}, 'exact': 2825, 'errors': {"['thumb', 'UnidentifiedImageError', '']": 6}, 'different_dimensions': 174, 'different_quantizers': 152, 'best_nonzero_rotation': 1, 'paired_exact': 176, 'median_mae64': 0.374}, 'overlap': {'n': 193, 'recovered': 193, 'sources': {'thumb': 174, 'local': 19}, 'exact': 176, 'errors': {}, 'different_dimensions': 174, 'different_quantizers': 152, 'best_nonzero_rotation': 1, 'paired_exact': 176, 'median_mae64': 0.374}, 'other': {'n': 2807, 'recovered': 2807, 'sources': {'thumb': 2801, 'cvdf': 6}, 'exact': 2649, 'errors': {"['thumb', 'UnidentifiedImageError', '']": 6}, 'different_dimensions': 0, 'different_quantizers': 0, 'best_nonzero_rotation': 0, 'paired_exact': 0, 'median_mae64': None}}

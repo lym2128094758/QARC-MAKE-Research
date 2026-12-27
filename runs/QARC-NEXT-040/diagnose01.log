@@ -1,0 +1,16 @@
+old601 vit extra prefix cells 12 counterexamples 61
+old601 siglip extra prefix cells 24 counterexamples 70
+common vit extra prefix cells 36 counterexamples 117
+common siglip extra prefix cells 48 counterexamples 127
+common oidv2 extra prefix cells 60 counterexamples 127
+coco vit extra prefix cells 72 counterexamples 127
+coco rn50 extra prefix cells 84 counterexamples 127
+coco siglip extra prefix cells 96 counterexamples 127
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-040\diagnose.py", line 141, in <module>
+    if __name__=='__main__':ablate()
+                            ^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-040\diagnose.py", line 138, in ablate
+    assert unit(counter)==sum(int(r['greedy_gap']) for r in csv.DictReader((H/'cells.csv').open()) if r['weight']=='unit')
+                                                            ^^^
+NameError: name 'csv' is not defined. Did you forget to import 'csv'?

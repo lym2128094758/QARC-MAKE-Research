@@ -1,0 +1,54 @@
+{
+  "version": "ID-matched reconstruction v1",
+  "seconds": 443.62758135795593,
+  "all": {
+    "n": 3000,
+    "recovered": 3000,
+    "sources": {
+      "thumb": 2975,
+      "local": 19,
+      "cvdf": 6
+    },
+    "exact": 2825,
+    "errors": {
+      "['thumb', 'UnidentifiedImageError', '']": 6
+    },
+    "different_dimensions": 174,
+    "different_quantizers": 152,
+    "best_nonzero_rotation": 1,
+    "paired_exact": 176,
+    "median_mae64": 0.374
+  },
+  "overlap": {
+    "n": 193,
+    "recovered": 193,
+    "sources": {
+      "thumb": 174,
+      "local": 19
+    },
+    "exact": 176,
+    "errors": {},
+    "different_dimensions": 174,
+    "different_quantizers": 152,
+    "best_nonzero_rotation": 1,
+    "paired_exact": 176,
+    "median_mae64": 0.374
+  },
+  "other": {
+    "n": 2807,
+    "recovered": 2807,
+    "sources": {
+      "thumb": 2801,
+      "cvdf": 6
+    },
+    "exact": 2649,
+    "errors": {
+      "['thumb', 'UnidentifiedImageError', '']": 6
+    },
+    "different_dimensions": 0,
+    "different_quantizers": 0,
+    "best_nonzero_rotation": 0,
+    "paired_exact": 0,
+    "median_mae64": null
+  }
+}

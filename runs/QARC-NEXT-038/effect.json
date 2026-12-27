@@ -1,0 +1,24 @@
+{
+  "A0ID": [
+    90,
+    2754,
+    0.032679738562091505,
+    0.026663111048128445,
+    0.03999824768686864
+  ],
+  "V4": [
+    133,
+    2769,
+    0.04803178042614662,
+    0.04067429093947544,
+    0.05664157180568818
+  ],
+  "N_image_clusters": 5807,
+  "conditional_delta": -0.015352041864055116,
+  "seed": 38041,
+  "cluster_interval": [
+    -0.025540975520069634,
+    -0.005137661922273816
+  ],
+  "scope": "Descriptive paired-ID bootstrap with 4000 whole-cluster draws. Fixed fitted transform. Not random assignment or design-based inference."
+}

@@ -1,0 +1,5 @@
+!common-*.npz
+!old601-*.npz
+!coco-*.npz
+__pycache__/
+*.part

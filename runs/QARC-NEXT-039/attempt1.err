@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<root>\runs\QARC-NEXT-039\calibrate.py", line 86, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "<root>\runs\QARC-NEXT-039\calibrate.py", line 63, in run
+    s[h],w,curve=fit(a,y[tr],co[h] if method=='affine' else x[h],method)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<root>\runs\QARC-NEXT-039\calibrate.py", line 40, in fit
+    assert r.success,r
+           ^^^^^^^^^
+AssertionError:   message: ABNORMAL: 
+  success: False
+   status: 2
+      fun: 0.6227155346668866
+        x: [ 4.448e-02]
+      nit: 6
+      jac: [ 1.215e-08]
+     nfev: 40
+     njev: 40
+ hess_inv: <1x1 LbfgsInvHessProduct with dtype=float64>
+

@@ -1,0 +1,84 @@
+{
+  "nfit": 936,
+  "mu": 0.1828475869477609,
+  "sigma": 0.026953991017841895,
+  "id-matched_all": [
+    3000,
+    2754,
+    90
+  ],
+  "id-matched_shared": [
+    193,
+    176,
+    9
+  ],
+  "id-matched_nonshared": [
+    2807,
+    2578,
+    81
+  ],
+  "id-matched_exact": [
+    2825,
+    2597,
+    82
+  ],
+  "id-matched_other_bytes": [
+    175,
+    157,
+    8
+  ],
+  "id-matched_quota": [
+    1557,
+    1436,
+    45
+  ],
+  "id-matched_off_quota": [
+    1443,
+    1318,
+    45
+  ],
+  "public-v4_all": [
+    3000,
+    2769,
+    133
+  ],
+  "public-v4_shared": [
+    193,
+    179,
+    11
+  ],
+  "public-v4_nonshared": [
+    2807,
+    2590,
+    122
+  ],
+  "public-v4_exact": [
+    2,
+    2,
+    1
+  ],
+  "public-v4_other_bytes": [
+    2998,
+    2767,
+    132
+  ],
+  "public-v4_quota": [
+    227,
+    207,
+    12
+  ],
+  "public-v4_off_quota": [
+    2773,
+    2562,
+    121
+  ],
+  "shared_changes": {
+    "enter": 2,
+    "exit": 5,
+    "both": 174,
+    "new": 1,
+    "lost": 3,
+    "same_set": 143,
+    "cos_mae": 0.003945349862783842
+  }
+}

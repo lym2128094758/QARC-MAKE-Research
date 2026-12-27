@@ -1,0 +1,28 @@
+{
+  "Deep-FlowQuiet/CASM": {
+    "git_candidates": 0,
+    "lfs": 0,
+    "releases": "HTTPError 403",
+    "branches": 5
+  },
+  "lym2128094758/QARC-MAKE-Research": {
+    "git_candidates": 1,
+    "lfs": 0,
+    "releases": "HTTPError 403",
+    "branches": 10
+  },
+  "archives": 23,
+  "roots": 6,
+  "errors": {},
+  "elapsed": 12.594000339508057,
+  "targets": 24,
+  "matches": [
+    "bbox_labels_600_hierarchy.json",
+    "candidate_rankings_41620.csv",
+    "class-descriptions-boxable.csv",
+    "sample_quota_3000.csv",
+    "strata_allocation.csv",
+    "validation-annotations-human-imagelabels-boxable.csv",
+    "validation-images-with-rotation.full.csv"
+  ]
+}

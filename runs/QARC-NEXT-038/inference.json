@@ -1,0 +1,11 @@
+{
+  "device": "cuda",
+  "seconds": 8.222991228103638,
+  "peak": 531750912,
+  "model_sha": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "outputs": "10ca220929a1ca8bfa4aa0cbcbfd4b0e1d34d06c1b659a62dc8c80a1305b8eaa",
+  "new": 2981,
+  "local": 19,
+  "images": 3000,
+  "torch": "2.9.1+cu128"
+}
