@@ -1,0 +1,10 @@
+forest {'events': 10421, 'forest_witness': 10421, 'with_single_deletion_loss': 489}
+M5 old vit 134
+M5 coco vit 91
+M5 common vit 121
+M5 common siglip 28
+M5 common oidv2 4
+zero bound old601 3000
+zero bound common 3000
+zero bound coco 3998
+seconds 107.40377240002272 script 413822419460b748776094342ae7d2edf21145126d55531f2ba116c74ae3d055

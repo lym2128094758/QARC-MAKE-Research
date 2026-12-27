@@ -1,0 +1,4 @@
+tau,N,common,exit_D,enter_D,neither,lost_common,gain_common,both_K,neither_K_common,exit_K,entry_K,exact_p,M_decreased,M_equal,M_increased,lost_to_zero_forced,lost_to_one_forced
+0.15,3000,9,0,2865,126,1,0,0,8,0,5,1.0,2939,0,61,1,0
+0.2,3000,169,5,2743,83,19,0,0,150,0,4,3.814697265625e-06,2939,0,61,19,0
+0.3,3000,2142,31,816,11,183,2,2,1955,1,1,7.017149292273913e-52,2939,0,61,182,1

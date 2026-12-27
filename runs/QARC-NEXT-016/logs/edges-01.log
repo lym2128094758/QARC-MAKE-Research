@@ -1,0 +1,9 @@
+old601 siglip 010 24 2184 830 4.8
+common vit 010 30 2670 1216 10.7
+common siglip 010 36 3156 1409 16.5
+common siglip native 39 3399 1410 17.7
+common oidv2 010 69 5829 7613 29.4
+coco vit 010 106 5829 7613 30.9
+coco siglip 010 130 5829 7613 32.8
+coco rn50 010 170 5829 7613 34.1
+{'seconds': 34.341454299981706, 'script': '821ea4cc6c1bcc9a28fe0df5d132614458735c8303f4594e15e5bac5db8be715', 'cells': 170, 'edges_cells': 5829, 'cases': 17487000, 'raw_switches': 7613, 'targeted': 6002, 'positive': 10421}

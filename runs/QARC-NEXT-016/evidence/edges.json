@@ -1,0 +1,10 @@
+{
+  "seconds": 34.341454299981706,
+  "script": "821ea4cc6c1bcc9a28fe0df5d132614458735c8303f4594e15e5bac5db8be715",
+  "cells": 170,
+  "edges_cells": 5829,
+  "cases": 17487000,
+  "raw_switches": 7613,
+  "targeted": 6002,
+  "positive": 10421
+}

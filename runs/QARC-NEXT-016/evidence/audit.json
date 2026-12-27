@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "platform": "Windows",
+  "elapsed_seconds": 78.14579420001246,
+  "script": "7a7a18f0bc248c0663cb05b16f7150373fdc6fa215e2da7d6a77662a671c81b5",
+  "inputs": "e6ac3aac5b69716793d5303a2bae974ad55594ea87a016aa8047076d407fbf03",
+  "cells10": 128,
+  "k3_design": 85,
+  "identical_groups": 21,
+  "bits": {
+    "rows": 832779,
+    "nonidentity": 792057,
+    "changed": 45201
+  },
+  "skipped": 0,
+  "small_exceptions": 382,
+  "first_discrepancy": null,
+  "rows": 1278655
+}

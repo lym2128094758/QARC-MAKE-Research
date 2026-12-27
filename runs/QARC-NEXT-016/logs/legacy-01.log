@@ -1,0 +1,9 @@
+old601 siglip 24 193
+common vit 30 193
+common siglip 36 240
+common oidv2 66 299
+coco vit 103 364
+coco siglip 127 644
+coco rn50 167 749
+Totals {'N': 445876, 'D': 292750, 'K': 10407, 'legacy_D': 292368, 'legacy_K': 10774, 'D_lost': 382, 'K_lost_outside': 0, 'K_extra_common': 367}
+seconds 28.46511509999982 script 3278c06eb523a17eabcb6e5e5315520663a50d2fc0922664bbbb7b372c966b96

@@ -1,0 +1,11 @@
+{
+  "rows": 1278655,
+  "k2_posthoc": 6002,
+  "minimum_paths_2": 10404,
+  "minimum_paths_3": 17,
+  "event_keys": 10421,
+  "loss_keys": 489,
+  "switches": 7613,
+  "contract_pairs": 378,
+  "strict_empty": 9
+}

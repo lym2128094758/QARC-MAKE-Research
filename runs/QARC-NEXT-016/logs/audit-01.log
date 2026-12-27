@@ -1,0 +1,23 @@
+010 old601 siglip 24 5.2
+010 common vit 30 12.0
+cal-OI-vit-primary 24000 {'rows': 24000, 'nonidentity': 23200, 'changed': 1015} 13.7
+cal-OI-vit-expanded 120000 {'rows': 144000, 'nonidentity': 138753, 'changed': 5196} 21.3
+010 common siglip 36 28.9
+cal-OI-siglip-primary 24000 {'rows': 168000, 'nonidentity': 161953, 'changed': 7088} 31.6
+cal-OI-siglip-expanded 120000 {'rows': 288000, 'nonidentity': 277233, 'changed': 16719} 40.5
+010 common oidv2 66 51.5
+cal-OI-oidv2-primary 15000 {'rows': 303000, 'nonidentity': 291733, 'changed': 17420} 53.0
+cal-OI-oidv2-expanded 75000 {'rows': 378000, 'nonidentity': 364353, 'changed': 22900} 57.2
+010 coco vit 85 59.5
+cal-COCO-vit-primary 23988 {'rows': 401988, 'nonidentity': 387021, 'changed': 23892} 60.3
+cal-COCO-vit-expanded 119940 {'rows': 521928, 'nonidentity': 500160, 'changed': 28508} 63.7
+010 coco rn50 104 66.0
+cal-COCO-rn50-primary 23988 {'rows': 545916, 'nonidentity': 522828, 'changed': 29752} 66.8
+cal-COCO-rn50-expanded 119940 {'rows': 665856, 'nonidentity': 635823, 'changed': 34572} 70.0
+010 coco siglip 128 73.1
+cal-COCO-siglip-primary 23988 {'rows': 689844, 'nonidentity': 658491, 'changed': 36366} 73.9
+cal-COCO-siglip-expanded 119940 {'rows': 809784, 'nonidentity': 771057, 'changed': 43647} 77.4
+cal-FSD-ast-primary 657 {'rows': 810441, 'nonidentity': 771657, 'changed': 43723} 77.7
+cal-FSD-ast-expanded 3285 {'rows': 813726, 'nonidentity': 774657, 'changed': 44109} 77.8
+audio 19053 {'rows': 832779, 'nonidentity': 792057, 'changed': 45201} 78.1
+{'python': '3.12.14', 'numpy': '2.5.5', 'scipy': '1.18.1', 'platform': 'Windows', 'elapsed_seconds': 78.14579420001246, 'script': '7a7a18f0bc248c0663cb05b16f7150373fdc6fa215e2da7d6a77662a671c81b5', 'inputs': 'e6ac3aac5b69716793d5303a2bae974ad55594ea87a016aa8047076d407fbf03', 'cells10': 128, 'k3_design': 85, 'identical_groups': 21, 'bits': Counter({'rows': 832779, 'nonidentity': 792057, 'changed': 45201}), 'skipped': 0, 'small_exceptions': 382, 'first_discrepancy': None, 'rows': 1278655}
