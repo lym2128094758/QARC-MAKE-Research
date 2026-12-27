@@ -1,0 +1,5 @@
+{
+  "status": "Post hoc two more real transfer models. ViT and RN50 results already seen. No change to frozen primary or interpretation.",
+  "inputs": "Only admitted A images, all 9978 OI and all 992 COCO. No selection by truth, no training. Open Images supervised V2 ResNet101 on OI only, shared 545 official nodes. SigLIP on OI 601 and COCO174. Existing weights, prompts and TF graph as 006/009/010, local validation-fit parameters only. Overlap with pretraining unknown.",
+  "arms": "k4 own and ViT fixed restricted to each axis. tau=.20 eps=.10 delta=1. SigLIP native and standardized (006 fit, 010 for COCO); supervised native and 1000 fit-logits z. Use threshold D all-background, K no single edit. Report within-cell denominators, masks, actions exact, score, gap, regret, lowest, max violation. Unit action bounds with direct annotations only. No selection of calibration, correction or new primary. Separate arms, repeated IDs."
+}
