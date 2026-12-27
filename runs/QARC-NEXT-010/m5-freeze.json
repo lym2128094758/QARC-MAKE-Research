@@ -1,0 +1,11 @@
+{
+  "status": "supplement of approved real visual expansion",
+  "scope": "Open Images old shared 545-MID axis, own top4 at tau .20 for visual ViT, SigLIP and supervised ResNet",
+  "population": "all new corrected inclusive hidden L0 states in those locked cells; no choice based on M5 outcomes",
+  "contracts": "both strict delta=0 and within-budget delta=1 on retained anchors; withdrawn scores revert to background boxes",
+  "policies": "existing exact, confidence, violation, and 50 within-image random repeats; exact tie by retained edit count then display movement then stable MID",
+  "metrics": "withdrawal counts, independent feasibility, direct common positives/negatives and AP eligibility only, keep unknown excluded",
+  "independent_fit_bridge": "reuse prior 1000 old-disjoint validation fit records for ViT and SigLIP and new official ResNet-101 fit logits; common axis standardize years separately by frozen model-specific pooled scores. The 3000 older analysis images remain exploratory.",
+  "fit_and_score": "pooled float64 native logits ddof=0 plus sigmoid, independent fsum reconstruction; evaluate own top4 at three fixed budgets and report as nine separate fit-sensitivity cells",
+  "resampling": "2000 independent ImageID resamples over paired policy differences, seed 20261227"
+}
