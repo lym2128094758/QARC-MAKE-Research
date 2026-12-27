@@ -1,0 +1,7 @@
+PASS OI vit primary 133 reverse+forward crosschecks 32940 changes including infeasible 9251 max moment abs err 4.440892098500626e-16
+PASS OI siglip primary 133 reverse+forward crosschecks 22000 changes including infeasible 6967 max moment abs err 4.440892098500626e-16
+PASS OI oidv2 primary 133 reverse+forward crosschecks 16609 changes including infeasible 3062 max moment abs err 2.220446049250313e-16
+PASS COCO vit primary 51 reverse+forward crosschecks 11780 changes including infeasible 5015 max moment abs err 3.469446951953614e-18
+PASS COCO rn50 primary 51 reverse+forward crosschecks 10936 changes including infeasible 3961 max moment abs err 3.469446951953614e-18
+PASS COCO siglip primary 51 reverse+forward crosschecks 20695 changes including infeasible 13149 max moment abs err 3.469446951953614e-18
+PASS FSD ast primary 61 reverse+forward crosschecks 6297 changes including infeasible 212 max moment abs err 4.440892098500626e-16

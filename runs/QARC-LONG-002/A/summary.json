@@ -1,0 +1,19 @@
+{
+  "shards": 487,
+  "cells": 1839,
+  "new_cells": 1800,
+  "evaluations": 5466159,
+  "new_evaluations": 5348520,
+  "units": {
+    "OI": 3000,
+    "COCO": 3998,
+    "FSD": 219
+  },
+  "primary_contrasts": 34,
+  "seed_intervals": 4230,
+  "paired_assignment_blocks": 720,
+  "largest_delta": 0.03927777777777777,
+  "primary_Holm_below_05": 7,
+  "primary_both_signs": 7,
+  "primary_invariant_counts": 6
+}

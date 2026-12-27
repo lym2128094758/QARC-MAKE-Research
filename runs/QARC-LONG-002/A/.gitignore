@@ -1,0 +1,4 @@
+/shards/
+/worker.lock
+/__pycache__/
+*.part
