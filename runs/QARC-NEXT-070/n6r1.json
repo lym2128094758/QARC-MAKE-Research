@@ -1,0 +1,23 @@
+{
+  "n": 6,
+  "r": 1,
+  "candidates": 63,
+  "sample": false,
+  "types": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "labelled": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "max_gap": "0",
+  "smallest_failure": null,
+  "seconds": 0.017078900011256337,
+  "peak": 131117056,
+  "sha256": "cf41370deaa91e2ae6bdc227c1613c3a30008e4ce0a90d317915a642832df94c"
+}

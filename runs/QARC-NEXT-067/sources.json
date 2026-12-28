@@ -1,0 +1,199 @@
+[
+  {
+    "key": "MJ",
+    "url": "https://arxiv.org/pdf/1401.7043",
+    "attempts": [],
+    "sha256": "f30fb0a981ac6a7075a58deb910f32ee21cb1177502a28d1f05e078561f08994",
+    "pages": 25,
+    "bytes": 257007,
+    "status": 200
+  },
+  {
+    "key": "BE",
+    "url": "https://arxiv.org/pdf/1301.7356",
+    "attempts": [],
+    "sha256": "81d175de8b5be886a33669f3650c88ee219e27cffab31653e4da33642018f504",
+    "pages": 37,
+    "bytes": 448619,
+    "status": 200
+  },
+  {
+    "key": "GT",
+    "url": "https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf",
+    "attempts": [],
+    "sha256": "1937bf727b67bce604d8a140b571365adc3330864a80036f5ff9a667855ee3cc",
+    "pages": 393,
+    "bytes": 8571181,
+    "status": 200
+  },
+  {
+    "key": "GS",
+    "url": "https://arxiv.org/pdf/1602.01764",
+    "attempts": [],
+    "sha256": "92a172c42ba4bd7fb1c6731836f122a302066bfe65693e08e7449323c741e124",
+    "pages": 29,
+    "bytes": 671010,
+    "status": 200
+  },
+  {
+    "key": "FR",
+    "url": "https://arxiv.org/pdf/math/0503427",
+    "attempts": [],
+    "sha256": "f40800b9c2adc90b73585adfc9114df7d05e8d49d23eedd54f9492cb7fcf3189",
+    "pages": 10,
+    "bytes": 180400,
+    "status": 200
+  },
+  {
+    "key": "DW",
+    "url": "https://arxiv.org/pdf/2109.07052",
+    "attempts": [],
+    "sha256": "5b87f828144a108d324528bc3a036a2dc56a4096f8e6c31982fc77ddbcfb319e",
+    "pages": 12,
+    "bytes": 173239,
+    "status": 200
+  },
+  {
+    "key": "DR",
+    "url": "https://arxiv.org/pdf/2005.09205",
+    "attempts": [],
+    "sha256": "cbc02743fc79d8a1009fa07f32c04eef0a8f1646b1cd6b2fd04da6e91c7ad01d",
+    "pages": 11,
+    "bytes": 184456,
+    "status": 200
+  },
+  {
+    "key": "AB",
+    "url": "https://arxiv.org/pdf/1710.10663",
+    "attempts": [],
+    "sha256": "c04e0b3f3bb963a4a351bb4a5d2bf6a2449427c8d8ae9c2104bb43c93d3c6c3b",
+    "pages": 20,
+    "bytes": 322527,
+    "status": 200
+  },
+  {
+    "key": "FI",
+    "url": "https://arxiv.org/pdf/2306.13383",
+    "attempts": [],
+    "sha256": "71840f5704f78e3c008d0a65818115e259fe1b16395f119b31e0bc5799e37369",
+    "pages": 44,
+    "bytes": 939680,
+    "status": 200
+  },
+  {
+    "key": "BH",
+    "url": "https://arxiv.org/pdf/2011.01053",
+    "attempts": [],
+    "sha256": "c71f9724ac188d14a392ddfa5ae9705746372c0435ad626b248c6b2a6fc026af",
+    "pages": 30,
+    "bytes": 394045,
+    "status": 200
+  },
+  {
+    "key": "NP",
+    "url": "https://arxiv.org/pdf/1608.01292",
+    "attempts": [],
+    "sha256": "3b5bc1ca926d1d6324ff0752aeafb35fa791ca87ccca427ccea507e3cbe9e448",
+    "pages": 7,
+    "bytes": 157675,
+    "status": 200
+  },
+  {
+    "key": "SM",
+    "url": "https://arxiv.org/pdf/1603.02711",
+    "attempts": [],
+    "sha256": "ee816bed55d2bc183021c4319fc9276bc0600d271c02f5540f552712399ac297",
+    "pages": 6,
+    "bytes": 111781,
+    "status": 200
+  },
+  {
+    "key": "SD",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol325-itcs2025/LIPIcs.ITCS.2025.35/LIPIcs.ITCS.2025.35.pdf",
+    "attempts": [],
+    "sha256": "b1b590412a4b0a4ce1143048a0c0b7ee76c099240813291c625730b75164fbe8",
+    "pages": 23,
+    "bytes": 899264,
+    "status": 200
+  },
+  {
+    "key": "RP",
+    "url": "https://arxiv.org/pdf/2306.09659",
+    "attempts": [],
+    "sha256": "d906e4ec15c7a92464ae31a9db0e0493aff8e4301f4aaa286a7c67a05b91d705",
+    "pages": 101,
+    "bytes": 1120964,
+    "status": 200
+  },
+  {
+    "key": "TA",
+    "url": "https://arxiv.org/pdf/math/0612740",
+    "attempts": [],
+    "sha256": "03e5ebdda1e2a9513b4b95bbbf815b2543c1745164903c172d065996d3e50678",
+    "pages": 15,
+    "bytes": 235108,
+    "status": 200
+  },
+  {
+    "key": "CV",
+    "url": "https://arxiv.org/pdf/0909.4348",
+    "attempts": [],
+    "sha256": "1d467d1e6464e6665c91f22c27a2f8eb9644bfb606bbe0300bf86a53c88aa669",
+    "pages": 28,
+    "bytes": 312112,
+    "status": 200
+  },
+  {
+    "key": "GU",
+    "url": "https://arxiv.org/pdf/2204.06908",
+    "attempts": [],
+    "sha256": "49cee14a4f5e330e3ee65f3497062b6c13930dc6e91c0d3ac0ee999037866e9b",
+    "pages": 29,
+    "bytes": 772600,
+    "status": 200
+  },
+  {
+    "key": "BB",
+    "url": "https://arxiv.org/pdf/1206.5255",
+    "attempts": [],
+    "sha256": "97b5d057befca835bd1e38aa18638dfea5f98917c48dc68d87d95f799617fe56",
+    "pages": 8,
+    "bytes": 224847,
+    "status": 200
+  },
+  {
+    "key": "HR",
+    "url": "https://arxiv.org/pdf/1806.04484",
+    "attempts": [],
+    "sha256": "e1012547132f70addd1f70bb304070ce7395163083686ba5c49a41dc73625600",
+    "pages": 19,
+    "bytes": 208276,
+    "status": 200
+  },
+  {
+    "key": "RS",
+    "url": "https://arxiv.org/pdf/1806.00275",
+    "attempts": [],
+    "sha256": "dc4824b08a3cebc5d596c8b0124c66942ba5d34b8a0352aae52d672536e48691",
+    "pages": 14,
+    "bytes": 688962,
+    "status": 200
+  },
+  {
+    "key": "PS",
+    "url": "https://arxiv.org/pdf/1512.01764",
+    "attempts": [],
+    "sha256": "a9509aebc48ff6499b3297396192f7cabd492cc9c98ee4cf888056b856b32b49",
+    "pages": 168,
+    "bytes": 1646513,
+    "status": 200
+  },
+  {
+    "key": "GL",
+    "mode": "bibliography_only"
+  },
+  {
+    "key": "BR",
+    "mode": "bibliography_only"
+  }
+]

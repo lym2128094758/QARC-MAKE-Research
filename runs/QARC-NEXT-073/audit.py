@@ -14,8 +14,17 @@ def check(x):
  l,h=pay(q),pay(p);lo=min(l);hi=max(h);u=max(pay([F(1,m)]*m))
  if not lo<=hi<=u or (lo,hi,u)!=tuple(F(x[k]) for k in ['lo','hi','u']):raise ValueError('bounds')
  if lo==hi and any((v and b!=lo) or (w and c!=hi) for v,w,b,c in zip(p,q,l,h)):raise ValueError('slack')
- return 'optimal-uniform' if lo==u else 'strict' if hi<u else 'open'
+ status='optimal-uniform' if lo==u else 'strict' if hi<u else 'open'
+ if 'status' in x and x['status']!=status:raise ValueError('status')
+ if 'constant' in x and x['constant']!=(len(set(pay([F(1,m)]*m)))==1):raise ValueError('degree')
+ if 'normalized' in x and F(x['normalized'])!=hi/n:raise ValueError('normalization')
+ if 'optional' in x and x['optional']!=sum(len({b>>i&1 for b in a})==2 for i in range(n)):raise ValueError('optional')
+ if x.get('alternative'):
+  w=list(map(F,x['alternative']))
+  if len(w)!=m or sum(w)!=1 or min(w)<0 or w==p or max(pay(w))!=lo:raise ValueError('alternative')
+ return status
 if __name__=='__main__':
  from collections import Counter
  for f in sys.argv[1:]:
   print(Path(f).name,Counter(check(json.loads(s)) for s in open(f,encoding='utf8')))
+

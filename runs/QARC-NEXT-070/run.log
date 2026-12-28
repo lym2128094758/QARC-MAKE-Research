@@ -1,0 +1,41 @@
+n6r2 candidate 32767 sample False
+{'n': 6, 'r': 2, 'candidates': 32767, 'sample': False, 'types': [121, 17, 9, 8], 'labelled': [27443, 1796, 276, 1520], 'max_gap': '2/15', 'smallest_failure': [3, 36, 40, 48], 'seconds': 0.19330540002556518, 'peak': 137326592, 'sha256': 'c7c2611f5fbe0766a722cd1fe057f6536027f48696864f6cae40953e09d636d3'}
+n6r3 candidate 1048575 sample False
+n6r3 500 0.66
+n6r3 1000 1.37
+{'n': 6, 'r': 3, 'candidates': 1048575, 'sample': False, 'types': [1277, 121, 38, 83], 'labelled': [1038049, 47435, 3785, 43650], 'max_gap': '1/6', 'smallest_failure': [7, 49, 14], 'seconds': 1.8076358999824151, 'peak': 139149312, 'sha256': '9ef7a3824f5a0d7f670a3f75fbcbfe1f9ab121e73142419102dae878d8fccfbf'}
+n7r1 candidate 127 sample False
+{'n': 7, 'r': 1, 'candidates': 127, 'sample': False, 'types': [1, 1, 1, 0], 'labelled': [1, 1, 1, 0], 'max_gap': '0', 'smallest_failure': None, 'seconds': 0.0023157999967224896, 'peak': 139149312, 'sha256': 'af9e315831fb6e423d4b25dec6571ea21b88e521a13a96675f1135c6f5572d63'}
+n7r2 candidate 2097151 sample False
+n7r2 500 0.74
+{'n': 7, 'r': 2, 'candidates': 2097151, 'sample': False, 'types': [887, 11, 8, 3], 'labelled': [1887277, 3017, 1127, 1890], 'max_gap': '1/7', 'smallest_failure': [3, 12, 80, 96], 'seconds': 1.4320526999654248, 'peak': 139149312, 'sha256': '12d31adc37641656ca57cfe14542bb6880482b4b82207ff615390dfde1d62cc8'}
+n7r3 candidate 34359738367 sample True
+{'n': 7, 'r': 3, 'candidates': 34359738367, 'sample': True, 'types': [86, 0, 0, 0], 'labelled': None, 'max_gap': '78/539', 'smallest_failure': [19, 22, 38, 41, 84, 88, 97], 'seconds': 0.13046639994718134, 'peak': 139149312, 'sha256': '940090228cd297fb970001c265ade55896d1507487719f4435fec02d7f82150f'}
+n8r1 candidate 255 sample False
+{'n': 8, 'r': 1, 'candidates': 255, 'sample': False, 'types': [1, 1, 1, 0], 'labelled': [1, 1, 1, 0], 'max_gap': '0', 'smallest_failure': None, 'seconds': 0.002540999965276569, 'peak': 139149312, 'sha256': '333d3dce55e51b81d8011881b3131fc49441f5d819dd333f5d13d57a08774eb3'}
+n8r3 candidate 72057594037927935 sample True
+{'n': 8, 'r': 3, 'candidates': 72057594037927935, 'sample': True, 'types': [84, 0, 0, 0], 'labelled': None, 'max_gap': '7/64', 'smallest_failure': [28, 35, 37, 44, 52, 112, 131, 134], 'seconds': 0.1365652999957092, 'peak': 139149312, 'sha256': 'ba1ad007959e7f98e8571691a456bd17d21df288d80c8d2c7f038fc4d679db1e'}
+n8r2 candidate 268435455 sample False
+n8r2 500 0.7
+n8r2 1000 1.4
+n8r2 1500 2.11
+n8r2 2000 2.84
+n8r2 2500 3.58
+n8r2 3000 4.31
+n8r2 3500 5.1
+n8r2 4000 5.88
+n8r2 4500 6.65
+n8r2 5000 7.44
+n8r2 5500 8.32
+n8r2 6000 9.12
+n8r2 6500 9.96
+n8r2 7000 10.86
+n8r2 7500 11.78
+n8r2 8000 12.66
+n8r2 8500 13.55
+n8r2 9000 14.58
+n8r2 9500 15.54
+n8r2 10000 16.58
+n8r2 10500 17.63
+n8r2 11000 18.91
+{'n': 8, 'r': 2, 'candidates': 268435455, 'sample': False, 'types': [11301, 128, 25, 103], 'labelled': [252522473, 1614789, 47419, 1567370], 'max_gap': '1/7', 'smallest_failure': [3, 12, 144, 160, 192], 'seconds': 19.934698799974285, 'peak': 139976704, 'sha256': '3be670fef598710e1e139f78bec6376ee4feb550641cbe81fe7fe3ae17cfc34e'}

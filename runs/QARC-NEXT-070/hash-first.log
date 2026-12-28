@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-070\summary.py", line 9, in <module>
+    assert hashlib.sha256(data).hexdigest()==x['sha256']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

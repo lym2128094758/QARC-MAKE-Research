@@ -1,0 +1,12 @@
+n6r1 candidate 63 sample False
+{'n': 6, 'r': 1, 'candidates': 63, 'sample': False, 'types': [1, 1, 1, 0], 'labelled': [1, 1, 1, 0], 'max_gap': '0', 'smallest_failure': None, 'seconds': 0.017078900011256337, 'peak': 131117056, 'sha256': 'cf41370deaa91e2ae6bdc227c1613c3a30008e4ce0a90d317915a642832df94c'}
+n6r2 candidate 32767 sample False
+n6r2 500 0.63
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-070\classify.py", line 85, in <module>
+    if not (H/f'n{n}r{r}.json').exists():run(n,r)
+                                         ~~~^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-070\classify.py", line 79, in run
+    assert exact==stats[4],(stats,exact)
+           ^^^^^^^^^^^^^^^
+AssertionError: ([756, 49, 11, 38, 227095, 10336, 456, 9880], 27443)

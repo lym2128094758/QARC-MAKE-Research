@@ -1,0 +1,33 @@
+{
+  "records": 23,
+  "comparisons": 21,
+  "topic_index": 35,
+  "signed_potential": [
+    "12/5",
+    "12/5",
+    "12/5",
+    "12/5",
+    "12/5"
+  ],
+  "upper": [
+    "1",
+    "1",
+    "2",
+    "2",
+    "2"
+  ],
+  "lower": [
+    "2",
+    "2",
+    "5/2",
+    "5/2",
+    "2"
+  ],
+  "cube_radius": 1,
+  "simplex_radius": "4/3",
+  "sha256": {
+    "literature.csv": "8365b0c9a3408cbdf02ca6fffe184458d531604b2c19f8cda1285ef2b134e4d0",
+    "matrix.csv": "285ea0ee4e23dec51c164899b30ad5a3932bf0f8569a4ef905e03c73c1fdccfa",
+    "check.py": "017c764435aa61f62238a3ee2604d1a38869963f8f3a70703d7764dbb72c16a8"
+  }
+}
