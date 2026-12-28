@@ -1,0 +1,6 @@
+1 {'total': 2, 'optional': {0: 2}, 'classes': 0, 'optimal_types': 0, 'optimal_labelled': 0, 'support': {}, 'multiple_primal': 0, 'max_residual': 0}
+2 {'total': 5, 'optional': {0: 4, 2: 1}, 'classes': 1, 'optimal_types': 1, 'optimal_labelled': 1, 'support': {2: 1}, 'multiple_primal': 0, 'max_residual': 0}
+3 {'total': 16, 'optional': {0: 8, 2: 6, 3: 2}, 'classes': 1, 'optimal_types': 1, 'optimal_labelled': 2, 'support': {3: 2}, 'multiple_primal': 0, 'max_residual': 2.220446049250313e-16}
+4 {'total': 95, 'optional': {0: 16, 2: 24, 3: 16, 4: 39}, 'classes': 7, 'optimal_types': 7, 'optimal_labelled': 39, 'support': {4: 2, 2: 21, 1: 16}, 'multiple_primal': 34, 'max_residual': 2.220446049250313e-16}
+5 {'total': 2110, 'optional': {0: 32, 2: 80, 3: 80, 4: 390, 5: 1528}, 'classes': 23, 'optimal_types': 4, 'optimal_labelled': 48, 'support': {5: 174, 3: 190, 4: 724, 1: 440}, 'multiple_primal': 922, 'max_residual': 8.881784197001252e-16}
+PASS 21.96653380000498
