@@ -1,0 +1,2 @@
+<class 'ValueError'> simple graph required
+<class 'ValueError'> simple graph required

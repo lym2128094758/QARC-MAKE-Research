@@ -1,0 +1,129 @@
+{
+ "kind": "INDEPENDENT_RESEARCH_BASELINE",
+ "scope": "exploratory-conditioned-replay",
+ "version": {
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1"
+ },
+ "vectors": 942,
+ "unique_domain_ids": 835,
+ "unique_byte_hashes": 835,
+ "private_manifest_sha256": "90b1e8d6fc5fb70daec3db191642eb541c4d9e2b6d970021c421a8cb0b521129",
+ "groups": [
+  {
+   "stage": "045",
+   "split": "historic",
+   "axis": "old601",
+   "model": "vit",
+   "source": "public-rebuild-v1/predictions/vit-full/scores.npz",
+   "recipe": "1000fit",
+   "rows": 134,
+   "matrix_sha256": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+   "axis_sha256": "61d5ba968ff8a0a342017b2bd020bd5ca653141b2afe22b26a7d299d19aa392d",
+   "edges_sha256": "84b6d818630c39601de29e5c607842ab14526665b627bcba12a647aae7427666"
+  },
+  {
+   "stage": "045",
+   "split": "historic",
+   "axis": "common",
+   "model": "vit",
+   "source": "public-rebuild-v1/predictions/vit-full/scores.npz",
+   "recipe": "5fold",
+   "rows": 121,
+   "matrix_sha256": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828",
+   "axis_sha256": "acc9a07f78e67af7085ae0e6cd51958f737507efa85a367da3a435da34f04183",
+   "edges_sha256": "d37645c892b749787afb9cccbcab2d2c32baf09454dc387b20cb0a991d364f60"
+  },
+  {
+   "stage": "045",
+   "split": "historic",
+   "axis": "common",
+   "model": "siglip",
+   "source": "QARC-NEXT-003/siglip-full/scores.npz",
+   "recipe": "5fold",
+   "rows": 28,
+   "matrix_sha256": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757",
+   "axis_sha256": "acc9a07f78e67af7085ae0e6cd51958f737507efa85a367da3a435da34f04183",
+   "edges_sha256": "d37645c892b749787afb9cccbcab2d2c32baf09454dc387b20cb0a991d364f60"
+  },
+  {
+   "stage": "045",
+   "split": "historic",
+   "axis": "common",
+   "model": "oidv2",
+   "source": "QARC-NEXT-010/resnet-old/scores.npz",
+   "recipe": "5fold",
+   "rows": 4,
+   "matrix_sha256": "cc011430d9f82484f89a9d79b9fe39c163511d798a79f5f876bbc14fe605902e",
+   "axis_sha256": "acc9a07f78e67af7085ae0e6cd51958f737507efa85a367da3a435da34f04183",
+   "edges_sha256": "d37645c892b749787afb9cccbcab2d2c32baf09454dc387b20cb0a991d364f60"
+  },
+  {
+   "stage": "045",
+   "split": "historic",
+   "axis": "coco",
+   "model": "vit",
+   "source": "QARC-NEXT-007B/vit-analysis/scores.npz",
+   "recipe": "COCO-fit",
+   "rows": 91,
+   "matrix_sha256": "a015f825d3a7a1034e08e9927fb76150816fe64dbeb74e6f5abc8d6e57185296",
+   "axis_sha256": "1f9b9988e1fc3f3978cabf534484e1d639c86f571956092fb1528ae80b3c4a23",
+   "edges_sha256": "932fdaf044c569e3525a24b8640ab3ed512d17bb20a52a8dfcb74590297458df"
+  },
+  {
+   "stage": "045",
+   "split": "transfer043",
+   "axis": "old601",
+   "model": "vit",
+   "source": "QARC-032-042/clip-v2/scores.npz",
+   "recipe": "936fit",
+   "rows": 81,
+   "matrix_sha256": "10ca220929a1ca8bfa4aa0cbcbfd4b0e1d34d06c1b659a62dc8c80a1305b8eaa",
+   "axis_sha256": "61d5ba968ff8a0a342017b2bd020bd5ca653141b2afe22b26a7d299d19aa392d",
+   "edges_sha256": "84b6d818630c39601de29e5c607842ab14526665b627bcba12a647aae7427666"
+  },
+  {
+   "stage": "050",
+   "split": "all",
+   "axis": "old601",
+   "model": "vit",
+   "source": "QARC-044-055/oi/score/matrix.npz",
+   "recipe": "936fit",
+   "rows": 452,
+   "matrix_sha256": "42e53388428c80e277735b84ea62894997889861d57c255e2ec9ceb92b2b5d06",
+   "axis_sha256": "61d5ba968ff8a0a342017b2bd020bd5ca653141b2afe22b26a7d299d19aa392d",
+   "edges_sha256": "84b6d818630c39601de29e5c607842ab14526665b627bcba12a647aae7427666"
+  },
+  {
+   "stage": "050",
+   "split": "all",
+   "axis": "coco",
+   "model": "vit",
+   "source": "QARC-044-055/coco/score/matrix.npz",
+   "recipe": "COCO-fit",
+   "rows": 31,
+   "matrix_sha256": "dd38a9c1fc77c19612afa58913722d489f339bd4d1612a8b43ef2d376ed0a2d8",
+   "axis_sha256": "1f9b9988e1fc3f3978cabf534484e1d639c86f571956092fb1528ae80b3c4a23",
+   "edges_sha256": "932fdaf044c569e3525a24b8640ab3ed512d17bb20a52a8dfcb74590297458df"
+  }
+ ],
+ "weights": {
+  "public-rebuild-v1/weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "QARC-NEXT-003/siglip-model/model.safetensors": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+  "QARC-NEXT-009/oidv2-resnet_v1_101.ckpt.tar.gz": "d8496199868a778c274c9e5246f1833a38e2dc9f22805c555f855cf351dafba1",
+  "QARC-NEXT-009/official-tf/oidv2-resnet_v1_101.ckpt.data-00000-of-00001": "b490cd0b17399061e6146d494c502e8657a20c083ee586f07e1603ee1a1f2091"
+ },
+ "public": {
+  "QARC-NEXT-045/contracts.gz": "5c1fc9aa74e02683b937f7a966cf8e17d0d0ef0cb94eb2520b6a9706575056a7",
+  "QARC-NEXT-045/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+  "QARC-NEXT-050/contracts.gz": "2bad93b5a37eeaa67410d68215d9dcc89329a69d590ec68ce43e9ba7e1d29095",
+  "QARC-NEXT-050/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+  "QARC-NEXT-038/contrast.json": "6773d6a692afae46a9a5c9a7bb49a5acf35da523c157978ffc977ab24ecff588",
+  "QARC-NEXT-007B/evidence/vit-fit-parameters.json": "789734cbade37fd388dc0b3014f696fd2ea83f9e0e55f00b09dd9ae8f58ec149",
+  "QARC-NEXT-006/evidence/vit-parameters.json": "1ca4401e5eb10dbe46f49f36b3e9a3a827c350c2a965228b575d65b2138ac764",
+  "QARC-NEXT-010/evidence/visual-run-index.json": "0e9e157e4ab12d99023ef303d53641ac2be46118683d82b299e98432b58a1c69",
+  "QARC-NEXT-050/inputs.json": "6e2270f2ea665994f68fdcddf45f4383ba4ffa0d91242296182f7b10dcc96e15",
+  "QARC-NEXT-075/vectors.csv": "7d6d9dd0a940ec2e2f7ee56d02a6edf1ad1d06252285a0c9277abfeab97284e5"
+ }
+}

@@ -1,0 +1,9 @@
+certificate audit {'rank_2': 13072, 'rank_3': 1447, 'constructive_improvements': 1326}
+irregular_scope 045-4 16 nonbip actions 3 uniform_opt 1/12 dual_equal_on (33931, 34435, 34442)
+irregular_scope 045-4 32 nonbip actions 6 uniform_opt 7/96 dual_equal_on (33935, 34439, 34446, 1073775755, 1073776259, 1073776266)
+irregular_scope 045-446 32 nonbip actions 2 uniform_opt 1/32 dual_equal_on (539117575, 539117638)
+irregular_scope 050-159 32 bip actions 2 uniform_opt 1/16 dual_equal_on (15, 16842757)
+irregular_scope 050-300 32 nonbip actions 3 uniform_opt 1/24 dual_equal_on (47163, 8435755, 8435770)
+irregular_scope 050-433 32 bip actions 8 uniform_opt 1/8 dual_equal_on (1345324415, 3509780826)
+irregular_scope 050-445 32 nonbip actions 6 uniform_opt 7/96 dual_equal_on (6231, 16783383, 536873047, 536877127, 553650199, 553654279)
+source audit {'manifest_checks': 10, 'forest': 3761, 'max_actions': 32, 'link_checks': 7536, 'nonbip': 5, 'bip': 2, 'source_keys': 835}

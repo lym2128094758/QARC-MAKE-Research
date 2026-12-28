@@ -1,0 +1,1500 @@
+[
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 0,
+  "alphabet": "weak",
+  "log": [
+   [
+    3,
+    1,
+    1
+   ],
+   [
+    5,
+    1,
+    1
+   ],
+   [
+    6,
+    1,
+    1
+   ],
+   [
+    9,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 0,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    3,
+    1,
+    1
+   ],
+   [
+    5,
+    1,
+    1
+   ],
+   [
+    6,
+    1,
+    1
+   ],
+   [
+    9,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 0,
+  "alphabet": "all",
+  "log": [
+   [
+    3,
+    1,
+    1
+   ],
+   [
+    5,
+    1,
+    1
+   ],
+   [
+    6,
+    1,
+    1
+   ],
+   [
+    9,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 1,
+  "alphabet": "weak",
+  "log": [
+   [
+    3,
+    4,
+    1
+   ],
+   [
+    5,
+    4,
+    1
+   ],
+   [
+    6,
+    4,
+    1
+   ],
+   [
+    9,
+    4,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 1,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    3,
+    4,
+    1
+   ],
+   [
+    5,
+    4,
+    1
+   ],
+   [
+    6,
+    4,
+    1
+   ],
+   [
+    9,
+    4,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 1,
+  "alphabet": "all",
+  "log": [
+   [
+    3,
+    4,
+    4
+   ],
+   [
+    5,
+    16,
+    10
+   ],
+   [
+    6,
+    40,
+    22
+   ],
+   [
+    9,
+    82,
+    2
+   ],
+   [
+    18,
+    8,
+    1
+   ],
+   [
+    36,
+    4,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 2,
+  "alphabet": "weak",
+  "log": [
+   [
+    3,
+    6,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 2,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    3,
+    6,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 2,
+  "alphabet": "all",
+  "log": [
+   [
+    3,
+    6,
+    6
+   ],
+   [
+    5,
+    36,
+    24
+   ],
+   [
+    6,
+    139,
+    66
+   ],
+   [
+    9,
+    375,
+    50
+   ],
+   [
+    18,
+    264,
+    12
+   ],
+   [
+    36,
+    70,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 3,
+  "alphabet": "weak",
+  "log": [
+   [
+    3,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 3,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    3,
+    4,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 3,
+  "alphabet": "all",
+  "log": [
+   [
+    3,
+    4,
+    4
+   ],
+   [
+    5,
+    16,
+    10
+   ],
+   [
+    6,
+    40,
+    28
+   ],
+   [
+    9,
+    112,
+    8
+   ],
+   [
+    18,
+    32,
+    3
+   ],
+   [
+    36,
+    12,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 4,
+  "alphabet": "weak",
+  "log": [
+   [
+    3,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 4,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    3,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   3,
+   5,
+   6,
+   9,
+   18,
+   36
+  ],
+  "b": 4,
+  "alphabet": "all",
+  "log": [
+   [
+    3,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 0,
+  "alphabet": "weak",
+  "log": [
+   [
+    60,
+    1,
+    1
+   ],
+   [
+    58,
+    1,
+    1
+   ],
+   [
+    57,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 0,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    60,
+    1,
+    1
+   ],
+   [
+    58,
+    1,
+    1
+   ],
+   [
+    57,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 0,
+  "alphabet": "all",
+  "log": [
+   [
+    60,
+    1,
+    1
+   ],
+   [
+    58,
+    1,
+    1
+   ],
+   [
+    57,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 1,
+  "alphabet": "weak",
+  "log": [
+   [
+    60,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 1,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    60,
+    2,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 1,
+  "alphabet": "all",
+  "log": [
+   [
+    60,
+    2,
+    2
+   ],
+   [
+    58,
+    4,
+    1
+   ],
+   [
+    57,
+    2,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 2,
+  "alphabet": "weak",
+  "log": [
+   [
+    60,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 2,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    60,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   60,
+   58,
+   57,
+   54,
+   45,
+   27
+  ],
+  "b": 2,
+  "alphabet": "all",
+  "log": [
+   [
+    60,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 0,
+  "alphabet": "weak",
+  "log": [
+   [
+    7,
+    1,
+    1
+   ],
+   [
+    14,
+    1,
+    1
+   ],
+   [
+    21,
+    1,
+    1
+   ],
+   [
+    35,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    3,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 0,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    7,
+    1,
+    1
+   ],
+   [
+    14,
+    1,
+    1
+   ],
+   [
+    21,
+    1,
+    1
+   ],
+   [
+    35,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    3,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 0,
+  "alphabet": "all",
+  "log": [
+   [
+    7,
+    1,
+    1
+   ],
+   [
+    14,
+    1,
+    1
+   ],
+   [
+    21,
+    1,
+    1
+   ],
+   [
+    35,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    3,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 1,
+  "alphabet": "weak",
+  "log": [
+   [
+    7,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 1,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    7,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 1,
+  "alphabet": "all",
+  "log": [
+   [
+    7,
+    3,
+    3
+   ],
+   [
+    14,
+    9,
+    4
+   ],
+   [
+    21,
+    12,
+    1
+   ],
+   [
+    35,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 2,
+  "alphabet": "weak",
+  "log": [
+   [
+    7,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 2,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    7,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 2,
+  "alphabet": "all",
+  "log": [
+   [
+    7,
+    3,
+    3
+   ],
+   [
+    14,
+    9,
+    3
+   ],
+   [
+    21,
+    9,
+    1
+   ],
+   [
+    35,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 3,
+  "alphabet": "weak",
+  "log": [
+   [
+    7,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 3,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    7,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   7,
+   14,
+   21,
+   35
+  ],
+  "b": 3,
+  "alphabet": "all",
+  "log": [
+   [
+    7,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 0,
+  "alphabet": "weak",
+  "log": [
+   [
+    56,
+    1,
+    1
+   ],
+   [
+    49,
+    1,
+    1
+   ],
+   [
+    42,
+    1,
+    1
+   ],
+   [
+    28,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    9,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    40,
+    1
+   ],
+   [
+    48,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 0,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    56,
+    1,
+    1
+   ],
+   [
+    49,
+    1,
+    1
+   ],
+   [
+    42,
+    1,
+    1
+   ],
+   [
+    28,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    9,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    40,
+    1
+   ],
+   [
+    48,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 0,
+  "alphabet": "all",
+  "log": [
+   [
+    56,
+    1,
+    1
+   ],
+   [
+    49,
+    1,
+    1
+   ],
+   [
+    42,
+    1,
+    1
+   ],
+   [
+    28,
+    1,
+    1
+   ]
+  ],
+  "intersections": 1,
+  "example": [
+   [
+    9,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    36,
+    1
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    40,
+    1
+   ],
+   [
+    48,
+    1
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 1,
+  "alphabet": "weak",
+  "log": [
+   [
+    56,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 1,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    56,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 1,
+  "alphabet": "all",
+  "log": [
+   [
+    56,
+    3,
+    3
+   ],
+   [
+    49,
+    9,
+    4
+   ],
+   [
+    42,
+    12,
+    1
+   ],
+   [
+    28,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 2,
+  "alphabet": "weak",
+  "log": [
+   [
+    56,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 2,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    56,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 2,
+  "alphabet": "all",
+  "log": [
+   [
+    56,
+    3,
+    3
+   ],
+   [
+    49,
+    9,
+    3
+   ],
+   [
+    42,
+    9,
+    1
+   ],
+   [
+    28,
+    3,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 3,
+  "alphabet": "weak",
+  "log": [
+   [
+    56,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 3,
+  "alphabet": "unary_weak",
+  "log": [
+   [
+    56,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ },
+ {
+  "n": 6,
+  "family": [
+   56,
+   49,
+   42,
+   28
+  ],
+  "b": 3,
+  "alphabet": "all",
+  "log": [
+   [
+    56,
+    1,
+    0
+   ]
+  ],
+  "intersections": 0,
+  "example": null
+ }
+]

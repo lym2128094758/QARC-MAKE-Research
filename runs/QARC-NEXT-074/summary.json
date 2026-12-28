@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "heterogeneous": 4,
+    "symmetric": 4,
+    "reveal": 4,
+    "five": 253,
+    "random": 1050,
+    "info_strict_gain": 121,
+    "strict_strict_gain": 138,
+    "weak_strict_gain": 45,
+    "uniform_strict_gain": 142,
+    "upper_only_understates": 60
+  },
+  "seeds": [
+    74000,
+    74029
+  ],
+  "python": "3.14.5",
+  "scipy": "1.17.1",
+  "types_with_strict_gain": 23,
+  "sha": {
+    "weighted.py": "607681741a0fd54221f9372af494564d3b759a29ca04861be9afe2746a7bb97d",
+    "events.jsonl": "1646af3896728e87784c9bafc97719370e157ec7d5bad678081f1e297305f063",
+    "query.csv": "27fb52347d3d9aacb9ef62c7db4612c5160f9675a5aa72d6ae0a8d031c577168"
+  },
+  "seconds": 1.5731146999751218
+}

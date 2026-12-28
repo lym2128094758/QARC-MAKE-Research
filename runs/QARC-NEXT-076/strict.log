@@ -1,0 +1,9 @@
+('045', 'historic', 'old601', 'vit') 134
+('045', 'historic', 'common', 'vit') 121
+('045', 'historic', 'common', 'siglip') 28
+('045', 'historic', 'common', 'oidv2') 4
+('045', 'historic', 'coco', 'vit') 91
+('045', 'transfer043', 'old601', 'vit') 81
+('050', 'all', 'old601', 'vit') 452
+('050', 'all', 'coco', 'vit') 31
+CHECKED 942 835 835

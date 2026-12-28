@@ -1,0 +1,58 @@
+{
+  "mode": "SIMULATED LABELS / REAL DESIGN MATRIX",
+  "hashes": {
+    "QARC-NEXT-049/problem.json": "9f88c242068760768ac6741f8c0af4b7fbef7cb4aa38469a376d661505d8d4a7",
+    "QARC-NEXT-052/label-need.json": "dd5d0e51106d914f81b8f288570b7cc241b6ff5f2ebc6ce8a4223d9ddb766ac8",
+    "QARC-NEXT-052/new-labels.csv": "9376e9fd26883147ee753931e5d03b06b0925999b9fa5cbf24fd42082258551a",
+    "QARC-NEXT-059/dedup.json": "9445c4fd5579f43aa0cf82ef50572b95d35f77a00e98dd63f13547adb3588e48",
+    "schedule.py": "4f22951a7aca37c7231107f496189318e73c3edcce046f18d723935d798fa3a2"
+  },
+  "python": "3.14.5",
+  "seconds": 0.18663170002400875,
+  "by_methods": {
+    "1": 362,
+    "4": 1,
+    "2": 8,
+    "3": 2
+  },
+  "initial_resolved": 20,
+  "initial_nonpivotal": 0,
+  "averages": {
+    "20": {
+      "oracle": 179.06666666666666,
+      "branches": 266,
+      "random": 324.93333333333334,
+      "random_10": 21.033333333333335,
+      "random_50": 23.733333333333334,
+      "random_150": 33.333333333333336,
+      "shared": 323.26666666666665,
+      "shared_10": 35.13333333333333,
+      "shared_50": 51.266666666666666,
+      "shared_150": 51.53333333333333
+    },
+    "50": {
+      "oracle": 185.3,
+      "branches": 266,
+      "random": 336.5,
+      "random_10": 20.5,
+      "random_50": 22.166666666666668,
+      "random_150": 30.633333333333333,
+      "shared": 335.46666666666664,
+      "shared_10": 33.63333333333333,
+      "shared_50": 51.233333333333334,
+      "shared_150": 51.46666666666667
+    },
+    "80": {
+      "oracle": 205.1,
+      "branches": 266,
+      "random": 355.3333333333333,
+      "random_10": 20.066666666666666,
+      "random_50": 20.866666666666667,
+      "random_150": 26.9,
+      "shared": 354.56666666666666,
+      "shared_10": 32.1,
+      "shared_50": 51.233333333333334,
+      "shared_150": 51.4
+    }
+  }
+}

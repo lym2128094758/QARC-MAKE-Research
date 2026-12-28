@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-074\swaps.py", line 54, in <module>
+    out=[run(t) for t in range(2,9)]
+         ~~~^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-074\swaps.py", line 39, in run
+    assert F(lower,2*h)==F(upper,denom)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
