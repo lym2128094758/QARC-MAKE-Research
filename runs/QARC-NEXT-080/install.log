@@ -1,0 +1,11 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting igraph
+  Downloading igraph-1.0.0-cp39-abi3-win_amd64.whl (3.2 MB)
+     ---------------------------------------- 3.2/3.2 MB 6.2 MB/s  0:00:00
+Collecting psutil
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Collecting texttable>=1.6.2 (from igraph)
+  Downloading texttable-1.7.6-py2.py3-none-any.whl (11 kB)
+Installing collected packages: texttable, psutil, igraph
+
+Successfully installed igraph-1.0.0 psutil-7.2.2 texttable-1.7.6

@@ -1,0 +1,93 @@
+{
+  "mode": "verify",
+  "key": "29a591f44f332d1f",
+  "environment": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "networkx": "3.6.1",
+    "igraph": "1.0.0",
+    "psutil": "7.2.2",
+    "python": "3.14.5"
+  },
+  "results": [
+    {
+      "job": "00-QARC-NEXT-067-check",
+      "code": 0,
+      "seconds": 0.127,
+      "log_sha": "2743a12bafa859fa97665959a05e85f786b09c39f126ac59ce3a37c7404c7780"
+    },
+    {
+      "job": "01-QARC-NEXT-073-audit",
+      "code": 0,
+      "seconds": 6.684,
+      "log_sha": "ea03b15cd0bfcac6a96a39f4418b155a13a00b35c0172fcade7f53492eb7841f"
+    },
+    {
+      "job": "02-QARC-NEXT-073-cutcheck",
+      "code": 0,
+      "seconds": 0.654,
+      "log_sha": "ff66aead28d965fd07898c6284f5600e41cd1d5aa34e1b9b35e105b5d0c9354c"
+    },
+    {
+      "job": "03-QARC-NEXT-073-sparsecheck",
+      "code": 0,
+      "seconds": 0.16,
+      "log_sha": "356c980e546ac7c9f2e41398c40825e977ee4526fe798c668f4c34ba809c3885"
+    },
+    {
+      "job": "04-QARC-NEXT-074-verify",
+      "code": 0,
+      "seconds": 0.667,
+      "log_sha": "6a6b2c65475b78c226eff0ebe9040e930aef8f2d91f8acd4116972957a811afb"
+    },
+    {
+      "job": "05-QARC-NEXT-075-verify",
+      "code": 0,
+      "seconds": 1.426,
+      "log_sha": "7256f08d920fadbdc0abe990e8677a008fc3fd5499bc9e5adf26131094f34803"
+    },
+    {
+      "job": "06-QARC-NEXT-075-check_family",
+      "code": 0,
+      "seconds": 0.466,
+      "log_sha": "ddf1071c7a72ba80b9945aa851cd34b05703ee14deaebc40a2b28f1e64aabca2"
+    },
+    {
+      "job": "07-QARC-NEXT-075-inverse",
+      "code": 0,
+      "seconds": 0.12,
+      "log_sha": "3660215c7b277f4c3946af99e26df69faf889ec4842725b5a88814d500b2edeb"
+    },
+    {
+      "job": "08-QARC-NEXT-077-verify",
+      "code": 0,
+      "seconds": 1.733,
+      "log_sha": "73fd490795efafc65db717fb0a47adfc7923d51b63ef569202af80bac121e46a"
+    },
+    {
+      "job": "09-QARC-NEXT-077-value",
+      "code": 0,
+      "seconds": 0.708,
+      "log_sha": "1c0fd98678b0e021aa7658b64b4e846a06c3a7350a582a5845d44cd2024e3aa9"
+    },
+    {
+      "job": "10-QARC-NEXT-079-burnside",
+      "code": 0,
+      "seconds": 0.313,
+      "log_sha": "28aa18abaf7e032956d0af41404bd8d5246703fd6d5aebb8e6f7655a6d273042"
+    },
+    {
+      "job": "11-QARC-NEXT-079-mutate",
+      "code": 0,
+      "seconds": 0.07,
+      "log_sha": "e31a4efc5d96ed0d282b059584d6a9a5f4cbb4d21ed062432d19d909ce84f75a"
+    },
+    {
+      "job": "12-QARC-NEXT-079-reviewer",
+      "code": 0,
+      "seconds": 3.14,
+      "log_sha": "842609c1fd726f0b10eb9542c5bbb47727c13d8ed89f6b68ef31172c7a33eaa5"
+    }
+  ],
+  "passed": true
+}
