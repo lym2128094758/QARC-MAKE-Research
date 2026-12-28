@@ -1,0 +1,326 @@
+{
+  "abstract": {
+    "all": 2110,
+    "five": 1528,
+    "five_fail": 1480,
+    "types": 23,
+    "types_fail": 19
+  },
+  "replay": {
+    "conditions": 3768,
+    "multiple": 1361,
+    "five": 46,
+    "five_fail": 14,
+    "vectors": 942,
+    "affected_vectors": 8
+  },
+  "inputs": {
+    "045/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+    "051/045-marginal.csv": "8a400e87122c6f4b60163bb1f565e7d900c410e69be813a87fb48e86be2b3311",
+    "045/contracts.gz": "5c1fc9aa74e02683b937f7a966cf8e17d0d0ef0cb94eb2520b6a9706575056a7",
+    "050/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
+    "051/050-marginal.csv": "66d0cfe859144cabd603440b5ad7dab407dab98d5cf437f60da024e014d4b46a",
+    "050/contracts.gz": "2bad93b5a37eeaa67410d68215d9dcc89329a69d590ec68ce43e9ba7e1d29095"
+  },
+  "classes": [
+    {
+      "masks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "uniform": "8/25",
+      "optimum": "8/25",
+      "conditions": 16
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17
+      ],
+      "uniform": "18/35",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17,
+        18
+      ],
+      "uniform": "1/2",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17,
+        18,
+        20
+      ],
+      "uniform": "22/45",
+      "optimum": "12/25",
+      "conditions": 6
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        17,
+        18,
+        20,
+        24
+      ],
+      "uniform": "12/25",
+      "optimum": "12/25",
+      "conditions": 16
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        17
+      ],
+      "uniform": "7/15",
+      "optimum": "2/5",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        17,
+        18
+      ],
+      "uniform": "16/35",
+      "optimum": "2/5",
+      "conditions": 6
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        17,
+        20
+      ],
+      "uniform": "18/35",
+      "optimum": "12/25",
+      "conditions": 1
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        17,
+        20,
+        24
+      ],
+      "uniform": "1/2",
+      "optimum": "12/25",
+      "conditions": 1
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        20
+      ],
+      "uniform": "8/15",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        20,
+        24
+      ],
+      "uniform": "18/35",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        17
+      ],
+      "uniform": "12/25",
+      "optimum": "2/5",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        17,
+        24
+      ],
+      "uniform": "8/15",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        18
+      ],
+      "uniform": "12/25",
+      "optimum": "2/5",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        18,
+        24
+      ],
+      "uniform": "8/15",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        9,
+        24
+      ],
+      "uniform": "14/25",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        6,
+        24
+      ],
+      "uniform": "3/5",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        9,
+        18
+      ],
+      "uniform": "1/2",
+      "optimum": "2/5",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        9,
+        18,
+        20
+      ],
+      "uniform": "12/25",
+      "optimum": "7/15",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        9,
+        18,
+        20,
+        24
+      ],
+      "uniform": "7/15",
+      "optimum": "7/15",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        10,
+        20
+      ],
+      "uniform": "1/2",
+      "optimum": "7/15",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        10,
+        20,
+        24
+      ],
+      "uniform": "12/25",
+      "optimum": "12/25",
+      "conditions": 0
+    },
+    {
+      "masks": [
+        3,
+        5,
+        24
+      ],
+      "uniform": "8/15",
+      "optimum": "16/35",
+      "conditions": 0
+    }
+  ]
+}
