@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-085\check.py", line 46, in <module>
+    for c in rows:check(c)
+                  ~~~~~^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-085\check.py", line 38, in check
+    assert families(c)==c['F']==sorted(r for r,e,x in c['witnesses'])
+           ~~~~~~~~^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-085\check.py", line 35, in families
+    best=min(l for l,f in D.values())
+ValueError: min() iterable argument is empty

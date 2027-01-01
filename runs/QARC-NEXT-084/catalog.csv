@@ -1,0 +1,8 @@
+family,status,scope,evidence
+C6+private,DAG_realizable,all queries B0 fixed epsilon,../QARC-NEXT-085/instances.json
+C6+private,impossible,single parent forest B0,necessary.csv
+singletons3,impossible,three queries B0,README.md
+singletons3,conditional,three forced queries two edits,README.md
+maximum_antichains,conditional,DAG epsilon0 tau positive,README.md
+C6+private,unknown,positive-budget forest,README.md
+general_uniform,unknown,arbitrary positive budget,../QARC-NEXT-075/inverse.py

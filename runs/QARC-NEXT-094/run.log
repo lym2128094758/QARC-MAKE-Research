@@ -1,0 +1,17 @@
+real 10
+pairs 2
+pairs 4
+pairs 8
+pairs 16
+pairs 32
+pairs 64
+order 3 paired 1 5 2
+order 3 split 3 20 2
+order 5 paired 1 5 4
+order 5 split 5 112 4
+order 7 paired 1 5 6
+order 7 split 7 576 6
+order 9 paired 1 5 8
+order 9 split 9 2816 8
+PASS rejected all-background violation
+PASS

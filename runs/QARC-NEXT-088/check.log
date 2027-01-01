@@ -1,0 +1,2 @@
+PASS {'conditions': 7536, 'positive_budget': 5652, 'multiple': 2881, 'implicit_strictly_smaller': 261, 'max_width': 3, 'max_states': 47, 'max_pool': 7, 'max_actions': 20, 'max_rounds': 6, 'original_total': 13445, 'pool_total': 12506} seconds 0.4111529000219889
+PASS tampered weight rejected
