@@ -1,0 +1,30 @@
+{
+ "utc": "2027-01-01T10:32:21.821588+00:00",
+ "source": "Open Images validation CC BY 2.0 NEXT117:oi (512 attempts, no replacements)",
+ "exclude": "all known previous IDs incl 093 and calibration, failed downloads, identical hashes or dHash distance <=3; preserve logs, no outcome exclusions",
+ "model": "OpenAI CLIP ViT-B/32 FP32 40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+ "prompt": "a photo of a {lowercase name}",
+ "axis": "old601",
+ "calibration": "038 sigmoid mu sigma, integer ticks 25*2^40",
+ "threshold": 0.9,
+ "budget": 8,
+ "penalty": 0.05,
+ "primary": "selective vs up. Difference in known corrected minus damaged cells per admitted image. All admitted, no labels gives zero change; no claim on unobserved.",
+ "success": "paired percentile 95% lower >0 AND estimate >=0.02 vs up AND positive lower vs raw (ordered gate). All other comparisons descriptive.",
+ "bootstrap": "10000 draws whole image with replacement; seed 970120; paired two-sided exact sign sensitivity",
+ "power": {
+  "sd": 0.10206207261596575,
+  "planning_n_80": 205,
+  "notes": "normal approximation; few discordances, 512 attempted feasibility cap for pilot, cannot certify equivalence"
+ },
+ "hashes": {
+  "qarc_core/engine.py": "4a41f9471ea7fe9f7be4b7fdb782dbd484e1a5ddcfea8939e38b25452eb8459c",
+  "qarc_core/study.py": "f8ec8c5799dbc97e2a9a686fcc2605d3279a7c94bba1893ac124a011005e96b7",
+  "qarc_core/risk.json": "3d066d0b7c25863d332e1d143d1b3736cb9e287599ec1e19363cc086852effa1",
+  "qarc_core/__init__.py": "47b8c6d399484183917392e8a2fa86b9ee70668e0cc4a98a078fed0d2baaf621",
+  "runs/QARC-NEXT-093/visual.json.gz": "396339d14c8f17f42b198955ea9442dad6605bc6b042f18fcd680070f9206e00",
+  "runs/QARC-NEXT-038/contrast.json": "650575fbfd5f4cc3c140e42bc9348cd56a1416d4f8a621e2c29708e113c65c1a",
+  "runs/QARC-NEXT-045/graphs.json": "816ee8060fc7afa456ddeac0a8b05ef16d5c2399362195b2b743d3d51bcd5aa7",
+  "runs/QARC-NEXT-115/paired.csv": "5cdda8fa256129349965916f282be807c8ae45b7d2b45375fe0f26fd725aa676"
+ }
+}

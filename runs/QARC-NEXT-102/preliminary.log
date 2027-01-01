@@ -1,0 +1,7 @@
+raw {'KEEP_ORIGINAL': 315, 'NO_CONFLICT': 69}
+up {'AUTO_REPAIR': 269, 'unknown': 693, 'gain': 154, 'NO_CONFLICT': 69, 'harm': 36, 'UNRESOLVED': 46}
+down {'AUTO_REPAIR': 253, 'unknown': 649, 'harm': 123, 'NO_CONFLICT': 69, 'gain': 19, 'UNRESOLVED': 62}
+pair {'AUTO_REPAIR': 263, 'unknown': 627, 'harm': 88, 'NO_CONFLICT': 69, 'gain': 50, 'UNRESOLVED': 52}
+onehop {'AUTO_REPAIR': 131, 'unknown': 630, 'gain': 115, 'UNRESOLVED': 184, 'NO_CONFLICT': 69, 'harm': 34}
+minimum {'AUTO_REPAIR': 282, 'unknown': 631, 'harm': 62, 'NO_CONFLICT': 69, 'gain': 79, 'UNRESOLVED': 33}
+weighted {'AUTO_REPAIR': 282, 'unknown': 699, 'harm': 77, 'NO_CONFLICT': 69, 'gain': 67, 'UNRESOLVED': 33}

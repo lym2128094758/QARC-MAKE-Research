@@ -1,0 +1,2 @@
+384 {'known': (1837, 370), 'errors': (872, 273), 'conflicts': (1709, 315), 'feasible': (351, 351), 'minimal_or_keep': (92, 82), 'frontier_or_keep': (155, 110), 'all_or_keep': (664, 228), 'unlimited_or_keep': (834, 259), 'drop_only_or_keep': (8, 7), 'free_error_cap': (807, 273)}
+315 {'known': (1515, 303), 'errors': (688, 225), 'conflicts': (1709, 315), 'feasible': (282, 282), 'minimal_or_keep': (92, 82), 'frontier_or_keep': (155, 110), 'all_or_keep': (501, 183), 'unlimited_or_keep': (653, 214), 'drop_only_or_keep': (8, 7), 'free_error_cap': (641, 225)}

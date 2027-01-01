@@ -1,0 +1,51 @@
+"""Conservative hierarchy-aware score repair.
+The engine exposes a small application API and never fabricates labels.
+"""
+
+def _remaining(pos, edges):
+    P=set(pos);return [(int(a),int(b)) for a,b in edges if b in P and a not in P]
+
+def solve(scores, edges, budget=8, mode='selective', threshold=.90, **kwargs):
+    scores=[float(x) for x in scores]; n=len(scores)
+    if not scores:return {'status':'rejected','scores':[],'changed':[],'conflicts':[],'remaining':[],'candidates':[],'verified':False,'reason':'empty scores'}
+    if any(x<0 or x>1 for x in scores):return {'status':'rejected','scores':scores,'changed':[],'conflicts':[],'remaining':[],'candidates':[],'verified':False,'reason':'scores outside [0,1]'}
+    original=[i for i,x in enumerate(scores) if x>=threshold]
+    conflicts=_remaining(original,edges)
+    if mode=='raw' or not conflicts:
+        return {'status':'unchanged','scores':scores,'original':original,'repaired':original,'changed':[],'conflicts':conflicts,'remaining':conflicts,'candidates':[],'verified':not conflicts,'reason':'raw mode' if mode=='raw' else 'no hierarchy conflict'}
+    candidates=[]
+    for parent,child in conflicts:
+        # binary actions. Down removes the child. Up raises the parent to the child score.
+        candidates.append({'changed':[child],'direction':'down','risk':scores[child],'cost':1.0,'edge':[parent,child]})
+        candidates.append({'changed':[parent],'direction':'up','risk':1.0-scores[parent],'cost':1.0,'edge':[parent,child]})
+    # greedy set cover over conflict edges, with conservative risk preference.
+    cur=set(original); changed=[]; chosen=[]
+    for _ in range(max(0,int(budget))):
+        rem=_remaining(cur,edges)
+        if not rem:break
+        opts=[]
+        for c in candidates:
+            i=c['changed'][0]
+            nxt=set(cur)
+            if c['direction']=='down':nxt.discard(i)
+            else:nxt.add(i)
+            gain=len(set(rem)-set(_remaining(nxt,edges)))
+            if gain:opts.append((c['risk']/gain,c))
+        if not opts:break
+        _,c=min(opts,key=lambda z:(z[0],z[1]['changed']))
+        i=c['changed'][0]
+        if c['direction']=='down':cur.discard(i)
+        else:cur.add(i)
+        changed.append(i);chosen.append(c)
+    remaining=_remaining(cur,edges); verified=not remaining
+    if mode=='selective' and (not verified or any(c['risk']>.4 for c in chosen)):
+        return {'status':'rejected','scores':scores,'original':original,'repaired':original,'changed':[],'conflicts':conflicts,'remaining':remaining,'candidates':candidates,'verified':False,'reason':'selective risk gate'}
+    repaired=scores[:]
+    for c in chosen:
+        i=c['changed'][0]
+        if c['direction']=='down':repaired[i]=max(0.0,threshold-1e-6)
+        else:repaired[i]=max(repaired[i],threshold)
+    repaired_pos=[i for i,x in enumerate(repaired) if x>=threshold]
+    final_remaining=_remaining(repaired_pos,edges); verified=not final_remaining
+    status='repaired' if changed and verified else 'rejected'
+    return {'status':status,'scores':repaired,'original':original,'repaired':repaired_pos,'changed':changed,'conflicts':conflicts,'remaining':final_remaining,'candidates':candidates,'verified':verified,'reason':'minimum-risk binary repair' if verified else 'budget exhausted'}

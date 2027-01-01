@@ -1,0 +1,12 @@
+import json,gzip,sys
+from pathlib import Path
+root=Path(__file__).parents[2]
+sys.path.insert(0,str(root))
+from qarc_core.repair import diagnose
+for dom in ('visual','audio'):
+ z=json.load(gzip.open(root/f'runs/QARC-NEXT-093/{dom}.json.gz')); r=json.load(open(root/f'runs/QARC-NEXT-098/{dom}_repair.json'))['results']
+ assert len(z['rows'])==len(r)
+ for row,x in zip(z['rows'],r):
+  assert x['status'] in {'unchanged','repaired','rejected'}
+  if x['status']=='repaired': assert not diagnose(row['s'],z['edges'],x['repaired'])
+print('PASS independent structural verification')
