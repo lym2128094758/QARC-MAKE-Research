@@ -1,0 +1,2 @@
+visual {'D': 352, 'K4': 19, 'conditions': 2816, 'multi': 90, 'hidden_better': 34, 'reduced_mismatch': 2, 'base': 0.2105555556, 'best_public': 0.1019572078, 'random_public': 0.1661280671, 'random_hidden': 0.1564255144, 'optimal_hidden': 0.0855140292}
+audio {'D': 31, 'K4': 1, 'conditions': 248, 'multi': 9, 'hidden_better': 0, 'reduced_mismatch': 0, 'base': 0.1814814815, 'best_public': 0.0362962963, 'random_public': 0.128345679, 'random_hidden': 0.128345679, 'optimal_hidden': 0.0362962963}

@@ -1,0 +1,27 @@
+{
+  "status": "prospective exploratory extension; no confirmation or model selection",
+  "reason": "Prior cache-only precheck excluded new media. Public validation image attempts now technically available via historical acquisition module. No new outcomes read before this lock.",
+  "source": "Open Images V4 validation CC BY 2.0 via S3 then Thumbnail300KURL, never test",
+  "frame": "metadata 054 hash, subtract all OI score IDs in 054 comparison, historic sample3000 and all 050 OI plan attempts, ordered SHA256 NEXT093:oi:<id> ascending",
+  "n_attempts": 384,
+  "stopping": "once per ID with two published access routes, no replacement; 9s per route; max 6MB; 30M pixels",
+  "duplicates": "SHA-256 or 64-bit dHash Hamming <=3 against known.json + prior OI/COCO 050 attempts + earlier admitted records",
+  "model": "OpenAI CLIP ViT-B/32 FP32 local SHA as 050; use CLIP tokenizer a photo of a {lower class}",
+  "axis": "045 old601 original edges; 038 mu=0.1828475869477609 sigma=0.026953991017841895 sigmoid round 2^40; score integer *25",
+  "query": "top k 5,6 ordered by MID ties; also k4 for 050 K bridge",
+  "budgets": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "eps": 0.1,
+  "tau": 0.2,
+  "truth": "direct +/- Open Images image-level verified annotations only. Exhaust all completion bits. No synthetic labels.",
+  "metrics": "eligible image, K (not fixed even releasing 1 for k=4), multiple minima, sharp possible/necessary bounds on regret of uniform randomization; unique image. Descriptive Wilson intervals. No threshold tuning, no inference on conditional repeated rows.",
+  "hypothesis": "explore whether at least one non-unique condition occurs beyond selected prior cohorts",
+  "meaningful": "descriptive pilot; ≥1pp image incidence considered operationally interesting, no powered test",
+  "seed": "NEXT093:oi:",
+  "timing": "lock before acquisition and scoring"
+}
+

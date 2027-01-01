@@ -1,0 +1,15 @@
+{
+  "python": "3.14.5",
+  "rows": [
+    {
+      "name": "SINGA_PORTABLE",
+      "returncode": 0,
+      "seconds": 0.587
+    },
+    {
+      "name": "AVIAN_AUDIT",
+      "returncode": 0,
+      "seconds": 3.068
+    }
+  ]
+}

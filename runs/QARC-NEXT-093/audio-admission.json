@@ -1,0 +1,7 @@
+{
+ "attempted_before": 350,
+ "prior_wav_ids": 768,
+ "n": 32,
+ "lock": "51eb5e4c164795e0d17e084a8cdabdc1f9ca6cb65c6953f38cc87545dbef8762",
+ "plan": "2e069ce12ffd4df0acaed44403d8ce97b250d5048caebc09ab6edecb984d82c0"
+}

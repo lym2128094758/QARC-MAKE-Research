@@ -1,0 +1,13 @@
+{
+  "status": "exploratory media extension after cache-only check, no confirmatory analysis",
+  "scope": "Distinct from past scored FSD by 004/005 prefilters in 010, exclude 010 attempted IDs, uploader or title overlap and any older WAV/PCM hash. No claim against training overlap. CC0 environmental recordings only; no music.",
+  "source": "FSD50K official Zenodo 4060432, unused dev candidates within NEXT-010 audio-pool, deterministic one per uploader",
+  "n_attempts": 32,
+  "stopping": "rank SHA256 NEXT093:audio:<id> ascending, max 32 attempts, no replacement, archived range reader with bounded retries",
+  "model": "AST 010 frozen release, 36 nodes and 27 edges, same 100 fit calibration moments, original Kaldi frontend; no refit",
+  "query": "own top 5,6 + k4 bridge; budgets 0..3; eps 0.10 tau 0.20",
+  "truth": "positive only direct MIDs; unknown elsewhere, extrema over completions",
+  "metrics": "multiple optimal withdrawal incidence per recording, event K, possible/necessary uniform regret bounds, descriptive Wilson, no inference on repeated conditions",
+  "hypothesis": "explore non-unique actions on unused clips; rare-event precision expected poor; 1pp operational difference, no powered claim",
+  "seed": "NEXT093:audio:"
+}

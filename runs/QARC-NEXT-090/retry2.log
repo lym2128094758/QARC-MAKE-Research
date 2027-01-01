@@ -1,0 +1,12 @@
+77ac319bfe1979e2 hidden [0, 1] 0
+77ac319bfe1979e2 uniform [0, 1] 0
+b2a40287a27cde07 hidden [0, 1, 2, 3, 4, 5] 0.249
+b2a40287a27cde07 hidden [0, 1, 2, 3, 4, 5] 0.251
+b2a40287a27cde07 hidden [0, 1, 2, 3, 4, 5] 0.49
+b2a40287a27cde07 uniform [0, 1, 2, 3, 4, 5] 0.249
+b2a40287a27cde07 uniform [0, 1, 2, 3, 4, 5] 0.251
+b2a40287a27cde07 uniform [0, 1, 2, 3, 4, 5] 0.49
+b83b30d7ffd0fde2 fixed [5] 0.251
+b83b30d7ffd0fde2 hidden [0, 1, 2, 3, 4, 5] 0.251
+b83b30d7ffd0fde2 uniform [0, 1, 2, 3, 4, 5] 0.251
+repaired 11

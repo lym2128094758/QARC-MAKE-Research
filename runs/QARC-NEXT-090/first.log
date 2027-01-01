@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\exact.py", line 60, in <module>
+    if __name__=='__main__':validate()
+                            ~~~~~~~~^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\exact.py", line 55, in validate
+    for e,rec in g[mode].items():check(A,n,F(e),rec,list(range(n)),mode);N+=1
+                                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\exact.py", line 15, in check
+    assert all(sum(a)==sum(b) for a,b in zip(B[::2],B[1::2])) and sum(map(sum,B[::2]))==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

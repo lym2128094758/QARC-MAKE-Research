@@ -1,0 +1,3 @@
+2.9.1+cu128 NVIDIA GeForce RTX 4070 Laptop GPU
+{'torch': '2.9.1+cu128', 'torchaudio': '2.9.1+cu128', 'cuda': '12.8', 'resident_bytes': 347581952}
+audio 32 6.5939999999827705 seconds 568749568 CUDA bytes a5e6bfe0f958338daf4c44bde704c6b2bc89d488ce687d182966673079e71fd7

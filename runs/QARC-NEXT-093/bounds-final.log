@@ -1,0 +1,2 @@
+visual {'multi': 90, 'lower_positive': 4, 'upper_negative': 0, 'point': 16, 'clusters': 36, 'cluster_positive': 1, 'cluster_negative': 0, 'equal_cluster_lower': '11/4050', 'equal_cluster_upper': '288017/2673000'}
+audio {'multi': 9, 'lower_positive': 0, 'upper_negative': 0, 'point': 0, 'clusters': 5, 'cluster_positive': 0, 'cluster_negative': 0, 'equal_cluster_lower': '0', 'equal_cluster_upper': '18/125'}

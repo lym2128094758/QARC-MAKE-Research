@@ -1,0 +1,58 @@
+065ac004d4e8d1e1 hidden [0, 1, 2, 3, 4, 5] 0.249
+065ac004d4e8d1e1 hidden [0, 1, 2, 3, 4, 5] 0.251
+065ac004d4e8d1e1 hidden [0, 1, 2, 3, 4, 5] 0.49
+065ac004d4e8d1e1 uniform [0, 1, 2, 3, 4, 5] 0.249
+065ac004d4e8d1e1 uniform [0, 1, 2, 3, 4, 5] 0.251
+065ac004d4e8d1e1 uniform [0, 1, 2, 3, 4, 5] 0.49
+2f37abf095c2a3be hidden [0, 1, 2, 3, 4] 0.249
+2f37abf095c2a3be hidden [0, 1, 2, 3, 4] 0.251
+2f37abf095c2a3be hidden [0, 1, 2, 3, 4] 0.49
+2f37abf095c2a3be uniform [0, 1, 2, 3, 4] 0.249
+2f37abf095c2a3be uniform [0, 1, 2, 3, 4] 0.251
+2f37abf095c2a3be uniform [0, 1, 2, 3, 4] 0.49
+36f29ab1345e6608 fixed [4] 0.249
+36f29ab1345e6608 fixed [4] 0.251
+36f29ab1345e6608 hidden [0, 1, 2, 3, 4] 0.249
+36f29ab1345e6608 hidden [0, 1, 2, 3, 4] 0.251
+36f29ab1345e6608 hidden [0, 1, 2, 3, 4] 0.49
+36f29ab1345e6608 uniform [0, 1, 2, 3, 4] 0.249
+36f29ab1345e6608 uniform [0, 1, 2, 3, 4] 0.251
+4baade006b05eba1 hidden [0, 1, 2, 3, 4] 0.249
+4baade006b05eba1 hidden [0, 1, 2, 3, 4] 0.251
+4baade006b05eba1 uniform [0, 1, 2, 3, 4] 0.249
+4baade006b05eba1 uniform [0, 1, 2, 3, 4] 0.251
+4baade006b05eba1 uniform [0, 1, 2, 3, 4] 0.49
+680ded2b963ef322 hidden [0, 1, 2, 3, 4] 0.249
+680ded2b963ef322 hidden [0, 1, 2, 3, 4] 0.251
+680ded2b963ef322 uniform [0, 1, 2, 3, 4] 0.249
+680ded2b963ef322 uniform [0, 1, 2, 3, 4] 0.251
+680ded2b963ef322 uniform [0, 1, 2, 3, 4] 0.49
+68eab24d6aefc2fa hidden [0, 1, 2, 3, 4] 0.249
+68eab24d6aefc2fa hidden [0, 1, 2, 3, 4] 0.251
+68eab24d6aefc2fa uniform [0, 1, 2, 3, 4] 0.249
+68eab24d6aefc2fa uniform [0, 1, 2, 3, 4] 0.251
+77ac319bfe1979e2 hidden [0, 1] 0
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 47, in run
+    try:check(A,n,F(e),r,idx,mode)
+        ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\exact.py", line 13, in check
+    assert sum(q)==1
+           ^^^^^^^^^
+AssertionError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 52, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 49, in run
+    print(f.stem,mode,idx,e,flush=True);tab[e]=reconstruct(A,n,F(e),r,idx,mode);N+=1;dirty=True
+                                               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 36, in reconstruct
+    qq=sol([Q[t] for t in iq])
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 22, in sol
+    assert len(guess) not in piv
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

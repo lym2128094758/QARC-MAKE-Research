@@ -1,0 +1,6 @@
+literature, claims 18 17
+patterns Counter({'UUUU': 1854, 'USSU': 24, 'USUU': 5, 'USUS': 1}) risk Counter({1: 2029, -1: 1920, 0: 1703})
+visual 2816 90 36 hidden wins(rows,units) 34 14 positive lower(rows,units) 4 1
+audio 248 9 5 hidden wins(rows,units) 0 0 positive lower(rows,units) 0 0
+optional > forced 87 of 320 largest {'structure': '3.5.10', 'k': '5', 'e': '0', 'forced': '0.24000000000000002', 'allow_no_query': '0.4', 'below': '0.3999959999999999', 'above': '0.4'}
+PASS

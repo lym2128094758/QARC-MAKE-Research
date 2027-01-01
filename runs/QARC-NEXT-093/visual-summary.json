@@ -1,0 +1,25 @@
+{
+ "score_sha": "396339d14c8f17f42b198955ea9442dad6605bc6b042f18fcd680070f9206e00",
+ "N": 384,
+ "D": 352,
+ "K4": 19,
+ "conditions": 2816,
+ "multiple": 90,
+ "strict": 0,
+ "V0": 90,
+ "V25": 90,
+ "unique_multiple": 36,
+ "unique_strict": 0,
+ "unique_V0": 36,
+ "unique_V25": 36,
+ "identified_multi": 16,
+ "necessary_positive": 4,
+ "wilson_multiple_per_admitted": [
+  0.06848719433768272,
+  0.12706038598367986
+ ],
+ "wilson_K4_per_eligible": [
+  0.034824824426670675,
+  0.08275972842268613
+ ]
+}

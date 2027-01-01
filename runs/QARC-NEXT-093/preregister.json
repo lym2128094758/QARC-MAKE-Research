@@ -1,0 +1,9 @@
+{
+  "task":"QARC-NEXT-093",
+  "scope":"new real-domain admission and non-overlap precheck",
+  "status":"EXPLORATORY_ONLY",
+  "visual": {"candidate":"Open Images unused IDs / COCO-Stuff", "new_media":"not admitted", "reason":"available public assets are already represented in prior queues and original media are not redistributed", "frozen": {"model":"existing ViT/RN50 cached scores only", "query_k":[5,6],"budgets":[0,1,2,3],"seed":2027,"metric":"event and regret by unique image, report bundle dependence"}},
+  "audio": {"candidate":"FSD50K, SINGA:PURA, SONYC", "new_media":"not admitted", "reason":"no non-overlapping licensed media cache with frozen label mapping available in this run", "existing_replay":"NEXT-061 avian and SINGA:PURA aggregate records"},
+  "exclusion": ["NEXT-007 frozen queue","synthetic data as evidence","model-weight or raw-media redistribution","post-result threshold changes"],
+  "decision":"do not claim new confirmation cohort; run read-only replay of existing real-data evidence"
+}

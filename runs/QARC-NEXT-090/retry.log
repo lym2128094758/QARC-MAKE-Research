@@ -1,0 +1,25 @@
+77ac319bfe1979e2 hidden [0, 1] 0
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 47, in run
+    try:check(A,n,F(e),r,idx,mode)
+        ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\exact.py", line 13, in check
+    assert sum(q)==1
+           ^^^^^^^^^
+AssertionError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 52, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 49, in run
+    print(f.stem,mode,idx,e,flush=True);tab[e]=reconstruct(A,n,F(e),r,idx,mode);N+=1;dirty=True
+                                               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 36, in reconstruct
+    qq=sol([Q[t] for t in iq])
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-090\repair.py", line 22, in sol
+    assert len(guess) not in piv
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

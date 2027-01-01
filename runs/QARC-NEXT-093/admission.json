@@ -1,0 +1,18 @@
+{
+ "frame": 21749,
+ "excluded_union": 19871,
+ "historical_tables": {
+  "QARC-NEXT-003/siglip-full/scores.npz": 3000,
+  "QARC-NEXT-006/siglip-full/scores.npz": 1000,
+  "QARC-NEXT-006/vit-full/scores.npz": 1000,
+  "QARC-NEXT-010/resnet-fit/scores.npz": 1000,
+  "QARC-NEXT-010/resnet-old/scores.npz": 3000,
+  "public-rebuild-v1/predictions/vit-full/scores.npz": 3000,
+  "public-rebuild-v1/predictions/rn50-full/scores.npz": 3000,
+  "QARC-NEXT-009/oidv2-old-100-native.npz": 100,
+  "QARC-032-042/clip-v2/scores.npz": 3000
+ },
+ "all_new_vs_known": true,
+ "commitment": "a973f9bc5a5089564da2685112668fcbfbab63c569e652616e623e469d018110",
+ "lock": "4f846158ab8ae0013e302d11a1fd2217e61d0f40905104647279c59e3fe029ef"
+}

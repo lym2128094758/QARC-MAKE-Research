@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-089\family.py", line 31, in <module>
+    verify(m,e);N+=1
+    ~~~~~~^^^^^
+  File "E:\QARC-MAKE-Research\runs\QARC-NEXT-089\family.py", line 24, in verify
+    assert lower(0)==upper==2*u,(m,e,lower(0),upper,2*u,b)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: (3, Fraction(0, 1), Fraction(3, 2), Fraction(3, 1), Fraction(3, 2), Fraction(0, 1))
