@@ -81,7 +81,7 @@ if __name__=='__main__':
  if not dev:
   assert sys.argv[1]=='confirm'
   lock=json.loads((stage(116)/'lock.json').read_bytes())
-  for p,h in lock['hashes'].items():assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h
+  for p,h in lock['hashes'].items():assert hashlib.sha256((ROOT/p).read_bytes() if p.endswith('.gz') else (ROOT/p).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==h
  target=stage(115 if dev else 117);start=time.monotonic()
  rows=run(read(93 if dev else 117),dev)
  table(target/'paired.csv',rows);out=summarize(rows);table(target/'summary.csv',out)

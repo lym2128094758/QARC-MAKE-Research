@@ -18,13 +18,14 @@
   "notes": "normal approximation; few discordances, 512 attempted feasibility cap for pilot, cannot certify equivalence"
  },
  "hashes": {
-  "qarc_core/engine.py": "4a41f9471ea7fe9f7be4b7fdb782dbd484e1a5ddcfea8939e38b25452eb8459c",
-  "qarc_core/study.py": "f8ec8c5799dbc97e2a9a686fcc2605d3279a7c94bba1893ac124a011005e96b7",
+  "qarc_core/engine.py": "a7fb5d5190636f6eae679248da68bb8ee03c678c07844ee948c19ce10d767374",
+  "qarc_core/study.py": "b4c644acb380ac6a23e4d183b4e943ca5821fd3249833f883fa8db03eb5eea93",
   "qarc_core/risk.json": "3d066d0b7c25863d332e1d143d1b3736cb9e287599ec1e19363cc086852effa1",
-  "qarc_core/__init__.py": "47b8c6d399484183917392e8a2fa86b9ee70668e0cc4a98a078fed0d2baaf621",
+  "qarc_core/__init__.py": "5217b59e0083b78353d83edd5ae2392600c23c78638ee6532cdf4ee13ff78e09",
   "runs/QARC-NEXT-093/visual.json.gz": "396339d14c8f17f42b198955ea9442dad6605bc6b042f18fcd680070f9206e00",
-  "runs/QARC-NEXT-038/contrast.json": "650575fbfd5f4cc3c140e42bc9348cd56a1416d4f8a621e2c29708e113c65c1a",
-  "runs/QARC-NEXT-045/graphs.json": "816ee8060fc7afa456ddeac0a8b05ef16d5c2399362195b2b743d3d51bcd5aa7",
+  "runs/QARC-NEXT-038/contrast.json": "6773d6a692afae46a9a5c9a7bb49a5acf35da523c157978ffc977ab24ecff588",
+  "runs/QARC-NEXT-045/graphs.json": "e610ffd8619c6ac5eee09a7e42c5d883b16a7d536376b25751226e7851d8dfbb",
   "runs/QARC-NEXT-115/paired.csv": "5cdda8fa256129349965916f282be807c8ae45b7d2b45375fe0f26fd725aa676"
- }
+ },
+ "encoding": "Git LF canonical bytes for text; binary unchanged. Pre-score cross-platform amendment only."
 }
