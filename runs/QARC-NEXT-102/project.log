@@ -1,0 +1,2 @@
+projection 1.8217649611074194e-12 {'gain': 67, 'harm': 77, 'deleted_true': 63} 276
+legacy query track 2816 {'first_lost': np.int64(46), 'uniform_lost': np.float64(42.050000000000004), 'minimax_lost': np.float64(41.25000000000001), 'oracle_lost': np.int64(26)}

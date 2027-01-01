@@ -1,0 +1,7 @@
+mode,scope,n,net,remaining_errors,better,worse
+up,all,511,176,1007,123,31
+up,conflict,419,176,661,123,31
+up,modified,336,176,561,123,31
+selective,all,511,174,1009,123,33
+selective,conflict,419,174,663,123,33
+selective,modified,354,174,574,123,33

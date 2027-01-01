@@ -1,0 +1,14 @@
+127.0.0.1 - - [01/Jan/2027 22:36:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 22:36:24] "POST /predict?mode=up&budget=8 HTTP/1.1" 200 -
+PASS 0 up 8 AUTO_REPAIR {'detect': 1.3001000043004751, 'generate': 4.276799998478964, 'select': 0.14849999570287764, 'verify': 0.02859998494386673, 'load': 4351.3493000064045, 'preprocess': 22.32019999064505, 'inference': 180.369800014887, 'total': 4563.255499990191}
+127.0.0.1 - - [01/Jan/2027 22:36:24] "POST /predict?mode=selective&budget=0 HTTP/1.1" 200 -
+PASS 0 selective 0 UNRESOLVED {'detect': 0.20909999147988856, 'generate': 0.006699992809444666, 'select': 0.002300017513334751, 'verify': 0.031499977922067046, 'load': 0.001500011421740055, 'preprocess': 8.574599982239306, 'inference': 5.703700007870793, 'total': 15.01309999730438}
+127.0.0.1 - - [01/Jan/2027 22:36:25] "POST /predict?mode=selective&budget=8 HTTP/1.1" 200 -
+PASS 0 selective 8 AUTO_REPAIR {'detect': 0.21879997802898288, 'generate': 4.077999998116866, 'select': 1.2128000089433044, 'verify': 0.033899996196851134, 'load': 0.001600012183189392, 'preprocess': 8.5073999944143, 'inference': 6.492000014986843, 'total': 21.144900005310774}
+127.0.0.1 - - [01/Jan/2027 22:36:25] "POST /predict?mode=selective&budget=8 HTTP/1.1" 400 -
+127.0.0.1 - - [01/Jan/2027 22:36:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 22:36:32] "POST /predict?mode=up&budget=8 HTTP/1.1" 200 -
+PASS invalid image
+PASS 1 up 8 AUTO_REPAIR {'detect': 1.2363000132609159, 'generate': 4.236599983414635, 'select': 0.11520000407472253, 'verify': 0.029499991796910763, 'load': 4101.373999990756, 'preprocess': 21.89229999203235, 'inference': 174.97029999503866, 'total': 4307.320899999468}
+127.0.0.1 - - [01/Jan/2027 22:36:33] "POST /predict?mode=up&budget=8 HTTP/1.1" 400 -
+PASS invalid image
