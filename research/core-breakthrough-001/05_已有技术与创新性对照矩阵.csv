@@ -1,0 +1,8 @@
+方法,作者,年份/会议,原始论文,公开代码,核心机制,原始保证/结果边界,额外假设,与QARC关系,许可证/复现备注
+C-HMCNN(h),Wehrmann et al.,NeurIPS 2020,https://proceedings.neurips.cc/paper/2020/file/6dd4e10e3296fa63738371ec0d5df818-Paper.pdf,https://github.com/EGiunchiglia/C-HMCNN,约束层+一致性损失，训练时输出 coherent prediction,层级一致性由模型结构保证，不能证明无监督后处理提高真实标签质量,需要训练标签、网络重训和特定HMC协议,部分覆盖结构合法性，不能替代QARC的权限/预算证书,C-HMCNN开源仓库，许可证需逐仓核查
+HMCN,"Wehrmann, Cerri, Barros",ICML 2018,https://proceedings.mlr.press/v80/wehrmann18a.html,https://github.com/morningmoni/HiLAP,局部/全局多输出网络，联合学习层级关系,训练型HMC，不是零训练修复,需要原始标注和神经网络训练,强训练基线方向，不能直接横比缓存后处理,官方论文页面有公式与实验表
+ML-GCN,Chen et al.,CVPR 2019,https://openaccess.thecvf.com/content_CVPR_2019/html/Chen_Multi-Label_Image_Recognition_With_Graph_Convolutional_Networks_CVPR_2019_paper.html,https://github.com/megvii-research/ML-GCN,用标签词向量和共现图生成依赖分类器,MS-COCO/VOC，多标签视觉识别,额外图统计、训练、backbone，不能隔离结构后处理收益,应作为监督视觉强基线,代码提供预训练模型下载说明，需单独核许可证
+Query2Label,Liu et al.,2021,https://arxiv.org/abs/2107.10834,https://github.com/SlongLiu/query2labels,Transformer decoder label queries和cross-attention,MS-COCO、PASCAL VOC、NUS-WIDE、Visual Genome,训练型模型，不是层级修复器,可作为多标签预测强基线，必须统一数据和backbone,代码公开
+Selective prediction,Geifman & El-Yaniv,NeurIPS 2017,https://arxiv.org/abs/1705.08500,https://github.com/,风险-覆盖与拒绝决策,分类任务,提供拒绝评价框架，不提供层级编辑动作,用于QARC的reject/coverage指标,代码链接未在首轮确认，不能填具体仓库
+Conformal Risk Control,Angelopoulos et al.,ICLR 2024,https://arxiv.org/abs/2208.02814,https://github.com/,校准集控制预测集风险,多种预测问题,需要独立校准标签和交换性/分布条件,适合为QARC拒绝策略提供风险覆盖保证,需复核正式代码许可证
+Isotonic regression,Barlow et al.基础方法,经典统计方法,https://doi.org/10.1007/978-3-642-69251-2,—,序约束下的单调校准/投影,一维序约束及推广,DAG投影和带权损失需要额外定义，不能把通用isotonic直接当新贡献,用于分数校准基线,本轮未宣称新理论
