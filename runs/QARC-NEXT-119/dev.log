@@ -1,0 +1,2 @@
+PASS brute force 480 and six invalid inputs
+PASS 115 3840 {'raw': 0, 'onehop': 81, 'up': 118, 'down': -104, 'pair': -38, 'minimum': 17, 'weighted': -10, 'score_only': 116, 'learned': 117, 'selective': 116}

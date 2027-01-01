@@ -27,7 +27,7 @@ for r in z['rows']:
  def gain(d):return sum(int(c[i]*(2*x[i]-1)) for i in d)
  best=opt(x,c,8);assert (best is None)==(bool(a['conflicts']) and not ds)
  m=min(map(len,ds),default=0)
- row=dict(rank=r['rank'],known=len(known),errors=sum(x[i]!=v for i,v in known.items()),conflicts=len(a['conflicts']),feasible=int(best is not None),minimal_or_keep=max([0]+[gain(d) for d in ds if len(d)==m]),frontier_or_keep=max([0]+[gain(d) for d in ds]),all_or_keep=max(0,best or 0),unlimited_or_keep=max(0,opt(x,c,n)),drop_only_or_keep=max(0,gain([i for i in np.flatnonzero(x) if not all(x[p] for p,j in E if j==i)])) if False else max(0,max([gain(d) for d in ds if all(x[i] for i in d)],default=0)),free_error_cap=min(8,sum(x[i]!=v for i,v in known.items())))
+ row=dict(rank=r['rank'],known=len(known),errors=sum(x[i]!=v for i,v in known.items()),conflicts=len(a['conflicts']),feasible=int(best is not None),minimal_or_keep=max([0]+[gain(d) for d in ds if len(d)==m]),frontier_or_keep=max([0]+[gain(d) for d in ds]),all_or_keep=max(0,best or 0),unlimited_or_keep=max(0,opt(x,c,n)),drop_only_or_keep=max(0,max([gain(d) for d in ds if all(x[i] for i in d)],default=0)),free_error_cap=min(8,sum(x[i]!=v for i,v in known.items())))
  assert row['minimal_or_keep']<=row['frontier_or_keep']<=row['all_or_keep']<=row['unlimited_or_keep']
  rows.append(row)
 with (H/'oracle.csv').open('w',newline='') as f:
