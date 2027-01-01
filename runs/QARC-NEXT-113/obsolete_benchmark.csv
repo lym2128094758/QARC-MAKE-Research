@@ -1,0 +1,3 @@
+domain,n,elapsed_s,throughput_per_s,status_unchanged,status_repaired,status_rejected
+visual,384,0.1536,2500,215,127,42
+audio,32,0.0009,35555,14,16,2

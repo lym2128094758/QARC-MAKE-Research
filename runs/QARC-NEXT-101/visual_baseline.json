@@ -1,0 +1,10 @@
+{
+  "domain": "visual",
+  "images": 384,
+  "known_label_cells": 1837,
+  "original_known_accuracy": 0.5699510070767556,
+  "repaired_known_accuracy": 0.577572128470332,
+  "known_positive_removed": 0,
+  "semantic_claim": "not identifiable from sparse labels",
+  "invalid_reason": "known labels used in prototype decision; do not use for evaluation"
+}

@@ -1,0 +1,97 @@
+阶段,文件数,入口,核查范围,下一步
+1,20,runs/QARC-NEXT-001/README.md,QARC-NEXT-001 执行归档,核对历史证据，禁止作为留出
+2,50,runs/QARC-NEXT-002/README.md,QARC-NEXT-002 · 公开数据与干净分数重建,核对历史证据，禁止作为留出
+3,68,runs/QARC-NEXT-003/README.md,QARC-NEXT-003 · 真实公开 cohort 的 Phase 1 探索性诊断,核对历史证据，禁止作为留出
+4,73,runs/QARC-NEXT-004/README.md,QARC-NEXT-004 · 校准、修复边界与压缩探索,核对历史证据，禁止作为留出
+5,68,runs/QARC-NEXT-005/README.md,QARC-NEXT-005 · 分数尺度、真实反例和独立数据,核对历史证据，禁止作为留出
+6,87,runs/QARC-NEXT-006/README.md,QARC-NEXT-006 · 独立拟合与正式流程演练,核对历史证据，禁止作为留出
+7,封存,不读取,沿用历史状态,保持冻结
+8,61,runs/QARC-NEXT-008/README.md,QARC-NEXT-008 · 真实撤回、JPEG 与论文证据,核对历史证据，禁止作为留出
+9,49,runs/QARC-NEXT-009/README.md,QARC-NEXT-009 · MAKE v2 覆盖审计与实跑预检,核对历史证据，禁止作为留出
+10,89,runs/QARC-NEXT-010/README.md,QARC-NEXT-010 · 真实视觉扩展与 FSD50K 跨模态机制验证,核对历史证据，禁止作为留出
+11,77,runs/QARC-NEXT-011/README.md,QARC-NEXT-011 独立复现与科研审计,核对历史证据，禁止作为留出
+12,0,runs/QARC-LONG-001/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+13,9,runs/QARC-NEXT-013/README.md,QARC-NEXT-013 公开证据复现补齐,核对历史证据，禁止作为留出
+14,12,runs/QARC-NEXT-014/README.md,QARC-NEXT-014 M5 共同掩码可估性诊断,核对历史证据，禁止作为留出
+15,11,runs/QARC-NEXT-015/README.md,QARC-NEXT-015 M5 盲覆盖检查,核对历史证据，禁止作为留出
+16,90,runs/QARC-NEXT-016/README.md,QARC-NEXT-016 投稿前科研核验总报告,核对历史证据，禁止作为留出
+17,77,runs/QARC-NEXT-017/README.md,NEXT-017　中文内部初稿与核验记录,核对历史证据，禁止作为留出
+18,211,runs/QARC-NEXT-018/README.md,NEXT-018　原始边独立证明和第二版,核对历史证据，禁止作为留出
+19,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+20,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+21,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+22,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+23,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+24,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+25,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+26,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+27,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+28,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+29,0,runs/QARC-LONG-002/README.md,联合归档，文件数仅指单独目录,核对历史证据，禁止作为留出
+30,41,runs/QARC-NEXT-030/README.md,QARC-MAKE　第二轮审查材料,核对历史证据，禁止作为留出
+31,3,runs/QARC-NEXT-031/PLAN.md,NEXT-031 探索性补充协议,核对历史证据，禁止作为留出
+32,9,runs/QARC-NEXT-032/mainline-acceptance.csv,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+33,31,runs/QARC-NEXT-033/blind.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+34,7,runs/QARC-NEXT-034/actions.csv,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+35,12,runs/QARC-NEXT-035/certify.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+36,24,runs/QARC-NEXT-036/.gitattributes,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+37,18,runs/QARC-NEXT-037/.gitattributes,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+38,20,runs/QARC-NEXT-038/alt.log,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+39,10,runs/QARC-NEXT-039/attempt1.err,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+40,51,runs/QARC-NEXT-040/.gitattributes,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+41,19,runs/QARC-NEXT-041/audit.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+42,13,runs/QARC-NEXT-042/run.md,复现与继续运行,核对历史证据，禁止作为留出
+43,10,runs/QARC-NEXT-043/counterexample.json,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+44,14,runs/QARC-NEXT-044/findings.md,NEXT-044　文献、全解空间与随机选择的边界,核对历史证据，禁止作为留出
+45,15,runs/QARC-NEXT-045/case.json,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+46,38,runs/QARC-NEXT-046/orbits.md,NEXT-046 补充　固定核心加一条冲突边的闭式混合策略,核对历史证据，禁止作为留出
+47,5,runs/QARC-NEXT-047/045-risk.gz,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+48,7,runs/QARC-NEXT-048/045-display.csv,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+49,41,runs/QARC-NEXT-049/使用说明.md,NEXT-049 本地盲标与复核,核对历史证据，禁止作为留出
+50,20,runs/QARC-NEXT-050/acquire.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+51,91,runs/QARC-NEXT-051/045-certificate.gz,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+52,18,runs/QARC-NEXT-052/045-class.csv,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+53,50,runs/QARC-NEXT-053/audio/findings.md,NEXT-053 音频　原前四为零与全体四标签均为零是不同命题,核对历史证据，禁止作为留出
+54,68,runs/QARC-NEXT-054/audit/findings.md,NEXT-054　从反方检查什么仍然成立,核对历史证据，禁止作为留出
+55,12,runs/QARC-NEXT-055/run.md,QARC 044–055 复现与继续运行,核对历史证据，禁止作为留出
+56,4,runs/QARC-NEXT-056/acceptance-baseline.csv,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+57,37,runs/QARC-NEXT-057/findings.md,NEXT-057 与 063　B01 历史字节、版本与需求,核对历史证据，禁止作为留出
+58,40,runs/QARC-NEXT-058/findings.md,NEXT-058　P01 与 P02 的历史口径和同 ID 实测,核对历史证据，禁止作为留出
+59,32,runs/QARC-NEXT-059/findings.md,NEXT-059　P03 的真实标签与人工判断,核对历史证据，禁止作为留出
+60,47,runs/QARC-NEXT-060/findings.md,NEXT-060　M5 原评价与替代方案对照,核对历史证据，禁止作为留出
+61,44,runs/QARC-NEXT-061/README.md,NEXT-061 复现,核对历史证据，禁止作为留出
+62,27,runs/QARC-NEXT-062/readme.md,QARC 历史遗留问题内部复现包,核对历史证据，禁止作为留出
+63,4,runs/QARC-NEXT-063/minimum.md,历史资产的最小需求,核对历史证据，禁止作为留出
+64,2,runs/QARC-NEXT-064/audit.json,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+65,9,runs/QARC-NEXT-065/run.md,运行与续跑说明,核对历史证据，禁止作为留出
+66,2,runs/QARC-NEXT-066/check.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+67,7,runs/QARC-NEXT-067/README.md,NEXT-067　什么已有理论可以直接复用,核对历史证据，禁止作为留出
+68,4,runs/QARC-NEXT-068/rebuild.py,仅目录索引，未重做历史验收,核对历史证据，禁止作为留出
+69,1,runs/QARC-NEXT-069/proof.md,五个可选位置的非枚举证明,核对历史证据，禁止作为留出
+70,26,runs/QARC-NEXT-070/README.md,规模与覆盖,核对历史证据，禁止作为留出
+71,5,runs/QARC-NEXT-071/README.md,最小度和边上的匹配检验,核对历史证据，禁止作为留出
+72,4,runs/QARC-NEXT-072/README.md,隐式最优撤回族与超图支撑,核对历史证据，禁止作为留出
+73,8,runs/QARC-NEXT-073/README.md,证书接口,核对历史证据，禁止作为留出
+74,11,runs/QARC-NEXT-074/README.md,NEXT-074　代价、部分真值与查一个标签的价值,核对历史证据，禁止作为留出
+75,16,runs/QARC-NEXT-075/README.md,NEXT-075　哪些最优动作族真的能来自层级？,核对历史证据，禁止作为留出
+76,5,runs/QARC-NEXT-076/README.md,NEXT-076　INDEPENDENT_RESEARCH_BASELINE,核对历史证据，禁止作为留出
+77,11,runs/QARC-NEXT-077/README.md,NEXT-077　联合符号证书与盲核管理员工具,核对历史证据，禁止作为留出
+78,10,runs/QARC-NEXT-078/README.md,计时和适用范围,核对历史证据，禁止作为留出
+79,9,runs/QARC-NEXT-079/reviewer.md,独立反向核验记录,核对历史证据，禁止作为留出
+80,10,runs/QARC-NEXT-080/README.md,NEXT-080　下一阶段决策,核对历史证据，禁止作为留出
+81,5,runs/QARC-NEXT-081/README.md,NEXT-081 历史独立审计,核对历史证据，禁止作为留出
+82,6,runs/QARC-NEXT-082/README.md,NEXT-082　国际文献核验和第一轮否证,核对历史证据，禁止作为留出
+83,1,runs/QARC-NEXT-083/README.md,NEXT-083 统一数学模型重建,核对历史证据，禁止作为留出
+84,4,runs/QARC-NEXT-084/README.md,NEXT-084　从最优撤回族反推层级,核对历史证据，禁止作为留出
+85,6,runs/QARC-NEXT-085/README.md,NEXT-085　从动作族到可核验层级的构造,核对历史证据，禁止作为留出
+86,8,runs/QARC-NEXT-086/README.md,NEXT-086　均匀最优、唯一性与最坏差距,核对历史证据，禁止作为留出
+87,4,runs/QARC-NEXT-087/README.md,NEXT-087　预算增加能让均匀策略反复失效,核对历史证据，禁止作为留出
+88,6,runs/QARC-NEXT-088/README.md,NEXT-088　正预算三态前沿定价与有理数闭合,核对历史证据，禁止作为留出
+89,7,runs/QARC-NEXT-089/README.md,公开询问一个中心时，何时完全失去价值？,核对历史证据，禁止作为留出
+90,14,runs/QARC-NEXT-090/README.md,误判临界点的证据边界,核对历史证据，禁止作为留出
+91,9,runs/QARC-NEXT-091/README.md,联合决策和成本临界值,核对历史证据，禁止作为留出
+92,29,runs/QARC-NEXT-092/README.md,历史条件复查,核对历史证据，禁止作为留出
+93,48,runs/QARC-NEXT-093/README.md,NEXT-093　新真实探索队列、跨域复核与隐藏查询反例,核对历史证据，禁止作为留出
+94,4,runs/QARC-NEXT-094/README.md,NEXT-094　算法对照与失效边界,核对历史证据，禁止作为留出
+95,3,runs/QARC-NEXT-095/README.md,NEXT-095 独立复现与二次否证,核对历史证据，禁止作为留出
+96,6,runs/QARC-NEXT-096/README.md,NEXT-096 研究决策,核对历史证据，禁止作为留出

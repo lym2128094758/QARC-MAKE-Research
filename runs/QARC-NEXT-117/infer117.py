@@ -16,7 +16,9 @@ sys.path.insert(0,str(P/'openai-clip'));import clip
 from PIL import Image
 w=P/'weights/ViT-B-32.pt'; assert sha(w)=='40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af'
 model,pre=clip.load(str(w),device='cuda',jit=False);model.float().eval()
-with np.load(P/'predictions/vit-full/scores.npz',allow_pickle=False) as z:names=z['names'].tolist(); assert z['mids'].tolist()==axis
+meta=json.loads((H.parents[1]/'qarc_core/axis.json').read_bytes());names=meta['names'];assert meta['axis']==axis and meta['edges']==edges
+expected={int(x['rank']):x['sha256'] for x in csv.DictReader((H.parent/'QARC-NEXT-119/dedup.csv').open()) if x['admit']=='1'}
+assert list(expected)==[int(r['rank']) for r in rows]
 def norm(x):return torch.nn.functional.normalize(x.float(),dim=-1)
 with torch.inference_mode():
  text=torch.cat([norm(model.encode_text(z.cuda())).cpu() for z in clip.tokenize(['a photo of a '+x.lower() for x in names]).split(128)])
@@ -24,8 +26,10 @@ with torch.inference_mode():
  for st in range(0,len(rows),32):
   group=rows[st:st+32];ims=[]
   for r in group:
-   p=M/(r['image_id']+'.jpg');assert p.exists();ims.append(pre(Image.open(p).convert('RGB')))
+   p=M/(r['image_id']+'.jpg');assert sha(p)==expected[int(r['rank'])];ims.append(pre(Image.open(p).convert('RGB')))
   x=(norm(model.encode_image(torch.stack(ims).cuda())).cpu()@text.T).numpy()
   for r,s in zip(group,integer(x,fit['mu'],fit['sigma'])):out.append({'rank':int(r['rank']),'s':s,'known':{}})
  z={'axis':axis,'edges':edges,'rows':out,'model':'OpenAI CLIP ViT-B/32 FP32','calibration':'NEXT-038 contrast','queue_sha256':sha(H/'visual-queue.csv'),'media_count':len(rows)}
- b=gzip.compress(json.dumps(z,separators=(',',':')).encode(),mtime=0);(H/'blind-replay.json.gz').write_bytes(b);(H/'replay-inference.log').write_text(json.dumps({'python':sys.version,'torch':torch.__version__,'cuda':torch.cuda.get_device_name(),'seconds':time.monotonic()-t,'cuda_bytes':torch.cuda.max_memory_allocated(),'sha256':sha(H/'blind-replay.json.gz')},indent=2),encoding='utf8');print(len(out),time.monotonic()-t,torch.cuda.max_memory_allocated(),sha(H/'blind-replay.json.gz'))
+ ref=json.load(gzip.open(H/'blind.json.gz'))
+ assert z['axis']==ref['axis'] and z['edges']==ref['edges'] and z['rows']==ref['rows']
+ print('PASS identical blind ranks, axis, edges, ticks',len(out),time.monotonic()-t,torch.cuda.max_memory_allocated())

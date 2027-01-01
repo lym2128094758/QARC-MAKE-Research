@@ -1,0 +1,962 @@
+{
+  "asset": "runs/QARC-NEXT-093/audio.json.gz",
+  "k": 5,
+  "budget": 0,
+  "tolerance": 0,
+  "results": [
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        32,
+        10,
+        34,
+        35
+      ],
+      "repaired": [
+        24,
+        32,
+        10,
+        34,
+        35
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.0039000005926936865,
+      "rank": 0
+    },
+    {
+      "status": "repaired",
+      "original": [
+        25,
+        31,
+        3,
+        23,
+        24
+      ],
+      "repaired": [
+        25,
+        31,
+        23,
+        24
+      ],
+      "removed": [
+        3
+      ],
+      "violations": [
+        {
+          "parent": 24,
+          "child": 3,
+          "margin": 644278089175,
+          "parent_score": 23598192943150,
+          "child_score": 24242471032325
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.023300002794712782,
+      "rank": 1
+    },
+    {
+      "status": "repaired",
+      "original": [
+        25,
+        24,
+        23,
+        11,
+        9
+      ],
+      "repaired": [
+        25,
+        24,
+        23,
+        9
+      ],
+      "removed": [
+        11
+      ],
+      "violations": [
+        {
+          "parent": 9,
+          "child": 11,
+          "margin": 1003128188225,
+          "parent_score": 15696165055700,
+          "child_score": 16699293243925
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.011999974958598614,
+      "rank": 2
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        9,
+        32,
+        11,
+        34
+      ],
+      "repaired": [
+        24,
+        9,
+        32,
+        11,
+        34
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001700012944638729,
+      "rank": 3
+    },
+    {
+      "status": "rejected",
+      "original": [
+        27,
+        13,
+        24,
+        1,
+        7
+      ],
+      "repaired": [
+        27,
+        13,
+        24,
+        1,
+        7
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 13,
+          "child": 27,
+          "margin": 26996619350,
+          "parent_score": 25789433715850,
+          "child_score": 25816430335200
+        }
+      ],
+      "objective": 0.0,
+      "reason": "candidate conflicts with known positive label",
+      "elapsed_ms": 0.009500014130026102,
+      "rank": 4
+    },
+    {
+      "status": "repaired",
+      "original": [
+        24,
+        10,
+        32,
+        34,
+        0
+      ],
+      "repaired": [
+        24,
+        10,
+        34,
+        0
+      ],
+      "removed": [
+        32
+      ],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 2056172816425,
+          "parent_score": 24411190101325,
+          "child_score": 26467362917750
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.007599999662488699,
+      "rank": 5
+    },
+    {
+      "status": "repaired",
+      "original": [
+        24,
+        21,
+        19,
+        4,
+        17
+      ],
+      "repaired": [
+        24,
+        21,
+        4,
+        17
+      ],
+      "removed": [
+        19
+      ],
+      "violations": [
+        {
+          "parent": 17,
+          "child": 19,
+          "margin": 448988502525,
+          "parent_score": 24662263837200,
+          "child_score": 25111252339725
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.006300018867477775,
+      "rank": 6
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        25,
+        23,
+        22,
+        31,
+        10
+      ],
+      "repaired": [
+        25,
+        23,
+        22,
+        31,
+        10
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 7
+    },
+    {
+      "status": "repaired",
+      "original": [
+        24,
+        32,
+        35,
+        0,
+        10
+      ],
+      "repaired": [
+        24,
+        35,
+        0,
+        10
+      ],
+      "removed": [
+        32
+      ],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 1532429134075,
+          "parent_score": 24925129726475,
+          "child_score": 26457558860550
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.006499991286545992,
+      "rank": 8
+    },
+    {
+      "status": "repaired",
+      "original": [
+        19,
+        2,
+        17,
+        24,
+        11
+      ],
+      "repaired": [
+        19,
+        2,
+        24,
+        11
+      ],
+      "removed": [
+        17
+      ],
+      "violations": [
+        {
+          "parent": 17,
+          "child": 2,
+          "margin": 205284392750,
+          "parent_score": 26495462244250,
+          "child_score": 26700746637000
+        },
+        {
+          "parent": 17,
+          "child": 19,
+          "margin": 311409403900,
+          "parent_score": 26495462244250,
+          "child_score": 26806871648150
+        },
+        {
+          "parent": 24,
+          "child": 17,
+          "margin": 794507326925,
+          "parent_score": 25700954917325,
+          "child_score": 26495462244250
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.011399999493733048,
+      "rank": 9
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        18,
+        22,
+        24,
+        16,
+        31
+      ],
+      "repaired": [
+        18,
+        22,
+        24,
+        16,
+        31
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 10
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        20,
+        28,
+        21,
+        19
+      ],
+      "repaired": [
+        24,
+        20,
+        28,
+        21,
+        19
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.0011999800335615873,
+      "rank": 11
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        18,
+        22,
+        24,
+        16,
+        32
+      ],
+      "repaired": [
+        18,
+        22,
+        24,
+        16,
+        32
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 12
+    },
+    {
+      "status": "repaired",
+      "original": [
+        19,
+        17,
+        24,
+        2,
+        30
+      ],
+      "repaired": [
+        19,
+        24,
+        2,
+        30
+      ],
+      "removed": [
+        17
+      ],
+      "violations": [
+        {
+          "parent": 17,
+          "child": 19,
+          "margin": 106303009025,
+          "parent_score": 26946241557375,
+          "child_score": 27052544566400
+        },
+        {
+          "parent": 24,
+          "child": 17,
+          "margin": 535490319575,
+          "parent_score": 26410751237800,
+          "child_score": 26946241557375
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.008399976650252938,
+      "rank": 13
+    },
+    {
+      "status": "repaired",
+      "original": [
+        19,
+        17,
+        2,
+        24,
+        30
+      ],
+      "repaired": [
+        19,
+        2,
+        24,
+        30
+      ],
+      "removed": [
+        17
+      ],
+      "violations": [
+        {
+          "parent": 17,
+          "child": 19,
+          "margin": 283728119375,
+          "parent_score": 26364751667050,
+          "child_score": 26648479786425
+        },
+        {
+          "parent": 24,
+          "child": 17,
+          "margin": 664920297750,
+          "parent_score": 25699831369300,
+          "child_score": 26364751667050
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.007499998901039362,
+      "rank": 14
+    },
+    {
+      "status": "repaired",
+      "original": [
+        32,
+        24,
+        10,
+        34,
+        0
+      ],
+      "repaired": [
+        24,
+        10,
+        34,
+        0
+      ],
+      "removed": [
+        32
+      ],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 3357775254125,
+          "parent_score": 23038249258675,
+          "child_score": 26396024512800
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.005600013537332416,
+      "rank": 15
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        18,
+        31,
+        22,
+        24,
+        3
+      ],
+      "repaired": [
+        18,
+        31,
+        22,
+        24,
+        3
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.0011999800335615873,
+      "rank": 16
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        33,
+        30,
+        32,
+        10
+      ],
+      "repaired": [
+        24,
+        33,
+        30,
+        32,
+        10
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001400010660290718,
+      "rank": 17
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        16,
+        29,
+        13,
+        27,
+        24
+      ],
+      "repaired": [
+        16,
+        29,
+        13,
+        27,
+        24
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 18
+    },
+    {
+      "status": "rejected",
+      "original": [
+        31,
+        22,
+        18,
+        23,
+        25
+      ],
+      "repaired": [
+        31,
+        22,
+        18,
+        23,
+        25
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 18,
+          "child": 22,
+          "margin": 1262390096650,
+          "parent_score": 24503667527075,
+          "child_score": 25766057623725
+        },
+        {
+          "parent": 25,
+          "child": 18,
+          "margin": 388093931700,
+          "parent_score": 24115573595375,
+          "child_score": 24503667527075
+        },
+        {
+          "parent": 25,
+          "child": 23,
+          "margin": 384645007500,
+          "parent_score": 24115573595375,
+          "child_score": 24500218602875
+        },
+        {
+          "parent": 25,
+          "child": 31,
+          "margin": 2334640151650,
+          "parent_score": 24115573595375,
+          "child_score": 26450213747025
+        }
+      ],
+      "objective": 0.0,
+      "reason": "no feasible deletion within budget",
+      "elapsed_ms": 0.016999983927235007,
+      "rank": 19
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        1,
+        16,
+        7,
+        29,
+        24
+      ],
+      "repaired": [
+        1,
+        16,
+        7,
+        29,
+        24
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.0012999807950109243,
+      "rank": 20
+    },
+    {
+      "status": "repaired",
+      "original": [
+        24,
+        32,
+        10,
+        34,
+        0
+      ],
+      "repaired": [
+        24,
+        10,
+        34,
+        0
+      ],
+      "removed": [
+        32
+      ],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 1221317157825,
+          "parent_score": 25088280665150,
+          "child_score": 26309597822975
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.00589998671784997,
+      "rank": 21
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        13,
+        27,
+        33,
+        30
+      ],
+      "repaired": [
+        24,
+        13,
+        27,
+        33,
+        30
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.0012999807950109243,
+      "rank": 22
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        24,
+        32,
+        1,
+        7,
+        9
+      ],
+      "repaired": [
+        24,
+        32,
+        1,
+        7,
+        9
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 23
+    },
+    {
+      "status": "rejected",
+      "original": [
+        11,
+        9,
+        24,
+        12,
+        19
+      ],
+      "repaired": [
+        11,
+        9,
+        24,
+        12,
+        19
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 9,
+          "child": 11,
+          "margin": 1308411958500,
+          "parent_score": 23483093811175,
+          "child_score": 24791505769675
+        }
+      ],
+      "objective": 0.0,
+      "reason": "candidate conflicts with known positive label",
+      "elapsed_ms": 0.006400019628927112,
+      "rank": 24
+    },
+    {
+      "status": "rejected",
+      "original": [
+        24,
+        32,
+        14,
+        21,
+        0
+      ],
+      "repaired": [
+        24,
+        32,
+        14,
+        21,
+        0
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 14,
+          "margin": 874858068875,
+          "parent_score": 23044780921100,
+          "child_score": 23919638989975
+        },
+        {
+          "parent": 0,
+          "child": 21,
+          "margin": 32565414325,
+          "parent_score": 23044780921100,
+          "child_score": 23077346335425
+        },
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 1242640234600,
+          "parent_score": 23044780921100,
+          "child_score": 24287421155700
+        }
+      ],
+      "objective": 0.0,
+      "reason": "no feasible deletion within budget",
+      "elapsed_ms": 0.011600001016631722,
+      "rank": 25
+    },
+    {
+      "status": "rejected",
+      "original": [
+        24,
+        32,
+        9,
+        11,
+        0
+      ],
+      "repaired": [
+        24,
+        32,
+        9,
+        11,
+        0
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 4423554894950,
+          "parent_score": 20631696780625,
+          "child_score": 25055251675575
+        }
+      ],
+      "objective": 0.0,
+      "reason": "candidate conflicts with known positive label",
+      "elapsed_ms": 0.006100017344579101,
+      "rank": 26
+    },
+    {
+      "status": "rejected",
+      "original": [
+        18,
+        22,
+        25,
+        23,
+        31
+      ],
+      "repaired": [
+        18,
+        22,
+        25,
+        23,
+        31
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 25,
+          "child": 18,
+          "margin": 4189969400600,
+          "parent_score": 17725237092725,
+          "child_score": 21915206493325
+        }
+      ],
+      "objective": 0.0,
+      "reason": "candidate conflicts with known positive label",
+      "elapsed_ms": 0.0052000104915350676,
+      "rank": 27
+    },
+    {
+      "status": "rejected",
+      "original": [
+        5,
+        20,
+        28,
+        33,
+        16
+      ],
+      "repaired": [
+        5,
+        20,
+        28,
+        33,
+        16
+      ],
+      "removed": [],
+      "violations": [
+        {
+          "parent": 28,
+          "child": 5,
+          "margin": 854325757025,
+          "parent_score": 24616347650000,
+          "child_score": 25470673407025
+        }
+      ],
+      "objective": 0.0,
+      "reason": "candidate conflicts with known positive label",
+      "elapsed_ms": 0.005500012775883079,
+      "rank": 28
+    },
+    {
+      "status": "repaired",
+      "original": [
+        24,
+        32,
+        0,
+        14,
+        21
+      ],
+      "repaired": [
+        24,
+        0,
+        14,
+        21
+      ],
+      "removed": [
+        32
+      ],
+      "violations": [
+        {
+          "parent": 0,
+          "child": 32,
+          "margin": 2357811342150,
+          "parent_score": 22404392178450,
+          "child_score": 24762203520600
+        }
+      ],
+      "objective": 1.0,
+      "reason": "conservative child deletion",
+      "elapsed_ms": 0.0053000112529844046,
+      "rank": 29
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        9,
+        24,
+        16,
+        11,
+        6
+      ],
+      "repaired": [
+        9,
+        24,
+        16,
+        11,
+        6
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001300009898841381,
+      "rank": 30
+    },
+    {
+      "status": "unchanged",
+      "original": [
+        1,
+        7,
+        16,
+        24,
+        8
+      ],
+      "repaired": [
+        1,
+        7,
+        16,
+        24,
+        8
+      ],
+      "removed": [],
+      "violations": [],
+      "objective": 0.0,
+      "reason": "no structural conflict",
+      "elapsed_ms": 0.001200009137392044,
+      "rank": 31
+    }
+  ]
+}

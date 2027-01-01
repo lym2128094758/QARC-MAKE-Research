@@ -1,0 +1,10 @@
+{
+  "domain": "audio",
+  "images": 32,
+  "known_label_cells": 33,
+  "original_known_accuracy": 0.8787878787878788,
+  "repaired_known_accuracy": 0.8787878787878788,
+  "known_positive_removed": 0,
+  "semantic_claim": "not identifiable from sparse labels",
+  "invalid_reason": "known labels used in prototype decision; do not use for evaluation"
+}

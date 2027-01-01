@@ -1,0 +1,9 @@
+stage,count,seconds,peak_cuda_bytes,scope
+113,384,11.719,949239808,093 inference replay
+115,384,7.735,,CPU development
+117,511,8.36,949239808,CLIP batches only
+117,511,10.6905,,evaluation CPU
+108,3998,19.808,,four score variants total
+118,96,1.953,949239808,jpeg50
+118,96,3.344,949239808,blur
+118,96,4.812,949239808,noise

@@ -868,3 +868,59 @@ $$
 【候选原创结论】【尚未解决】保留“固定层级的预算切换”和“策略与信息的价值分离”作为待查优先权的问题。按[决策矩阵](runs/QARC-NEXT-080/decision.csv)停止把已有一般等化判据当成单独创新，继续隐式投影、可验证证书、信息顺序和真实层级。没有证据证明真实语义净收益，未开新确认试验或改变历史验收。独立缓存与公开数值复算分开，未联系外部人员，未写论文。
 
 【有限枚举验证】[隔离重建](runs/QARC-NEXT-080/rebuild.log)完成首批 25 项，[新版默认校验](runs/QARC-NEXT-080/verify.log)13 项通过，含后加的一位信息价值检查。按[运行说明](runs/QARC-NEXT-080/run.md)从内容哈希检查点继续。完整工作范围和未覆盖问题见[研究决策](runs/QARC-NEXT-080/README.md)。
+
+
+## QARC-CORE-BREAKTHROUGH-001
+
+本轮重新把研究目标拉回真实预测修复。098 已在真实视觉和音频缓存分数上运行保守结构修复器，结构通过不等于语义改善。详见 runs/QARC-NEXT-097～113。
+
+
+## 081–096 补录与索引
+
+- [NEXT-081](runs/QARC-NEXT-081/README.md)　NEXT-081 历史独立审计
+- [NEXT-082](runs/QARC-NEXT-082/README.md)　NEXT-082　国际文献核验和第一轮否证
+- [NEXT-083](runs/QARC-NEXT-083/README.md)　NEXT-083 统一数学模型重建
+- [NEXT-084](runs/QARC-NEXT-084/README.md)　NEXT-084　从最优撤回族反推层级
+- [NEXT-085](runs/QARC-NEXT-085/README.md)　NEXT-085　从动作族到可核验层级的构造
+- [NEXT-086](runs/QARC-NEXT-086/README.md)　NEXT-086　均匀最优、唯一性与最坏差距
+- [NEXT-087](runs/QARC-NEXT-087/README.md)　NEXT-087　预算增加能让均匀策略反复失效
+- [NEXT-088](runs/QARC-NEXT-088/README.md)　NEXT-088　正预算三态前沿定价与有理数闭合
+- [NEXT-089](runs/QARC-NEXT-089/README.md)　公开询问一个中心时，何时完全失去价值？
+- [NEXT-090](runs/QARC-NEXT-090/README.md)　误判临界点的证据边界
+- [NEXT-091](runs/QARC-NEXT-091/README.md)　联合决策和成本临界值
+- [NEXT-092](runs/QARC-NEXT-092/README.md)　历史条件复查
+- [NEXT-093](runs/QARC-NEXT-093/README.md)　NEXT-093　新真实探索队列、跨域复核与隐藏查询反例
+- [NEXT-094](runs/QARC-NEXT-094/README.md)　NEXT-094　算法对照与失效边界
+- [NEXT-095](runs/QARC-NEXT-095/README.md)　NEXT-095 独立复现与二次否证
+- [NEXT-096](runs/QARC-NEXT-096/README.md)　NEXT-096 研究决策
+
+从可实现动作族、预算切换与误判信道，转回可观察语义损失。上述有限上界不替代人类真值。
+
+## 097–120 实证记录
+
+- [NEXT-097](runs/QARC-NEXT-097/README.md)　原稿限定在查询与预算可行性。history.csv 记录 96 个历史入口，007 封存。未逐格重跑历史训练。
+- [NEXT-098](runs/QARC-NEXT-098/README.md)　失败原型 leaky_prototype.py 仅查看 Top-5，使用已知阳性、忽略 budget，旧 visual_repair 和 audio_repair 输出全部作废。shared_check.txt 共用诊断器。实际图片回放见 113/real_visual_inference.log、measured.csv。初版 67 张修复不计入比较。
+- [NEXT-099](runs/QARC-NEXT-099/README.md)　15 条文献入口与官方代码审查，见 literature.csv 与 code_audit.csv。未宣称逐篇完成训练复现。
+- [NEXT-100](runs/QARC-NEXT-100/README.md)　A 为原边违规数，B 为完整闭包最少翻转，C 为已核位置改变的错误数，D 为全队列每图净差与微 F1。拒绝仍计入全图分母，未核标签只给上下界。二元判定失败返回未解决；语义优效判定见 116/lock.json。
+- [NEXT-101](runs/QARC-NEXT-101/README.md)　历史缓存只能作开发。两个 baseline.json 读过已知阳性，保留为无效证据。评估以 117 为准。
+- [NEXT-102](runs/QARC-NEXT-102/README.md)　全图基线与历史查询轨道分开。运行 python -B runs/QARC-NEXT-102/project.py。
+- [NEXT-103](runs/QARC-NEXT-103/README.md)　运行 python -B runs/QARC-NEXT-103/oracle.py。oracle.csv 为开发专用，禁止传入生产选择器。
+- [NEXT-104](runs/QARC-NEXT-104/README.md)　cases.csv 记录 384 个开发图的所有极小动作与真实标签索引。冻结评测的风险案例见审查入口 09。
+- [NEXT-105](runs/QARC-NEXT-105/README.md)　按图五折拟合。fit.json 是开发折与最终系数，正式版本只读取 qarc_core/risk.json。
+- [NEXT-106](runs/QARC-NEXT-106/README.md)　原始边上二元闭包，修改次数不超过预算，拒绝时保持原预测。见 qarc_core/engine.py。
+- [NEXT-107](runs/QARC-NEXT-107/README.md)　按未满足边两端分支与去超集。候选召回按已知净值的正上界衡量，110/183 有收益潜力的冲突图在极小族中仍有收益，最小次数族为 82/183。
+- [NEXT-108](runs/QARC-NEXT-108/README.md)　需已有历史 018 加载器和 COCO 掩码。设置 PYTHONPATH 为仓库根，运行 transfer.py。F1 评价栅格出现；不将未见像素解释成视觉缺失。
+- [NEXT-109](runs/QARC-NEXT-109/README.md)　邻域特征在五折开发中只提升错误排序 AUC 约 0.0047，观察净值未升。未训练 GNN，不使用留出共现。
+- [NEXT-110](runs/QARC-NEXT-110/README.md)　检查 018/inputs.py 的模型列映射、SigLIP 余弦方向、独立拟合参数和历史分数重建。118 报告变换敏感性。未对 SigLIP 原生概率开展新的完整校准审计。
+- [NEXT-111](runs/QARC-NEXT-111/README.md)　coverage.csv 为事后观察风险随覆盖变化，不能用其选择参数后继续声称确认。
+- [NEXT-112](runs/QARC-NEXT-112/README.md)　未启动蒸馏。融合未超过直接 SigLIP，无证据支持额外教师成本。
+- [NEXT-113](runs/QARC-NEXT-113/README.md)　measured.csv、batch.log 与 real_visual_inference.log 是实际图片回执。obsolete 前缀为尺度错误的缓存版本，作废。视觉输入使用公开外置权重。
+- [NEXT-114](runs/QARC-NEXT-114/README.md)　python -B -m qarc_core.ui。只绑定回环地址。ui_test.py 用真实 Chromium 操作和文件导出。重启记录见 119/clean-ui.log。
+- [NEXT-115](runs/QARC-NEXT-115/README.md)　python -B -m qarc_core.study dev。在副本中执行，生成交叉拟合、候选和逐图表。主实验模型不再拟合。
+- [NEXT-116](runs/QARC-NEXT-116/README.md)　原始冻结 3081652，兼容换行的锁 ba9acd1。两版均早于新队列推理，原始锁保留。候选不达优效条件。
+- [NEXT-117](runs/QARC-NEXT-117/README.md)　推理时先保存 blind.json.gz，关联官方验证标签后才生成 visual.json.gz。历史索引 9 份矩阵加 3 项来源。512 个候选全取回，历史哈希复核排除 328，511 张参与。dedup-audit.json 范围较窄，以 119/dedup.csv 为准。原始推理脚本 39e13c1，现版本复跑写 blind-replay.json.gz。视觉锁状态为评分前快照。未通过预定优效门槛。
+- [NEXT-118](runs/QARC-NEXT-118/README.md)　perturb.py 执行实际 GPU 图像压缩、模糊和噪声，check.py 使用原图对应的开发折参数。仅用于鲁棒性分析。
+- [NEXT-119](runs/QARC-NEXT-119/README.md)　verify.py 重建原边和逐项已知语义计数，smoke.py 核查盲分数和 NPZ 接口，analyze.py 生成案例和 SVG。dedup.py 依赖完整本机历史媒体摘要。clean.log 和 clean-ui.log 为远端独立克隆验收。
+- [NEXT-120](runs/QARC-NEXT-120/README.md)　主判断 Level 1。保留结构证书与简单传播，停止把学习选择器作为优效方案。
+
+[统一审查入口](research/core-breakthrough-001/README.md)。511 张新图上，学习方案净纠正 174、简单上推 176。保留负结果，未进入论文阶段。

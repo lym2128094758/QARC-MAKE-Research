@@ -1,0 +1,20 @@
+raw 0 0 0 0 0 0 0.0 -0.436399217221135
+onehop 357 154 42 112 122 31 0.15655577299412915 -0.17416829745596868
+up 336 224 48 176 123 31 0.2563600782778865 0.0
+down 320 23 150 -127 9 114 -0.30724070450097846 -0.7221135029354208
+pair 329 55 122 -67 35 97 -0.1898238747553816 -0.5968688845401174
+minimum 357 90 90 0 66 74 -0.060665362035225046 -0.45401174168297453
+weighted 357 79 108 -29 49 86 -0.11937377690802348 -0.5146771037181996
+learned 357 224 52 172 123 34 0.2465753424657534 -0.021526418786692758
+selective 354 224 50 174 123 33 0.25244618395303325 -0.011741682974559686
+seconds 11.015093900001375
+PASS brute force 480 and six invalid inputs
+PASS 115 3840 {'raw': 0, 'onehop': 81, 'up': 118, 'down': -104, 'pair': -38, 'minimum': 17, 'weighted': -10, 'score_only': 116, 'learned': 117, 'selective': 116}
+PASS 117 4599 {'raw': 0, 'onehop': 112, 'up': 176, 'down': -127, 'pair': -67, 'minimum': 0, 'weighted': -29, 'learned': 172, 'selective': 174}
+NPZ real batch PASS and misaligned axis rejected
+blind scores and evaluation scores identical
+[{'mode': 'up', 'scope': 'all', 'n': 511, 'net': 176, 'remaining_errors': 1007, 'better': 123, 'worse': 31}, {'mode': 'up', 'scope': 'conflict', 'n': 419, 'net': 176, 'remaining_errors': 661, 'better': 123, 'worse': 31}, {'mode': 'up', 'scope': 'modified', 'n': 336, 'net': 176, 'remaining_errors': 561, 'better': 123, 'worse': 31}, {'mode': 'selective', 'scope': 'all', 'n': 511, 'net': 174, 'remaining_errors': 1009, 'better': 123, 'worse': 33}, {'mode': 'selective', 'scope': 'conflict', 'n': 419, 'net': 174, 'remaining_errors': 663, 'better': 123, 'worse': 33}, {'mode': 'selective', 'scope': 'modified', 'n': 354, 'net': 174, 'remaining_errors': 574, 'better': 123, 'worse': 33}]
+ranks [(68, -1), (475, -1)]
+AUTO_REPAIR 6 {'detect': 1.9191000028513372, 'generate': 5.493600008776411, 'select': 0.1844999787863344, 'verify': 0.03819999983534217, 'load': 5324.677899974631, 'preprocess': 25.763100013136864, 'inference': 205.14939998975024, 'total': 5566.534799989313}
+files 4 failed 0
+files 4 failed 0
