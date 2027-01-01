@@ -1,0 +1,8 @@
+{
+  "raw_n": 512,
+  "excluded_rank": 328,
+  "excluded_id": "f07dca6e2211d9c7",
+  "reason": "dhash distance 0 to historical media",
+  "source": "../QARC-NEXT-119/dedup.csv",
+  "valid_n": 511
+}

@@ -1,0 +1,95 @@
+{
+  "total_unique": 20255,
+  "sources": [
+    {
+      "source": "QARC-044-055/oi/plan.json",
+      "kind": "plan",
+      "count": 13128,
+      "status": "read"
+    },
+    {
+      "source": "NEXT081/093/plan.json",
+      "kind": "plan",
+      "count": 384,
+      "status": "read"
+    },
+    {
+      "source": "E:\\QARC-Research-Assets\\QARC-056-065\\same-id",
+      "kind": "same-id",
+      "count": 3000,
+      "status": "read"
+    },
+    {
+      "source": "QARC-NEXT-003/siglip-full/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-003\\siglip-full\\scores.npz",
+      "kind": "npz",
+      "count": 3000,
+      "status": "read",
+      "sha256": "ddec8e8de442435ca00f618c6e095fea7896486059beeca471940d5ff81a2757"
+    },
+    {
+      "source": "QARC-NEXT-006/siglip-full/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-006\\siglip-full\\scores.npz",
+      "kind": "npz",
+      "count": 1000,
+      "status": "read",
+      "sha256": "11f5d1c761f820db39ad1618ca0d38d984321c13eff31e1e7eab6a0fe8451507"
+    },
+    {
+      "source": "QARC-NEXT-006/vit-full/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-006\\vit-full\\scores.npz",
+      "kind": "npz",
+      "count": 1000,
+      "status": "read",
+      "sha256": "5a28246f88db646805a5b414202e931106e569fc0af28f1e45dadfdd00274b8f"
+    },
+    {
+      "source": "QARC-NEXT-010/resnet-fit/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-010\\resnet-fit\\scores.npz",
+      "kind": "npz",
+      "count": 1000,
+      "status": "read",
+      "sha256": "16d79e2a7db80117d124ab747482002614807afbcb33351fba28e22d907a6aea"
+    },
+    {
+      "source": "QARC-NEXT-010/resnet-old/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-010\\resnet-old\\scores.npz",
+      "kind": "npz",
+      "count": 3000,
+      "status": "read",
+      "sha256": "cc011430d9f82484f89a9d79b9fe39c163511d798a79f5f876bbc14fe605902e"
+    },
+    {
+      "source": "public-rebuild-v1/predictions/vit-full/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\public-rebuild-v1\\predictions\\vit-full\\scores.npz",
+      "kind": "npz",
+      "count": 3000,
+      "status": "read",
+      "sha256": "c0cabb52a97d8db18009de05bf4967d4fff337e4d56e7df280c8df75b0b75828"
+    },
+    {
+      "source": "public-rebuild-v1/predictions/rn50-full/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\public-rebuild-v1\\predictions\\rn50-full\\scores.npz",
+      "kind": "npz",
+      "count": 3000,
+      "status": "read",
+      "sha256": "4b39efa8080d4a0926b71f8ed71ca8031988d87c63a61dbe170c7834de8f8ef9"
+    },
+    {
+      "source": "QARC-NEXT-009/oidv2-old-100-native.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-NEXT-009\\oidv2-old-100-native.npz",
+      "kind": "npz",
+      "count": 100,
+      "status": "read",
+      "sha256": "80d5f23f02940ebd0781503ab7d5014b22e5f63971189125a1269ee0bc1a9186"
+    },
+    {
+      "source": "QARC-032-042/clip-v2/scores.npz",
+      "resolved": "E:\\QARC-Research-Assets\\QARC-032-042\\clip-v2\\scores.npz",
+      "kind": "npz",
+      "count": 3000,
+      "status": "read",
+      "sha256": "10ca220929a1ca8bfa4aa0cbcbfd4b0e1d34d06c1b659a62dc8c80a1305b8eaa"
+    }
+  ]
+}

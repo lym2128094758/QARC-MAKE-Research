@@ -1,0 +1,8 @@
+{
+  "old_media_checked": 3384,
+  "new_media": 512,
+  "exact_sha_overlap": 0,
+  "dhash_overlap": 0,
+  "new_exact_duplicates": 0,
+  "method": "SHA256 and 64-bit dHash with PIL LANCZOS"
+}

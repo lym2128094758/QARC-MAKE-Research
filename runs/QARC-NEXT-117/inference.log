@@ -1,0 +1,8 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.9.1+cu128",
+  "cuda": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "seconds": 8.35999999998603,
+  "cuda_bytes": 949239808,
+  "sha256": "2e700fddb3cb38de6c3ee72ca7ca39a4dd57cd8ce6b14ba1d07d2a886e678686"
+}
