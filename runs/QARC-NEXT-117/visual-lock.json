@@ -1,0 +1,16 @@
+{
+  "task": "QARC-NEXT-117",
+  "status": "FROZEN_UNSCORED",
+  "created_utc": "2027-01-01T10:29:13.718434+00:00",
+  "dataset": "Open Images V4 validation",
+  "n": 512,
+  "seed": "NEXT117:oi",
+  "source_metadata": "E:\\QARC-Research-Assets\\public-rebuild-v1\\papers\\validation-images-with-rotation.full.csv",
+  "source_sha256": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+  "reserved_093_count": 384,
+  "test_split_touched": false,
+  "model_scored": false,
+  "calibration_fit": false,
+  "ids_sha256": "e4961ea2a47b8115c7d1beb4fee3108a5abd04915feca66e59dff6f4fea981d2",
+  "reserved_093_source": "E:/QARC-Research-Assets/NEXT081/093/plan.json"
+}
